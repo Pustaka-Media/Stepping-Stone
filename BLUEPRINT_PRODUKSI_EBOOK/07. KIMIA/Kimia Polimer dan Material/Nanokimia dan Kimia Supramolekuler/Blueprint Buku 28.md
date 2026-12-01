@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -27,19 +27,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: host-guest siklodekstrin-adamantana merakit nanopartikel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem interaksi supramolekul lemah, dinamis, dan reversibel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat dengan pakem perakitan lapis demi lapis membangun struktur 3D; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -49,7 +60,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -61,19 +72,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nanopartikel terfungsionalisasi untuk penghantaran terapi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -83,7 +108,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -95,19 +120,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -117,7 +153,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -128,19 +164,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: host-guest siklodekstrin-adamantana merakit nanopartikel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat dengan pakem interaksi supramolekul lemah, dinamis, dan reversibel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -150,7 +200,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -161,19 +211,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -183,7 +247,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -194,19 +258,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: host-guest siklodekstrin-adamantana merakit nanopartikel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem interaksi supramolekul lemah, dinamis, dan reversibel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat dengan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -216,7 +291,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -227,19 +302,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem pengenalan molekul menata perakitan diri (self-assembly) pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: nanopartikel: Sintesis dan Sifat untuk dipakai pada bab berikutnya, "Model teoretis untuk sifat: optik, listrik, katalitik, magnetik". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -256,7 +342,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat: optik, listrik, katalitik, magnetik secara tepat dalam rangkaian model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat: optik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -268,19 +354,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat: optik, listrik, katalitik, magnetik sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Pembaca dikenalkan pada kosakata pokoknya — sifat: optik; listrik; katalitik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sifat: optik, listrik, katalitik, magnetik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat: optik, listrik, katalitik, magnetik diringkas oleh pakem kelompok berikut: perakitan lapis demi lapis membangun struktur 3D. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat: optik, listrik, katalitik, magnetik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat: optik dari awal sampai akhir: rumusan soal, penerapan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi pada sifat: optik, listrik, katalitik, magnetik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat: optik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat: optik, listrik, katalitik, magnetik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sifat: optik, listrik, katalitik, magnetik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sifat: optik, listrik, katalitik, magnetik meletakkan bekal bagi seluruh rangkaian model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sifat: optik, listrik, katalitik, magnetik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat: optik, listrik, katalitik, magnetik sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -290,7 +387,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat: optik, listrik, katalitik, magnetik secara tepat dalam rangkaian model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat: optik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -302,19 +399,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat: optik, listrik, katalitik, magnetik sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Unsur istilah yang menyusunnya (sifat: optik; listrik; katalitik) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sifat: optik, listrik, katalitik, magnetik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat: optik, listrik, katalitik, magnetik diringkas oleh pakem kelompok berikut: pengenalan molekul menata perakitan diri (self-assembly). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat: optik, listrik, katalitik, magnetik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat: optik dari awal sampai akhir: rumusan soal, penerapan pakem host-guest siklodekstrin-adamantana merakit nanopartikel pada sifat: optik, listrik, katalitik, magnetik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat: optik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat: optik, listrik, katalitik, magnetik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Ruang subbab sebelumnya ("Pengertian sifat: optik, listrik, katalitik, magnetik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sifat: optik, listrik, katalitik, magnetik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sifat: optik, listrik, katalitik, magnetik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sifat: optik, listrik, katalitik, magnetik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sifat: optik, listrik, katalitik, magnetik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat: optik, listrik, katalitik, magnetik sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -324,7 +432,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat: optik, listrik, katalitik, magnetik secara tepat dalam rangkaian model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat: optik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -336,19 +444,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat: optik, listrik, katalitik, magnetik, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Unsur istilah yang menyusunnya (sifat: optik; listrik; katalitik) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sifat: optik, listrik, katalitik, magnetik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat: optik, listrik, katalitik, magnetik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat: optik, listrik, katalitik, magnetik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk sifat: optik, listrik, katalitik, magnetik yang memuat sifat: optik: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada sifat: optik, listrik, katalitik, magnetik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat: optik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat: optik, listrik, katalitik, magnetik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk sifat: optik, listrik, katalitik, magnetik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sifat: optik, listrik, katalitik, magnetik") dan subbab berikutnya ("Pertanyaan terbuka terkait sifat: optik, listrik, katalitik, magnetik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sifat: optik, listrik, katalitik, magnetik" sebagai bekal masuk; tanpa bekal itu, sifat: optik, listrik, katalitik, magnetik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sifat: optik, listrik, katalitik, magnetik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem host-guest siklodekstrin-adamantana merakit nanopartikel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sifat: optik, listrik, katalitik, magnetik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nanopartikel terfungsionalisasi untuk penghantaran terapi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -358,7 +480,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat: optik, listrik, katalitik, magnetik secara tepat dalam rangkaian model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Pada akhir subbab, pembaca sanggup membedakan sifat: optik dari listrik dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk sifat: optik, listrik, katalitik, magnetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -370,19 +492,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat: optik, listrik, katalitik, magnetik, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (sifat: optik; listrik; katalitik) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sifat: optik, listrik, katalitik, magnetik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat: optik, listrik, katalitik, magnetik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat: optik, listrik, katalitik, magnetik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk sifat: optik, listrik, katalitik, magnetik yang memuat sifat: optik: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada sifat: optik, listrik, katalitik, magnetik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat: optik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat: optik, listrik, katalitik, magnetik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Ruang subbab sebelumnya ("Penerapan sifat: optik, listrik, katalitik, magnetik pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sifat: optik, listrik, katalitik, magnetik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan sifat: optik, listrik, katalitik, magnetik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sifat: optik, listrik, katalitik, magnetik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sifat: optik, listrik, katalitik, magnetik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -392,7 +525,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat: optik, listrik, katalitik, magnetik secara tepat dalam rangkaian model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat: optik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -404,19 +537,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat: optik, listrik, katalitik, magnetik sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: pengenalan molekul menata perakitan diri (self-assembly). Istilah penyusunnya — sifat: optik; listrik; katalitik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat: optik, listrik, katalitik, magnetik diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat: optik, listrik, katalitik, magnetik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat: optik dari awal sampai akhir: rumusan soal, penerapan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi pada sifat: optik, listrik, katalitik, magnetik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat: optik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat: optik, listrik, katalitik, magnetik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sifat: optik, listrik, katalitik, magnetik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sifat: optik, listrik, katalitik, magnetik" sebagai bekal masuk; tanpa bekal itu, sifat: optik, listrik, katalitik, magnetik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk sifat: optik, listrik, katalitik, magnetik untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO)". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat: optik, listrik, katalitik, magnetik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sifat: optik, listrik, katalitik, magnetik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk sifat: optik, listrik, katalitik, magnetik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -433,7 +580,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: Au tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -445,19 +592,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: Au, Ag, TiO2, ZnO) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — pengenalan molekul menata perakitan diri (self-assembly). Istilah penyusunnya — aplikasi: Au; tiO2; znO) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi: Au, Ag, TiO2, ZnO) bertumpu pada pakem kelompok ini: interaksi supramolekul lemah, dinamis, dan reversibel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi: Au, Ag, TiO2, ZnO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) diambil kasus yang memuat aplikasi: Au, lalu aplikasi: Au, Ag, TiO2, ZnO) dikerjakan mengikuti pakem perakitan lapis demi lapis membangun struktur 3D sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: Au dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: Au, Ag, TiO2, ZnO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi: Au, Ag, TiO2, ZnO) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) dengan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi: Au, Ag, TiO2, ZnO), kekeliruan khas pembaca adalah tertukar antara aplikasi: Au dan tiO2, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -467,7 +628,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: Au — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -479,19 +640,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Istilah penyusunnya — aplikasi: Au; tiO2; znO) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perakitan lapis demi lapis membangun struktur 3D. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem host-guest siklodekstrin-adamantana merakit nanopartikel diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -501,7 +673,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: Au — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -513,19 +685,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: pengenalan molekul menata perakitan diri (self-assembly). Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem nanopartikel terfungsionalisasi untuk penghantaran terapi diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem interaksi supramolekul lemah, dinamis, dan reversibel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi: Au, Ag, TiO2, ZnO) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (host-guest siklodekstrin-adamantana merakit nanopartikel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -535,7 +721,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: Au dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -547,19 +733,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: Au; tiO2; znO) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: perakitan lapis demi lapis membangun struktur 3D. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -569,7 +766,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Pada akhir subbab, pembaca sanggup membedakan aplikasi: Au dari tiO2 dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -581,19 +778,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: Au; tiO2; znO) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem interaksi supramolekul lemah, dinamis, dan reversibel diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -603,7 +811,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: Au — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -615,19 +823,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi: Au, Ag, TiO2, ZnO) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up". Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -644,7 +863,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -655,19 +874,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem interaksi supramolekul lemah, dinamis, dan reversibel diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, nanopartikel (sintesis: top-down, bottom-up meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada nanopartikel (sintesis: top-down, bottom-up ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (host-guest siklodekstrin-adamantana merakit nanopartikel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -677,7 +910,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -688,19 +921,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem interaksi supramolekul lemah, dinamis, dan reversibel diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada nanopartikel (sintesis: top-down, bottom-up ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (host-guest siklodekstrin-adamantana merakit nanopartikel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -710,7 +957,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -722,19 +969,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -744,7 +1002,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel (sintesis: top-down dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -755,19 +1013,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -777,7 +1046,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -788,19 +1057,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Sintesis sementara mengenai nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up dengan pakem perakitan lapis demi lapis membangun struktur 3D; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -810,7 +1090,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -821,19 +1101,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai nanopartikel (sintesis: top-down, bottom-up untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi (katalis, sensor, kosmetik, obat)". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -850,7 +1141,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -862,19 +1153,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: pengenalan molekul menata perakitan diri (self-assembly). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem host-guest siklodekstrin-adamantana merakit nanopartikel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (katalis, sensor, kosmetik, obat) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (katalis, sensor, kosmetik, obat) dengan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -884,7 +1186,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -896,19 +1198,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: interaksi supramolekul lemah, dinamis, dan reversibel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem nanopartikel terfungsionalisasi untuk penghantaran terapi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (katalis, sensor, kosmetik, obat) dengan pakem pengenalan molekul menata perakitan diri (self-assembly); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (katalis, sensor, kosmetik, obat), kekeliruan khas pembaca adalah tertukar antara aplikasi (katalis dan sensor, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -918,7 +1234,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -930,19 +1246,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem host-guest siklodekstrin-adamantana merakit nanopartikel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -952,7 +1279,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -964,19 +1291,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem nanopartikel terfungsionalisasi untuk penghantaran terapi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -986,7 +1324,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -998,19 +1336,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: pengenalan molekul menata perakitan diri (self-assembly). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem host-guest siklodekstrin-adamantana merakit nanopartikel pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1020,7 +1369,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1032,19 +1381,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (katalis, sensor, kosmetik, obat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interaksi supramolekul lemah, dinamis, dan reversibel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1054,7 +1417,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian pendalaman: aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1066,19 +1429,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi (katalis, sensor, kosmetik, obat) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat)". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1095,7 +1469,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1107,19 +1481,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (katalis, sensor, kosmetik, obat) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1129,7 +1514,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1141,19 +1526,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — pengenalan molekul menata perakitan diri (self-assembly). Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) dengan pakem host-guest siklodekstrin-adamantana merakit nanopartikel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (katalis, sensor, kosmetik, obat), kekeliruan khas pembaca adalah tertukar antara aplikasi (katalis dan sensor, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1163,7 +1562,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1175,19 +1574,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perakitan lapis demi lapis membangun struktur 3D. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem nanopartikel terfungsionalisasi untuk penghantaran terapi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1197,7 +1607,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1209,19 +1619,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem host-guest siklodekstrin-adamantana merakit nanopartikel diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (katalis, sensor, kosmetik, obat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interaksi supramolekul lemah, dinamis, dan reversibel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1231,7 +1655,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1243,19 +1667,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — tumpukan pi-pi adalah interaksi nonkovalen aromatik. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: pengenalan molekul menata perakitan diri (self-assembly). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem interaksi supramolekul lemah, dinamis, dan reversibel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) dengan pakem perakitan lapis demi lapis membangun struktur 3D; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1265,7 +1700,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1277,19 +1712,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aplikasi (katalis, sensor, kosmetik, obat) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1306,7 +1752,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1318,19 +1764,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem pengenalan molekul menata perakitan diri (self-assembly) pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, nanopartikel (sintesis: top-down, bottom-up meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1340,7 +1797,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1352,19 +1809,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1374,7 +1845,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1385,19 +1856,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1407,7 +1892,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel (sintesis: top-down dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1418,19 +1903,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1440,7 +1939,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1451,19 +1950,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Sintesis sementara mengenai nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1473,7 +1983,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1484,19 +1994,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang nanopartikel (sintesis: top-down, bottom-up untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat)". Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1513,7 +2034,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1525,19 +2046,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — perakitan lapis demi lapis membangun struktur 3D. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem host-guest siklodekstrin-adamantana merakit nanopartikel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab berikutnya ("Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (katalis, sensor, kosmetik, obat) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) dengan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1547,7 +2079,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1559,19 +2091,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (katalis, sensor, kosmetik, obat) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1581,7 +2127,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1593,19 +2139,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1615,7 +2172,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1627,19 +2184,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem interaksi supramolekul lemah, dinamis, dan reversibel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1649,7 +2217,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1661,19 +2229,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengenalan molekul menata perakitan diri (self-assembly). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem host-guest siklodekstrin-adamantana merakit nanopartikel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (katalis, sensor, kosmetik, obat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengenalan molekul menata perakitan diri (self-assembly)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1683,7 +2265,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1695,19 +2277,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: perakitan lapis demi lapis membangun struktur 3D. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat)". Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi (katalis, sensor, kosmetik, obat) dengan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1724,7 +2317,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1736,19 +2329,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: pengenalan molekul menata perakitan diri (self-assembly). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (katalis, sensor, kosmetik, obat) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1758,7 +2362,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1770,19 +2374,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1792,7 +2407,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1804,19 +2419,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: interaksi supramolekul lemah, dinamis, dan reversibel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem pengenalan molekul menata perakitan diri (self-assembly) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) dengan pakem perakitan lapis demi lapis membangun struktur 3D; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1826,7 +2452,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1838,19 +2464,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — perakitan lapis demi lapis membangun struktur 3D. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: interaksi supramolekul lemah, dinamis, dan reversibel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem pengenalan molekul menata perakitan diri (self-assembly) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) dengan pakem host-guest siklodekstrin-adamantana merakit nanopartikel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1860,7 +2497,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1872,19 +2509,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: perakitan lapis demi lapis membangun struktur 3D. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi (katalis, sensor, kosmetik, obat) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem host-guest siklodekstrin-adamantana merakit nanopartikel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1901,7 +2549,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: Au — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1913,19 +2561,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: Au, Ag, TiO2, ZnO) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — pengenalan molekul menata perakitan diri (self-assembly). Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi: Au, Ag, TiO2, ZnO) bertumpu pada pakem kelompok ini: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi: Au, Ag, TiO2, ZnO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) diambil kasus yang memuat aplikasi: Au, lalu aplikasi: Au, Ag, TiO2, ZnO) dikerjakan mengikuti pakem perakitan lapis demi lapis membangun struktur 3D sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: Au dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: Au, Ag, TiO2, ZnO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi: Au, Ag, TiO2, ZnO) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) dengan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1935,7 +2594,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: Au dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1947,19 +2606,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: pengenalan molekul menata perakitan diri (self-assembly). Istilah penyusunnya — aplikasi: Au; tiO2; znO) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Pengertian aplikasi: Au, Ag, TiO2, ZnO) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi: Au, Ag, TiO2, ZnO) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: Au, Ag, TiO2, ZnO) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: Au, Ag, TiO2, ZnO) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem interaksi supramolekul lemah, dinamis, dan reversibel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi: Au, Ag, TiO2, ZnO) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nanopartikel terfungsionalisasi untuk penghantaran terapi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1969,7 +2642,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: Au tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1981,19 +2654,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem perakitan lapis demi lapis membangun struktur 3D diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi: Au, Ag, TiO2, ZnO) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (host-guest siklodekstrin-adamantana merakit nanopartikel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2003,7 +2690,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: Au dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2015,19 +2702,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: pengenalan molekul menata perakitan diri (self-assembly). Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Mekanisme aplikasi: Au, Ag, TiO2, ZnO) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: Au, Ag, TiO2, ZnO) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem host-guest siklodekstrin-adamantana merakit nanopartikel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi: Au, Ag, TiO2, ZnO) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interaksi supramolekul lemah, dinamis, dan reversibel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2037,7 +2738,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: Au — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2049,19 +2750,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: Au, Ag, TiO2, ZnO) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi: Au, Ag, TiO2, ZnO) bertumpu pada pakem kelompok ini: perakitan lapis demi lapis membangun struktur 3D. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi: Au, Ag, TiO2, ZnO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) diambil kasus yang memuat aplikasi: Au, lalu aplikasi: Au, Ag, TiO2, ZnO) dikerjakan mengikuti pakem host-guest siklodekstrin-adamantana merakit nanopartikel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: Au dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: Au, Ag, TiO2, ZnO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO)". Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO) dengan pakem pengenalan molekul menata perakitan diri (self-assembly); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi: Au, Ag, TiO2, ZnO), kekeliruan khas pembaca adalah tertukar antara aplikasi: Au dan tiO2, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2078,7 +2793,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Pada akhir subbab, pembaca sanggup membedakan aplikasi: Au dari tiO2 dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2090,19 +2805,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: pengenalan molekul menata perakitan diri (self-assembly). Pembaca dikenalkan pada kosakata pokoknya — aplikasi: Au; tiO2; znO) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab berikutnya ("Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi: Au, Ag, TiO2, ZnO) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem nanopartikel terfungsionalisasi untuk penghantaran terapi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2112,7 +2838,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: Au dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2124,19 +2850,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi: Au, Ag, TiO2, ZnO) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2146,7 +2886,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: Au — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2158,19 +2898,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — aplikasi: Au; tiO2; znO) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2180,7 +2931,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: Au tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2192,19 +2943,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — aplikasi: Au; tiO2; znO) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem pengenalan molekul menata perakitan diri (self-assembly) pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi: Au, Ag, TiO2, ZnO) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2214,7 +2979,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Pada akhir subbab, pembaca sanggup membedakan aplikasi: Au dari tiO2 dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2226,19 +2991,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: Au, Ag, TiO2, ZnO) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — pengenalan molekul menata perakitan diri (self-assembly). Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi: Au, Ag, TiO2, ZnO) bertumpu pada pakem kelompok ini: perakitan lapis demi lapis membangun struktur 3D. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi: Au, Ag, TiO2, ZnO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO) diambil kasus yang memuat aplikasi: Au, lalu aplikasi: Au, Ag, TiO2, ZnO) dikerjakan mengikuti pakem host-guest siklodekstrin-adamantana merakit nanopartikel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: Au dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: Au, Ag, TiO2, ZnO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO) untuk dipakai pada bab berikutnya, "Teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat)". Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi: Au, Ag, TiO2, ZnO) dengan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2255,7 +3031,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2267,19 +3043,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengenalan molekul menata perakitan diri (self-assembly). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (katalis, sensor, kosmetik, obat) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem host-guest siklodekstrin-adamantana merakit nanopartikel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2289,7 +3076,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2301,19 +3088,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: perakitan lapis demi lapis membangun struktur 3D. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem interaksi supramolekul lemah, dinamis, dan reversibel diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (katalis, sensor, kosmetik, obat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (host-guest siklodekstrin-adamantana merakit nanopartikel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2323,7 +3124,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2335,19 +3136,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: perakitan lapis demi lapis membangun struktur 3D. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem nanopartikel terfungsionalisasi untuk penghantaran terapi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) dengan pakem pengenalan molekul menata perakitan diri (self-assembly); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (katalis, sensor, kosmetik, obat), kekeliruan khas pembaca adalah tertukar antara aplikasi (katalis dan sensor, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2357,7 +3172,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2369,19 +3184,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: perakitan lapis demi lapis membangun struktur 3D. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem host-guest siklodekstrin-adamantana merakit nanopartikel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (katalis, sensor, kosmetik, obat) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2391,7 +3220,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2403,19 +3232,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — tumpukan pi-pi adalah interaksi nonkovalen aromatik. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem perakitan lapis demi lapis membangun struktur 3D sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) dengan pakem host-guest siklodekstrin-adamantana merakit nanopartikel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2425,7 +3265,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2437,19 +3277,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — tumpukan pi-pi adalah interaksi nonkovalen aromatik. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: interaksi supramolekul lemah, dinamis, dan reversibel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem pengenalan molekul menata perakitan diri (self-assembly) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat)". Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi (katalis, sensor, kosmetik, obat) dengan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2466,7 +3317,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (katalis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2478,19 +3329,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (katalis, sensor, kosmetik, obat) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: perakitan lapis demi lapis membangun struktur 3D. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (katalis; sensor; kosmetik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (katalis, sensor, kosmetik, obat) diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (katalis, sensor, kosmetik, obat) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (katalis dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada aplikasi (katalis, sensor, kosmetik, obat), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (katalis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (katalis, sensor, kosmetik, obat) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (katalis, sensor, kosmetik, obat) meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (katalis, sensor, kosmetik, obat) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2500,7 +3362,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2512,19 +3374,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: perakitan lapis demi lapis membangun struktur 3D. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (katalis, sensor, kosmetik, obat) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (katalis, sensor, kosmetik, obat) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interaksi supramolekul lemah, dinamis, dan reversibel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2534,7 +3410,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Pada akhir subbab, pembaca sanggup membedakan aplikasi (katalis dari sensor dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2546,19 +3422,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem host-guest siklodekstrin-adamantana merakit nanopartikel diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (katalis, sensor, kosmetik, obat) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2568,7 +3455,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (katalis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2580,19 +3467,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (katalis, sensor, kosmetik, obat) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — aplikasi (katalis; sensor; kosmetik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (katalis, sensor, kosmetik, obat) bertumpu pada pakem kelompok ini: interaksi supramolekul lemah, dinamis, dan reversibel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (katalis, sensor, kosmetik, obat) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) diambil kasus yang memuat aplikasi (katalis, lalu aplikasi (katalis, sensor, kosmetik, obat) dikerjakan mengikuti pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (katalis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (katalis, sensor, kosmetik, obat) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (katalis, sensor, kosmetik, obat)" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (katalis, sensor, kosmetik, obat)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) dengan pakem perakitan lapis demi lapis membangun struktur 3D; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (katalis, sensor, kosmetik, obat), kekeliruan khas pembaca adalah tertukar antara aplikasi (katalis dan sensor, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2602,7 +3503,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (katalis, sensor, kosmetik, obat) secara tepat dalam rangkaian mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (katalis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2614,19 +3515,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (katalis, sensor, kosmetik, obat), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (aplikasi (katalis; sensor; kosmetik) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interaksi supramolekul lemah, dinamis, dan reversibel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (katalis, sensor, kosmetik, obat).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) yang memuat aplikasi (katalis: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada aplikasi (katalis, sensor, kosmetik, obat) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (katalis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (katalis, sensor, kosmetik, obat), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (katalis, sensor, kosmetik, obat) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (katalis, sensor, kosmetik, obat) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi (katalis, sensor, kosmetik, obat) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up". Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2643,7 +3555,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2655,19 +3567,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Ruang subbab berikutnya ("Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, nanopartikel (sintesis: top-down, bottom-up meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Ke depan, hasilnya diteruskan ke "Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up dengan pakem interaksi supramolekul lemah, dinamis, dan reversibel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2677,7 +3600,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2688,19 +3611,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem pengenalan molekul menata perakitan diri (self-assembly) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada nanopartikel (sintesis: top-down, bottom-up ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nanopartikel terfungsionalisasi untuk penghantaran terapi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2710,7 +3647,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2722,19 +3659,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: host-guest siklodekstrin-adamantana merakit nanopartikel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem interaksi supramolekul lemah, dinamis, dan reversibel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up dengan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2744,7 +3692,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2755,19 +3703,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem interaksi supramolekul lemah, dinamis, dan reversibel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up dengan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2777,7 +3736,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel (sintesis: top-down dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2788,19 +3747,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem perakitan lapis demi lapis membangun struktur 3D sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up dengan pakem interaksi supramolekul lemah, dinamis, dan reversibel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada nanopartikel (sintesis: top-down, bottom-up, kekeliruan khas pembaca adalah tertukar antara nanopartikel (sintesis: top-down dan bottom-up, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2810,7 +3783,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2821,19 +3794,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem pengenalan molekul menata perakitan diri (self-assembly) pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada nanopartikel (sintesis: top-down, bottom-up untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO)". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2850,7 +3834,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Pada akhir subbab, pembaca sanggup membedakan aplikasi: Au dari tiO2 dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2862,19 +3846,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: Au; tiO2; znO) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab berikutnya ("Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi: Au, Ag, TiO2, ZnO) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem nanopartikel terfungsionalisasi untuk penghantaran terapi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi: Au, Ag, TiO2, ZnO) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2884,7 +3882,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: Au dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2896,19 +3894,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: perakitan lapis demi lapis membangun struktur 3D. Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem nanopartikel terfungsionalisasi untuk penghantaran terapi diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem host-guest siklodekstrin-adamantana merakit nanopartikel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi: Au, Ag, TiO2, ZnO) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tumpukan pi-pi adalah interaksi nonkovalen aromatik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2918,7 +3930,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Pada akhir subbab, pembaca sanggup membedakan aplikasi: Au dari tiO2 dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2930,19 +3942,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: interaksi supramolekul lemah, dinamis, dan reversibel. Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: tumpukan pi-pi adalah interaksi nonkovalen aromatik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: Au, Ag, TiO2, ZnO) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem host-guest siklodekstrin-adamantana merakit nanopartikel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi: Au, Ag, TiO2, ZnO) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2952,7 +3978,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: Au dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2964,19 +3990,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: pengenalan molekul menata perakitan diri (self-assembly). Unsur istilah yang menyusunnya (aplikasi: Au; tiO2; znO)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2986,7 +4023,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Pada akhir subbab, pembaca sanggup membedakan aplikasi: Au dari tiO2 dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2998,19 +4035,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: Au, Ag, TiO2, ZnO) dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: Au; tiO2; znO) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi: Au, Ag, TiO2, ZnO) bertumpu pada pakem kelompok ini: pengenalan molekul menata perakitan diri (self-assembly). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi: Au, Ag, TiO2, ZnO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) diambil kasus yang memuat aplikasi: Au, lalu aplikasi: Au, Ag, TiO2, ZnO) dikerjakan mengikuti pakem interaksi supramolekul lemah, dinamis, dan reversibel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: Au dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: Au, Ag, TiO2, ZnO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) dengan pakem perakitan lapis demi lapis membangun struktur 3D; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3020,7 +4068,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Pada akhir subbab, pembaca sanggup membedakan aplikasi: Au dari tiO2 dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3032,19 +4080,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: Au, Ag, TiO2, ZnO), dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: pengenalan molekul menata perakitan diri (self-assembly). Pembaca dikenalkan pada kosakata pokoknya — aplikasi: Au; tiO2; znO) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: Au, Ag, TiO2, ZnO).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) yang memuat aplikasi: Au: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada aplikasi: Au, Ag, TiO2, ZnO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: Au diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: Au, Ag, TiO2, ZnO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: Au, Ag, TiO2, ZnO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem interaksi supramolekul lemah, dinamis, dan reversibel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi: Au, Ag, TiO2, ZnO) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nanopartikel terfungsionalisasi untuk penghantaran terapi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3054,7 +4116,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: Au, Ag, TiO2, ZnO) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: Au — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3066,19 +4128,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi: Au, Ag, TiO2, ZnO) sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: Au; tiO2; znO) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi: Au, Ag, TiO2, ZnO) diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi: Au, Ag, TiO2, ZnO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: Au dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada aplikasi: Au, Ag, TiO2, ZnO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: Au yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi: Au, Ag, TiO2, ZnO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: Au, Ag, TiO2, ZnO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi: Au, Ag, TiO2, ZnO)" sebagai bekal masuk; tanpa bekal itu, aplikasi: Au, Ag, TiO2, ZnO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi: Au, Ag, TiO2, ZnO) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: Au, Ag, TiO2, ZnO) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3095,7 +4168,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel (sintesis: top-down dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3107,19 +4180,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, nanopartikel (sintesis: top-down, bottom-up meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada nanopartikel (sintesis: top-down, bottom-up ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (host-guest siklodekstrin-adamantana merakit nanopartikel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3129,7 +4216,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3140,19 +4227,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem interaksi supramolekul lemah, dinamis, dan reversibel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada nanopartikel (sintesis: top-down, bottom-up ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nanopartikel terfungsionalisasi untuk penghantaran terapi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3162,7 +4263,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3173,19 +4274,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3195,7 +4310,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3206,19 +4321,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem pengenalan molekul menata perakitan diri (self-assembly) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up dengan pakem perakitan lapis demi lapis membangun struktur 3D; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3228,7 +4354,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3239,19 +4365,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3261,7 +4401,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3272,19 +4412,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Sintesis sementara mengenai nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3294,7 +4445,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3305,19 +4456,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem interaksi supramolekul lemah, dinamis, dan reversibel diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan nanopartikel (sintesis: top-down, bottom-up untuk dipakai pada bab berikutnya, "Teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up". Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem perakitan lapis demi lapis membangun struktur 3D dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3334,7 +4496,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3346,19 +4508,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, nanopartikel (sintesis: top-down, bottom-up meletakkan bekal bagi seluruh rangkaian teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3368,7 +4541,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel (sintesis: top-down dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3380,19 +4553,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem perakitan lapis demi lapis membangun struktur 3D sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up dengan pakem pengenalan molekul menata perakitan diri (self-assembly); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada nanopartikel (sintesis: top-down, bottom-up, kekeliruan khas pembaca adalah tertukar antara nanopartikel (sintesis: top-down dan bottom-up, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3402,7 +4589,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3413,19 +4600,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3435,7 +4636,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3447,19 +4648,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem pengenalan molekul menata perakitan diri (self-assembly) pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3469,7 +4681,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3480,19 +4692,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Pembaca dikenalkan pada kosakata pokoknya — nanopartikel (sintesis: top-down; bottom-up — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait nanopartikel (sintesis: top-down, bottom-up untuk dipakai pada bab berikutnya, "Nanopartikel (sintesis: top-down, bottom-up". Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem interaksi supramolekul lemah, dinamis, dan reversibel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3509,7 +4732,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3521,19 +4744,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: nanopartikel terfungsionalisasi untuk penghantaran terapi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nanopartikel (sintesis: top-down, bottom-up. Ruang subbab berikutnya ("Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, nanopartikel (sintesis: top-down, bottom-up meletakkan bekal bagi seluruh rangkaian nanopartikel (sintesis: top-down, bottom-up. Ke depan, hasilnya diteruskan ke "Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan nanopartikel (sintesis: top-down, bottom-up dengan pakem pengenalan molekul menata perakitan diri (self-assembly); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3543,7 +4777,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian nanopartikel (sintesis: top-down, bottom-up. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel (sintesis: top-down dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3554,19 +4788,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian nanopartikel (sintesis: top-down, bottom-up dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3576,7 +4824,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian nanopartikel (sintesis: top-down, bottom-up. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nanopartikel (sintesis: top-down — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3587,19 +4835,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: nanopartikel (sintesis: top-down, bottom-up dipahami mengikuti pakem kelompok Nanokimia dan Kimia Supramolekuler — nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada nanopartikel (sintesis: top-down, bottom-up bertumpu pada pakem kelompok ini: host-guest siklodekstrin-adamantana merakit nanopartikel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal nanopartikel (sintesis: top-down, bottom-up dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi nanopartikel (sintesis: top-down, bottom-up diambil kasus yang memuat nanopartikel (sintesis: top-down, lalu nanopartikel (sintesis: top-down, bottom-up dikerjakan mengikuti pakem pengenalan molekul menata perakitan diri (self-assembly) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nanopartikel (sintesis: top-down dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga nanopartikel (sintesis: top-down, bottom-up harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme nanopartikel (sintesis: top-down, bottom-up langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Polimer dan Material, subbab ini menempati simpul yang menghubungkan nanopartikel (sintesis: top-down, bottom-up dengan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada nanopartikel (sintesis: top-down, bottom-up, kekeliruan khas pembaca adalah tertukar antara nanopartikel (sintesis: top-down dan bottom-up, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3609,7 +4871,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian nanopartikel (sintesis: top-down, bottom-up. Pada akhir subbab, pembaca sanggup membedakan nanopartikel (sintesis: top-down dari bottom-up dan memilih pendekatan yang tepat untuk masing-masing di dalam nanopartikel (sintesis: top-down, bottom-up.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3621,19 +4883,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah nanopartikel (sintesis: top-down, bottom-up, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nanopartikel (sintesis: top-down, bottom-up.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nanopartikel (sintesis: top-down, bottom-up yang memuat nanopartikel (sintesis: top-down: diketahui dan ditanyakan ditulis lebih dulu, pakem interaksi supramolekul lemah, dinamis, dan reversibel diterapkan pada nanopartikel (sintesis: top-down, bottom-up baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nanopartikel (sintesis: top-down diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada nanopartikel (sintesis: top-down, bottom-up, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan nanopartikel (sintesis: top-down, bottom-up pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3643,7 +4916,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian nanopartikel (sintesis: top-down, bottom-up. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nanopartikel (sintesis: top-down tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3654,19 +4927,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Istilah penyusunnya — nanopartikel (sintesis: top-down; bottom-up — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nanopartikel (sintesis: top-down, bottom-up. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nanopartikel (sintesis: top-down, bottom-up. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nanopartikel (sintesis: top-down, bottom-up", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada nanopartikel (sintesis: top-down, bottom-up rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nanopartikel (sintesis: top-down, bottom-up. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem host-guest siklodekstrin-adamantana merakit nanopartikel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3676,7 +4963,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nanopartikel (sintesis: top-down, bottom-up secara tepat dalam rangkaian nanopartikel (sintesis: top-down, bottom-up. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nanopartikel (sintesis: top-down dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3687,19 +4974,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti nanopartikel (sintesis: top-down, bottom-up sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (nanopartikel (sintesis: top-down; bottom-up) diurai lebih dulu, sebab kekeliruan pada nanopartikel (sintesis: top-down, bottom-up umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur nanopartikel (sintesis: top-down, bottom-up diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi nanopartikel (sintesis: top-down, bottom-up pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nanopartikel (sintesis: top-down dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada nanopartikel (sintesis: top-down, bottom-up, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data nanopartikel (sintesis: top-down yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang nanopartikel (sintesis: top-down, bottom-up dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini nanopartikel (sintesis: top-down, bottom-up dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan nanopartikel (sintesis: top-down, bottom-up" sebagai bekal masuk; tanpa bekal itu, nanopartikel (sintesis: top-down, bottom-up kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nanopartikel (sintesis: top-down, bottom-up untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat". Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nanopartikel (sintesis: top-down, bottom-up sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3716,7 +5014,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3728,19 +5026,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3750,7 +5059,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3761,19 +5070,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem interaksi supramolekul lemah, dinamis, dan reversibel pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3783,7 +5106,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3794,19 +5117,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem pengenalan molekul menata perakitan diri (self-assembly); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nanopartikel terfungsionalisasi untuk penghantaran terapi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3816,7 +5153,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3828,19 +5165,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem pengenalan molekul menata perakitan diri (self-assembly) pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem perakitan lapis demi lapis membangun struktur 3D; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3850,7 +5198,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3861,19 +5209,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: nanopartikel terfungsionalisasi untuk penghantaran terapi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: host-guest siklodekstrin-adamantana merakit nanopartikel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem perakitan lapis demi lapis membangun struktur 3D pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3883,7 +5242,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3894,19 +5253,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem pengenalan molekul menata perakitan diri (self-assembly) diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Polimer dan Material, pokok ini bertumpu pada pakem interaksi supramolekul lemah, dinamis, dan reversibel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nanopartikel terfungsionalisasi untuk penghantaran terapi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3916,7 +5289,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3927,19 +5300,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Nanokimia dan Kimia Supramolekuler: host-guest siklodekstrin-adamantana merakit nanopartikel. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: nanopartikel terfungsionalisasi untuk penghantaran terapi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tumpukan pi-pi adalah interaksi nonkovalen aromatik pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: nanopartikel: Sintesis dan Sifat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Nanokimia dan Kimia Supramolekuler. Kedudukan subbab ini pada cabang Kimia Polimer dan Material ditopang oleh pakem interaksi supramolekul lemah, dinamis, dan reversibel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 

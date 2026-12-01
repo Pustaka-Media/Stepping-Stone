@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -26,19 +26,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem GPCR membentang membran tujuh kali (7 transmembran) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid dengan pakem kaskade MAPK diteruskan antarkinase berurutan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -48,7 +62,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -60,19 +74,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem protein G adalah saklar pengikat GTP pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem cAMP mengaktifkan protein kinase A (PKA); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -82,7 +107,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -93,19 +118,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (protein G adalah saklar pengikat GTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -115,7 +154,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -126,19 +165,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem GPCR membentang membran tujuh kali (7 transmembran) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cAMP mengaktifkan protein kinase A (PKA)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -148,7 +201,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -159,19 +212,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid dengan pakem cAMP mengaktifkan protein kinase A (PKA); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -181,7 +245,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -192,19 +256,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem GPCR membentang membran tujuh kali (7 transmembran) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi farmakologi (kortikosteroid)". Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: reseptor Steroid: Glukokortikoid dan Tiroid dengan pakem kaskade MAPK diteruskan antarkinase berurutan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -221,7 +296,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi farmakologi (kortikosteroid) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -233,19 +308,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem cAMP mengaktifkan protein kinase A (PKA) pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi farmakologi (kortikosteroid). Ruang subbab berikutnya ("Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi farmakologi (kortikosteroid) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -255,7 +341,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -265,19 +351,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — cAMP mengaktifkan protein kinase A (PKA). Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi farmakologi (kortikosteroid) dengan pakem reseptor ANP beraktivitas guanilat siklase intrinsik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi farmakologi (kortikosteroid), kekeliruan khas pembaca adalah tertukar antara aplikasi farmakologi (kortikosteroid) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -287,7 +387,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -298,19 +398,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi farmakologi (kortikosteroid) dengan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -320,7 +431,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -330,19 +441,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -352,7 +474,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -362,19 +484,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem reseptor ANP beraktivitas guanilat siklase intrinsik diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -384,7 +517,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -394,19 +527,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem cAMP mengaktifkan protein kinase A (PKA) diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem reseptor ANP beraktivitas guanilat siklase intrinsik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi farmakologi (kortikosteroid) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (protein G adalah saklar pengikat GTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -416,7 +563,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pendalaman: aplikasi farmakologi (kortikosteroid). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi farmakologi (kortikosteroid) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -426,19 +573,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi farmakologi (kortikosteroid) untuk dipakai pada bab berikutnya, "Teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem protein G adalah saklar pengikat GTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -455,7 +613,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pada akhir subbab, pembaca sanggup membedakan reseptor nukleus (steroid: glukokortikoid dari mineralokortikoid dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -467,19 +625,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid meletakkan bekal bagi seluruh rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -489,7 +658,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -501,19 +670,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem cAMP mengaktifkan protein kinase A (PKA) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem kaskade MAPK diteruskan antarkinase berurutan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, kekeliruan khas pembaca adalah tertukar antara reseptor nukleus (steroid: glukokortikoid dan mineralokortikoid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -523,7 +706,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reseptor nukleus (steroid: glukokortikoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -535,19 +718,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem protein G adalah saklar pengikat GTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -557,7 +751,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -569,19 +763,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem cAMP mengaktifkan protein kinase A (PKA) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -591,7 +796,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -602,19 +807,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem protein G adalah saklar pengikat GTP pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -624,7 +840,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -635,19 +851,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade MAPK diteruskan antarkinase berurutan diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Sintesis sementara mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem cAMP mengaktifkan protein kinase A (PKA) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -657,7 +884,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -668,19 +895,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem GPCR membentang membran tujuh kali (7 transmembran) diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid". Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -697,7 +935,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reseptor nukleus (steroid: glukokortikoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -709,19 +947,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem protein G adalah saklar pengikat GTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem kaskade MAPK diteruskan antarkinase berurutan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -731,7 +980,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -743,19 +992,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: kaskade MAPK diteruskan antarkinase berurutan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem cAMP mengaktifkan protein kinase A (PKA); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -765,7 +1025,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -776,19 +1036,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem cAMP mengaktifkan protein kinase A (PKA) pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -798,7 +1072,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -809,19 +1083,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem cAMP mengaktifkan protein kinase A (PKA) diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -831,7 +1116,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -842,19 +1127,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade MAPK diteruskan antarkinase berurutan diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem GPCR membentang membran tujuh kali (7 transmembran) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -864,7 +1160,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -875,19 +1171,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GPCR membentang membran tujuh kali (7 transmembran), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -897,7 +1207,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -908,19 +1218,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid untuk dipakai pada bab berikutnya, "Model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE)". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -937,7 +1258,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Pada akhir subbab, pembaca sanggup membedakan mekanisme (heat shock protein dari dimerisasi dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -949,19 +1270,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem GPCR membentang membran tujuh kali (7 transmembran) diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme (heat shock protein, dimerisasi, HRE) meletakkan bekal bagi seluruh rangkaian model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Ke depan, hasilnya diteruskan ke "Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada mekanisme (heat shock protein, dimerisasi, HRE) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cAMP mengaktifkan protein kinase A (PKA)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -971,7 +1306,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme (heat shock protein tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -983,19 +1318,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem reseptor ANP beraktivitas guanilat siklase intrinsik pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme (heat shock protein, dimerisasi, HRE) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem protein G adalah saklar pengikat GTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1005,7 +1354,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme (heat shock protein tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1017,19 +1366,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme (heat shock protein, dimerisasi, HRE) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cAMP mengaktifkan protein kinase A (PKA), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1039,7 +1402,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme (heat shock protein tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1051,19 +1414,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem reseptor ANP beraktivitas guanilat siklase intrinsik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1073,7 +1447,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mekanisme (heat shock protein — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1085,19 +1459,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — cAMP mengaktifkan protein kinase A (PKA). Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem reseptor ANP beraktivitas guanilat siklase intrinsik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1107,7 +1492,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mekanisme (heat shock protein — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1119,19 +1504,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — cAMP mengaktifkan protein kinase A (PKA). Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem reseptor ANP beraktivitas guanilat siklase intrinsik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid". Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan model teoretis untuk mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1148,7 +1544,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pada akhir subbab, pembaca sanggup membedakan reseptor nukleus (steroid: glukokortikoid dari mineralokortikoid dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1160,19 +1556,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ke depan, hasilnya diteruskan ke "Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem protein G adalah saklar pengikat GTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1182,7 +1589,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1193,19 +1600,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem cAMP mengaktifkan protein kinase A (PKA); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem protein G adalah saklar pengikat GTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1215,7 +1636,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reseptor nukleus (steroid: glukokortikoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1227,19 +1648,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem cAMP mengaktifkan protein kinase A (PKA) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1249,7 +1681,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1261,19 +1693,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1283,7 +1726,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1294,19 +1737,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: kaskade MAPK diteruskan antarkinase berurutan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem protein G adalah saklar pengikat GTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1316,7 +1770,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1327,19 +1781,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem protein G adalah saklar pengikat GTP pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi farmakologi (kortikosteroid)". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cAMP mengaktifkan protein kinase A (PKA), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1356,7 +1824,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1367,19 +1835,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: GPCR membentang membran tujuh kali (7 transmembran). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Ruang subbab berikutnya ("Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi farmakologi (kortikosteroid) meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi farmakologi (kortikosteroid) dengan pakem protein G adalah saklar pengikat GTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1389,7 +1868,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1399,19 +1878,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Pengertian aplikasi farmakologi (kortikosteroid) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi farmakologi (kortikosteroid) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi farmakologi (kortikosteroid) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem protein G adalah saklar pengikat GTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1421,7 +1914,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi farmakologi (kortikosteroid) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1431,19 +1924,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi farmakologi (kortikosteroid) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem protein G adalah saklar pengikat GTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1453,7 +1960,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1464,19 +1971,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem protein G adalah saklar pengikat GTP diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi farmakologi (kortikosteroid) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1486,7 +2004,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi farmakologi (kortikosteroid) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1496,19 +2014,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — GPCR membentang membran tujuh kali (7 transmembran). Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem reseptor ANP beraktivitas guanilat siklase intrinsik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi farmakologi (kortikosteroid) dengan pakem protein G adalah saklar pengikat GTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1518,7 +2047,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi farmakologi (kortikosteroid) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1528,19 +2057,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem cAMP mengaktifkan protein kinase A (PKA) diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem reseptor ANP beraktivitas guanilat siklase intrinsik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi farmakologi (kortikosteroid) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GPCR membentang membran tujuh kali (7 transmembran)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1550,7 +2093,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian mekanisme di balik aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1560,19 +2103,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: GPCR membentang membran tujuh kali (7 transmembran). Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi farmakologi (kortikosteroid) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1589,7 +2143,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1600,19 +2154,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem protein G adalah saklar pengikat GTP diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GPCR membentang membran tujuh kali (7 transmembran)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1622,7 +2190,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1634,19 +2202,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: kaskade MAPK diteruskan antarkinase berurutan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem protein G adalah saklar pengikat GTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1656,7 +2235,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1667,19 +2246,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem cAMP mengaktifkan protein kinase A (PKA) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, kekeliruan khas pembaca adalah tertukar antara reseptor nukleus (steroid: glukokortikoid dan mineralokortikoid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1689,7 +2282,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1700,19 +2293,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem cAMP mengaktifkan protein kinase A (PKA) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1722,7 +2326,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1733,19 +2337,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem cAMP mengaktifkan protein kinase A (PKA) diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (protein G adalah saklar pengikat GTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1755,7 +2373,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reseptor nukleus (steroid: glukokortikoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1766,19 +2384,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami reseptor nukleus (steroid: glukokortikoid, mineralokortikoid untuk dipakai pada bab berikutnya, "Pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem cAMP mengaktifkan protein kinase A (PKA); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1795,7 +2424,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1807,19 +2436,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem cAMP mengaktifkan protein kinase A (PKA) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid meletakkan bekal bagi seluruh rangkaian pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem kaskade MAPK diteruskan antarkinase berurutan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1829,7 +2469,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pada akhir subbab, pembaca sanggup membedakan reseptor nukleus (steroid: glukokortikoid dari mineralokortikoid dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1841,19 +2481,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cAMP mengaktifkan protein kinase A (PKA)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1863,7 +2517,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reseptor nukleus (steroid: glukokortikoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1875,19 +2529,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem GPCR membentang membran tujuh kali (7 transmembran) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1897,7 +2562,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1908,19 +2573,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: kaskade MAPK diteruskan antarkinase berurutan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem cAMP mengaktifkan protein kinase A (PKA) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, kekeliruan khas pembaca adalah tertukar antara reseptor nukleus (steroid: glukokortikoid dan mineralokortikoid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1930,7 +2609,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1942,19 +2621,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade MAPK diteruskan antarkinase berurutan diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1964,7 +2654,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1975,19 +2665,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: kaskade MAPK diteruskan antarkinase berurutan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem protein G adalah saklar pengikat GTP pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kaskade MAPK diteruskan antarkinase berurutan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2004,7 +2708,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2016,19 +2720,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme (heat shock protein, dimerisasi, HRE) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Ke depan, hasilnya diteruskan ke "Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem GPCR membentang membran tujuh kali (7 transmembran) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2038,7 +2753,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2050,19 +2765,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem reseptor ANP beraktivitas guanilat siklase intrinsik diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Pengertian mekanisme (heat shock protein, dimerisasi, HRE) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian mekanisme (heat shock protein, dimerisasi, HRE) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem GPCR membentang membran tujuh kali (7 transmembran) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada mekanisme (heat shock protein, dimerisasi, HRE) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cAMP mengaktifkan protein kinase A (PKA)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2072,7 +2801,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2084,19 +2813,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme (heat shock protein, dimerisasi, HRE) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cAMP mengaktifkan protein kinase A (PKA), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2106,7 +2849,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2118,19 +2861,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — cAMP mengaktifkan protein kinase A (PKA). Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem GPCR membentang membran tujuh kali (7 transmembran) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem reseptor ANP beraktivitas guanilat siklase intrinsik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2140,7 +2894,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme (heat shock protein tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2152,19 +2906,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — protein G adalah saklar pengikat GTP. Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada mekanisme (heat shock protein, dimerisasi, HRE), kekeliruan khas pembaca adalah tertukar antara mekanisme (heat shock protein dan dimerisasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2174,7 +2942,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Pada akhir subbab, pembaca sanggup membedakan mekanisme (heat shock protein dari dimerisasi dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2186,19 +2954,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem GPCR membentang membran tujuh kali (7 transmembran) diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Sintesis sementara mengenai mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada mekanisme (heat shock protein, dimerisasi, HRE) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (protein G adalah saklar pengikat GTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2208,7 +2990,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme (heat shock protein tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2220,19 +3002,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem reseptor ANP beraktivitas guanilat siklase intrinsik pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE) untuk dipakai pada bab berikutnya, "Model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2249,7 +3042,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reseptor nukleus (steroid: glukokortikoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2261,19 +3054,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem protein G adalah saklar pengikat GTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab berikutnya ("Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid meletakkan bekal bagi seluruh rangkaian model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ke depan, hasilnya diteruskan ke "Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2283,7 +3087,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2294,19 +3098,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem cAMP mengaktifkan protein kinase A (PKA) diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem protein G adalah saklar pengikat GTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GPCR membentang membran tujuh kali (7 transmembran)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2316,7 +3134,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reseptor nukleus (steroid: glukokortikoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2328,19 +3146,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem protein G adalah saklar pengikat GTP diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2350,7 +3179,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Pada akhir subbab, pembaca sanggup membedakan reseptor nukleus (steroid: glukokortikoid dari mineralokortikoid dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2361,19 +3190,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem cAMP mengaktifkan protein kinase A (PKA); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2383,7 +3223,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2394,19 +3234,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Sintesis sementara mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2416,7 +3267,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reseptor nukleus (steroid: glukokortikoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2427,19 +3278,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk reseptor nukleus (steroid: glukokortikoid, mineralokortikoid untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid)". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2456,7 +3318,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2466,19 +3328,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi farmakologi (kortikosteroid) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem reseptor ANP beraktivitas guanilat siklase intrinsik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi farmakologi (kortikosteroid) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GPCR membentang membran tujuh kali (7 transmembran)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2488,7 +3364,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2500,19 +3376,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem cAMP mengaktifkan protein kinase A (PKA) diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem protein G adalah saklar pengikat GTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2522,7 +3409,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2533,19 +3420,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade MAPK diteruskan antarkinase berurutan diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem cAMP mengaktifkan protein kinase A (PKA) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2555,7 +3453,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi farmakologi (kortikosteroid) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2565,19 +3463,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — GPCR membentang membran tujuh kali (7 transmembran). Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: reseptor ANP beraktivitas guanilat siklase intrinsik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem protein G adalah saklar pengikat GTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) dengan pakem cAMP mengaktifkan protein kinase A (PKA); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2587,7 +3496,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2597,19 +3506,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: reseptor ANP beraktivitas guanilat siklase intrinsik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem cAMP mengaktifkan protein kinase A (PKA); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi farmakologi (kortikosteroid) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem reseptor ANP beraktivitas guanilat siklase intrinsik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2619,7 +3542,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2629,19 +3552,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi farmakologi (kortikosteroid) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE)". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem protein G adalah saklar pengikat GTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2658,7 +3592,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mekanisme (heat shock protein — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2670,19 +3604,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme (heat shock protein, dimerisasi, HRE) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2692,7 +3637,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2704,19 +3649,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem reseptor ANP beraktivitas guanilat siklase intrinsik diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Pengertian mekanisme (heat shock protein, dimerisasi, HRE) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian mekanisme (heat shock protein, dimerisasi, HRE) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem GPCR membentang membran tujuh kali (7 transmembran) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada mekanisme (heat shock protein, dimerisasi, HRE) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cAMP mengaktifkan protein kinase A (PKA)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2726,7 +3685,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme (heat shock protein tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2738,19 +3697,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem reseptor ANP beraktivitas guanilat siklase intrinsik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme (heat shock protein, dimerisasi, HRE) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cAMP mengaktifkan protein kinase A (PKA), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2760,7 +3733,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2772,19 +3745,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mekanisme (heat shock protein, dimerisasi, HRE) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2794,7 +3778,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2806,19 +3790,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme (heat shock protein, dimerisasi, HRE) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem protein G adalah saklar pengikat GTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2828,7 +3826,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2840,19 +3838,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem reseptor ANP beraktivitas guanilat siklase intrinsik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme (heat shock protein, dimerisasi, HRE) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cAMP mengaktifkan protein kinase A (PKA), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2862,7 +3874,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2874,19 +3886,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme (heat shock protein, dimerisasi, HRE) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur mekanisme (heat shock protein, dimerisasi, HRE) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi mekanisme (heat shock protein, dimerisasi, HRE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme (heat shock protein dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada mekanisme (heat shock protein, dimerisasi, HRE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data mekanisme (heat shock protein yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang mekanisme (heat shock protein, dimerisasi, HRE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan mekanisme (heat shock protein, dimerisasi, HRE) untuk dipakai pada bab berikutnya, "Keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mekanisme (heat shock protein, dimerisasi, HRE) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2903,7 +3926,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2914,19 +3937,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (reseptor nukleus (steroid: glukokortikoid; mineralokortikoid) diurai lebih dulu, sebab kekeliruan pada keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid meletakkan bekal bagi seluruh rangkaian keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem cAMP mengaktifkan protein kinase A (PKA); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem protein G adalah saklar pengikat GTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2936,7 +3973,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan reseptor nukleus (steroid: glukokortikoid dari mineralokortikoid dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2948,19 +3985,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem protein G adalah saklar pengikat GTP pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reseptor nukleus (steroid: glukokortikoid, mineralokortikoid langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2970,7 +4018,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2981,19 +4029,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid bertumpu pada pakem kelompok ini: kaskade MAPK diteruskan antarkinase berurutan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini diambil kasus yang memuat reseptor nukleus (steroid: glukokortikoid, lalu reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dikerjakan mengikuti pakem protein G adalah saklar pengikat GTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reseptor nukleus (steroid: glukokortikoid dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga reseptor nukleus (steroid: glukokortikoid, mineralokortikoid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini dengan pakem cAMP mengaktifkan protein kinase A (PKA); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, kekeliruan khas pembaca adalah tertukar antara reseptor nukleus (steroid: glukokortikoid dan mineralokortikoid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3003,7 +4065,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan reseptor nukleus (steroid: glukokortikoid dari mineralokortikoid dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3014,19 +4076,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur reseptor nukleus (steroid: glukokortikoid, mineralokortikoid diringkas oleh pakem kelompok berikut: protein G adalah saklar pengikat GTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi reseptor nukleus (steroid: glukokortikoid, mineralokortikoid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reseptor nukleus (steroid: glukokortikoid dari awal sampai akhir: rumusan soal, penerapan pakem GPCR membentang membran tujuh kali (7 transmembran) pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data reseptor nukleus (steroid: glukokortikoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") dan subbab berikutnya ("Sintesis sementara mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai reseptor nukleus (steroid: glukokortikoid, mineralokortikoid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reseptor nukleus (steroid: glukokortikoid, mineralokortikoid sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3036,7 +4109,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid secara tepat dalam rangkaian keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reseptor nukleus (steroid: glukokortikoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3047,19 +4120,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — reseptor nukleus (steroid: glukokortikoid; mineralokortikoid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reseptor nukleus (steroid: glukokortikoid, mineralokortikoid.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini yang memuat reseptor nukleus (steroid: glukokortikoid: diketahui dan ditanyakan ditulis lebih dulu, pakem GPCR membentang membran tujuh kali (7 transmembran) diterapkan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reseptor nukleus (steroid: glukokortikoid diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada reseptor nukleus (steroid: glukokortikoid, mineralokortikoid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reseptor nukleus (steroid: glukokortikoid, mineralokortikoid" sebagai bekal masuk; tanpa bekal itu, reseptor nukleus (steroid: glukokortikoid, mineralokortikoid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan reseptor nukleus (steroid: glukokortikoid, mineralokortikoid dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid)". Pada peta cabang Biokimia, pokok ini bertumpu pada pakem protein G adalah saklar pengikat GTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3076,7 +4160,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3087,19 +4171,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem GPCR membentang membran tujuh kali (7 transmembran) diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi farmakologi (kortikosteroid) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem reseptor ANP beraktivitas guanilat siklase intrinsik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3109,7 +4204,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3120,19 +4215,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem protein G adalah saklar pengikat GTP diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi farmakologi (kortikosteroid) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi farmakologi (kortikosteroid) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3142,7 +4248,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi farmakologi (kortikosteroid) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3152,19 +4258,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3174,7 +4291,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3184,19 +4301,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: GPCR membentang membran tujuh kali (7 transmembran). Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem reseptor ANP beraktivitas guanilat siklase intrinsik diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem cAMP mengaktifkan protein kinase A (PKA) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi farmakologi (kortikosteroid) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (protein G adalah saklar pengikat GTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3206,7 +4337,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3216,19 +4347,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — cAMP mengaktifkan protein kinase A (PKA). Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem GPCR membentang membran tujuh kali (7 transmembran) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) dengan pakem protein G adalah saklar pengikat GTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3238,7 +4380,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi farmakologi (kortikosteroid) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3248,19 +4390,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem reseptor ANP beraktivitas guanilat siklase intrinsik pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang aplikasi farmakologi (kortikosteroid) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid)". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem kaskade MAPK diteruskan antarkinase berurutan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3277,7 +4430,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi farmakologi (kortikosteroid) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3288,19 +4441,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Ruang subbab berikutnya ("Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi farmakologi (kortikosteroid) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3310,7 +4474,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi farmakologi (kortikosteroid) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3320,19 +4484,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: GPCR membentang membran tujuh kali (7 transmembran). Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi farmakologi (kortikosteroid) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi farmakologi (kortikosteroid) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem cAMP mengaktifkan protein kinase A (PKA); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi farmakologi (kortikosteroid) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3342,7 +4520,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3353,19 +4531,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — kaskade MAPK diteruskan antarkinase berurutan. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem cAMP mengaktifkan protein kinase A (PKA) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) dengan pakem reseptor ANP beraktivitas guanilat siklase intrinsik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3375,7 +4564,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi farmakologi (kortikosteroid) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3385,19 +4574,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Istilah penyusunnya — aplikasi farmakologi (kortikosteroid) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: reseptor ANP beraktivitas guanilat siklase intrinsik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem GPCR membentang membran tujuh kali (7 transmembran) diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem cAMP mengaktifkan protein kinase A (PKA) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi farmakologi (kortikosteroid) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (reseptor ANP beraktivitas guanilat siklase intrinsik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3407,7 +4610,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3417,19 +4620,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: reseptor ANP beraktivitas guanilat siklase intrinsik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem protein G adalah saklar pengikat GTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) untuk dipakai pada bab berikutnya, "Mekanisme (heat shock protein, dimerisasi, HRE)". Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi farmakologi (kortikosteroid) dengan pakem cAMP mengaktifkan protein kinase A (PKA); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3446,7 +4660,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3458,19 +4672,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab berikutnya ("Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme (heat shock protein, dimerisasi, HRE) meletakkan bekal bagi seluruh rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Ke depan, hasilnya diteruskan ke "Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem reseptor ANP beraktivitas guanilat siklase intrinsik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3480,7 +4705,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Pada akhir subbab, pembaca sanggup membedakan mekanisme (heat shock protein dari dimerisasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme (heat shock protein, dimerisasi, HRE).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3492,19 +4717,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — cAMP mengaktifkan protein kinase A (PKA). Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: protein G adalah saklar pengikat GTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem reseptor ANP beraktivitas guanilat siklase intrinsik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Pengertian mekanisme (heat shock protein, dimerisasi, HRE) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian mekanisme (heat shock protein, dimerisasi, HRE) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada mekanisme (heat shock protein, dimerisasi, HRE), kekeliruan khas pembaca adalah tertukar antara mekanisme (heat shock protein dan dimerisasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3514,7 +4753,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme (heat shock protein dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3526,19 +4765,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — protein G adalah saklar pengikat GTP. Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan mekanisme (heat shock protein, dimerisasi, HRE) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3548,7 +4798,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Pada akhir subbab, pembaca sanggup membedakan mekanisme (heat shock protein dari dimerisasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme (heat shock protein, dimerisasi, HRE).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3560,19 +4810,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: protein G adalah saklar pengikat GTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem reseptor ANP beraktivitas guanilat siklase intrinsik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3582,7 +4843,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Pada akhir subbab, pembaca sanggup membedakan mekanisme (heat shock protein dari dimerisasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme (heat shock protein, dimerisasi, HRE).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3594,19 +4855,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — protein G adalah saklar pengikat GTP. Unsur istilah yang menyusunnya (mekanisme (heat shock protein; dimerisasi; HRE)) diurai lebih dulu, sebab kekeliruan pada mekanisme (heat shock protein, dimerisasi, HRE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem kaskade MAPK diteruskan antarkinase berurutan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme (heat shock protein, dimerisasi, HRE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3616,7 +4888,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Pada akhir subbab, pembaca sanggup membedakan mekanisme (heat shock protein dari dimerisasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme (heat shock protein, dimerisasi, HRE).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3628,19 +4900,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme (heat shock protein, dimerisasi, HRE), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: protein G adalah saklar pengikat GTP. Istilah penyusunnya — mekanisme (heat shock protein; dimerisasi; HRE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme (heat shock protein, dimerisasi, HRE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme (heat shock protein, dimerisasi, HRE).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme (heat shock protein, dimerisasi, HRE) yang memuat mekanisme (heat shock protein: diketahui dan ditanyakan ditulis lebih dulu, pakem reseptor ANP beraktivitas guanilat siklase intrinsik diterapkan pada mekanisme (heat shock protein, dimerisasi, HRE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme (heat shock protein diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme (heat shock protein, dimerisasi, HRE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)") dan subbab berikutnya ("Sintesis sementara mengenai mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mekanisme (heat shock protein, dimerisasi, HRE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada mekanisme (heat shock protein, dimerisasi, HRE) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cAMP mengaktifkan protein kinase A (PKA)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3650,7 +4936,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme (heat shock protein, dimerisasi, HRE) secara tepat dalam rangkaian mekanisme (heat shock protein, dimerisasi, HRE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mekanisme (heat shock protein tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3662,19 +4948,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme (heat shock protein, dimerisasi, HRE) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — protein G adalah saklar pengikat GTP. Pembaca dikenalkan pada kosakata pokoknya — mekanisme (heat shock protein; dimerisasi; HRE) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme (heat shock protein, dimerisasi, HRE), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme (heat shock protein, dimerisasi, HRE) bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal mekanisme (heat shock protein, dimerisasi, HRE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme (heat shock protein, dimerisasi, HRE) diambil kasus yang memuat mekanisme (heat shock protein, lalu mekanisme (heat shock protein, dimerisasi, HRE) dikerjakan mengikuti pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme (heat shock protein dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme (heat shock protein, dimerisasi, HRE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme (heat shock protein, dimerisasi, HRE). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mekanisme (heat shock protein, dimerisasi, HRE)" sebagai bekal masuk; tanpa bekal itu, mekanisme (heat shock protein, dimerisasi, HRE) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme (heat shock protein, dimerisasi, HRE) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi farmakologi (kortikosteroid)". Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan mekanisme (heat shock protein, dimerisasi, HRE) dengan pakem kaskade MAPK diteruskan antarkinase berurutan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3691,7 +4988,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3701,19 +4998,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: reseptor ANP beraktivitas guanilat siklase intrinsik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi farmakologi (kortikosteroid) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem protein G adalah saklar pengikat GTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi farmakologi (kortikosteroid) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (reseptor ANP beraktivitas guanilat siklase intrinsik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3723,7 +5034,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi farmakologi (kortikosteroid) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3735,19 +5046,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Pembaca dikenalkan pada kosakata pokoknya — aplikasi farmakologi (kortikosteroid) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi farmakologi (kortikosteroid), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: reseptor ANP beraktivitas guanilat siklase intrinsik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem protein G adalah saklar pengikat GTP diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi farmakologi (kortikosteroid) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3757,7 +5079,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi farmakologi (kortikosteroid) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3767,19 +5089,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi farmakologi (kortikosteroid) dipahami mengikuti pakem kelompok Biosinyal dan Regulasi Seluler — reseptor ANP beraktivitas guanilat siklase intrinsik. Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi farmakologi (kortikosteroid) bertumpu pada pakem kelompok ini: cAMP mengaktifkan protein kinase A (PKA). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi farmakologi (kortikosteroid) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi farmakologi (kortikosteroid) diambil kasus yang memuat aplikasi farmakologi (kortikosteroid), lalu aplikasi farmakologi (kortikosteroid) dikerjakan mengikuti pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi farmakologi (kortikosteroid) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi farmakologi (kortikosteroid) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Biokimia, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi farmakologi (kortikosteroid) dengan pakem GPCR membentang membran tujuh kali (7 transmembran); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi farmakologi (kortikosteroid), kekeliruan khas pembaca adalah tertukar antara aplikasi farmakologi (kortikosteroid) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3789,7 +5125,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3799,19 +5135,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi farmakologi (kortikosteroid), dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: kaskade MAPK diteruskan antarkinase berurutan. Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi farmakologi (kortikosteroid).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi farmakologi (kortikosteroid) yang memuat aplikasi farmakologi (kortikosteroid): diketahui dan ditanyakan ditulis lebih dulu, pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ diterapkan pada aplikasi farmakologi (kortikosteroid) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi farmakologi (kortikosteroid) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi farmakologi (kortikosteroid), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi farmakologi (kortikosteroid) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi farmakologi (kortikosteroid)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi farmakologi (kortikosteroid)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem protein G adalah saklar pengikat GTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3821,7 +5168,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi farmakologi (kortikosteroid) secara tepat dalam rangkaian bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Pada akhir subbab, pembaca sanggup membedakan aplikasi farmakologi (kortikosteroid) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi farmakologi (kortikosteroid).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3831,19 +5178,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi farmakologi (kortikosteroid) sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: cAMP mengaktifkan protein kinase A (PKA). Unsur istilah yang menyusunnya (aplikasi farmakologi (kortikosteroid)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi farmakologi (kortikosteroid) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi farmakologi (kortikosteroid) diringkas oleh pakem kelompok berikut: reseptor ANP beraktivitas guanilat siklase intrinsik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi farmakologi (kortikosteroid) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi farmakologi (kortikosteroid) dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada aplikasi farmakologi (kortikosteroid), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi farmakologi (kortikosteroid) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi farmakologi (kortikosteroid) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi farmakologi (kortikosteroid). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi farmakologi (kortikosteroid)" sebagai bekal masuk; tanpa bekal itu, aplikasi farmakologi (kortikosteroid) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi farmakologi (kortikosteroid) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid". Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi farmakologi (kortikosteroid) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3860,7 +5218,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3872,19 +5230,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GPCR membentang membran tujuh kali (7 transmembran). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem protein G adalah saklar pengikat GTP diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem kaskade MAPK diteruskan antarkinase berurutan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GPCR membentang membran tujuh kali (7 transmembran)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3894,7 +5266,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3906,19 +5278,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: kaskade MAPK diteruskan antarkinase berurutan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem protein G adalah saklar pengikat GTP pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3928,7 +5311,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3940,19 +5323,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: cAMP mengaktifkan protein kinase A (PKA). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kaskade MAPK diteruskan antarkinase berurutan pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem GPCR membentang membran tujuh kali (7 transmembran); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3962,7 +5356,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3973,19 +5367,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: kaskade MAPK diteruskan antarkinase berurutan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem second messenger: cAMP, cGMP, DAG, IP3, Ca2+ pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Biokimia ditopang oleh pakem protein G adalah saklar pengikat GTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3995,7 +5400,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4006,19 +5411,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Biosinyal dan Regulasi Seluler: reseptor ANP beraktivitas guanilat siklase intrinsik. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: second messenger: cAMP, cGMP, DAG, IP3, Ca2+. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem GPCR membentang membran tujuh kali (7 transmembran) diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: reseptor Steroid: Glukokortikoid dan Tiroid. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Biosinyal dan Regulasi Seluler. Pada peta cabang Biokimia, pokok ini bertumpu pada pakem protein G adalah saklar pengikat GTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
