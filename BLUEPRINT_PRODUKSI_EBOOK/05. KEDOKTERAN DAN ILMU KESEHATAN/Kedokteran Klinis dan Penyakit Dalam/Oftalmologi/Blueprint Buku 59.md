@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -26,19 +26,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan intraokular normal 10-20 mmHg); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -48,7 +62,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -59,19 +73,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: tekanan intraokular normal 10-20 mmHg. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem kartu Snellen mengukur tajam penglihatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -81,7 +109,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -92,19 +120,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -114,7 +153,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -125,19 +164,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -147,7 +197,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -158,19 +208,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: refraksi: Miopia, Hiperopia, dan Astigmatisme untuk dipakai pada bab berikutnya, "Pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia)". Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -187,7 +248,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refraksi (miopia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -199,19 +260,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, refraksi (miopia, hiperopia, astigmatisme, presbiopia) meletakkan bekal bagi seluruh rangkaian pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ke depan, hasilnya diteruskan ke "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -221,7 +293,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -233,19 +305,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), kekeliruan khas pembaca adalah tertukar antara refraksi (miopia dan hiperopia, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -255,7 +341,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -267,19 +353,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -289,7 +386,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -301,19 +398,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -323,7 +431,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -335,19 +443,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio cup/disc membesar pada glaukoma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -357,7 +479,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refraksi (miopia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -369,19 +491,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: refleks merah hilang pada katarak padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: refraksi (miopia, hiperopia, astigmatisme, presbiopia) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi klinik". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -398,7 +531,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -408,19 +541,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi klinik. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi klinik meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi klinik. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi klinik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pinhole membedakan refraksi dari kekeruhan media); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -430,7 +577,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -442,19 +589,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem pinhole membedakan refraksi dari kekeruhan media pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi klinik langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi klinik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi klinik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi klinik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -464,7 +622,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi klinik. Pada akhir subbab, pembaca sanggup membedakan aplikasi klinik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi klinik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -474,19 +632,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem pinhole membedakan refraksi dari kekeruhan media pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi klinik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi klinik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi klinik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem refleks merah hilang pada katarak padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -496,7 +668,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -506,19 +678,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi klinik. Ruang subbab sebelumnya ("Penerapan aplikasi klinik pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi klinik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi klinik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi klinik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan intraokular normal 10-20 mmHg, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -528,7 +714,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -538,19 +724,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — refleks merah hilang pada katarak padat. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi klinik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi klinik untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang aplikasi klinik". Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi klinik dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -567,7 +764,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Pada akhir subbab, pembaca sanggup membedakan aplikasi klinik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi klinik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -578,19 +775,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi klinik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi klinik meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi klinik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi klinik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pinhole membedakan refraksi dari kekeruhan media, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -600,7 +811,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi klinik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -610,19 +821,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi klinik") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi klinik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pinhole membedakan refraksi dari kekeruhan media, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -632,7 +857,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -644,19 +869,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem pinhole membedakan refraksi dari kekeruhan media diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Ruang subbab sebelumnya ("Mekanisme aplikasi klinik langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi klinik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi klinik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi klinik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -666,7 +902,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -676,19 +912,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — kartu Snellen mengukur tajam penglihatan. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi klinik") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi klinik dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi klinik, kekeliruan khas pembaca adalah tertukar antara aplikasi klinik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -698,7 +948,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -709,19 +959,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — rasio cup/disc membesar pada glaukoma. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi klinik pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi klinik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi klinik dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -731,7 +992,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Pada akhir subbab, pembaca sanggup membedakan aplikasi klinik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi klinik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -741,19 +1002,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: pinhole membedakan refraksi dari kekeruhan media. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi klinik") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi klinik dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -763,7 +1035,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -773,19 +1045,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — rasio cup/disc membesar pada glaukoma. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi klinik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang aplikasi klinik untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi)". Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi klinik dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -802,7 +1085,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -814,19 +1097,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: tekanan intraokular normal 10-20 mmHg. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pemeriksaan (autorefractor, retinoskopi) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -836,7 +1130,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Pada akhir subbab, pembaca sanggup membedakan pemeriksaan (autorefractor dari retinoskopi) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -848,19 +1142,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan (autorefractor, retinoskopi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pinhole membedakan refraksi dari kekeruhan media); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -870,7 +1178,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Pada akhir subbab, pembaca sanggup membedakan pemeriksaan (autorefractor dari retinoskopi) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -882,19 +1190,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -904,7 +1223,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -916,19 +1235,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -938,7 +1268,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -949,19 +1279,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — refleks merah hilang pada katarak padat. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem kartu Snellen mengukur tajam penglihatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -971,7 +1315,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Pada akhir subbab, pembaca sanggup membedakan pemeriksaan (autorefractor dari retinoskopi) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -982,19 +1326,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1004,7 +1362,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Pada akhir subbab, pembaca sanggup membedakan pemeriksaan (autorefractor dari retinoskopi) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1015,19 +1373,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — kartu Snellen mengukur tajam penglihatan. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) untuk dipakai pada bab berikutnya, "Keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini". Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pemeriksaan (autorefractor, retinoskopi) dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1044,7 +1413,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan koreksi (kacamata dari kontak lens dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1056,19 +1425,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Istilah penyusunnya — koreksi (kacamata; kontak lens; LASIK) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, koreksi (kacamata, kontak lens, LASIK) meletakkan bekal bagi seluruh rangkaian keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem pinhole membedakan refraksi dari kekeruhan media; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada koreksi (kacamata, kontak lens, LASIK) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kartu Snellen mengukur tajam penglihatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1078,7 +1461,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan koreksi (kacamata dari kontak lens dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1090,19 +1473,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi (kacamata, kontak lens, LASIK), dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: refleks merah hilang pada katarak padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi (kacamata, kontak lens, LASIK).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini yang memuat koreksi (kacamata: diketahui dan ditanyakan ditulis lebih dulu, pakem pinhole membedakan refraksi dari kekeruhan media diterapkan pada koreksi (kacamata, kontak lens, LASIK) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi (kacamata diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1112,7 +1506,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koreksi (kacamata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1124,19 +1518,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi (kacamata, kontak lens, LASIK) dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koreksi (kacamata, kontak lens, LASIK) bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koreksi (kacamata, kontak lens, LASIK) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini diambil kasus yang memuat koreksi (kacamata, lalu koreksi (kacamata, kontak lens, LASIK) dikerjakan mengikuti pakem pinhole membedakan refraksi dari kekeruhan media sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi (kacamata dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi (kacamata, kontak lens, LASIK) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1146,7 +1551,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1158,19 +1563,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada koreksi (kacamata, kontak lens, LASIK) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kartu Snellen mengukur tajam penglihatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1180,7 +1599,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koreksi (kacamata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1192,19 +1611,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Sintesis sementara mengenai koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1214,7 +1644,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan koreksi (kacamata dari kontak lens dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1226,19 +1656,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: kartu Snellen mengukur tajam penglihatan. Pembaca dikenalkan pada kosakata pokoknya — koreksi (kacamata; kontak lens; LASIK) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem pinhole membedakan refraksi dari kekeruhan media pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan koreksi (kacamata, kontak lens, LASIK) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi)". Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1255,7 +1696,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1266,19 +1707,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pemeriksaan (autorefractor, retinoskopi) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan (autorefractor, retinoskopi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kartu Snellen mengukur tajam penglihatan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1288,7 +1743,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1299,19 +1754,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem pinhole membedakan refraksi dari kekeruhan media; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pemeriksaan (autorefractor, retinoskopi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem refleks merah hilang pada katarak padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1321,7 +1790,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1332,19 +1801,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem pinhole membedakan refraksi dari kekeruhan media sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1354,7 +1834,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1365,19 +1845,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1387,7 +1878,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1398,19 +1889,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi klinik". Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pemeriksaan (autorefractor, retinoskopi) dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1427,7 +1929,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian bukti dan data mengenai aplikasi klinik. Pada akhir subbab, pembaca sanggup membedakan aplikasi klinik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi klinik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1438,19 +1940,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi klinik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi klinik meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi klinik. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi klinik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi klinik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai aplikasi klinik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pinhole membedakan refraksi dari kekeruhan media, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1460,7 +1976,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian bukti dan data mengenai aplikasi klinik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi klinik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1470,19 +1986,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: kartu Snellen mengukur tajam penglihatan. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi klinik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi klinik") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem pinhole membedakan refraksi dari kekeruhan media dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi klinik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan intraokular normal 10-20 mmHg); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1492,7 +2022,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian bukti dan data mengenai aplikasi klinik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi klinik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1504,19 +2034,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi klinik langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi klinik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi klinik dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1526,7 +2067,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian bukti dan data mengenai aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1536,19 +2077,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi klinik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi klinik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pinhole membedakan refraksi dari kekeruhan media); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1558,7 +2113,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian bukti dan data mengenai aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1568,19 +2123,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi klinik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi klinik") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1590,7 +2156,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian bukti dan data mengenai aplikasi klinik. Pada akhir subbab, pembaca sanggup membedakan aplikasi klinik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi klinik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1600,19 +2166,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi klinik. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi klinik untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem pinhole membedakan refraksi dari kekeruhan media dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1629,7 +2206,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1641,19 +2218,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pemeriksaan (autorefractor, retinoskopi) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1663,7 +2251,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1675,19 +2263,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pemeriksaan (autorefractor, retinoskopi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pinhole membedakan refraksi dari kekeruhan media, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1697,7 +2299,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1708,19 +2310,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: pinhole membedakan refraksi dari kekeruhan media. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1730,7 +2346,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1741,19 +2357,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pemeriksaan (autorefractor, retinoskopi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pinhole membedakan refraksi dari kekeruhan media, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1763,7 +2393,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1775,19 +2405,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem kartu Snellen mengukur tajam penglihatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1797,7 +2438,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Pada akhir subbab, pembaca sanggup membedakan pemeriksaan (autorefractor dari retinoskopi) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1808,19 +2449,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: kartu Snellen mengukur tajam penglihatan. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1830,7 +2482,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1841,19 +2493,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar pemeriksaan (autorefractor, retinoskopi) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan (autorefractor, retinoskopi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio cup/disc membesar pada glaukoma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1870,7 +2536,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1882,19 +2548,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab berikutnya ("Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, refraksi (miopia, hiperopia, astigmatisme, presbiopia) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ke depan, hasilnya diteruskan ke "Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1904,7 +2581,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1916,19 +2593,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Pengertian refraksi (miopia, hiperopia, astigmatisme, presbiopia) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian refraksi (miopia, hiperopia, astigmatisme, presbiopia) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), kekeliruan khas pembaca adalah tertukar antara refraksi (miopia dan hiperopia, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1938,7 +2629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1950,19 +2641,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem kartu Snellen mengukur tajam penglihatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah") dan subbab berikutnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1972,7 +2674,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1984,19 +2686,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio cup/disc membesar pada glaukoma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2006,7 +2722,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2018,19 +2734,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio cup/disc membesar pada glaukoma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2040,7 +2770,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2052,19 +2782,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) untuk dipakai pada bab berikutnya, "Aplikasi klinik". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan intraokular normal 10-20 mmHg); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2081,7 +2825,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian aplikasi klinik. Pada akhir subbab, pembaca sanggup membedakan aplikasi klinik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi klinik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2092,19 +2836,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi klinik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi klinik meletakkan bekal bagi seluruh rangkaian aplikasi klinik. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi klinik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi klinik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi klinik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pinhole membedakan refraksi dari kekeruhan media, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2114,7 +2872,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian aplikasi klinik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi klinik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2124,19 +2882,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi klinik") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi klinik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi klinik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kartu Snellen mengukur tajam penglihatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2146,7 +2918,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian aplikasi klinik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi klinik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2158,19 +2930,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem pinhole membedakan refraksi dari kekeruhan media pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi klinik. Ruang subbab sebelumnya ("Mekanisme aplikasi klinik langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi klinik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2180,7 +2963,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2190,19 +2973,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem pinhole membedakan refraksi dari kekeruhan media diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi klinik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi klinik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi klinik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio cup/disc membesar pada glaukoma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2212,7 +3009,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2222,19 +3019,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem pinhole membedakan refraksi dari kekeruhan media sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi klinik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi klinik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan aplikasi klinik dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2244,7 +3052,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2254,19 +3062,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem pinhole membedakan refraksi dari kekeruhan media diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi klinik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi klinik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi klinik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan intraokular normal 10-20 mmHg); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2276,7 +3098,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2286,19 +3108,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi klinik sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi klinik diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi klinik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi klinik dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada aplikasi klinik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi klinik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi klinik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi klinik untuk dipakai pada bab berikutnya, "Koreksi (kacamata, kontak lens, LASIK)". Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi klinik sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2315,7 +3148,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2327,19 +3160,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi (kacamata, kontak lens, LASIK) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — koreksi (kacamata; kontak lens; LASIK) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koreksi (kacamata, kontak lens, LASIK), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koreksi (kacamata, kontak lens, LASIK) bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koreksi (kacamata, kontak lens, LASIK) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi koreksi (kacamata, kontak lens, LASIK) diambil kasus yang memuat koreksi (kacamata, lalu koreksi (kacamata, kontak lens, LASIK) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi (kacamata dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi (kacamata, kontak lens, LASIK) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam koreksi (kacamata, kontak lens, LASIK). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, koreksi (kacamata, kontak lens, LASIK) meletakkan bekal bagi seluruh rangkaian koreksi (kacamata, kontak lens, LASIK). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan koreksi (kacamata, kontak lens, LASIK) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2349,7 +3193,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian koreksi (kacamata, kontak lens, LASIK). Pada akhir subbab, pembaca sanggup membedakan koreksi (kacamata dari kontak lens dan memilih pendekatan yang tepat untuk masing-masing di dalam koreksi (kacamata, kontak lens, LASIK).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2361,19 +3205,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi (kacamata, kontak lens, LASIK) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada koreksi (kacamata, kontak lens, LASIK) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koreksi (kacamata, kontak lens, LASIK) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koreksi (kacamata, kontak lens, LASIK) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi koreksi (kacamata, kontak lens, LASIK) diambil kasus yang memuat koreksi (kacamata, lalu koreksi (kacamata, kontak lens, LASIK) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi (kacamata dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi (kacamata, kontak lens, LASIK) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini koreksi (kacamata, kontak lens, LASIK) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian koreksi (kacamata, kontak lens, LASIK) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme koreksi (kacamata, kontak lens, LASIK) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian koreksi (kacamata, kontak lens, LASIK) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme koreksi (kacamata, kontak lens, LASIK) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan koreksi (kacamata, kontak lens, LASIK) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada koreksi (kacamata, kontak lens, LASIK), kekeliruan khas pembaca adalah tertukar antara koreksi (kacamata dan kontak lens, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2383,7 +3241,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2395,19 +3253,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi (kacamata, kontak lens, LASIK), dibaca persis dalam pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Pembaca dikenalkan pada kosakata pokoknya — koreksi (kacamata; kontak lens; LASIK) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koreksi (kacamata, kontak lens, LASIK), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi (kacamata, kontak lens, LASIK).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koreksi (kacamata, kontak lens, LASIK) yang memuat koreksi (kacamata: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada koreksi (kacamata, kontak lens, LASIK) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi (kacamata diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem pinhole membedakan refraksi dari kekeruhan media dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada koreksi (kacamata, kontak lens, LASIK) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio cup/disc membesar pada glaukoma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2417,7 +3289,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2429,19 +3301,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Istilah penyusunnya — koreksi (kacamata; kontak lens; LASIK) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koreksi (kacamata, kontak lens, LASIK). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Mekanisme koreksi (kacamata, kontak lens, LASIK) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme koreksi (kacamata, kontak lens, LASIK) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2451,7 +3334,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2463,19 +3346,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Pembaca dikenalkan pada kosakata pokoknya — koreksi (kacamata; kontak lens; LASIK) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koreksi (kacamata, kontak lens, LASIK), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini koreksi (kacamata, kontak lens, LASIK) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2485,7 +3379,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian koreksi (kacamata, kontak lens, LASIK). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koreksi (kacamata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2497,19 +3391,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi (kacamata, kontak lens, LASIK) dipahami mengikuti pakem kelompok Oftalmologi — refleks merah hilang pada katarak padat. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada koreksi (kacamata, kontak lens, LASIK) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koreksi (kacamata, kontak lens, LASIK) bertumpu pada pakem kelompok ini: tekanan intraokular normal 10-20 mmHg. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koreksi (kacamata, kontak lens, LASIK) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi koreksi (kacamata, kontak lens, LASIK) diambil kasus yang memuat koreksi (kacamata, lalu koreksi (kacamata, kontak lens, LASIK) dikerjakan mengikuti pakem pinhole membedakan refraksi dari kekeruhan media sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi (kacamata dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi (kacamata, kontak lens, LASIK) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koreksi (kacamata, kontak lens, LASIK) untuk dipakai pada bab berikutnya, "Teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)". Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan koreksi (kacamata, kontak lens, LASIK) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2526,7 +3431,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2538,19 +3443,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, refraksi (miopia, hiperopia, astigmatisme, presbiopia) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ke depan, hasilnya diteruskan ke "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem refleks merah hilang pada katarak padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2560,7 +3479,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2572,19 +3491,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: refleks merah hilang pada katarak padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (refleks merah hilang pada katarak padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2594,7 +3527,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2606,19 +3539,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan intraokular normal 10-20 mmHg); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2628,7 +3575,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refraksi (miopia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2640,19 +3587,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: tekanan intraokular normal 10-20 mmHg. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2662,7 +3620,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2674,19 +3632,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2696,7 +3665,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2708,19 +3677,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia) untuk dipakai pada bab berikutnya, "Model teoretis untuk pemeriksaan (autorefractor, retinoskopi)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2737,7 +3717,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2749,19 +3729,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pemeriksaan (autorefractor, retinoskopi) meletakkan bekal bagi seluruh rangkaian model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem pinhole membedakan refraksi dari kekeruhan media; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2771,7 +3762,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2783,19 +3774,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — kartu Snellen mengukur tajam penglihatan. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem pinhole membedakan refraksi dari kekeruhan media sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan model teoretis untuk pemeriksaan (autorefractor, retinoskopi) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2805,7 +3810,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2816,19 +3821,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: tekanan intraokular normal 10-20 mmHg. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan model teoretis untuk pemeriksaan (autorefractor, retinoskopi) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2838,7 +3857,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2849,19 +3868,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem pinhole membedakan refraksi dari kekeruhan media; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pemeriksaan (autorefractor, retinoskopi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem refleks merah hilang pada katarak padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2871,7 +3904,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2882,19 +3915,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem pinhole membedakan refraksi dari kekeruhan media pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2904,7 +3948,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2915,19 +3959,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk pemeriksaan (autorefractor, retinoskopi) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi klinik". Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan model teoretis untuk pemeriksaan (autorefractor, retinoskopi) dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2944,7 +3999,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2955,19 +4010,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — refleks merah hilang pada katarak padat. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem pinhole membedakan refraksi dari kekeruhan media sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi klinik. Ruang subbab berikutnya ("Mekanisme aplikasi klinik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi klinik meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi klinik. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi klinik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi klinik dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2977,7 +4043,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi klinik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi klinik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2987,19 +4053,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi klinik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi klinik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi klinik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pinhole membedakan refraksi dari kekeruhan media); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3009,7 +4089,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3019,19 +4099,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi klinik langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi klinik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi klinik dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3041,7 +4132,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi klinik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi klinik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3051,19 +4142,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — refleks merah hilang pada katarak padat. Pembaca dikenalkan pada kosakata pokoknya — aplikasi klinik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi klinik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: pinhole membedakan refraksi dari kekeruhan media. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi klinik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi klinik dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3073,7 +4175,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi klinik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi klinik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3083,19 +4185,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Istilah penyusunnya — aplikasi klinik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi klinik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi klinik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi klinik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi klinik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan intraokular normal 10-20 mmHg); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3105,7 +4221,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi klinik. Pada akhir subbab, pembaca sanggup membedakan aplikasi klinik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi klinik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3115,19 +4231,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi klinik dipahami mengikuti pakem kelompok Oftalmologi — rasio cup/disc membesar pada glaukoma. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi klinik bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi klinik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi klinik diambil kasus yang memuat aplikasi klinik, lalu aplikasi klinik dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi klinik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi klinik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi klinik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi klinik") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi klinik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi klinik dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3137,7 +4264,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi klinik secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi klinik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi klinik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3147,19 +4274,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi klinik, dibaca persis dalam pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Unsur istilah yang menyusunnya (aplikasi klinik) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi klinik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi klinik.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi klinik, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi klinik yang memuat aplikasi klinik: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada aplikasi klinik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi klinik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi klinik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi klinik. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi klinik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi klinik" sebagai bekal masuk; tanpa bekal itu, aplikasi klinik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi klinik untuk dipakai pada bab berikutnya, "Keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3176,7 +4314,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3188,19 +4326,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, refraksi (miopia, hiperopia, astigmatisme, presbiopia) meletakkan bekal bagi seluruh rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3210,7 +4359,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refraksi (miopia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3222,19 +4371,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian refraksi (miopia, hiperopia, astigmatisme, presbiopia) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian refraksi (miopia, hiperopia, astigmatisme, presbiopia) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem refleks merah hilang pada katarak padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3244,7 +4407,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3256,19 +4419,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3278,7 +4452,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3290,19 +4464,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3312,7 +4497,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3324,19 +4509,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3346,7 +4542,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3358,19 +4554,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), kekeliruan khas pembaca adalah tertukar antara refraksi (miopia dan hiperopia, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3380,7 +4590,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3392,19 +4602,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: refleks merah hilang pada katarak padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3421,7 +4642,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3433,19 +4654,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pemeriksaan (autorefractor, retinoskopi) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Ke depan, hasilnya diteruskan ke "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem kartu Snellen mengukur tajam penglihatan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pemeriksaan (autorefractor, retinoskopi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio cup/disc membesar pada glaukoma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3455,7 +4690,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3466,19 +4701,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan (autorefractor, retinoskopi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pinhole membedakan refraksi dari kekeruhan media); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3488,7 +4737,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Pada akhir subbab, pembaca sanggup membedakan pemeriksaan (autorefractor dari retinoskopi) dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3499,19 +4748,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — rasio cup/disc membesar pada glaukoma. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3521,7 +4784,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3533,19 +4796,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — rasio cup/disc membesar pada glaukoma. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: tekanan intraokular normal 10-20 mmHg. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) dengan pakem pinhole membedakan refraksi dari kekeruhan media; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3555,7 +4829,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3566,19 +4840,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3588,7 +4873,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Pada akhir subbab, pembaca sanggup membedakan pemeriksaan (autorefractor dari retinoskopi) dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3599,19 +4884,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem pinhole membedakan refraksi dari kekeruhan media pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pemeriksaan (autorefractor, retinoskopi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan intraokular normal 10-20 mmHg, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3621,7 +4920,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3632,19 +4931,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang pemeriksaan (autorefractor, retinoskopi) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3661,7 +4971,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3672,19 +4982,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — kartu Snellen mengukur tajam penglihatan. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: pinhole membedakan refraksi dari kekeruhan media. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pemeriksaan (autorefractor, retinoskopi) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3694,7 +5018,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3706,19 +5030,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem pinhole membedakan refraksi dari kekeruhan media dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3728,7 +5063,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3739,19 +5074,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan (autorefractor, retinoskopi) sebagaimana dirumuskan pakem kelompok Oftalmologi: kartu Snellen mengukur tajam penglihatan. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pemeriksaan (autorefractor, retinoskopi) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pemeriksaan (autorefractor, retinoskopi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan (autorefractor dari awal sampai akhir: rumusan soal, penerapan pakem pinhole membedakan refraksi dari kekeruhan media pada pemeriksaan (autorefractor, retinoskopi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan (autorefractor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pemeriksaan (autorefractor, retinoskopi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan (autorefractor, retinoskopi) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pemeriksaan (autorefractor, retinoskopi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan intraokular normal 10-20 mmHg, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3761,7 +5110,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3772,19 +5121,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3794,7 +5154,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3805,19 +5165,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pemeriksaan (autorefractor, retinoskopi) untuk dipakai pada bab berikutnya, "Studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3834,7 +5205,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3846,19 +5217,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: tekanan intraokular normal 10-20 mmHg. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, refraksi (miopia, hiperopia, astigmatisme, presbiopia) meletakkan bekal bagi seluruh rangkaian studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), kekeliruan khas pembaca adalah tertukar antara refraksi (miopia dan hiperopia, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3868,7 +5253,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3880,19 +5265,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah") dan subbab berikutnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme refraksi (miopia, hiperopia, astigmatisme, presbiopia) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3902,7 +5298,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3914,19 +5310,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem tekanan intraokular normal 10-20 mmHg; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kartu Snellen mengukur tajam penglihatan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3936,7 +5346,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3948,19 +5358,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Ruang subbab sebelumnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), kekeliruan khas pembaca adalah tertukar antara refraksi (miopia dan hiperopia, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3970,7 +5394,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3982,19 +5406,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur refraksi (miopia, hiperopia, astigmatisme, presbiopia) diringkas oleh pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus refraksi (miopia dari awal sampai akhir: rumusan soal, penerapan pakem tekanan intraokular normal 10-20 mmHg pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data refraksi (miopia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil refraksi (miopia, hiperopia, astigmatisme, presbiopia) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4004,7 +5439,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4016,19 +5451,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada sistem nyata untuk dipakai pada bab berikutnya, "Bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4045,7 +5491,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4057,19 +5503,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: kartu Snellen mengukur tajam penglihatan. Istilah penyusunnya — koreksi (kacamata; kontak lens; LASIK) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem refleks merah hilang pada katarak padat pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, koreksi (kacamata, kontak lens, LASIK) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem pinhole membedakan refraksi dari kekeruhan media; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4079,7 +5536,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4091,19 +5548,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi (kacamata, kontak lens, LASIK) dipahami mengikuti pakem kelompok Oftalmologi — kartu Snellen mengukur tajam penglihatan. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koreksi (kacamata, kontak lens, LASIK) bertumpu pada pakem kelompok ini: pinhole membedakan refraksi dari kekeruhan media. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koreksi (kacamata, kontak lens, LASIK) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) diambil kasus yang memuat koreksi (kacamata, lalu koreksi (kacamata, kontak lens, LASIK) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi (kacamata dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi (kacamata, kontak lens, LASIK) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Pengertian koreksi (kacamata, kontak lens, LASIK) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian koreksi (kacamata, kontak lens, LASIK) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada koreksi (kacamata, kontak lens, LASIK), kekeliruan khas pembaca adalah tertukar antara koreksi (kacamata dan kontak lens, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4113,7 +5584,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koreksi (kacamata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4125,19 +5596,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi (kacamata, kontak lens, LASIK), dibaca persis dalam pakem kelompok Oftalmologi: refleks merah hilang pada katarak padat. Istilah penyusunnya — koreksi (kacamata; kontak lens; LASIK) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi (kacamata, kontak lens, LASIK).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) yang memuat koreksi (kacamata: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada koreksi (kacamata, kontak lens, LASIK) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi (kacamata diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem pinhole membedakan refraksi dari kekeruhan media dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4147,7 +5629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koreksi (kacamata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4159,19 +5641,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi (kacamata, kontak lens, LASIK), dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi (kacamata, kontak lens, LASIK).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) yang memuat koreksi (kacamata: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada koreksi (kacamata, kontak lens, LASIK) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi (kacamata diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada koreksi (kacamata, kontak lens, LASIK) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pinhole membedakan refraksi dari kekeruhan media); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4181,7 +5677,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koreksi (kacamata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4193,19 +5689,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi (kacamata, kontak lens, LASIK), dibaca persis dalam pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Istilah penyusunnya — koreksi (kacamata; kontak lens; LASIK) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi (kacamata, kontak lens, LASIK).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) yang memuat koreksi (kacamata: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada koreksi (kacamata, kontak lens, LASIK) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi (kacamata diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4215,7 +5722,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koreksi (kacamata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4227,19 +5734,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi (kacamata, kontak lens, LASIK) dipahami mengikuti pakem kelompok Oftalmologi — tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — koreksi (kacamata; kontak lens; LASIK) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koreksi (kacamata, kontak lens, LASIK) bertumpu pada pakem kelompok ini: pinhole membedakan refraksi dari kekeruhan media. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koreksi (kacamata, kontak lens, LASIK) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) diambil kasus yang memuat koreksi (kacamata, lalu koreksi (kacamata, kontak lens, LASIK) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi (kacamata dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi (kacamata, kontak lens, LASIK) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Sintesis sementara mengenai koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada koreksi (kacamata, kontak lens, LASIK), kekeliruan khas pembaca adalah tertukar antara koreksi (kacamata dan kontak lens, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4249,7 +5770,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koreksi (kacamata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4261,19 +5782,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — koreksi (kacamata; kontak lens; LASIK) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: pinhole membedakan refraksi dari kekeruhan media. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai koreksi (kacamata, kontak lens, LASIK) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)". Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem rasio cup/disc membesar pada glaukoma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4290,7 +5822,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4302,19 +5834,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, refraksi (miopia, hiperopia, astigmatisme, presbiopia) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4324,7 +5867,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4336,19 +5879,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Pengertian refraksi (miopia, hiperopia, astigmatisme, presbiopia) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian refraksi (miopia, hiperopia, astigmatisme, presbiopia) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), kekeliruan khas pembaca adalah tertukar antara refraksi (miopia dan hiperopia, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4358,7 +5915,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai refraksi (miopia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4370,19 +5927,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — refraksi (miopia; hiperopia; astigmatisme — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4392,7 +5960,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok refraksi (miopia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4404,19 +5972,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: refraksi (miopia, hiperopia, astigmatisme, presbiopia) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) diambil kasus yang memuat refraksi (miopia, lalu refraksi (miopia, hiperopia, astigmatisme, presbiopia) dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data refraksi (miopia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga refraksi (miopia, hiperopia, astigmatisme, presbiopia) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), kekeliruan khas pembaca adalah tertukar antara refraksi (miopia dan hiperopia, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4426,7 +6008,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4438,19 +6020,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan refraksi (miopia, hiperopia, astigmatisme, presbiopia) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4460,7 +6053,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pada akhir subbab, pembaca sanggup membedakan refraksi (miopia dari hiperopia dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4472,19 +6065,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — refraksi (miopia; hiperopia; astigmatisme — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)") dan subbab berikutnya ("Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai refraksi (miopia, hiperopia, astigmatisme, presbiopia)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4494,7 +6098,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan refraksi (miopia, hiperopia, astigmatisme, presbiopia) secara tepat dalam rangkaian salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil refraksi (miopia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4506,19 +6110,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah refraksi (miopia, hiperopia, astigmatisme, presbiopia), dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (refraksi (miopia; hiperopia; astigmatisme) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks refraksi (miopia, hiperopia, astigmatisme, presbiopia).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) yang memuat refraksi (miopia: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio cup/disc membesar pada glaukoma diterapkan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada refraksi (miopia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada refraksi (miopia, hiperopia, astigmatisme, presbiopia), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia)" sebagai bekal masuk; tanpa bekal itu, refraksi (miopia, hiperopia, astigmatisme, presbiopia) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang refraksi (miopia, hiperopia, astigmatisme, presbiopia) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4535,7 +6150,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4547,19 +6162,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: kartu Snellen mengukur tajam penglihatan. Istilah penyusunnya — koreksi (kacamata; kontak lens; LASIK) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem rasio cup/disc membesar pada glaukoma pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, koreksi (kacamata, kontak lens, LASIK) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Ke depan, hasilnya diteruskan ke "Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada koreksi (kacamata, kontak lens, LASIK) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan intraokular normal 10-20 mmHg, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4569,7 +6198,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4581,19 +6210,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada koreksi (kacamata, kontak lens, LASIK) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio cup/disc membesar pada glaukoma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4603,7 +6246,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Pada akhir subbab, pembaca sanggup membedakan koreksi (kacamata dari kontak lens dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4615,19 +6258,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: refleks merah hilang pada katarak padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan koreksi (kacamata, kontak lens, LASIK) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem pinhole membedakan refraksi dari kekeruhan media; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4637,7 +6291,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi (kacamata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4649,19 +6303,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koreksi (kacamata, kontak lens, LASIK) sebagaimana dirumuskan pakem kelompok Oftalmologi: rasio cup/disc membesar pada glaukoma. Pembaca dikenalkan pada kosakata pokoknya — koreksi (kacamata; kontak lens; LASIK) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koreksi (kacamata, kontak lens, LASIK) diringkas oleh pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koreksi (kacamata, kontak lens, LASIK) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koreksi (kacamata dari awal sampai akhir: rumusan soal, penerapan pakem kartu Snellen mengukur tajam penglihatan pada koreksi (kacamata, kontak lens, LASIK), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koreksi (kacamata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koreksi (kacamata, kontak lens, LASIK) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam koreksi (kacamata, kontak lens, LASIK)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kedokteran Klinis dan Penyakit Dalam ditopang oleh pakem refleks merah hilang pada katarak padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koreksi (kacamata, kontak lens, LASIK) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada koreksi (kacamata, kontak lens, LASIK) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tekanan intraokular normal 10-20 mmHg, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4671,7 +6339,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi (kacamata, kontak lens, LASIK) secara tepat dalam rangkaian salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koreksi (kacamata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4683,19 +6351,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi (kacamata, kontak lens, LASIK), dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Unsur istilah yang menyusunnya (koreksi (kacamata; kontak lens; LASIK)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: refleks merah hilang pada katarak padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi (kacamata, kontak lens, LASIK).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK) yang memuat koreksi (kacamata: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada koreksi (kacamata, kontak lens, LASIK) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi (kacamata diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi (kacamata, kontak lens, LASIK), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan koreksi (kacamata, kontak lens, LASIK)" sebagai bekal masuk; tanpa bekal itu, koreksi (kacamata, kontak lens, LASIK) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang koreksi (kacamata, kontak lens, LASIK) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi)". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem pinhole membedakan refraksi dari kekeruhan media dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4712,7 +6391,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan (autorefractor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4724,19 +6403,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — refleks merah hilang pada katarak padat. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem kartu Snellen mengukur tajam penglihatan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pemeriksaan (autorefractor, retinoskopi) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4746,7 +6436,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4758,19 +6448,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — kartu Snellen mengukur tajam penglihatan. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: refleks merah hilang pada katarak padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem pinhole membedakan refraksi dari kekeruhan media sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemeriksaan (autorefractor, retinoskopi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4780,7 +6484,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4791,19 +6495,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — refleks merah hilang pada katarak padat. Unsur istilah yang menyusunnya (pemeriksaan (autorefractor; retinoskopi)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)") dan subbab berikutnya ("Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemeriksaan (autorefractor, retinoskopi)" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) dengan pakem rasio cup/disc membesar pada glaukoma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4813,7 +6531,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan (autorefractor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4824,19 +6542,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan (autorefractor, retinoskopi) dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — pemeriksaan (autorefractor; retinoskopi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pemeriksaan (autorefractor, retinoskopi) bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pemeriksaan (autorefractor, retinoskopi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) diambil kasus yang memuat pemeriksaan (autorefractor, lalu pemeriksaan (autorefractor, retinoskopi) dikerjakan mengikuti pakem refleks merah hilang pada katarak padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan (autorefractor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan (autorefractor, retinoskopi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemeriksaan (autorefractor, retinoskopi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemeriksaan (autorefractor, retinoskopi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) dengan pakem tekanan intraokular normal 10-20 mmHg; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pemeriksaan (autorefractor, retinoskopi), kekeliruan khas pembaca adalah tertukar antara pemeriksaan (autorefractor dan retinoskopi), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4846,7 +6578,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan (autorefractor, retinoskopi) secara tepat dalam rangkaian besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan (autorefractor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4857,19 +6589,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan (autorefractor, retinoskopi), dibaca persis dalam pakem kelompok Oftalmologi: tekanan intraokular normal 10-20 mmHg. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan (autorefractor; retinoskopi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kartu Snellen mengukur tajam penglihatan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan (autorefractor, retinoskopi).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) yang memuat pemeriksaan (autorefractor: diketahui dan ditanyakan ditulis lebih dulu, pakem pinhole membedakan refraksi dari kekeruhan media diterapkan pada pemeriksaan (autorefractor, retinoskopi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan (autorefractor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan (autorefractor, retinoskopi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi). Ruang subbab sebelumnya ("Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemeriksaan (autorefractor, retinoskopi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemeriksaan (autorefractor, retinoskopi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada pemeriksaan (autorefractor, retinoskopi) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme". Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem refleks merah hilang pada katarak padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4886,7 +6629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4898,19 +6641,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem refleks merah hilang pada katarak padat diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4920,7 +6674,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4932,19 +6686,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rasio cup/disc membesar pada glaukoma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem tekanan intraokular normal 10-20 mmHg dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4954,7 +6719,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4965,19 +6730,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tekanan intraokular normal 10-20 mmHg. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem kartu Snellen mengukur tajam penglihatan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem rasio cup/disc membesar pada glaukoma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tekanan intraokular normal 10-20 mmHg); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4987,7 +6766,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4998,19 +6777,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kartu Snellen mengukur tajam penglihatan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem rasio cup/disc membesar pada glaukoma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme dengan pakem refleks merah hilang pada katarak padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -5020,7 +6810,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -5031,19 +6821,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Oftalmologi — pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: rasio cup/disc membesar pada glaukoma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tekanan intraokular normal 10-20 mmHg sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kedokteran Klinis dan Penyakit Dalam, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme dengan pakem kartu Snellen mengukur tajam penglihatan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -5053,7 +6854,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -5064,19 +6865,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Oftalmologi: pinhole membedakan refraksi dari kekeruhan media. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: refleks merah hilang pada katarak padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tekanan intraokular normal 10-20 mmHg diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: refraksi: Miopia, Hiperopia, dan Astigmatisme. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Oftalmologi. Pada peta cabang Kedokteran Klinis dan Penyakit Dalam, pokok ini bertumpu pada pakem kartu Snellen mengukur tajam penglihatan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
