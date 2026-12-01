@@ -1,6 +1,4509 @@
-<details>
-<summary><h1>Krisis dan Intervensi Krisis</h1></summary>
+<h1>Krisis dan Intervensi Krisis</h1>
 
-**Batas Cakupan:** Krisis (kehilangan, trauma, bencana); intervensi krisis (psychological first aid, debriefing, safety planning); aplikasi di IGD dan lapangan bencana. TIDAK membahas bencana alam detail (dibahas di Buku 17 Kesehatan Mental Komunitas: Puskesmas dan Posyandu Jiwa, rumpun Adiksi, Trauma, dan Kesehatan Mental Komunitas).
+<h2>Daftar Bab Buku 18</h2>
+
+<p><strong>Batas Cakupan:</strong> Krisis (kehilangan, trauma, bencana); intervensi krisis (psychological first aid, debriefing, safety planning); aplikasi di IGD dan lapangan bencana. TIDAK membahas bencana alam detail (dibahas di Buku 17 Kesehatan Mental Komunitas: Puskesmas dan Posyandu Jiwa, rumpun Adiksi, Trauma, dan Kesehatan Mental Komunitas)</p>
+
+<details>
+<summary><h2>Bab 1: Peta dan kedudukan bahasan: krisis dan Intervensi Krisis</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: krisis dan Intervensi Krisis sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis</li>
+    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis</li>
+    <li>Pokok kegagalan model peta pada subbab ini</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: krisis dan Intervensi Krisis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Intervensi krisis (psychological first aid, debriefing, safety</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety; Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety; Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety; Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan intervensi krisis (psychological first aid, debriefing, safety sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok hubungan dasar intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai intervensi krisis (psychological first aid dalam intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang intervensi krisis (psychological first aid dalam intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid dalam intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai intervensi krisis (psychological first aid dalam intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Pendalaman: intervensi krisis (psychological first aid, debriefing, safety</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah; Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety; Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata; Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: intervensi krisis (psychological first aid, debriefing, safety sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme intervensi krisis (psychological first aid dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah") dan subbab berikutnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan intervensi krisis (psychological first aid dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok kegagalan model intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait intervensi krisis (psychological first aid dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang intervensi krisis (psychological first aid dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai intervensi krisis (psychological first aid dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana)</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana); Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana); Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana); Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok hubungan dasar krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung krisis (kehilangan pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok kegagalan model krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai krisis (kehilangan dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang krisis (kehilangan dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan krisis (kehilangan dalam besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Aplikasi di IGD dan lapangan bencana</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini; Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana; Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi di IGD dan lapangan bencana sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi di IGD dalam aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di IGD dan lapangan bencana. Ruang subbab berikutnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi di IGD dalam aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai aplikasi di IGD dalam aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi di IGD dalam aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di IGD dalam aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di IGD dalam aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Teknik analisis terkait aplikasi di IGD dan lapangan bencana</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi di IGD dan lapangan bencana; Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah; Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait aplikasi di IGD dan lapangan bencana sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok hubungan dasar aplikasi di IGD pada subbab ini</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana. Ruang subbab berikutnya ("Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi di IGD dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi di IGD dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok kegagalan model aplikasi di IGD pada subbab ini</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini teknik analisis terkait aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai aplikasi di IGD dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi di IGD dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di IGD dalam teknik analisis terkait aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini teknik analisis terkait aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana); Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata; Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian krisis (kehilangan dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini</li>
+    <li>Pokok hubungan dasar krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan krisis (kehilangan dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini</li>
+    <li>Pokok kegagalan model krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan krisis (kehilangan dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan krisis (kehilangan, trauma, bencana) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety; Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah; Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata; Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok hubungan dasar intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab berikutnya ("Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme intervensi krisis (psychological first aid dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan intervensi krisis (psychological first aid dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai intervensi krisis (psychological first aid dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai intervensi krisis (psychological first aid dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Krisis (kehilangan, trauma, bencana)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana); Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah; Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan krisis (kehilangan, trauma, bencana) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian krisis (kehilangan dalam krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam krisis (kehilangan, trauma, bencana). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok hubungan dasar krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme krisis (kehilangan dalam krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan krisis (kehilangan dalam krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait krisis (kehilangan dalam krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan krisis (kehilangan dalam krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai krisis (kehilangan dalam krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana)</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana); Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata; Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana); Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok hubungan dasar krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana). Ruang subbab berikutnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan krisis (kehilangan dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok kegagalan model krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai krisis (kehilangan dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam krisis (kehilangan dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai krisis (kehilangan dalam parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini parameter penentu dan sensitivitasnya pada krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi di IGD dan lapangan bencana; Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata; Teknik pengukuran yang terkait dengan aplikasi di IGD dan lapangan bencana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi di IGD dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok hubungan dasar aplikasi di IGD pada subbab ini</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi di IGD dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di IGD dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di IGD dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di IGD dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian intervensi krisis (psychological first aid, debriefing, safety dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety; Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata; Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian intervensi krisis (psychological first aid, debriefing, safety dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian intervensi krisis (psychological first aid dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok hubungan dasar intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian intervensi krisis (psychological first aid, debriefing, safety dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan intervensi krisis (psychological first aid dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok kegagalan model intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai intervensi krisis (psychological first aid dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian intervensi krisis (psychological first aid, debriefing, safety dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety; Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety; Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian intervensi krisis (psychological first aid, debriefing, safety dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian intervensi krisis (psychological first aid dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Pengertian intervensi krisis (psychological first aid, debriefing, safety dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok kegagalan model intervensi krisis (psychological first aid pada subbab ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai intervensi krisis (psychological first aid dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Pertanyaan terbuka terkait intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait intervensi krisis (psychological first aid dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai intervensi krisis (psychological first aid dalam batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini batas keabsahan uraian tentang intervensi krisis (psychological first aid, debriefing, safety dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini; Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi di IGD dan lapangan bencana; Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi di IGD dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana. Ruang subbab berikutnya ("Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi di IGD dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi di IGD pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi di IGD dan lapangan bencana langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi di IGD dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi di IGD dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di IGD dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di IGD dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di IGD dan lapangan bencana. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana)</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata; Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana); Sejarah singkat pemahaman tentang krisis (kehilangan, trauma, bencana); Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan krisis (kehilangan dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok kegagalan model krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sejarah singkat pemahaman tentang krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang krisis (kehilangan dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan krisis (kehilangan dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam krisis (kehilangan dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini; Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana; Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi di IGD dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata. Ruang subbab berikutnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi di IGD dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata</li>
+    <li>Pokok lapangan bencana pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata. Ruang subbab sebelumnya ("Pengertian aplikasi di IGD dan lapangan bencana dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata</li>
+    <li>Pokok kegagalan model aplikasi di IGD pada subbab ini</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata. Ruang subbab sebelumnya ("Penerapan aplikasi di IGD dan lapangan bencana pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai aplikasi di IGD dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di IGD dan lapangan bencana") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi di IGD dan lapangan bencana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di IGD dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata</li>
+    <li>Pokok lapangan bencana pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi di IGD dan lapangan bencana pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di IGD dan lapangan bencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Contoh penerapan gagasan krisis (kehilangan, trauma, bencana)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini; Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata; Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana); Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan krisis (kehilangan, trauma, bencana) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian krisis (kehilangan dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana). Ruang subbab berikutnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan krisis (kehilangan dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait krisis (kehilangan dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan krisis (kehilangan dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam krisis (kehilangan dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai krisis (kehilangan dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Teknik analisis terkait krisis (kehilangan, trauma, bencana)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana); Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah; Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana); Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait krisis (kehilangan, trauma, bencana) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam teknik analisis terkait krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok hubungan dasar krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini teknik analisis terkait krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme krisis (kehilangan dalam teknik analisis terkait krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini teknik analisis terkait krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam teknik analisis terkait krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung krisis (kehilangan pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam teknik analisis terkait krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok kegagalan model krisis (kehilangan pada subbab ini</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai krisis (kehilangan dalam teknik analisis terkait krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait krisis (kehilangan dalam teknik analisis terkait krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan krisis (kehilangan dalam teknik analisis terkait krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah; Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata; Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety; Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme intervensi krisis (psychological first aid dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan intervensi krisis (psychological first aid dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme intervensi krisis (psychological first aid, debriefing, safety langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai intervensi krisis (psychological first aid dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan intervensi krisis (psychological first aid, debriefing, safety pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang intervensi krisis (psychological first aid dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai intervensi krisis (psychological first aid, debriefing, safety") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid, debriefing, safety</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam intervensi krisis (psychological first aid dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini</li>
+    <li>Pokok debriefing pada subbab ini</li>
+    <li>Pokok safety pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan intervensi krisis (psychological first aid, debriefing, safety dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang intervensi krisis (psychological first aid, debriefing, safety") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Pendalaman: krisis (kehilangan, trauma, bencana)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini; Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah; Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata; Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: krisis (kehilangan, trauma, bencana) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian krisis (kehilangan dalam pendalaman: krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; kerangka kerja terkait: rehabilitasi holistik: medis, psikologis, sosial</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: krisis (kehilangan, trauma, bencana). Ruang subbab berikutnya ("Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme krisis (kehilangan dalam pendalaman: krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Pengertian krisis (kehilangan, trauma, bencana) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan krisis (kehilangan dalam pendalaman: krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: rujukan multisektoral memperkuat pemulihan trauma; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Mekanisme krisis (kehilangan, trauma, bencana) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai krisis (kehilangan dalam pendalaman: krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Penerapan krisis (kehilangan, trauma, bencana) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan krisis (kehilangan dalam pendalaman: krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam krisis (kehilangan dalam pendalaman: krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: krisis (kehilangan, trauma, bencana). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan krisis (kehilangan, trauma, bencana)") dan subbab berikutnya ("Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai krisis (kehilangan, trauma, bencana)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai krisis (kehilangan dalam pendalaman: krisis (kehilangan, trauma, bencana)</li>
+    <li>Pokok trauma pada subbab ini</li>
+    <li>Pokok bencana) pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: krisis (kehilangan, trauma, bencana) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam krisis (kehilangan, trauma, bencana)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Krisis dan Intervensi Krisis" (Bidang Kedokteran dan Ilmu Kesehatan, cabang Psikiatri dan Kesehatan Mental, kelompok Adiksi, Trauma, dan Kesehatan Mental Komunitas). Isi bab bergerak melalui mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis</li>
+    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: rujukan multisektoral memperkuat pemulihan trauma</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis</li>
+    <li>Pokok kegagalan model sintesis pada subbab ini</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: rehabilitasi holistik: medis, psikologis, sosial; kerangka kerja terkait: stigma menghambat orang mencari bantuan</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: stigma menghambat orang mencari bantuan; kerangka kerja terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: dukungan keluarga adalah mekanisme pemulihan terkuat; dimensi hitung terkait: CBT dan wawancara motivasional untuk adiksi</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: CBT dan wawancara motivasional untuk adiksi; dimensi hitung terkait: dukungan keluarga adalah mekanisme pemulihan terkuat</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: krisis dan Intervensi Krisis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
 
 </details>
