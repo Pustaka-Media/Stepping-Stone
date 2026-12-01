@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -27,19 +27,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: metode elemen hingga bekerja di kawasan frekuensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -49,7 +60,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -61,19 +72,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kepadatan mesh menentukan akurasi dan waktu komputasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (FDTD memperbarui medan pada grid Yee langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -83,7 +108,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -95,19 +120,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kopling FDTD-SPICE menangani elemen nonlinear pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kepadatan mesh menentukan akurasi dan waktu komputasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -117,7 +153,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -128,19 +164,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: metode elemen hingga bekerja di kawasan frekuensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kepadatan mesh menentukan akurasi dan waktu komputasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode elemen hingga bekerja di kawasan frekuensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -150,7 +200,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -161,19 +211,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: metode elemen hingga bekerja di kawasan frekuensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kopling FDTD-SPICE menangani elemen nonlinear pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem model perangkat SPICE tersedia langsung dari pustaka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -183,7 +244,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -194,19 +255,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: model perangkat SPICE tersedia langsung dari pustaka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem metode elemen hingga bekerja di kawasan frekuensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -216,7 +288,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -227,19 +299,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: model perangkat SPICE tersedia langsung dari pustaka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation)". Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: multisim dan PSpice: Simulasi Rangkaian Praktis dengan pakem kepadatan mesh menentukan akurasi dan waktu komputasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -256,7 +342,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai NI Multisim (schematic capture + simulation) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -267,19 +353,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti NI Multisim (schematic capture + simulation) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Unsur istilah yang menyusunnya (NI Multisim (schematic capture + simulation)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur NI Multisim (schematic capture + simulation) diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi NI Multisim (schematic capture + simulation) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus NI Multisim (schematic capture + simulation) dari awal sampai akhir: rumusan soal, penerapan pakem SPICE menganalisis DC, AC, dan transien rangkaian pada NI Multisim (schematic capture + simulation), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data NI Multisim (schematic capture + simulation) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang NI Multisim (schematic capture + simulation) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, NI Multisim (schematic capture + simulation) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil NI Multisim (schematic capture + simulation) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada NI Multisim (schematic capture + simulation) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem model perangkat SPICE tersedia langsung dari pustaka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -289,7 +389,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai NI Multisim (schematic capture + simulation) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -301,19 +401,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah NI Multisim (schematic capture + simulation), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Unsur istilah yang menyusunnya (NI Multisim (schematic capture + simulation)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks NI Multisim (schematic capture + simulation).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada NI Multisim (schematic capture + simulation), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) yang memuat NI Multisim (schematic capture + simulation): diketahui dan ditanyakan ditulis lebih dulu, pakem kepadatan mesh menentukan akurasi dan waktu komputasi diterapkan pada NI Multisim (schematic capture + simulation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada NI Multisim (schematic capture + simulation) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada NI Multisim (schematic capture + simulation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem model perangkat SPICE tersedia langsung dari pustaka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -323,7 +434,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok NI Multisim (schematic capture + simulation) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -334,19 +445,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti NI Multisim (schematic capture + simulation) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Istilah penyusunnya — NI Multisim (schematic capture + simulation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur NI Multisim (schematic capture + simulation) diringkas oleh pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi NI Multisim (schematic capture + simulation) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus NI Multisim (schematic capture + simulation) dari awal sampai akhir: rumusan soal, penerapan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah pada NI Multisim (schematic capture + simulation), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data NI Multisim (schematic capture + simulation) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang NI Multisim (schematic capture + simulation) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem model perangkat SPICE tersedia langsung dari pustaka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil NI Multisim (schematic capture + simulation) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -356,7 +478,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil NI Multisim (schematic capture + simulation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -366,19 +488,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah NI Multisim (schematic capture + simulation), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Istilah penyusunnya — NI Multisim (schematic capture + simulation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks NI Multisim (schematic capture + simulation).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada NI Multisim (schematic capture + simulation), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) yang memuat NI Multisim (schematic capture + simulation): diketahui dan ditanyakan ditulis lebih dulu, pakem kepadatan mesh menentukan akurasi dan waktu komputasi diterapkan pada NI Multisim (schematic capture + simulation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada NI Multisim (schematic capture + simulation) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada NI Multisim (schematic capture + simulation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem FDTD memperbarui medan pada grid Yee langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada NI Multisim (schematic capture + simulation) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SPICE menganalisis DC, AC, dan transien rangkaian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -388,7 +524,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai NI Multisim (schematic capture + simulation) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -398,19 +534,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: NI Multisim (schematic capture + simulation) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kepadatan mesh menentukan akurasi dan waktu komputasi. Pembaca dikenalkan pada kosakata pokoknya — NI Multisim (schematic capture + simulation) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada NI Multisim (schematic capture + simulation) bertumpu pada pakem kelompok ini: model perangkat SPICE tersedia langsung dari pustaka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal NI Multisim (schematic capture + simulation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) diambil kasus yang memuat NI Multisim (schematic capture + simulation), lalu NI Multisim (schematic capture + simulation) dikerjakan mengikuti pakem metode elemen hingga bekerja di kawasan frekuensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data NI Multisim (schematic capture + simulation) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga NI Multisim (schematic capture + simulation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -420,7 +567,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok NI Multisim (schematic capture + simulation) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -430,19 +577,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti NI Multisim (schematic capture + simulation) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Istilah penyusunnya — NI Multisim (schematic capture + simulation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur NI Multisim (schematic capture + simulation) diringkas oleh pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi NI Multisim (schematic capture + simulation) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus NI Multisim (schematic capture + simulation) dari awal sampai akhir: rumusan soal, penerapan pakem model perangkat SPICE tersedia langsung dari pustaka pada NI Multisim (schematic capture + simulation), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data NI Multisim (schematic capture + simulation) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang NI Multisim (schematic capture + simulation) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Sintesis sementara mengenai NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kepadatan mesh menentukan akurasi dan waktu komputasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil NI Multisim (schematic capture + simulation) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada NI Multisim (schematic capture + simulation) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -452,7 +613,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil NI Multisim (schematic capture + simulation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -462,19 +623,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah NI Multisim (schematic capture + simulation), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Unsur istilah yang menyusunnya (NI Multisim (schematic capture + simulation)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks NI Multisim (schematic capture + simulation).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada NI Multisim (schematic capture + simulation), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) yang memuat NI Multisim (schematic capture + simulation): diketahui dan ditanyakan ditulis lebih dulu, pakem FDTD memperbarui medan pada grid Yee langkah demi langkah diterapkan pada NI Multisim (schematic capture + simulation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada NI Multisim (schematic capture + simulation) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada NI Multisim (schematic capture + simulation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang NI Multisim (schematic capture + simulation) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation)". Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kepadatan mesh menentukan akurasi dan waktu komputasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -491,7 +663,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil NI Multisim (schematic capture + simulation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -502,19 +674,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah NI Multisim (schematic capture + simulation), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Istilah penyusunnya — NI Multisim (schematic capture + simulation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks NI Multisim (schematic capture + simulation).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada NI Multisim (schematic capture + simulation), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) yang memuat NI Multisim (schematic capture + simulation): diketahui dan ditanyakan ditulis lebih dulu, pakem model perangkat SPICE tersedia langsung dari pustaka diterapkan pada NI Multisim (schematic capture + simulation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada NI Multisim (schematic capture + simulation) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada NI Multisim (schematic capture + simulation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, NI Multisim (schematic capture + simulation) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kopling FDTD-SPICE menangani elemen nonlinear dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -524,7 +707,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok NI Multisim (schematic capture + simulation) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -535,19 +718,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti NI Multisim (schematic capture + simulation) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Unsur istilah yang menyusunnya (NI Multisim (schematic capture + simulation)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur NI Multisim (schematic capture + simulation) diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi NI Multisim (schematic capture + simulation) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus NI Multisim (schematic capture + simulation) dari awal sampai akhir: rumusan soal, penerapan pakem kepadatan mesh menentukan akurasi dan waktu komputasi pada NI Multisim (schematic capture + simulation), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data NI Multisim (schematic capture + simulation) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang NI Multisim (schematic capture + simulation) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Pengertian NI Multisim (schematic capture + simulation) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme NI Multisim (schematic capture + simulation) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian NI Multisim (schematic capture + simulation) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme NI Multisim (schematic capture + simulation) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil NI Multisim (schematic capture + simulation) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada NI Multisim (schematic capture + simulation) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SPICE menganalisis DC, AC, dan transien rangkaian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -557,7 +754,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok NI Multisim (schematic capture + simulation) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -567,19 +764,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah NI Multisim (schematic capture + simulation), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Istilah penyusunnya — NI Multisim (schematic capture + simulation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks NI Multisim (schematic capture + simulation).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada NI Multisim (schematic capture + simulation), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) yang memuat NI Multisim (schematic capture + simulation): diketahui dan ditanyakan ditulis lebih dulu, pakem SPICE menganalisis DC, AC, dan transien rangkaian diterapkan pada NI Multisim (schematic capture + simulation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada NI Multisim (schematic capture + simulation) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada NI Multisim (schematic capture + simulation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem metode elemen hingga bekerja di kawasan frekuensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada NI Multisim (schematic capture + simulation) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kepadatan mesh menentukan akurasi dan waktu komputasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -589,7 +800,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Pada akhir subbab, pembaca sanggup membedakan NI Multisim (schematic capture + simulation) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -601,19 +812,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: NI Multisim (schematic capture + simulation) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (NI Multisim (schematic capture + simulation)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada NI Multisim (schematic capture + simulation) bertumpu pada pakem kelompok ini: kopling FDTD-SPICE menangani elemen nonlinear. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal NI Multisim (schematic capture + simulation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) diambil kasus yang memuat NI Multisim (schematic capture + simulation), lalu NI Multisim (schematic capture + simulation) dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data NI Multisim (schematic capture + simulation) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga NI Multisim (schematic capture + simulation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Ruang subbab sebelumnya ("Mekanisme NI Multisim (schematic capture + simulation) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme NI Multisim (schematic capture + simulation) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) dengan pakem kepadatan mesh menentukan akurasi dan waktu komputasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -623,7 +845,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil NI Multisim (schematic capture + simulation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -634,19 +856,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah NI Multisim (schematic capture + simulation), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Unsur istilah yang menyusunnya (NI Multisim (schematic capture + simulation)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks NI Multisim (schematic capture + simulation).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada NI Multisim (schematic capture + simulation), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) yang memuat NI Multisim (schematic capture + simulation): diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada NI Multisim (schematic capture + simulation) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada NI Multisim (schematic capture + simulation) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada NI Multisim (schematic capture + simulation), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Pertanyaan terbuka terkait NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem metode elemen hingga bekerja di kawasan frekuensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -656,7 +889,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil NI Multisim (schematic capture + simulation) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -666,19 +899,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: NI Multisim (schematic capture + simulation) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kepadatan mesh menentukan akurasi dan waktu komputasi. Istilah penyusunnya — NI Multisim (schematic capture + simulation) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada NI Multisim (schematic capture + simulation) bertumpu pada pakem kelompok ini: SPICE menganalisis DC, AC, dan transien rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal NI Multisim (schematic capture + simulation) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) diambil kasus yang memuat NI Multisim (schematic capture + simulation), lalu NI Multisim (schematic capture + simulation) dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data NI Multisim (schematic capture + simulation) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga NI Multisim (schematic capture + simulation) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang NI Multisim (schematic capture + simulation)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -688,7 +932,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan NI Multisim (schematic capture + simulation) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation). Pada akhir subbab, pembaca sanggup membedakan NI Multisim (schematic capture + simulation) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -698,19 +942,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti NI Multisim (schematic capture + simulation) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Unsur istilah yang menyusunnya (NI Multisim (schematic capture + simulation)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur NI Multisim (schematic capture + simulation) diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi NI Multisim (schematic capture + simulation) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus NI Multisim (schematic capture + simulation) dari awal sampai akhir: rumusan soal, penerapan pakem kepadatan mesh menentukan akurasi dan waktu komputasi pada NI Multisim (schematic capture + simulation), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data NI Multisim (schematic capture + simulation) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang NI Multisim (schematic capture + simulation) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait NI Multisim (schematic capture + simulation)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait NI Multisim (schematic capture + simulation)" sebagai bekal masuk; tanpa bekal itu, NI Multisim (schematic capture + simulation) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami NI Multisim (schematic capture + simulation) untuk dipakai pada bab berikutnya, "Teknik analisis terkait PSpice (Cadence)". Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem SPICE menganalisis DC, AC, dan transien rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil NI Multisim (schematic capture + simulation) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -727,7 +982,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian teknik analisis terkait PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -738,19 +993,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem FDTD memperbarui medan pada grid Yee langkah demi langkah diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait PSpice (Cadence) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme PSpice (Cadence) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, PSpice (Cadence) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait PSpice (Cadence). Ke depan, hasilnya diteruskan ke "Mekanisme PSpice (Cadence) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kepadatan mesh menentukan akurasi dan waktu komputasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada PSpice (Cadence) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (model perangkat SPICE tersedia langsung dari pustaka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -760,7 +1029,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian teknik analisis terkait PSpice (Cadence). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PSpice (Cadence) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -770,19 +1039,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem model perangkat SPICE tersedia langsung dari pustaka pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait PSpice (Cadence). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PSpice (Cadence)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kepadatan mesh menentukan akurasi dan waktu komputasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada PSpice (Cadence) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait PSpice (Cadence). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SPICE menganalisis DC, AC, dan transien rangkaian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -792,7 +1075,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian teknik analisis terkait PSpice (Cadence). Pada akhir subbab, pembaca sanggup membedakan PSpice (Cadence) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait PSpice (Cadence).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -804,19 +1087,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Istilah penyusunnya — PSpice (Cadence) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait PSpice (Cadence). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem model perangkat SPICE tersedia langsung dari pustaka pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait PSpice (Cadence). Ruang subbab sebelumnya ("Mekanisme PSpice (Cadence) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PSpice (Cadence) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem metode elemen hingga bekerja di kawasan frekuensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -826,7 +1120,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian teknik analisis terkait PSpice (Cadence). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PSpice (Cadence) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -837,19 +1131,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Istilah penyusunnya — PSpice (Cadence) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait PSpice (Cadence). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem FDTD memperbarui medan pada grid Yee langkah demi langkah diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait PSpice (Cadence) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PSpice (Cadence)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kopling FDTD-SPICE menangani elemen nonlinear dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -859,7 +1164,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian teknik analisis terkait PSpice (Cadence). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PSpice (Cadence) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -869,19 +1174,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: PSpice (Cadence) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada PSpice (Cadence) bertumpu pada pakem kelompok ini: FDTD memperbarui medan pada grid Yee langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal PSpice (Cadence) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait PSpice (Cadence) diambil kasus yang memuat PSpice (Cadence), lalu PSpice (Cadence) dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PSpice (Cadence) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga PSpice (Cadence) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait PSpice (Cadence). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PSpice (Cadence)") dan subbab berikutnya ("Pertanyaan terbuka terkait PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait PSpice (Cadence) dengan pakem metode elemen hingga bekerja di kawasan frekuensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada PSpice (Cadence), kekeliruan khas pembaca adalah tertukar antara PSpice (Cadence) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -891,7 +1210,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian teknik analisis terkait PSpice (Cadence). Pada akhir subbab, pembaca sanggup membedakan PSpice (Cadence) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait PSpice (Cadence).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -901,19 +1220,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Istilah penyusunnya — PSpice (Cadence) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait PSpice (Cadence). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait PSpice (Cadence). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait PSpice (Cadence) untuk dipakai pada bab berikutnya, "Keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini". Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kopling FDTD-SPICE menangani elemen nonlinear dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -930,7 +1260,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pendidikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -941,19 +1271,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi pendidikan dan industri sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Istilah penyusunnya — aplikasi pendidikan; industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi pendidikan dan industri diringkas oleh pakem kelompok berikut: metode elemen hingga bekerja di kawasan frekuensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi pendidikan dan industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pendidikan dari awal sampai akhir: rumusan soal, penerapan pakem kopling FDTD-SPICE menangani elemen nonlinear pada aplikasi pendidikan dan industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pendidikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi pendidikan dan industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi pendidikan dan industri meletakkan bekal bagi seluruh rangkaian keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kepadatan mesh menentukan akurasi dan waktu komputasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pendidikan dan industri sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi pendidikan dan industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode elemen hingga bekerja di kawasan frekuensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -963,7 +1307,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pendidikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -975,19 +1319,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pendidikan dan industri dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — FDTD memperbarui medan pada grid Yee langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pendidikan; industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi pendidikan dan industri bertumpu pada pakem kelompok ini: SPICE menganalisis DC, AC, dan transien rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi pendidikan dan industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi pendidikan, lalu aplikasi pendidikan dan industri dikerjakan mengikuti pakem kepadatan mesh menentukan akurasi dan waktu komputasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pendidikan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pendidikan dan industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme aplikasi pendidikan dan industri langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi pendidikan dan industri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini dengan pakem model perangkat SPICE tersedia langsung dari pustaka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -997,7 +1352,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi pendidikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1009,19 +1364,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi pendidikan dan industri sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Unsur istilah yang menyusunnya (aplikasi pendidikan; industri) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi pendidikan dan industri diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi pendidikan dan industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pendidikan dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada aplikasi pendidikan dan industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pendidikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi pendidikan dan industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pendidikan dan industri sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1031,7 +1397,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pendidikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1042,19 +1408,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pendidikan dan industri dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — metode elemen hingga bekerja di kawasan frekuensi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pendidikan; industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi pendidikan dan industri bertumpu pada pakem kelompok ini: SPICE menganalisis DC, AC, dan transien rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi pendidikan dan industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi pendidikan, lalu aplikasi pendidikan dan industri dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pendidikan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pendidikan dan industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi pendidikan dan industri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi pendidikan dan industri" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini dengan pakem kepadatan mesh menentukan akurasi dan waktu komputasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1064,7 +1441,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi pendidikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1075,19 +1452,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pendidikan dan industri dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — metode elemen hingga bekerja di kawasan frekuensi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pendidikan; industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi pendidikan dan industri bertumpu pada pakem kelompok ini: kopling FDTD-SPICE menangani elemen nonlinear. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi pendidikan dan industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi pendidikan, lalu aplikasi pendidikan dan industri dikerjakan mengikuti pakem SPICE menganalisis DC, AC, dan transien rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pendidikan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pendidikan dan industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi pendidikan dan industri") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi pendidikan dan industri" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini dengan pakem model perangkat SPICE tersedia langsung dari pustaka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1097,7 +1485,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pendidikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1108,19 +1496,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi pendidikan dan industri sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pendidikan; industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi pendidikan dan industri diringkas oleh pakem kelompok berikut: metode elemen hingga bekerja di kawasan frekuensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi pendidikan dan industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pendidikan dari awal sampai akhir: rumusan soal, penerapan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah pada aplikasi pendidikan dan industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pendidikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi pendidikan dan industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi pendidikan dan industri" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan aplikasi pendidikan dan industri dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Bukti dan data mengenai virtual instruments". Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem SPICE menganalisis DC, AC, dan transien rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pendidikan dan industri sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1137,7 +1536,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian bukti dan data mengenai virtual instruments. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai virtual instruments.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1148,19 +1547,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — virtual instruments — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai virtual instruments, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai virtual instruments. Ruang subbab berikutnya ("Mekanisme virtual instruments langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, virtual instruments meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai virtual instruments. Ke depan, hasilnya diteruskan ke "Mekanisme virtual instruments langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai virtual instruments dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada virtual instruments, kekeliruan khas pembaca adalah tertukar antara virtual instruments dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1170,7 +1583,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian bukti dan data mengenai virtual instruments. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai virtual instruments.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1180,19 +1593,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — FDTD memperbarui medan pada grid Yee langkah demi langkah. Unsur istilah yang menyusunnya (virtual instruments) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai virtual instruments umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: SPICE menganalisis DC, AC, dan transien rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem metode elemen hingga bekerja di kawasan frekuensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai virtual instruments. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar virtual instruments") dan subbab berikutnya ("Bukti, data, dan contoh pendukung virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai virtual instruments dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada virtual instruments, kekeliruan khas pembaca adalah tertukar antara virtual instruments dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1202,7 +1629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian bukti dan data mengenai virtual instruments. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai virtual instruments — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1214,19 +1641,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kepadatan mesh menentukan akurasi dan waktu komputasi. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai virtual instruments. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: kopling FDTD-SPICE menangani elemen nonlinear. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai virtual instruments. Ruang subbab sebelumnya ("Mekanisme virtual instruments langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme virtual instruments langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai virtual instruments dengan pakem SPICE menganalisis DC, AC, dan transien rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1236,7 +1674,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian bukti dan data mengenai virtual instruments. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai virtual instruments.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1246,19 +1684,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah virtual instruments, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai virtual instruments. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks virtual instruments.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada virtual instruments, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai virtual instruments yang memuat virtual instruments: diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada virtual instruments baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada virtual instruments diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada virtual instruments, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai virtual instruments. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung virtual instruments") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem SPICE menganalisis DC, AC, dan transien rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada virtual instruments ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kopling FDTD-SPICE menangani elemen nonlinear); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1268,7 +1720,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian bukti dan data mengenai virtual instruments. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai virtual instruments.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1278,19 +1730,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah virtual instruments, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai virtual instruments. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks virtual instruments.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada virtual instruments, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai virtual instruments yang memuat virtual instruments: diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada virtual instruments baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada virtual instruments diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada virtual instruments, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai virtual instruments. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai virtual instruments untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang monte Carlo analysis". Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem SPICE menganalisis DC, AC, dan transien rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1307,7 +1770,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian salah tafsir yang lazim tentang monte Carlo analysis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monte Carlo analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1318,19 +1781,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Istilah penyusunnya — monte Carlo analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang monte Carlo analysis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem SPICE menganalisis DC, AC, dan transien rangkaian pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang monte Carlo analysis. Ruang subbab berikutnya ("Mekanisme monte Carlo analysis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, monte Carlo analysis meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang monte Carlo analysis. Ke depan, hasilnya diteruskan ke "Mekanisme monte Carlo analysis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kepadatan mesh menentukan akurasi dan waktu komputasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada monte Carlo analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang monte Carlo analysis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kopling FDTD-SPICE menangani elemen nonlinear, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1340,7 +1817,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian salah tafsir yang lazim tentang monte Carlo analysis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monte Carlo analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1350,19 +1827,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah monte Carlo analysis, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Istilah penyusunnya — monte Carlo analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang monte Carlo analysis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monte Carlo analysis.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada monte Carlo analysis, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang monte Carlo analysis yang memuat monte Carlo analysis: diketahui dan ditanyakan ditulis lebih dulu, pakem SPICE menganalisis DC, AC, dan transien rangkaian diterapkan pada monte Carlo analysis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monte Carlo analysis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada monte Carlo analysis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang monte Carlo analysis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar monte Carlo analysis") dan subbab berikutnya ("Bukti, data, dan contoh pendukung monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kepadatan mesh menentukan akurasi dan waktu komputasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada monte Carlo analysis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kopling FDTD-SPICE menangani elemen nonlinear); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1372,7 +1863,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian salah tafsir yang lazim tentang monte Carlo analysis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monte Carlo analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1384,19 +1875,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem SPICE menganalisis DC, AC, dan transien rangkaian pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang monte Carlo analysis. Ruang subbab sebelumnya ("Mekanisme monte Carlo analysis langkah demi langkah") dan subbab berikutnya ("Penerapan monte Carlo analysis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme monte Carlo analysis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan monte Carlo analysis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem model perangkat SPICE tersedia langsung dari pustaka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1406,7 +1908,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian salah tafsir yang lazim tentang monte Carlo analysis. Pada akhir subbab, pembaca sanggup membedakan monte Carlo analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang monte Carlo analysis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1416,19 +1918,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: monte Carlo analysis dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (monte Carlo analysis) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang monte Carlo analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada monte Carlo analysis bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal monte Carlo analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang monte Carlo analysis diambil kasus yang memuat monte Carlo analysis, lalu monte Carlo analysis dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monte Carlo analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga monte Carlo analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang monte Carlo analysis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung monte Carlo analysis") dan subbab berikutnya ("Batas keabsahan dan kegagalan model monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang monte Carlo analysis dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada monte Carlo analysis, kekeliruan khas pembaca adalah tertukar antara monte Carlo analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1438,7 +1954,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian salah tafsir yang lazim tentang monte Carlo analysis. Pada akhir subbab, pembaca sanggup membedakan monte Carlo analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang monte Carlo analysis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1449,19 +1965,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: monte Carlo analysis dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada monte Carlo analysis bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal monte Carlo analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang monte Carlo analysis diambil kasus yang memuat monte Carlo analysis, lalu monte Carlo analysis dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monte Carlo analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga monte Carlo analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang monte Carlo analysis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan monte Carlo analysis pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan monte Carlo analysis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang monte Carlo analysis dengan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1471,7 +1998,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian salah tafsir yang lazim tentang monte Carlo analysis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monte Carlo analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1481,19 +2008,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah monte Carlo analysis, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Istilah penyusunnya — monte Carlo analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang monte Carlo analysis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monte Carlo analysis.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada monte Carlo analysis, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang monte Carlo analysis yang memuat monte Carlo analysis: diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada monte Carlo analysis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monte Carlo analysis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada monte Carlo analysis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang monte Carlo analysis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang monte Carlo analysis untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada PSpice (Cadence)". Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem model perangkat SPICE tersedia langsung dari pustaka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1510,7 +2048,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PSpice (Cadence). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PSpice (Cadence) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1521,19 +2059,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada PSpice (Cadence) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, PSpice (Cadence) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada PSpice (Cadence). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1543,7 +2092,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PSpice (Cadence). Pada akhir subbab, pembaca sanggup membedakan PSpice (Cadence) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada PSpice (Cadence).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1554,19 +2103,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: PSpice (Cadence) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kopling FDTD-SPICE menangani elemen nonlinear. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada PSpice (Cadence) bertumpu pada pakem kelompok ini: FDTD memperbarui medan pada grid Yee langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal PSpice (Cadence) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada PSpice (Cadence) diambil kasus yang memuat PSpice (Cadence), lalu PSpice (Cadence) dikerjakan mengikuti pakem SPICE menganalisis DC, AC, dan transien rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PSpice (Cadence) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga PSpice (Cadence) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada PSpice (Cadence). Ruang subbab sebelumnya ("Pengertian PSpice (Cadence) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme PSpice (Cadence) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian PSpice (Cadence) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme PSpice (Cadence) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada PSpice (Cadence) dengan pakem kepadatan mesh menentukan akurasi dan waktu komputasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada PSpice (Cadence), kekeliruan khas pembaca adalah tertukar antara PSpice (Cadence) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1576,7 +2139,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1586,19 +2149,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: PSpice (Cadence) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada PSpice (Cadence), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada PSpice (Cadence) bertumpu pada pakem kelompok ini: metode elemen hingga bekerja di kawasan frekuensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal PSpice (Cadence) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada PSpice (Cadence) diambil kasus yang memuat PSpice (Cadence), lalu PSpice (Cadence) dikerjakan mengikuti pakem SPICE menganalisis DC, AC, dan transien rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PSpice (Cadence) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga PSpice (Cadence) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada PSpice (Cadence). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PSpice (Cadence)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada PSpice (Cadence) dengan pakem model perangkat SPICE tersedia langsung dari pustaka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada PSpice (Cadence), kekeliruan khas pembaca adalah tertukar antara PSpice (Cadence) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1608,7 +2185,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PSpice (Cadence). Pada akhir subbab, pembaca sanggup membedakan PSpice (Cadence) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada PSpice (Cadence).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1620,19 +2197,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada PSpice (Cadence). Ruang subbab sebelumnya ("Mekanisme PSpice (Cadence) langkah demi langkah") dan subbab berikutnya ("Penerapan PSpice (Cadence) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PSpice (Cadence) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan PSpice (Cadence) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem FDTD memperbarui medan pada grid Yee langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1642,7 +2230,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PSpice (Cadence). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PSpice (Cadence) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1652,19 +2240,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada PSpice (Cadence), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada PSpice (Cadence). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PSpice (Cadence)") dan subbab berikutnya ("Sintesis sementara mengenai PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kepadatan mesh menentukan akurasi dan waktu komputasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada PSpice (Cadence) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (FDTD memperbarui medan pada grid Yee langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1674,7 +2276,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1684,19 +2286,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada PSpice (Cadence). Ruang subbab sebelumnya ("Penerapan PSpice (Cadence) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan PSpice (Cadence) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada PSpice (Cadence) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar PSpice (Cadence)". Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem SPICE menganalisis DC, AC, dan transien rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1713,7 +2326,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pertanyaan terbuka seputar PSpice (Cadence). Pada akhir subbab, pembaca sanggup membedakan PSpice (Cadence) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar PSpice (Cadence).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1725,19 +2338,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PSpice (Cadence), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem kepadatan mesh menentukan akurasi dan waktu komputasi diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PSpice (Cadence). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, PSpice (Cadence) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar PSpice (Cadence). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem model perangkat SPICE tersedia langsung dari pustaka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1747,7 +2371,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pertanyaan terbuka seputar PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1758,19 +2382,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem kopling FDTD-SPICE menangani elemen nonlinear pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar PSpice (Cadence). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PSpice (Cadence)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem SPICE menganalisis DC, AC, dan transien rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1780,7 +2415,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pertanyaan terbuka seputar PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1790,19 +2425,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem kepadatan mesh menentukan akurasi dan waktu komputasi pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PSpice (Cadence). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PSpice (Cadence)") dan subbab berikutnya ("Pertanyaan terbuka terkait PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada PSpice (Cadence) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar PSpice (Cadence). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SPICE menganalisis DC, AC, dan transien rangkaian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1812,7 +2461,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pertanyaan terbuka seputar PSpice (Cadence). Pada akhir subbab, pembaca sanggup membedakan PSpice (Cadence) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar PSpice (Cadence).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1822,19 +2471,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PSpice (Cadence), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: metode elemen hingga bekerja di kawasan frekuensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem FDTD memperbarui medan pada grid Yee langkah demi langkah diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PSpice (Cadence). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PSpice (Cadence)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kepadatan mesh menentukan akurasi dan waktu komputasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1844,7 +2504,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pertanyaan terbuka seputar PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1854,19 +2514,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PSpice (Cadence), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PSpice (Cadence). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PSpice (Cadence)") dan subbab berikutnya ("Sintesis sementara mengenai PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1876,7 +2547,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pertanyaan terbuka seputar PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1886,19 +2557,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Istilah penyusunnya — PSpice (Cadence) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar PSpice (Cadence). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem kopling FDTD-SPICE menangani elemen nonlinear pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PSpice (Cadence). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar PSpice (Cadence) untuk dipakai pada bab berikutnya, "Keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem SPICE menganalisis DC, AC, dan transien rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1915,7 +2597,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PSpice (Cadence) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1925,19 +2607,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, PSpice (Cadence) meletakkan bekal bagi seluruh rangkaian keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kopling FDTD-SPICE menangani elemen nonlinear dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada PSpice (Cadence) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (model perangkat SPICE tersedia langsung dari pustaka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1947,7 +2643,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1959,19 +2655,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme PSpice (Cadence) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PSpice (Cadence) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1981,7 +2688,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1992,19 +2699,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem model perangkat SPICE tersedia langsung dari pustaka diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PSpice (Cadence)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem SPICE menganalisis DC, AC, dan transien rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2014,7 +2732,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PSpice (Cadence) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2024,19 +2742,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PSpice (Cadence)") dan subbab berikutnya ("Sintesis sementara mengenai PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem SPICE menganalisis DC, AC, dan transien rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2046,7 +2775,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan PSpice (Cadence) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2056,19 +2785,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: FDTD memperbarui medan pada grid Yee langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem SPICE menganalisis DC, AC, dan transien rangkaian pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan PSpice (Cadence) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pendalaman: PSpice (Cadence)". Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem metode elemen hingga bekerja di kawasan frekuensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2085,7 +2825,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pendalaman: PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2096,19 +2836,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Istilah penyusunnya — PSpice (Cadence) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: PSpice (Cadence). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: PSpice (Cadence). Ruang subbab berikutnya ("Sejarah singkat pemahaman tentang PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, PSpice (Cadence) meletakkan bekal bagi seluruh rangkaian pendalaman: PSpice (Cadence). Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2118,7 +2869,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pendalaman: PSpice (Cadence). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PSpice (Cadence) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2128,19 +2879,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: PSpice (Cadence) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (PSpice (Cadence)) diurai lebih dulu, sebab kekeliruan pada pendalaman: PSpice (Cadence) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada PSpice (Cadence) bertumpu pada pakem kelompok ini: metode elemen hingga bekerja di kawasan frekuensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal PSpice (Cadence) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: PSpice (Cadence) diambil kasus yang memuat PSpice (Cadence), lalu PSpice (Cadence) dikerjakan mengikuti pakem kopling FDTD-SPICE menangani elemen nonlinear sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PSpice (Cadence) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga PSpice (Cadence) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: PSpice (Cadence) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PSpice (Cadence)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan pendalaman: PSpice (Cadence) dengan pakem kepadatan mesh menentukan akurasi dan waktu komputasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2150,7 +2912,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pendalaman: PSpice (Cadence). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PSpice (Cadence) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2160,19 +2922,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: PSpice (Cadence) dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — FDTD memperbarui medan pada grid Yee langkah demi langkah. Istilah penyusunnya — PSpice (Cadence) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: PSpice (Cadence). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada PSpice (Cadence) bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal PSpice (Cadence) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: PSpice (Cadence) diambil kasus yang memuat PSpice (Cadence), lalu PSpice (Cadence) dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PSpice (Cadence) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga PSpice (Cadence) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: PSpice (Cadence). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang PSpice (Cadence)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan pendalaman: PSpice (Cadence) dengan pakem metode elemen hingga bekerja di kawasan frekuensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada PSpice (Cadence), kekeliruan khas pembaca adalah tertukar antara PSpice (Cadence) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2182,7 +2958,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pendalaman: PSpice (Cadence). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PSpice (Cadence) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2192,19 +2968,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti PSpice (Cadence) sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Istilah penyusunnya — PSpice (Cadence) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: PSpice (Cadence). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur PSpice (Cadence) diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi PSpice (Cadence) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PSpice (Cadence) dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada PSpice (Cadence), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data PSpice (Cadence) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang PSpice (Cadence) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: PSpice (Cadence). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan PSpice (Cadence)") dan subbab berikutnya ("Sintesis sementara mengenai PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PSpice (Cadence)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PSpice (Cadence) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2214,7 +3001,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PSpice (Cadence) secara tepat dalam rangkaian pendalaman: PSpice (Cadence). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PSpice (Cadence) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2224,19 +3011,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah PSpice (Cadence), dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Pembaca dikenalkan pada kosakata pokoknya — PSpice (Cadence) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: PSpice (Cadence), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PSpice (Cadence).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada PSpice (Cadence), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: PSpice (Cadence) yang memuat PSpice (Cadence): diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada PSpice (Cadence) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PSpice (Cadence) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada PSpice (Cadence), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: PSpice (Cadence). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam PSpice (Cadence)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam PSpice (Cadence)" sebagai bekal masuk; tanpa bekal itu, PSpice (Cadence) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: PSpice (Cadence) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada monte Carlo analysis". Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem SPICE menganalisis DC, AC, dan transien rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2253,7 +3051,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian besaran dan hubungan kunci pada monte Carlo analysis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monte Carlo analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2264,19 +3062,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: monte Carlo analysis dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — model perangkat SPICE tersedia langsung dari pustaka. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada monte Carlo analysis bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal monte Carlo analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada monte Carlo analysis diambil kasus yang memuat monte Carlo analysis, lalu monte Carlo analysis dikerjakan mengikuti pakem SPICE menganalisis DC, AC, dan transien rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monte Carlo analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga monte Carlo analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada monte Carlo analysis. Ruang subbab berikutnya ("Penerapan monte Carlo analysis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, monte Carlo analysis meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada monte Carlo analysis. Ke depan, hasilnya diteruskan ke "Penerapan monte Carlo analysis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada monte Carlo analysis dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada monte Carlo analysis, kekeliruan khas pembaca adalah tertukar antara monte Carlo analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2286,7 +3098,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian besaran dan hubungan kunci pada monte Carlo analysis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monte Carlo analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2296,19 +3108,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem model perangkat SPICE tersedia langsung dari pustaka pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada monte Carlo analysis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar monte Carlo analysis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada monte Carlo analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada monte Carlo analysis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kepadatan mesh menentukan akurasi dan waktu komputasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2318,7 +3144,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian besaran dan hubungan kunci pada monte Carlo analysis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monte Carlo analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2328,19 +3154,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem SPICE menganalisis DC, AC, dan transien rangkaian pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada monte Carlo analysis. Ruang subbab sebelumnya ("Penerapan monte Carlo analysis pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan monte Carlo analysis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada monte Carlo analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada monte Carlo analysis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kopling FDTD-SPICE menangani elemen nonlinear, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2350,7 +3190,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian besaran dan hubungan kunci pada monte Carlo analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil monte Carlo analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2360,19 +3200,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Unsur istilah yang menyusunnya (monte Carlo analysis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada monte Carlo analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem SPICE menganalisis DC, AC, dan transien rangkaian pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada monte Carlo analysis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai monte Carlo analysis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem model perangkat SPICE tersedia langsung dari pustaka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2382,7 +3233,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian besaran dan hubungan kunci pada monte Carlo analysis. Pada akhir subbab, pembaca sanggup membedakan monte Carlo analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada monte Carlo analysis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2392,19 +3243,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah monte Carlo analysis, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Unsur istilah yang menyusunnya (monte Carlo analysis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada monte Carlo analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks monte Carlo analysis.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada monte Carlo analysis, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada monte Carlo analysis yang memuat monte Carlo analysis: diketahui dan ditanyakan ditulis lebih dulu, pakem SPICE menganalisis DC, AC, dan transien rangkaian diterapkan pada monte Carlo analysis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada monte Carlo analysis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada monte Carlo analysis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada monte Carlo analysis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang monte Carlo analysis") dan subbab berikutnya ("Sintesis sementara mengenai monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem metode elemen hingga bekerja di kawasan frekuensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada monte Carlo analysis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (FDTD memperbarui medan pada grid Yee langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2414,7 +3279,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian besaran dan hubungan kunci pada monte Carlo analysis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok monte Carlo analysis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2424,19 +3289,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (monte Carlo analysis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada monte Carlo analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: metode elemen hingga bekerja di kawasan frekuensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem kepadatan mesh menentukan akurasi dan waktu komputasi pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada monte Carlo analysis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada monte Carlo analysis untuk dipakai pada bab berikutnya, "Teknik analisis terkait aplikasi pendidikan dan industri". Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem SPICE menganalisis DC, AC, dan transien rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2453,7 +3329,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian teknik analisis terkait aplikasi pendidikan dan industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pendidikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2465,19 +3341,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi pendidikan dan industri dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kopling FDTD-SPICE menangani elemen nonlinear. Unsur istilah yang menyusunnya (aplikasi pendidikan; industri) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi pendidikan dan industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi pendidikan dan industri bertumpu pada pakem kelompok ini: FDTD memperbarui medan pada grid Yee langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi pendidikan dan industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi pendidikan dan industri diambil kasus yang memuat aplikasi pendidikan, lalu aplikasi pendidikan dan industri dikerjakan mengikuti pakem kepadatan mesh menentukan akurasi dan waktu komputasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi pendidikan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi pendidikan dan industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi pendidikan dan industri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi pendidikan dan industri meletakkan bekal bagi seluruh rangkaian teknik analisis terkait aplikasi pendidikan dan industri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi pendidikan dan industri dengan pakem SPICE menganalisis DC, AC, dan transien rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2487,7 +3374,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian teknik analisis terkait aplikasi pendidikan dan industri. Pada akhir subbab, pembaca sanggup membedakan aplikasi pendidikan dari industri dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait aplikasi pendidikan dan industri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2499,19 +3386,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pendidikan dan industri, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pendidikan; industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi pendidikan dan industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pendidikan dan industri.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pendidikan dan industri, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi pendidikan dan industri yang memuat aplikasi pendidikan: diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada aplikasi pendidikan dan industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pendidikan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pendidikan dan industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi pendidikan dan industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi pendidikan dan industri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi pendidikan dan industri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem FDTD memperbarui medan pada grid Yee langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi pendidikan dan industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SPICE menganalisis DC, AC, dan transien rangkaian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2521,7 +3422,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian teknik analisis terkait aplikasi pendidikan dan industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pendidikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2533,19 +3434,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi pendidikan dan industri sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Istilah penyusunnya — aplikasi pendidikan; industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi pendidikan dan industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi pendidikan dan industri diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi pendidikan dan industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi pendidikan dari awal sampai akhir: rumusan soal, penerapan pakem kepadatan mesh menentukan akurasi dan waktu komputasi pada aplikasi pendidikan dan industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi pendidikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi pendidikan dan industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi pendidikan dan industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi pendidikan dan industri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi pendidikan dan industri" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi pendidikan dan industri sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2555,7 +3467,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian teknik analisis terkait aplikasi pendidikan dan industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi pendidikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2566,19 +3478,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pendidikan dan industri, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Istilah penyusunnya — aplikasi pendidikan; industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi pendidikan dan industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pendidikan dan industri.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pendidikan dan industri, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi pendidikan dan industri yang memuat aplikasi pendidikan: diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada aplikasi pendidikan dan industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pendidikan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pendidikan dan industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi pendidikan dan industri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi pendidikan dan industri" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi pendidikan dan industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem SPICE menganalisis DC, AC, dan transien rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi pendidikan dan industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (model perangkat SPICE tersedia langsung dari pustaka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2588,7 +3514,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi pendidikan dan industri secara tepat dalam rangkaian teknik analisis terkait aplikasi pendidikan dan industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi pendidikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2599,19 +3525,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi pendidikan dan industri, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi pendidikan; industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi pendidikan dan industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi pendidikan dan industri.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi pendidikan dan industri, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi pendidikan dan industri yang memuat aplikasi pendidikan: diketahui dan ditanyakan ditulis lebih dulu, pakem FDTD memperbarui medan pada grid Yee langkah demi langkah diterapkan pada aplikasi pendidikan dan industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi pendidikan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi pendidikan dan industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi pendidikan dan industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi pendidikan dan industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi pendidikan dan industri" sebagai bekal masuk; tanpa bekal itu, aplikasi pendidikan dan industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait aplikasi pendidikan dan industri untuk dipakai pada bab berikutnya, "Model teoretis untuk virtual instruments". Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem metode elemen hingga bekerja di kawasan frekuensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2628,7 +3565,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian model teoretis untuk virtual instruments. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok virtual instruments tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2639,19 +3576,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — model perangkat SPICE tersedia langsung dari pustaka. Pembaca dikenalkan pada kosakata pokoknya — virtual instruments — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk virtual instruments, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: kopling FDTD-SPICE menangani elemen nonlinear. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem SPICE menganalisis DC, AC, dan transien rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk virtual instruments. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, virtual instruments meletakkan bekal bagi seluruh rangkaian model teoretis untuk virtual instruments. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan model teoretis untuk virtual instruments dengan pakem metode elemen hingga bekerja di kawasan frekuensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2661,7 +3609,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian model teoretis untuk virtual instruments. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok virtual instruments tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2672,19 +3620,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (virtual instruments) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk virtual instruments umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: SPICE menganalisis DC, AC, dan transien rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem metode elemen hingga bekerja di kawasan frekuensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk virtual instruments. Ruang subbab sebelumnya ("Pengertian virtual instruments dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian virtual instruments dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan model teoretis untuk virtual instruments dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada virtual instruments, kekeliruan khas pembaca adalah tertukar antara virtual instruments dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2694,7 +3656,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian model teoretis untuk virtual instruments. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk virtual instruments.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2706,19 +3668,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah virtual instruments, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (virtual instruments) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk virtual instruments umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks virtual instruments.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada virtual instruments, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk virtual instruments yang memuat virtual instruments: diketahui dan ditanyakan ditulis lebih dulu, pakem kepadatan mesh menentukan akurasi dan waktu komputasi diterapkan pada virtual instruments baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada virtual instruments diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada virtual instruments, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk virtual instruments. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar virtual instruments") dan subbab berikutnya ("Penerapan virtual instruments pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan virtual instruments pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kopling FDTD-SPICE menangani elemen nonlinear dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2728,7 +3701,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian model teoretis untuk virtual instruments. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk virtual instruments.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2738,19 +3711,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah virtual instruments, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Pembaca dikenalkan pada kosakata pokoknya — virtual instruments — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk virtual instruments, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks virtual instruments.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada virtual instruments, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk virtual instruments yang memuat virtual instruments: diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada virtual instruments baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada virtual instruments diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada virtual instruments, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk virtual instruments. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung virtual instruments") dan subbab berikutnya ("Batas keabsahan dan kegagalan model virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem kopling FDTD-SPICE menangani elemen nonlinear dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada virtual instruments ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (FDTD memperbarui medan pada grid Yee langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2760,7 +3747,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian model teoretis untuk virtual instruments. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil virtual instruments dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2771,19 +3758,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti virtual instruments sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (virtual instruments) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk virtual instruments umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur virtual instruments diringkas oleh pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi virtual instruments pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus virtual instruments dari awal sampai akhir: rumusan soal, penerapan pakem SPICE menganalisis DC, AC, dan transien rangkaian pada virtual instruments, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data virtual instruments yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang virtual instruments dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk virtual instruments dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan virtual instruments pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan virtual instruments pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kepadatan mesh menentukan akurasi dan waktu komputasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil virtual instruments sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2793,7 +3791,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian model teoretis untuk virtual instruments. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok virtual instruments tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2803,19 +3801,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — model perangkat SPICE tersedia langsung dari pustaka. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk virtual instruments. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: FDTD memperbarui medan pada grid Yee langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem SPICE menganalisis DC, AC, dan transien rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk virtual instruments. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model virtual instruments") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan model teoretis untuk virtual instruments dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2825,7 +3834,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian model teoretis untuk virtual instruments. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai virtual instruments — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2835,19 +3844,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti virtual instruments sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Unsur istilah yang menyusunnya (virtual instruments) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk virtual instruments umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur virtual instruments diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi virtual instruments pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus virtual instruments dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada virtual instruments, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data virtual instruments yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang virtual instruments dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk virtual instruments dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk virtual instruments untuk dipakai pada bab berikutnya, "Keterkaitan virtual instruments dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil virtual instruments sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada virtual instruments rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk virtual instruments. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SPICE menganalisis DC, AC, dan transien rangkaian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2864,7 +3887,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian keterkaitan virtual instruments dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok virtual instruments tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2875,19 +3898,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: metode elemen hingga bekerja di kawasan frekuensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan virtual instruments dengan bahasan lain di buku ini diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan virtual instruments dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme virtual instruments langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, virtual instruments meletakkan bekal bagi seluruh rangkaian keterkaitan virtual instruments dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme virtual instruments langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan keterkaitan virtual instruments dengan bahasan lain di buku ini dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2897,7 +3931,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian keterkaitan virtual instruments dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2907,19 +3941,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti virtual instruments sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur virtual instruments diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi virtual instruments pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus virtual instruments dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada virtual instruments, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data virtual instruments yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang virtual instruments dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan virtual instruments dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian virtual instruments dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian virtual instruments dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil virtual instruments sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada virtual instruments rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SPICE menganalisis DC, AC, dan transien rangkaian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2929,7 +3977,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian keterkaitan virtual instruments dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai virtual instruments — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2939,19 +3987,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti virtual instruments sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Unsur istilah yang menyusunnya (virtual instruments) diurai lebih dulu, sebab kekeliruan pada keterkaitan virtual instruments dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur virtual instruments diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi virtual instruments pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus virtual instruments dari awal sampai akhir: rumusan soal, penerapan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah pada virtual instruments, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data virtual instruments yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang virtual instruments dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan virtual instruments dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme virtual instruments langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme virtual instruments langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem SPICE menganalisis DC, AC, dan transien rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil virtual instruments sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada virtual instruments rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem model perangkat SPICE tersedia langsung dari pustaka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2961,7 +4023,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian keterkaitan virtual instruments dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan virtual instruments dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2971,19 +4033,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti virtual instruments sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Pembaca dikenalkan pada kosakata pokoknya — virtual instruments — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan virtual instruments dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur virtual instruments diringkas oleh pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi virtual instruments pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus virtual instruments dari awal sampai akhir: rumusan soal, penerapan pakem model perangkat SPICE tersedia langsung dari pustaka pada virtual instruments, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data virtual instruments yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang virtual instruments dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai virtual instruments") dan subbab berikutnya ("Sintesis sementara mengenai virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil virtual instruments sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2993,7 +4066,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian keterkaitan virtual instruments dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai virtual instruments — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3003,19 +4076,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah virtual instruments, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: metode elemen hingga bekerja di kawasan frekuensi. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan virtual instruments dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks virtual instruments.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada virtual instruments, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan virtual instruments dengan bahasan lain di buku ini yang memuat virtual instruments: diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada virtual instruments baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada virtual instruments diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada virtual instruments, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan virtual instruments dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan virtual instruments dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada virtual instruments". Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem model perangkat SPICE tersedia langsung dari pustaka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3032,7 +4116,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian besaran dan hubungan kunci pada virtual instruments. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil virtual instruments dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3043,19 +4127,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti virtual instruments sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada virtual instruments. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur virtual instruments diringkas oleh pakem kelompok berikut: kepadatan mesh menentukan akurasi dan waktu komputasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi virtual instruments pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus virtual instruments dari awal sampai akhir: rumusan soal, penerapan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah pada virtual instruments, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data virtual instruments yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang virtual instruments dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada virtual instruments. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, virtual instruments meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada virtual instruments. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem metode elemen hingga bekerja di kawasan frekuensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil virtual instruments sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3065,7 +4160,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian besaran dan hubungan kunci pada virtual instruments. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai virtual instruments — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3076,19 +4171,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah virtual instruments, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: model perangkat SPICE tersedia langsung dari pustaka. Pembaca dikenalkan pada kosakata pokoknya — virtual instruments — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada virtual instruments, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks virtual instruments.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada virtual instruments, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada virtual instruments yang memuat virtual instruments: diketahui dan ditanyakan ditulis lebih dulu, pakem kopling FDTD-SPICE menangani elemen nonlinear diterapkan pada virtual instruments baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada virtual instruments diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada virtual instruments, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada virtual instruments. Ruang subbab sebelumnya ("Pengertian virtual instruments dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan virtual instruments pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian virtual instruments dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan virtual instruments pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem metode elemen hingga bekerja di kawasan frekuensi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada virtual instruments ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (FDTD memperbarui medan pada grid Yee langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3098,7 +4207,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian besaran dan hubungan kunci pada virtual instruments. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai virtual instruments — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3108,19 +4217,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah virtual instruments, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kepadatan mesh menentukan akurasi dan waktu komputasi. Pembaca dikenalkan pada kosakata pokoknya — virtual instruments — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada virtual instruments, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SPICE menganalisis DC, AC, dan transien rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks virtual instruments.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada virtual instruments, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada virtual instruments yang memuat virtual instruments: diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada virtual instruments baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada virtual instruments diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada virtual instruments, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada virtual instruments. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar virtual instruments") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem model perangkat SPICE tersedia langsung dari pustaka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada virtual instruments ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SPICE menganalisis DC, AC, dan transien rangkaian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3130,7 +4253,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian besaran dan hubungan kunci pada virtual instruments. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil virtual instruments dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3140,19 +4263,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — FDTD memperbarui medan pada grid Yee langkah demi langkah. Istilah penyusunnya — virtual instruments — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada virtual instruments. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: SPICE menganalisis DC, AC, dan transien rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada virtual instruments. Ruang subbab sebelumnya ("Penerapan virtual instruments pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan virtual instruments pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam virtual instruments", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada virtual instruments dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada virtual instruments, kekeliruan khas pembaca adalah tertukar antara virtual instruments dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3162,7 +4299,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan virtual instruments secara tepat dalam rangkaian besaran dan hubungan kunci pada virtual instruments. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok virtual instruments tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3172,19 +4309,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: virtual instruments dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (virtual instruments) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada virtual instruments umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada virtual instruments bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal virtual instruments dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada virtual instruments diambil kasus yang memuat virtual instruments, lalu virtual instruments dikerjakan mengikuti pakem kopling FDTD-SPICE menangani elemen nonlinear sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data virtual instruments dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga virtual instruments harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada virtual instruments. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan virtual instruments") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan virtual instruments" sebagai bekal masuk; tanpa bekal itu, virtual instruments kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada virtual instruments untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan monte Carlo analysis". Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada virtual instruments dengan pakem model perangkat SPICE tersedia langsung dari pustaka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3201,7 +4349,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian contoh penerapan gagasan monte Carlo analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil monte Carlo analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3212,19 +4360,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: monte Carlo analysis dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kepadatan mesh menentukan akurasi dan waktu komputasi. Unsur istilah yang menyusunnya (monte Carlo analysis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan monte Carlo analysis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada monte Carlo analysis bertumpu pada pakem kelompok ini: kopling FDTD-SPICE menangani elemen nonlinear. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal monte Carlo analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan monte Carlo analysis diambil kasus yang memuat monte Carlo analysis, lalu monte Carlo analysis dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monte Carlo analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga monte Carlo analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan monte Carlo analysis. Ruang subbab berikutnya ("Mekanisme monte Carlo analysis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, monte Carlo analysis meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan monte Carlo analysis. Ke depan, hasilnya diteruskan ke "Mekanisme monte Carlo analysis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan monte Carlo analysis dengan pakem metode elemen hingga bekerja di kawasan frekuensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada monte Carlo analysis, kekeliruan khas pembaca adalah tertukar antara monte Carlo analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3234,7 +4396,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian contoh penerapan gagasan monte Carlo analysis. Pada akhir subbab, pembaca sanggup membedakan monte Carlo analysis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan monte Carlo analysis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3244,19 +4406,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: monte Carlo analysis dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada monte Carlo analysis bertumpu pada pakem kelompok ini: metode elemen hingga bekerja di kawasan frekuensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal monte Carlo analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan monte Carlo analysis diambil kasus yang memuat monte Carlo analysis, lalu monte Carlo analysis dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monte Carlo analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga monte Carlo analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan monte Carlo analysis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar monte Carlo analysis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan monte Carlo analysis dengan pakem model perangkat SPICE tersedia langsung dari pustaka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada monte Carlo analysis, kekeliruan khas pembaca adalah tertukar antara monte Carlo analysis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3266,7 +4442,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian contoh penerapan gagasan monte Carlo analysis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil monte Carlo analysis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3276,19 +4452,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: metode elemen hingga bekerja di kawasan frekuensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem kepadatan mesh menentukan akurasi dan waktu komputasi pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan monte Carlo analysis. Ruang subbab sebelumnya ("Mekanisme monte Carlo analysis langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme monte Carlo analysis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kopling FDTD-SPICE menangani elemen nonlinear; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada monte Carlo analysis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan monte Carlo analysis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode elemen hingga bekerja di kawasan frekuensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3298,7 +4488,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian contoh penerapan gagasan monte Carlo analysis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monte Carlo analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3308,19 +4498,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti monte Carlo analysis sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: kopling FDTD-SPICE menangani elemen nonlinear. Pembaca dikenalkan pada kosakata pokoknya — monte Carlo analysis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan monte Carlo analysis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur monte Carlo analysis diringkas oleh pakem kelompok berikut: FDTD memperbarui medan pada grid Yee langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi monte Carlo analysis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus monte Carlo analysis dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada monte Carlo analysis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data monte Carlo analysis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang monte Carlo analysis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan monte Carlo analysis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai monte Carlo analysis") dan subbab berikutnya ("Sintesis sementara mengenai monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai monte Carlo analysis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem kepadatan mesh menentukan akurasi dan waktu komputasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil monte Carlo analysis sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3330,7 +4531,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan monte Carlo analysis secara tepat dalam rangkaian contoh penerapan gagasan monte Carlo analysis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai monte Carlo analysis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3340,19 +4541,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: monte Carlo analysis dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — kopling FDTD-SPICE menangani elemen nonlinear. Istilah penyusunnya — monte Carlo analysis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan monte Carlo analysis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada monte Carlo analysis bertumpu pada pakem kelompok ini: SPICE menganalisis DC, AC, dan transien rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal monte Carlo analysis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan monte Carlo analysis diambil kasus yang memuat monte Carlo analysis, lalu monte Carlo analysis dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data monte Carlo analysis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga monte Carlo analysis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan monte Carlo analysis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang monte Carlo analysis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang monte Carlo analysis" sebagai bekal masuk; tanpa bekal itu, monte Carlo analysis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan monte Carlo analysis untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis". Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan monte Carlo analysis dengan pakem kepadatan mesh menentukan akurasi dan waktu komputasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3369,7 +4581,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3381,19 +4593,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kopling FDTD-SPICE menangani elemen nonlinear. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis dengan pakem model perangkat SPICE tersedia langsung dari pustaka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3403,7 +4629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3414,19 +4640,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: model perangkat SPICE tersedia langsung dari pustaka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem metode elemen hingga bekerja di kawasan frekuensi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rangkaian Listrik dan Elektromagnetik ditopang oleh pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem model perangkat SPICE tersedia langsung dari pustaka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3436,7 +4676,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3447,19 +4687,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem model perangkat SPICE tersedia langsung dari pustaka diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem FDTD memperbarui medan pada grid Yee langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kopling FDTD-SPICE menangani elemen nonlinear); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3469,7 +4723,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3480,19 +4734,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: metode elemen hingga bekerja di kawasan frekuensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem kopling FDTD-SPICE menangani elemen nonlinear sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis dengan pakem FDTD memperbarui medan pada grid Yee langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3502,7 +4767,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3513,19 +4778,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem FDTD memperbarui medan pada grid Yee langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3535,7 +4814,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3546,19 +4825,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik: SPICE menganalisis DC, AC, dan transien rangkaian. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kopling FDTD-SPICE menangani elemen nonlinear. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem metode elemen hingga bekerja di kawasan frekuensi diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rangkaian Listrik dan Elektromagnetik, pokok ini bertumpu pada pakem model perangkat SPICE tersedia langsung dari pustaka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3568,7 +4858,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3579,19 +4869,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik — SPICE menganalisis DC, AC, dan transien rangkaian. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: kepadatan mesh menentukan akurasi dan waktu komputasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem model perangkat SPICE tersedia langsung dari pustaka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Simulasi Rangkaian dan Komputasi Elektromagnetik. Dalam susunan cabang Rangkaian Listrik dan Elektromagnetik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: multisim dan PSpice: Simulasi Rangkaian Praktis dengan pakem kopling FDTD-SPICE menangani elemen nonlinear; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
