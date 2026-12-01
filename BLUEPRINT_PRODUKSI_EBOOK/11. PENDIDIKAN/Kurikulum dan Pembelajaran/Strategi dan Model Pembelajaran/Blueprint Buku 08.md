@@ -1,6 +1,3607 @@
-<details>
-<summary><h1>Inkuiri hingga Discovery Learning</h1></summary>
+<h1>Inkuiri hingga Discovery Learning</h1>
 
-**Batas Cakupan:** Inkuiri hingga discovery (eksperimen hingga penemuan; aplikasi: sains hingga R&D hingga kelas), aplikasi di Indonesia. TIDAK membahas PBL (dibahas di Buku 07).
+<h2>Daftar Bab Buku 08</h2>
+
+<p><strong>Batas Cakupan:</strong> Inkuiri hingga discovery (eksperimen hingga penemuan; aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. TIDAK membahas PBL (dibahas di Buku 07)</p>
+
+<details>
+<summary><h2>Bab 1: Peta dan kedudukan bahasan: inkuiri hingga Discovery Learning</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: inkuiri hingga Discovery Learning sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning</li>
+    <li>Pokok hubungan dasar peta pada subbab ini</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning</li>
+    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; kerangka kerja terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini peta dan kedudukan bahasan: inkuiri hingga Discovery Learning dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: inkuiri hingga Discovery Learning</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini peta dan kedudukan bahasan: inkuiri hingga Discovery Learning dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab berikutnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi: sains hingga R&amp;D hingga kelas) dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi: sains hingga R&amp;D hingga kelas) dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok kegagalan model aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas) dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; kerangka kerja terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; kerangka kerja terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok kegagalan model aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas) dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; kerangka kerja terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas) dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas) dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; kerangka kerja terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas) dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; kerangka kerja terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas) dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian inkuiri hingga discovery (eksperimen hingga penemuan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan; Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah; Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian inkuiri hingga discovery (eksperimen hingga penemuan dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian inkuiri hingga discovery (eksperimen hingga penemuan dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Pengertian inkuiri hingga discovery (eksperimen hingga penemuan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah") dan subbab berikutnya ("Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; kerangka kerja terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab berikutnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi: sains hingga R&amp;D hingga kelas) dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok kegagalan model aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas) dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas) dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah; Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata; Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab berikutnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi: sains hingga R&amp;D hingga kelas) dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi: sains hingga R&amp;D hingga kelas) dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas) dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; kerangka kerja terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas) dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab berikutnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi: sains hingga R&amp;D hingga kelas) dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok kegagalan model aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas) dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas) dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah; Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata; Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi: sains hingga R&amp;D hingga kelas) dalam keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini</li>
+    <li>Pokok aplikasi di Indonesia langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi: sains hingga R&amp;D hingga kelas) dalam keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini</li>
+    <li>Pokok aplikasi di Indonesia pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas) dalam keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; kerangka kerja terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah; Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata; Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan; Teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab berikutnya ("Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok kegagalan model aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas) dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas) dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas) dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; kerangka kerja terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan; Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan; Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan; Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan dalam pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: inkuiri hingga discovery (eksperimen hingga penemuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi: sains hingga R&amp;D hingga kelas) dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata</li>
+    <li>Pokok aplikasi di Indonesia langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata</li>
+    <li>Pokok kegagalan model aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas) dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi: sains hingga R&amp;D hingga kelas) dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas) dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas) dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah; Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata; Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan; Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab berikutnya ("Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme inkuiri hingga discovery (eksperimen hingga penemuan langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Pokok kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; kerangka kerja terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan inkuiri hingga discovery (eksperimen hingga penemuan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada inkuiri hingga discovery (eksperimen hingga penemuan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian inkuiri hingga discovery (eksperimen hingga penemuan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan; Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan; Pertanyaan terbuka terkait inkuiri hingga discovery (eksperimen hingga penemuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian inkuiri hingga discovery (eksperimen hingga penemuan dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian inkuiri hingga discovery (eksperimen hingga penemuan dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: kuasi-eksperimen nonequivalent control group menguji PBL</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian inkuiri hingga discovery (eksperimen hingga penemuan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Pertanyaan terbuka terkait inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait inkuiri hingga discovery (eksperimen hingga penemuan dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan inkuiri hingga discovery (eksperimen hingga penemuan") dan subbab berikutnya ("Sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai inkuiri hingga discovery (eksperimen hingga penemuan dalam keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini keterkaitan inkuiri hingga discovery (eksperimen hingga penemuan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam inkuiri hingga discovery (eksperimen hingga penemuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia; Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian aplikasi: sains hingga R&amp;D hingga kelas) dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas) pada subbab ini</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: tahap PBL: rumuskan masalah sampai evaluasi produk; kerangka kerja terkait: ketergantungan positif adalah indikator kolaborasi kooperatif</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas) dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kuasi-eksperimen nonequivalent control group menguji PBL; kerangka kerja terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas) dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas) dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: tahap PBL: rumuskan masalah sampai evaluasi produk</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi: sains hingga R&amp;D hingga kelas) dalam salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia</li>
+    <li>Pokok aplikasi di Indonesia pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini salah tafsir yang lazim tentang aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: sains hingga R&amp;D hingga kelas), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inkuiri hingga Discovery Learning" (Bidang Pendidikan, cabang Kurikulum dan Pembelajaran, kelompok Strategi dan Model Pembelajaran). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning</li>
+    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning</li>
+    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: PBL melatih berpikir kritis, analitis, dan pengaturan diri; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning</li>
+    <li>Pokok kegagalan model sintesis pada subbab ini</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus; dimensi hitung terkait: PBL berangkat dari masalah kontekstual sebagai titik awal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: PBL berangkat dari masalah kontekstual sebagai titik awal; dimensi hitung terkait: kolaborasi PBL naik 61,98 menjadi 85,55 persen dua siklus</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: ketergantungan positif adalah indikator kolaborasi kooperatif; dimensi hitung terkait: PBL melatih berpikir kritis, analitis, dan pengaturan diri</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sintesis dan pertanyaan terbuka: inkuiri hingga Discovery Learning dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
 
 </details>
