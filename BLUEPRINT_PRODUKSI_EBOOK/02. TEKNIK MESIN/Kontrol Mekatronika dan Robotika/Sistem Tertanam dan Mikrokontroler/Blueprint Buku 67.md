@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -27,19 +27,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: sistem hard real-time menuntut respons dalam tenggat tegas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh dengan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -49,7 +60,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -60,19 +71,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: flash menyimpan program, EEPROM data, SRAM variabel kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (flash menyimpan program, EEPROM data, SRAM variabel kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -82,7 +107,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -93,19 +118,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -115,7 +151,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -126,19 +162,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: timer/counter dan PWM mengatur waktu serta lebar pulsa. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -148,7 +195,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -159,19 +206,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan secure boot dan penyimpanan credential pengantar". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bus SPI, I2C, dan UART untuk komunikasi antar chip); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -188,7 +249,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Pada akhir subbab, pembaca sanggup membedakan secure boot dari penyimpanan credential pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -200,19 +261,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: secure boot dan penyimpanan credential pengantar dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (secure boot; penyimpanan credential pengantar) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan secure boot dan penyimpanan credential pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada secure boot dan penyimpanan credential pengantar bertumpu pada pakem kelompok ini: sistem hard real-time menuntut respons dalam tenggat tegas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal secure boot dan penyimpanan credential pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan secure boot dan penyimpanan credential pengantar diambil kasus yang memuat secure boot, lalu secure boot dan penyimpanan credential pengantar dikerjakan mengikuti pakem bus SPI, I2C, dan UART untuk komunikasi antar chip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secure boot dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga secure boot dan penyimpanan credential pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Ruang subbab berikutnya ("Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, secure boot dan penyimpanan credential pengantar meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Ke depan, hasilnya diteruskan ke "Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan secure boot dan penyimpanan credential pengantar dengan pakem watchdog timer memulihkan sistem yang macet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada secure boot dan penyimpanan credential pengantar, kekeliruan khas pembaca adalah tertukar antara secure boot dan penyimpanan credential pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -222,7 +297,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secure boot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -233,19 +308,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti secure boot dan penyimpanan credential pengantar sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: sistem hard real-time menuntut respons dalam tenggat tegas. Istilah penyusunnya — secure boot; penyimpanan credential pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur secure boot dan penyimpanan credential pengantar diringkas oleh pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi secure boot dan penyimpanan credential pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus secure boot dari awal sampai akhir: rumusan soal, penerapan pakem watchdog timer memulihkan sistem yang macet pada secure boot dan penyimpanan credential pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data secure boot yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang secure boot dan penyimpanan credential pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan secure boot dan penyimpanan credential pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar secure boot dan penyimpanan credential pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil secure boot dan penyimpanan credential pengantar sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada secure boot dan penyimpanan credential pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -255,7 +344,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secure boot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -267,19 +356,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: secure boot dan penyimpanan credential pengantar dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — sistem hard real-time menuntut respons dalam tenggat tegas. Pembaca dikenalkan pada kosakata pokoknya — secure boot; penyimpanan credential pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan secure boot dan penyimpanan credential pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada secure boot dan penyimpanan credential pengantar bertumpu pada pakem kelompok ini: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal secure boot dan penyimpanan credential pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan secure boot dan penyimpanan credential pengantar diambil kasus yang memuat secure boot, lalu secure boot dan penyimpanan credential pengantar dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secure boot dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga secure boot dan penyimpanan credential pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan secure boot dan penyimpanan credential pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan secure boot dan penyimpanan credential pengantar dengan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -289,7 +389,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secure boot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -300,19 +400,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: secure boot dan penyimpanan credential pengantar dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — timer/counter dan PWM mengatur waktu serta lebar pulsa. Pembaca dikenalkan pada kosakata pokoknya — secure boot; penyimpanan credential pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan secure boot dan penyimpanan credential pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada secure boot dan penyimpanan credential pengantar bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal secure boot dan penyimpanan credential pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan secure boot dan penyimpanan credential pengantar diambil kasus yang memuat secure boot, lalu secure boot dan penyimpanan credential pengantar dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secure boot dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga secure boot dan penyimpanan credential pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar") dan subbab berikutnya ("Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan secure boot dan penyimpanan credential pengantar dengan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada secure boot dan penyimpanan credential pengantar, kekeliruan khas pembaca adalah tertukar antara secure boot dan penyimpanan credential pengantar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -322,7 +436,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secure boot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -333,19 +447,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti secure boot dan penyimpanan credential pengantar sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — secure boot; penyimpanan credential pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan secure boot dan penyimpanan credential pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur secure boot dan penyimpanan credential pengantar diringkas oleh pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi secure boot dan penyimpanan credential pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus secure boot dari awal sampai akhir: rumusan soal, penerapan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa pada secure boot dan penyimpanan credential pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data secure boot yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang secure boot dan penyimpanan credential pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai secure boot dan penyimpanan credential pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil secure boot dan penyimpanan credential pengantar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -355,7 +480,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Pada akhir subbab, pembaca sanggup membedakan secure boot dari penyimpanan credential pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -366,19 +491,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah secure boot dan penyimpanan credential pengantar, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Istilah penyusunnya — secure boot; penyimpanan credential pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secure boot dan penyimpanan credential pengantar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan secure boot dan penyimpanan credential pengantar yang memuat secure boot: diketahui dan ditanyakan ditulis lebih dulu, pakem watchdog timer memulihkan sistem yang macet diterapkan pada secure boot dan penyimpanan credential pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secure boot diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan secure boot dan penyimpanan credential pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar") dan subbab berikutnya ("Sintesis sementara mengenai secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem bus SPI, I2C, dan UART untuk komunikasi antar chip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -388,7 +524,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian contoh penerapan gagasan secure boot dan penyimpanan credential pengantar. Pada akhir subbab, pembaca sanggup membedakan secure boot dari penyimpanan credential pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan secure boot dan penyimpanan credential pengantar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -399,19 +535,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah secure boot dan penyimpanan credential pengantar, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: sistem hard real-time menuntut respons dalam tenggat tegas. Unsur istilah yang menyusunnya (secure boot; penyimpanan credential pengantar) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan secure boot dan penyimpanan credential pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secure boot dan penyimpanan credential pengantar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan secure boot dan penyimpanan credential pengantar yang memuat secure boot: diketahui dan ditanyakan ditulis lebih dulu, pakem timer/counter dan PWM mengatur waktu serta lebar pulsa diterapkan pada secure boot dan penyimpanan credential pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secure boot diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan secure boot dan penyimpanan credential pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan secure boot dan penyimpanan credential pengantar untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interupsi eksternal membebaskan CPU dari polling dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -428,7 +575,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -440,19 +587,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — flash menyimpan program, EEPROM data, SRAM variabel kerja. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab berikutnya ("Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ke depan, hasilnya diteruskan ke "Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -462,7 +620,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konektivitas MCU ke internet: WiFi (ESP32) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -473,19 +631,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Pembaca dikenalkan pada kosakata pokoknya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hard real-time menuntut respons dalam tenggat tegas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -495,7 +667,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -507,19 +679,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem sistem hard real-time menuntut respons dalam tenggat tegas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem interupsi eksternal membebaskan CPU dari polling; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -529,7 +712,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -540,19 +723,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -562,7 +756,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konektivitas MCU ke internet: WiFi (ESP32) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -573,19 +767,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Pembaca dikenalkan pada kosakata pokoknya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem interupsi eksternal membebaskan CPU dari polling pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -595,7 +803,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konektivitas MCU ke internet: WiFi (ESP32) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -606,19 +814,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem sistem hard real-time menuntut respons dalam tenggat tegas pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -635,7 +854,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini hanya implementasi sisi perangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -646,19 +865,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: di sini hanya implementasi sisi perangkat dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — watchdog timer memulihkan sistem yang macet. Pembaca dikenalkan pada kosakata pokoknya — di sini hanya implementasi sisi perangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada di sini hanya implementasi sisi perangkat bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal di sini hanya implementasi sisi perangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat diambil kasus yang memuat di sini hanya implementasi sisi perangkat, lalu di sini hanya implementasi sisi perangkat dikerjakan mengikuti pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini hanya implementasi sisi perangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini hanya implementasi sisi perangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, di sini hanya implementasi sisi perangkat meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat dengan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -668,7 +898,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini hanya implementasi sisi perangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -679,19 +909,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: di sini hanya implementasi sisi perangkat dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada di sini hanya implementasi sisi perangkat bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal di sini hanya implementasi sisi perangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat diambil kasus yang memuat di sini hanya implementasi sisi perangkat, lalu di sini hanya implementasi sisi perangkat dikerjakan mengikuti pakem sistem hard real-time menuntut respons dalam tenggat tegas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini hanya implementasi sisi perangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini hanya implementasi sisi perangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Pengertian di sini hanya implementasi sisi perangkat dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini hanya implementasi sisi perangkat dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat dengan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada di sini hanya implementasi sisi perangkat, kekeliruan khas pembaca adalah tertukar antara di sini hanya implementasi sisi perangkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -701,7 +945,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Pada akhir subbab, pembaca sanggup membedakan di sini hanya implementasi sisi perangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -711,19 +955,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: sistem hard real-time menuntut respons dalam tenggat tegas. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem timer/counter dan PWM mengatur waktu serta lebar pulsa diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem watchdog timer memulihkan sistem yang macet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada di sini hanya implementasi sisi perangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bus SPI, I2C, dan UART untuk komunikasi antar chip); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -733,7 +991,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Pada akhir subbab, pembaca sanggup membedakan di sini hanya implementasi sisi perangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -745,19 +1003,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: di sini hanya implementasi sisi perangkat dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — sistem hard real-time menuntut respons dalam tenggat tegas. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada di sini hanya implementasi sisi perangkat bertumpu pada pakem kelompok ini: flash menyimpan program, EEPROM data, SRAM variabel kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal di sini hanya implementasi sisi perangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat diambil kasus yang memuat di sini hanya implementasi sisi perangkat, lalu di sini hanya implementasi sisi perangkat dikerjakan mengikuti pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini hanya implementasi sisi perangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini hanya implementasi sisi perangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah") dan subbab berikutnya ("Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat dengan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -767,7 +1036,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Pada akhir subbab, pembaca sanggup membedakan di sini hanya implementasi sisi perangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -777,19 +1046,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem bus SPI, I2C, dan UART untuk komunikasi antar chip diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada di sini hanya implementasi sisi perangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (watchdog timer memulihkan sistem yang macet); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -799,7 +1082,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini hanya implementasi sisi perangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -810,19 +1093,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: di sini hanya implementasi sisi perangkat dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — flash menyimpan program, EEPROM data, SRAM variabel kerja. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada di sini hanya implementasi sisi perangkat bertumpu pada pakem kelompok ini: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal di sini hanya implementasi sisi perangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat diambil kasus yang memuat di sini hanya implementasi sisi perangkat, lalu di sini hanya implementasi sisi perangkat dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini hanya implementasi sisi perangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini hanya implementasi sisi perangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat dengan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -832,7 +1126,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini hanya implementasi sisi perangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -842,19 +1136,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem interupsi eksternal membebaskan CPU dari polling diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada di sini hanya implementasi sisi perangkat untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada di sini hanya implementasi sisi perangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (normalisasi data ADC sebelum dipakai sebagai sinyal kendali); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -871,7 +1179,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil OTA (over-the-air) update pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -882,19 +1190,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah OTA (over-the-air) update pengantar dan A/B partition, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks OTA (over-the-air) update pengantar dan A/B partition.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition yang memuat OTA (over-the-air) update pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital diterapkan pada OTA (over-the-air) update pengantar dan A/B partition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada OTA (over-the-air) update pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, OTA (over-the-air) update pengantar dan A/B partition meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem watchdog timer memulihkan sistem yang macet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada OTA (over-the-air) update pengantar dan A/B partition ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hard real-time menuntut respons dalam tenggat tegas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -904,7 +1226,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil OTA (over-the-air) update pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -916,19 +1238,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: OTA (over-the-air) update pengantar dan A/B partition dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — watchdog timer memulihkan sistem yang macet. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada OTA (over-the-air) update pengantar dan A/B partition bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal OTA (over-the-air) update pengantar dan A/B partition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition diambil kasus yang memuat OTA (over-the-air) update pengantar, lalu OTA (over-the-air) update pengantar dan A/B partition dikerjakan mengikuti pakem sistem hard real-time menuntut respons dalam tenggat tegas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data OTA (over-the-air) update pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga OTA (over-the-air) update pengantar dan A/B partition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab sebelumnya ("Mekanisme OTA (over-the-air) update pengantar dan A/B partition langkah demi langkah") dan subbab berikutnya ("Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme OTA (over-the-air) update pengantar dan A/B partition langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition dengan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -938,7 +1271,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai OTA (over-the-air) update pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -949,19 +1282,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: OTA (over-the-air) update pengantar dan A/B partition dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada OTA (over-the-air) update pengantar dan A/B partition bertumpu pada pakem kelompok ini: sistem hard real-time menuntut respons dalam tenggat tegas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal OTA (over-the-air) update pengantar dan A/B partition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition diambil kasus yang memuat OTA (over-the-air) update pengantar, lalu OTA (over-the-air) update pengantar dan A/B partition dikerjakan mengikuti pakem flash menyimpan program, EEPROM data, SRAM variabel kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data OTA (over-the-air) update pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga OTA (over-the-air) update pengantar dan A/B partition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition") dan subbab berikutnya ("Pertanyaan terbuka terkait OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition dengan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada OTA (over-the-air) update pengantar dan A/B partition, kekeliruan khas pembaca adalah tertukar antara OTA (over-the-air) update pengantar dan a/B partition, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -971,7 +1318,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Pada akhir subbab, pembaca sanggup membedakan OTA (over-the-air) update pengantar dari a/B partition dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -982,19 +1329,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti OTA (over-the-air) update pengantar dan A/B partition sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur OTA (over-the-air) update pengantar dan A/B partition diringkas oleh pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi OTA (over-the-air) update pengantar dan A/B partition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus OTA (over-the-air) update pengantar dari awal sampai akhir: rumusan soal, penerapan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa pada OTA (over-the-air) update pengantar dan A/B partition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data OTA (over-the-air) update pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang OTA (over-the-air) update pengantar dan A/B partition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab sebelumnya ("Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem bus SPI, I2C, dan UART untuk komunikasi antar chip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil OTA (over-the-air) update pengantar dan A/B partition sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1004,7 +1362,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Pada akhir subbab, pembaca sanggup membedakan OTA (over-the-air) update pengantar dari a/B partition dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1015,19 +1373,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: OTA (over-the-air) update pengantar dan A/B partition dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — timer/counter dan PWM mengatur waktu serta lebar pulsa. Pembaca dikenalkan pada kosakata pokoknya — OTA (over-the-air) update pengantar; a/B partition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada OTA (over-the-air) update pengantar dan A/B partition bertumpu pada pakem kelompok ini: sistem hard real-time menuntut respons dalam tenggat tegas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal OTA (over-the-air) update pengantar dan A/B partition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition diambil kasus yang memuat OTA (over-the-air) update pengantar, lalu OTA (over-the-air) update pengantar dan A/B partition dikerjakan mengikuti pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data OTA (over-the-air) update pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga OTA (over-the-air) update pengantar dan A/B partition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait OTA (over-the-air) update pengantar dan A/B partition") dan subbab berikutnya ("Sintesis sementara mengenai OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition dengan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada OTA (over-the-air) update pengantar dan A/B partition, kekeliruan khas pembaca adalah tertukar antara OTA (over-the-air) update pengantar dan a/B partition, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1037,7 +1409,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok OTA (over-the-air) update pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1048,19 +1420,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: OTA (over-the-air) update pengantar dan A/B partition dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — sistem hard real-time menuntut respons dalam tenggat tegas. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada OTA (over-the-air) update pengantar dan A/B partition bertumpu pada pakem kelompok ini: bus SPI, I2C, dan UART untuk komunikasi antar chip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal OTA (over-the-air) update pengantar dan A/B partition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition diambil kasus yang memuat OTA (over-the-air) update pengantar, lalu OTA (over-the-air) update pengantar dan A/B partition dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data OTA (over-the-air) update pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga OTA (over-the-air) update pengantar dan A/B partition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada OTA (over-the-air) update pengantar dan A/B partition dengan pakem watchdog timer memulihkan sistem yang macet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1077,7 +1460,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok OTA (over-the-air) update pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1089,19 +1472,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah OTA (over-the-air) update pengantar dan A/B partition, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — OTA (over-the-air) update pengantar; a/B partition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks OTA (over-the-air) update pengantar dan A/B partition.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition yang memuat OTA (over-the-air) update pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem flash menyimpan program, EEPROM data, SRAM variabel kerja diterapkan pada OTA (over-the-air) update pengantar dan A/B partition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada OTA (over-the-air) update pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, OTA (over-the-air) update pengantar dan A/B partition meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada OTA (over-the-air) update pengantar dan A/B partition ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (normalisasi data ADC sebelum dipakai sebagai sinyal kendali); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1111,7 +1508,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai OTA (over-the-air) update pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1123,19 +1520,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah OTA (over-the-air) update pengantar dan A/B partition, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — OTA (over-the-air) update pengantar; a/B partition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: flash menyimpan program, EEPROM data, SRAM variabel kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks OTA (over-the-air) update pengantar dan A/B partition.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition yang memuat OTA (over-the-air) update pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem timer/counter dan PWM mengatur waktu serta lebar pulsa diterapkan pada OTA (over-the-air) update pengantar dan A/B partition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada OTA (over-the-air) update pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar OTA (over-the-air) update pengantar dan A/B partition") dan subbab berikutnya ("Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1145,7 +1553,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai OTA (over-the-air) update pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1156,19 +1564,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: OTA (over-the-air) update pengantar dan A/B partition dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Istilah penyusunnya — OTA (over-the-air) update pengantar; a/B partition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada OTA (over-the-air) update pengantar dan A/B partition bertumpu pada pakem kelompok ini: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal OTA (over-the-air) update pengantar dan A/B partition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition diambil kasus yang memuat OTA (over-the-air) update pengantar, lalu OTA (over-the-air) update pengantar dan A/B partition dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data OTA (over-the-air) update pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga OTA (over-the-air) update pengantar dan A/B partition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition") dan subbab berikutnya ("Salah tafsir yang lazim mengenai OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition dengan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada OTA (over-the-air) update pengantar dan A/B partition, kekeliruan khas pembaca adalah tertukar antara OTA (over-the-air) update pengantar dan a/B partition, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1178,7 +1600,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai OTA (over-the-air) update pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1189,19 +1611,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti OTA (over-the-air) update pengantar dan A/B partition sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur OTA (over-the-air) update pengantar dan A/B partition diringkas oleh pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi OTA (over-the-air) update pengantar dan A/B partition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus OTA (over-the-air) update pengantar dari awal sampai akhir: rumusan soal, penerapan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa pada OTA (over-the-air) update pengantar dan A/B partition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data OTA (over-the-air) update pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang OTA (over-the-air) update pengantar dan A/B partition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab sebelumnya ("Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan OTA (over-the-air) update pengantar dan A/B partition pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interupsi eksternal membebaskan CPU dari polling; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil OTA (over-the-air) update pengantar dan A/B partition sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada OTA (over-the-air) update pengantar dan A/B partition rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hard real-time menuntut respons dalam tenggat tegas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1211,7 +1647,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil OTA (over-the-air) update pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1222,19 +1658,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti OTA (over-the-air) update pengantar dan A/B partition sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Istilah penyusunnya — OTA (over-the-air) update pengantar; a/B partition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur OTA (over-the-air) update pengantar dan A/B partition diringkas oleh pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi OTA (over-the-air) update pengantar dan A/B partition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus OTA (over-the-air) update pengantar dari awal sampai akhir: rumusan soal, penerapan pakem interupsi eksternal membebaskan CPU dari polling pada OTA (over-the-air) update pengantar dan A/B partition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data OTA (over-the-air) update pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang OTA (over-the-air) update pengantar dan A/B partition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan OTA (over-the-air) update pengantar dan A/B partition untuk dipakai pada bab berikutnya, "Model teoretis untuk di sini hanya implementasi sisi perangkat". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil OTA (over-the-air) update pengantar dan A/B partition sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1251,7 +1698,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian model teoretis untuk di sini hanya implementasi sisi perangkat. Pada akhir subbab, pembaca sanggup membedakan di sini hanya implementasi sisi perangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk di sini hanya implementasi sisi perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1262,19 +1709,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: sistem hard real-time menuntut respons dalam tenggat tegas. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk di sini hanya implementasi sisi perangkat. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, di sini hanya implementasi sisi perangkat meletakkan bekal bagi seluruh rangkaian model teoretis untuk di sini hanya implementasi sisi perangkat. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1284,7 +1742,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian model teoretis untuk di sini hanya implementasi sisi perangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini hanya implementasi sisi perangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1295,19 +1753,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem watchdog timer memulihkan sistem yang macet diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Pengertian di sini hanya implementasi sisi perangkat dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini hanya implementasi sisi perangkat dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem timer/counter dan PWM mengatur waktu serta lebar pulsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada di sini hanya implementasi sisi perangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (normalisasi data ADC sebelum dipakai sebagai sinyal kendali); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1317,7 +1789,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian model teoretis untuk di sini hanya implementasi sisi perangkat. Pada akhir subbab, pembaca sanggup membedakan di sini hanya implementasi sisi perangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk di sini hanya implementasi sisi perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1328,19 +1800,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem watchdog timer memulihkan sistem yang macet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1350,7 +1833,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian model teoretis untuk di sini hanya implementasi sisi perangkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini hanya implementasi sisi perangkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1360,19 +1843,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: di sini hanya implementasi sisi perangkat dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — sistem hard real-time menuntut respons dalam tenggat tegas. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada di sini hanya implementasi sisi perangkat bertumpu pada pakem kelompok ini: bus SPI, I2C, dan UART untuk komunikasi antar chip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal di sini hanya implementasi sisi perangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk di sini hanya implementasi sisi perangkat diambil kasus yang memuat di sini hanya implementasi sisi perangkat, lalu di sini hanya implementasi sisi perangkat dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini hanya implementasi sisi perangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini hanya implementasi sisi perangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk di sini hanya implementasi sisi perangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk di sini hanya implementasi sisi perangkat dengan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada di sini hanya implementasi sisi perangkat, kekeliruan khas pembaca adalah tertukar antara di sini hanya implementasi sisi perangkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1382,7 +1879,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian model teoretis untuk di sini hanya implementasi sisi perangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini hanya implementasi sisi perangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1392,19 +1889,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk di sini hanya implementasi sisi perangkat untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1421,7 +1929,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai secure boot — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1433,19 +1941,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah secure boot dan penyimpanan credential pengantar, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: sistem hard real-time menuntut respons dalam tenggat tegas. Pembaca dikenalkan pada kosakata pokoknya — secure boot; penyimpanan credential pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secure boot dan penyimpanan credential pengantar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar yang memuat secure boot: diketahui dan ditanyakan ditulis lebih dulu, pakem watchdog timer memulihkan sistem yang macet diterapkan pada secure boot dan penyimpanan credential pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secure boot diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Ruang subbab berikutnya ("Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, secure boot dan penyimpanan credential pengantar meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Ke depan, hasilnya diteruskan ke "Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada secure boot dan penyimpanan credential pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (timer/counter dan PWM mengatur waktu serta lebar pulsa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1455,7 +1977,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secure boot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1466,19 +1988,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti secure boot dan penyimpanan credential pengantar sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Istilah penyusunnya — secure boot; penyimpanan credential pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur secure boot dan penyimpanan credential pengantar diringkas oleh pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi secure boot dan penyimpanan credential pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus secure boot dari awal sampai akhir: rumusan soal, penerapan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip pada secure boot dan penyimpanan credential pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data secure boot yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang secure boot dan penyimpanan credential pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar secure boot dan penyimpanan credential pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem watchdog timer memulihkan sistem yang macet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil secure boot dan penyimpanan credential pengantar sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada secure boot dan penyimpanan credential pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interupsi eksternal membebaskan CPU dari polling, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1488,7 +2024,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secure boot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1500,19 +2036,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti secure boot dan penyimpanan credential pengantar sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Istilah penyusunnya — secure boot; penyimpanan credential pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur secure boot dan penyimpanan credential pengantar diringkas oleh pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi secure boot dan penyimpanan credential pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus secure boot dari awal sampai akhir: rumusan soal, penerapan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital pada secure boot dan penyimpanan credential pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data secure boot yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang secure boot dan penyimpanan credential pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Ruang subbab sebelumnya ("Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme secure boot dan penyimpanan credential pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sistem hard real-time menuntut respons dalam tenggat tegas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil secure boot dan penyimpanan credential pengantar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1522,7 +2069,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Pada akhir subbab, pembaca sanggup membedakan secure boot dari penyimpanan credential pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1533,19 +2080,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah secure boot dan penyimpanan credential pengantar, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Istilah penyusunnya — secure boot; penyimpanan credential pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secure boot dan penyimpanan credential pengantar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar yang memuat secure boot: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hard real-time menuntut respons dalam tenggat tegas diterapkan pada secure boot dan penyimpanan credential pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secure boot diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem timer/counter dan PWM mengatur waktu serta lebar pulsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1555,7 +2113,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Pada akhir subbab, pembaca sanggup membedakan secure boot dari penyimpanan credential pengantar dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1566,19 +2124,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: secure boot dan penyimpanan credential pengantar dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — interupsi eksternal membebaskan CPU dari polling. Istilah penyusunnya — secure boot; penyimpanan credential pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada secure boot dan penyimpanan credential pengantar bertumpu pada pakem kelompok ini: bus SPI, I2C, dan UART untuk komunikasi antar chip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal secure boot dan penyimpanan credential pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar diambil kasus yang memuat secure boot, lalu secure boot dan penyimpanan credential pengantar dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secure boot dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga secure boot dan penyimpanan credential pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar") dan subbab berikutnya ("Sintesis sementara mengenai secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai secure boot dan penyimpanan credential pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar dengan pakem watchdog timer memulihkan sistem yang macet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1588,7 +2157,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secure boot dan penyimpanan credential pengantar secara tepat dalam rangkaian pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai secure boot — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1599,19 +2168,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah secure boot dan penyimpanan credential pengantar, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — secure boot; penyimpanan credential pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secure boot dan penyimpanan credential pengantar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar yang memuat secure boot: diketahui dan ditanyakan ditulis lebih dulu, pakem watchdog timer memulihkan sistem yang macet diterapkan pada secure boot dan penyimpanan credential pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secure boot diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada secure boot dan penyimpanan credential pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang secure boot dan penyimpanan credential pengantar" sebagai bekal masuk; tanpa bekal itu, secure boot dan penyimpanan credential pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar secure boot dan penyimpanan credential pengantar untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interupsi eksternal membebaskan CPU dari polling dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1628,7 +2208,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sertifikat — pengantar keamanan komunikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1640,19 +2220,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah TLS dan sertifikat — pengantar keamanan komunikasi, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — sertifikat — pengantar keamanan komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks TLS dan sertifikat — pengantar keamanan komunikasi.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi yang memuat sertifikat — pengantar keamanan komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hard real-time menuntut respons dalam tenggat tegas diterapkan pada TLS dan sertifikat — pengantar keamanan komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sertifikat — pengantar keamanan komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab berikutnya ("Mekanisme TLS dan sertifikat — pengantar keamanan komunikasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, TLS dan sertifikat — pengantar keamanan komunikasi meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Ke depan, hasilnya diteruskan ke "Mekanisme TLS dan sertifikat — pengantar keamanan komunikasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1662,7 +2253,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1673,19 +2264,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah TLS dan sertifikat — pengantar keamanan komunikasi, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — sertifikat — pengantar keamanan komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks TLS dan sertifikat — pengantar keamanan komunikasi.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi yang memuat sertifikat — pengantar keamanan komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hard real-time menuntut respons dalam tenggat tegas diterapkan pada TLS dan sertifikat — pengantar keamanan komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sertifikat — pengantar keamanan komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian TLS dan sertifikat — pengantar keamanan komunikasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian TLS dan sertifikat — pengantar keamanan komunikasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interupsi eksternal membebaskan CPU dari polling dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada TLS dan sertifikat — pengantar keamanan komunikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (timer/counter dan PWM mengatur waktu serta lebar pulsa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1695,7 +2300,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sertifikat — pengantar keamanan komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1706,19 +2311,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: TLS dan sertifikat — pengantar keamanan komunikasi dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — sertifikat — pengantar keamanan komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada TLS dan sertifikat — pengantar keamanan komunikasi bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal TLS dan sertifikat — pengantar keamanan komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi diambil kasus yang memuat sertifikat — pengantar keamanan komunikasi, lalu TLS dan sertifikat — pengantar keamanan komunikasi dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sertifikat — pengantar keamanan komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga TLS dan sertifikat — pengantar keamanan komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Mekanisme TLS dan sertifikat — pengantar keamanan komunikasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme TLS dan sertifikat — pengantar keamanan komunikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi dengan pakem sistem hard real-time menuntut respons dalam tenggat tegas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada TLS dan sertifikat — pengantar keamanan komunikasi, kekeliruan khas pembaca adalah tertukar antara sertifikat — pengantar keamanan komunikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1728,7 +2347,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1739,19 +2358,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: TLS dan sertifikat — pengantar keamanan komunikasi dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — sertifikat — pengantar keamanan komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada TLS dan sertifikat — pengantar keamanan komunikasi bertumpu pada pakem kelompok ini: sistem hard real-time menuntut respons dalam tenggat tegas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal TLS dan sertifikat — pengantar keamanan komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi diambil kasus yang memuat sertifikat — pengantar keamanan komunikasi, lalu TLS dan sertifikat — pengantar keamanan komunikasi dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sertifikat — pengantar keamanan komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga TLS dan sertifikat — pengantar keamanan komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi dengan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada TLS dan sertifikat — pengantar keamanan komunikasi, kekeliruan khas pembaca adalah tertukar antara sertifikat — pengantar keamanan komunikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1761,7 +2394,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1772,19 +2405,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah TLS dan sertifikat — pengantar keamanan komunikasi, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Unsur istilah yang menyusunnya (sertifikat — pengantar keamanan komunikasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks TLS dan sertifikat — pengantar keamanan komunikasi.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi yang memuat sertifikat — pengantar keamanan komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem timer/counter dan PWM mengatur waktu serta lebar pulsa diterapkan pada TLS dan sertifikat — pengantar keamanan komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sertifikat — pengantar keamanan komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1794,7 +2438,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1805,19 +2449,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: TLS dan sertifikat — pengantar keamanan komunikasi dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — sertifikat — pengantar keamanan komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada TLS dan sertifikat — pengantar keamanan komunikasi bertumpu pada pakem kelompok ini: watchdog timer memulihkan sistem yang macet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal TLS dan sertifikat — pengantar keamanan komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi diambil kasus yang memuat sertifikat — pengantar keamanan komunikasi, lalu TLS dan sertifikat — pengantar keamanan komunikasi dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sertifikat — pengantar keamanan komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga TLS dan sertifikat — pengantar keamanan komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait TLS dan sertifikat — pengantar keamanan komunikasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi dengan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1827,7 +2482,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sertifikat — pengantar keamanan komunikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1838,19 +2493,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah TLS dan sertifikat — pengantar keamanan komunikasi, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Istilah penyusunnya — sertifikat — pengantar keamanan komunikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks TLS dan sertifikat — pengantar keamanan komunikasi.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi yang memuat sertifikat — pengantar keamanan komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali diterapkan pada TLS dan sertifikat — pengantar keamanan komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sertifikat — pengantar keamanan komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan TLS dan sertifikat — pengantar keamanan komunikasi untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem watchdog timer memulihkan sistem yang macet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada TLS dan sertifikat — pengantar keamanan komunikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hard real-time menuntut respons dalam tenggat tegas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1867,7 +2536,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konektivitas MCU ke internet: WiFi (ESP32) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1879,19 +2548,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — interupsi eksternal membebaskan CPU dari polling. Pembaca dikenalkan pada kosakata pokoknya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: timer/counter dan PWM mengatur waktu serta lebar pulsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem watchdog timer memulihkan sistem yang macet sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab berikutnya ("Mekanisme konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ke depan, hasilnya diteruskan ke "Mekanisme konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem sistem hard real-time menuntut respons dalam tenggat tegas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, kekeliruan khas pembaca adalah tertukar antara konektivitas MCU ke internet: WiFi (ESP32) dan ethernet W5500, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1901,7 +2584,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konektivitas MCU ke internet: WiFi (ESP32) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1912,19 +2595,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem timer/counter dan PWM mengatur waktu serta lebar pulsa diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interupsi eksternal membebaskan CPU dari polling); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1934,7 +2631,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konektivitas MCU ke internet: WiFi (ESP32) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1945,19 +2642,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Pembaca dikenalkan pada kosakata pokoknya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: watchdog timer memulihkan sistem yang macet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, kekeliruan khas pembaca adalah tertukar antara konektivitas MCU ke internet: WiFi (ESP32) dan ethernet W5500, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1967,7 +2678,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konektivitas MCU ke internet: WiFi (ESP32) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1978,19 +2689,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem flash menyimpan program, EEPROM data, SRAM variabel kerja diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2000,7 +2722,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konektivitas MCU ke internet: WiFi (ESP32) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2011,19 +2733,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hard real-time menuntut respons dalam tenggat tegas diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2033,7 +2766,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2044,19 +2777,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: sistem hard real-time menuntut respons dalam tenggat tegas. Pembaca dikenalkan pada kosakata pokoknya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem watchdog timer memulihkan sistem yang macet pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2066,7 +2813,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2077,19 +2824,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — sistem hard real-time menuntut respons dalam tenggat tegas. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem bus SPI, I2C, dan UART untuk komunikasi antar chip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 untuk dipakai pada bab berikutnya, "Pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem watchdog timer memulihkan sistem yang macet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2106,7 +2864,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konektivitas MCU ke internet: WiFi (ESP32) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2118,19 +2876,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: flash menyimpan program, EEPROM data, SRAM variabel kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 meletakkan bekal bagi seluruh rangkaian pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2140,7 +2909,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konektivitas MCU ke internet: WiFi (ESP32) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2151,19 +2920,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: timer/counter dan PWM mengatur waktu serta lebar pulsa. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem sistem hard real-time menuntut respons dalam tenggat tegas pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Pengertian konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem watchdog timer memulihkan sistem yang macet, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2173,7 +2956,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2184,19 +2967,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem sistem hard real-time menuntut respons dalam tenggat tegas pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interupsi eksternal membebaskan CPU dari polling; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2206,7 +3000,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konektivitas MCU ke internet: WiFi (ESP32) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2217,19 +3011,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — flash menyimpan program, EEPROM data, SRAM variabel kerja. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: bus SPI, I2C, dan UART untuk komunikasi antar chip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Sintesis sementara mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem interupsi eksternal membebaskan CPU dari polling; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2239,7 +3044,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konektivitas MCU ke internet: WiFi (ESP32) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2250,19 +3055,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: timer/counter dan PWM mengatur waktu serta lebar pulsa. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem watchdog timer memulihkan sistem yang macet diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2279,7 +3095,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sertifikat — pengantar keamanan komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2290,19 +3106,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti TLS dan sertifikat — pengantar keamanan komunikasi sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur TLS dan sertifikat — pengantar keamanan komunikasi diringkas oleh pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi TLS dan sertifikat — pengantar keamanan komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sertifikat — pengantar keamanan komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa pada TLS dan sertifikat — pengantar keamanan komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sertifikat — pengantar keamanan komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang TLS dan sertifikat — pengantar keamanan komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, TLS dan sertifikat — pengantar keamanan komunikasi meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil TLS dan sertifikat — pengantar keamanan komunikasi sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada TLS dan sertifikat — pengantar keamanan komunikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2312,7 +3142,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Pada akhir subbab, pembaca sanggup membedakan sertifikat — pengantar keamanan komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2324,19 +3154,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah TLS dan sertifikat — pengantar keamanan komunikasi, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks TLS dan sertifikat — pengantar keamanan komunikasi.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi yang memuat sertifikat — pengantar keamanan komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem watchdog timer memulihkan sistem yang macet diterapkan pada TLS dan sertifikat — pengantar keamanan komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sertifikat — pengantar keamanan komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Mekanisme TLS dan sertifikat — pengantar keamanan komunikasi langkah demi langkah") dan subbab berikutnya ("Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme TLS dan sertifikat — pengantar keamanan komunikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2346,7 +3187,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2357,19 +3198,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: TLS dan sertifikat — pengantar keamanan komunikasi dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada TLS dan sertifikat — pengantar keamanan komunikasi bertumpu pada pakem kelompok ini: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal TLS dan sertifikat — pengantar keamanan komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi diambil kasus yang memuat sertifikat — pengantar keamanan komunikasi, lalu TLS dan sertifikat — pengantar keamanan komunikasi dikerjakan mengikuti pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sertifikat — pengantar keamanan komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga TLS dan sertifikat — pengantar keamanan komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung TLS dan sertifikat — pengantar keamanan komunikasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi dengan pakem interupsi eksternal membebaskan CPU dari polling; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada TLS dan sertifikat — pengantar keamanan komunikasi, kekeliruan khas pembaca adalah tertukar antara sertifikat — pengantar keamanan komunikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2379,7 +3234,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sertifikat — pengantar keamanan komunikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2391,19 +3246,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: TLS dan sertifikat — pengantar keamanan komunikasi dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Unsur istilah yang menyusunnya (sertifikat — pengantar keamanan komunikasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada TLS dan sertifikat — pengantar keamanan komunikasi bertumpu pada pakem kelompok ini: flash menyimpan program, EEPROM data, SRAM variabel kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal TLS dan sertifikat — pengantar keamanan komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi diambil kasus yang memuat sertifikat — pengantar keamanan komunikasi, lalu TLS dan sertifikat — pengantar keamanan komunikasi dikerjakan mengikuti pakem sistem hard real-time menuntut respons dalam tenggat tegas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sertifikat — pengantar keamanan komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga TLS dan sertifikat — pengantar keamanan komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi dengan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2413,7 +3279,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2424,19 +3290,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: TLS dan sertifikat — pengantar keamanan komunikasi dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada TLS dan sertifikat — pengantar keamanan komunikasi bertumpu pada pakem kelompok ini: interupsi eksternal membebaskan CPU dari polling. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal TLS dan sertifikat — pengantar keamanan komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi diambil kasus yang memuat sertifikat — pengantar keamanan komunikasi, lalu TLS dan sertifikat — pengantar keamanan komunikasi dikerjakan mengikuti pakem flash menyimpan program, EEPROM data, SRAM variabel kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sertifikat — pengantar keamanan komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga TLS dan sertifikat — pengantar keamanan komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi dengan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2446,7 +3323,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2457,19 +3334,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti TLS dan sertifikat — pengantar keamanan komunikasi sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur TLS dan sertifikat — pengantar keamanan komunikasi diringkas oleh pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi TLS dan sertifikat — pengantar keamanan komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sertifikat — pengantar keamanan komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada TLS dan sertifikat — pengantar keamanan komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sertifikat — pengantar keamanan komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang TLS dan sertifikat — pengantar keamanan komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada TLS dan sertifikat — pengantar keamanan komunikasi untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interupsi eksternal membebaskan CPU dari polling; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil TLS dan sertifikat — pengantar keamanan komunikasi sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2486,7 +3374,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konektivitas MCU ke internet: WiFi (ESP32) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2498,19 +3386,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diringkas oleh pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konektivitas MCU ke internet: WiFi (ESP32) dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data konektivitas MCU ke internet: WiFi (ESP32) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem watchdog timer memulihkan sistem yang macet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2520,7 +3419,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konektivitas MCU ke internet: WiFi (ESP32) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2532,19 +3431,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Pembaca dikenalkan pada kosakata pokoknya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem flash menyimpan program, EEPROM data, SRAM variabel kerja diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Pengertian konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (timer/counter dan PWM mengatur waktu serta lebar pulsa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2554,7 +3467,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konektivitas MCU ke internet: WiFi (ESP32) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2566,19 +3479,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem flash menyimpan program, EEPROM data, SRAM variabel kerja diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem timer/counter dan PWM mengatur waktu serta lebar pulsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2588,7 +3512,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konektivitas MCU ke internet: WiFi (ESP32) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2599,19 +3523,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Pembaca dikenalkan pada kosakata pokoknya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem interupsi eksternal membebaskan CPU dari polling diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem watchdog timer memulihkan sistem yang macet dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ADC 10-bit ATmega: 8 kanal analog menjadi angka digital); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2621,7 +3559,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konektivitas MCU ke internet: WiFi (ESP32) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2633,19 +3571,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — flash menyimpan program, EEPROM data, SRAM variabel kerja. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem interupsi eksternal membebaskan CPU dari polling; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2655,7 +3604,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2666,19 +3615,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — interupsi eksternal membebaskan CPU dari polling. Unsur istilah yang menyusunnya (konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 bertumpu pada pakem kelompok ini: bus SPI, I2C, dan UART untuk komunikasi antar chip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 diambil kasus yang memuat konektivitas MCU ke internet: WiFi (ESP32), lalu konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konektivitas MCU ke internet: WiFi (ESP32) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dengan pakem watchdog timer memulihkan sistem yang macet; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, kekeliruan khas pembaca adalah tertukar antara konektivitas MCU ke internet: WiFi (ESP32) dan ethernet W5500, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2688,7 +3651,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 secara tepat dalam rangkaian contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Pada akhir subbab, pembaca sanggup membedakan konektivitas MCU ke internet: WiFi (ESP32) dari ethernet W5500 dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2699,19 +3662,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Istilah penyusunnya — konektivitas MCU ke internet: WiFi (ESP32); ethernet W5500 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 yang memuat konektivitas MCU ke internet: WiFi (ESP32): diketahui dan ditanyakan ditulis lebih dulu, pakem interupsi eksternal membebaskan CPU dari polling diterapkan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konektivitas MCU ke internet: WiFi (ESP32) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500" sebagai bekal masuk; tanpa bekal itu, konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 untuk dipakai pada bab berikutnya, "Pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada konektivitas MCU ke internet: WiFi (ESP32), Ethernet W5500 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hard real-time menuntut respons dalam tenggat tegas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2728,7 +3705,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsitektur perangkat (sensor → MCU → broker → dashboard). secara tepat dalam rangkaian pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arsitektur perangkat (sensor → MCU → broker → dashboard) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2739,19 +3716,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah arsitektur perangkat (sensor → MCU → broker → dashboard)., dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Istilah penyusunnya — arsitektur perangkat (sensor → MCU → broker → dashboard) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsitektur perangkat (sensor → MCU → broker → dashboard)..</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsitektur perangkat (sensor → MCU → broker → dashboard)., lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). yang memuat arsitektur perangkat (sensor → MCU → broker → dashboard): diketahui dan ditanyakan ditulis lebih dulu, pakem timer/counter dan PWM mengatur waktu serta lebar pulsa diterapkan pada arsitektur perangkat (sensor → MCU → broker → dashboard). baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsitektur perangkat (sensor → MCU → broker → dashboard) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsitektur perangkat (sensor → MCU → broker → dashboard)., lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar arsitektur perangkat (sensor → MCU → broker → dashboard).") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, arsitektur perangkat (sensor → MCU → broker → dashboard). meletakkan bekal bagi seluruh rangkaian pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar arsitektur perangkat (sensor → MCU → broker → dashboard).", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem flash menyimpan program, EEPROM data, SRAM variabel kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2761,7 +3749,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsitektur perangkat (sensor → MCU → broker → dashboard). secara tepat dalam rangkaian pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Pada akhir subbab, pembaca sanggup membedakan arsitektur perangkat (sensor → MCU → broker → dashboard) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard)..</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2772,19 +3760,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: arsitektur perangkat (sensor → MCU → broker → dashboard). dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — timer/counter dan PWM mengatur waktu serta lebar pulsa. Unsur istilah yang menyusunnya (arsitektur perangkat (sensor → MCU → broker → dashboard)) diurai lebih dulu, sebab kekeliruan pada pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada arsitektur perangkat (sensor → MCU → broker → dashboard). bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal arsitektur perangkat (sensor → MCU → broker → dashboard). dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). diambil kasus yang memuat arsitektur perangkat (sensor → MCU → broker → dashboard), lalu arsitektur perangkat (sensor → MCU → broker → dashboard). dikerjakan mengikuti pakem sistem hard real-time menuntut respons dalam tenggat tegas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arsitektur perangkat (sensor → MCU → broker → dashboard) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga arsitektur perangkat (sensor → MCU → broker → dashboard). harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Ruang subbab sebelumnya ("Pengertian arsitektur perangkat (sensor → MCU → broker → dashboard). dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme arsitektur perangkat (sensor → MCU → broker → dashboard). langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian arsitektur perangkat (sensor → MCU → broker → dashboard). dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, arsitektur perangkat (sensor → MCU → broker → dashboard). kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme arsitektur perangkat (sensor → MCU → broker → dashboard). langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). dengan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada arsitektur perangkat (sensor → MCU → broker → dashboard)., kekeliruan khas pembaca adalah tertukar antara arsitektur perangkat (sensor → MCU → broker → dashboard) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2794,7 +3796,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsitektur perangkat (sensor → MCU → broker → dashboard). secara tepat dalam rangkaian pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok arsitektur perangkat (sensor → MCU → broker → dashboard) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2804,19 +3806,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah arsitektur perangkat (sensor → MCU → broker → dashboard)., dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Pembaca dikenalkan pada kosakata pokoknya — arsitektur perangkat (sensor → MCU → broker → dashboard) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard)., perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsitektur perangkat (sensor → MCU → broker → dashboard)..</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsitektur perangkat (sensor → MCU → broker → dashboard)., lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). yang memuat arsitektur perangkat (sensor → MCU → broker → dashboard): diketahui dan ditanyakan ditulis lebih dulu, pakem flash menyimpan program, EEPROM data, SRAM variabel kerja diterapkan pada arsitektur perangkat (sensor → MCU → broker → dashboard). baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsitektur perangkat (sensor → MCU → broker → dashboard) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsitektur perangkat (sensor → MCU → broker → dashboard)., lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar arsitektur perangkat (sensor → MCU → broker → dashboard).") dan subbab berikutnya ("Bukti, data, dan contoh pendukung arsitektur perangkat (sensor → MCU → broker → dashboard).") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar arsitektur perangkat (sensor → MCU → broker → dashboard)." sebagai bekal masuk; tanpa bekal itu, arsitektur perangkat (sensor → MCU → broker → dashboard). kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung arsitektur perangkat (sensor → MCU → broker → dashboard).", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada arsitektur perangkat (sensor → MCU → broker → dashboard). ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (watchdog timer memulihkan sistem yang macet); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2826,7 +3842,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsitektur perangkat (sensor → MCU → broker → dashboard). secara tepat dalam rangkaian pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arsitektur perangkat (sensor → MCU → broker → dashboard) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2838,19 +3854,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah arsitektur perangkat (sensor → MCU → broker → dashboard)., dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Istilah penyusunnya — arsitektur perangkat (sensor → MCU → broker → dashboard) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arsitektur perangkat (sensor → MCU → broker → dashboard)..</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada arsitektur perangkat (sensor → MCU → broker → dashboard)., lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). yang memuat arsitektur perangkat (sensor → MCU → broker → dashboard): diketahui dan ditanyakan ditulis lebih dulu, pakem interupsi eksternal membebaskan CPU dari polling diterapkan pada arsitektur perangkat (sensor → MCU → broker → dashboard). baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arsitektur perangkat (sensor → MCU → broker → dashboard) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada arsitektur perangkat (sensor → MCU → broker → dashboard)., lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme arsitektur perangkat (sensor → MCU → broker → dashboard). langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model arsitektur perangkat (sensor → MCU → broker → dashboard).") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme arsitektur perangkat (sensor → MCU → broker → dashboard). langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, arsitektur perangkat (sensor → MCU → broker → dashboard). kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model arsitektur perangkat (sensor → MCU → broker → dashboard).", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem bus SPI, I2C, dan UART untuk komunikasi antar chip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2860,7 +3887,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsitektur perangkat (sensor → MCU → broker → dashboard). secara tepat dalam rangkaian pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arsitektur perangkat (sensor → MCU → broker → dashboard) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2871,19 +3898,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti arsitektur perangkat (sensor → MCU → broker → dashboard). sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — arsitektur perangkat (sensor → MCU → broker → dashboard) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard)., perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur arsitektur perangkat (sensor → MCU → broker → dashboard). diringkas oleh pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi arsitektur perangkat (sensor → MCU → broker → dashboard). pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus arsitektur perangkat (sensor → MCU → broker → dashboard) dari awal sampai akhir: rumusan soal, penerapan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali pada arsitektur perangkat (sensor → MCU → broker → dashboard)., sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data arsitektur perangkat (sensor → MCU → broker → dashboard) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang arsitektur perangkat (sensor → MCU → broker → dashboard). dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung arsitektur perangkat (sensor → MCU → broker → dashboard).") dan subbab berikutnya ("Pertanyaan terbuka terkait arsitektur perangkat (sensor → MCU → broker → dashboard).") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung arsitektur perangkat (sensor → MCU → broker → dashboard)." sebagai bekal masuk; tanpa bekal itu, arsitektur perangkat (sensor → MCU → broker → dashboard). kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait arsitektur perangkat (sensor → MCU → broker → dashboard).", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil arsitektur perangkat (sensor → MCU → broker → dashboard). sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2893,7 +3931,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arsitektur perangkat (sensor → MCU → broker → dashboard). secara tepat dalam rangkaian pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard).. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arsitektur perangkat (sensor → MCU → broker → dashboard) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2903,19 +3941,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti arsitektur perangkat (sensor → MCU → broker → dashboard). sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Pembaca dikenalkan pada kosakata pokoknya — arsitektur perangkat (sensor → MCU → broker → dashboard) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard)., perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur arsitektur perangkat (sensor → MCU → broker → dashboard). diringkas oleh pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi arsitektur perangkat (sensor → MCU → broker → dashboard). pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus arsitektur perangkat (sensor → MCU → broker → dashboard) dari awal sampai akhir: rumusan soal, penerapan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip pada arsitektur perangkat (sensor → MCU → broker → dashboard)., sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data arsitektur perangkat (sensor → MCU → broker → dashboard) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang arsitektur perangkat (sensor → MCU → broker → dashboard). dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model arsitektur perangkat (sensor → MCU → broker → dashboard).") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model arsitektur perangkat (sensor → MCU → broker → dashboard)." sebagai bekal masuk; tanpa bekal itu, arsitektur perangkat (sensor → MCU → broker → dashboard). kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: arsitektur perangkat (sensor → MCU → broker → dashboard). untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil arsitektur perangkat (sensor → MCU → broker → dashboard). sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2932,7 +3981,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Pada akhir subbab, pembaca sanggup membedakan di sini hanya implementasi sisi perangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2943,19 +3992,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Pembaca dikenalkan pada kosakata pokoknya — di sini hanya implementasi sisi perangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Ruang subbab berikutnya ("Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, di sini hanya implementasi sisi perangkat meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Ke depan, hasilnya diteruskan ke "Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada di sini hanya implementasi sisi perangkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2965,7 +4028,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini hanya implementasi sisi perangkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2975,19 +4038,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interupsi eksternal membebaskan CPU dari polling; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada di sini hanya implementasi sisi perangkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2997,7 +4074,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini hanya implementasi sisi perangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3009,19 +4086,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme di sini hanya implementasi sisi perangkat langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3031,7 +4119,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini hanya implementasi sisi perangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3042,19 +4130,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Pertanyaan terbuka terkait di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem watchdog timer memulihkan sistem yang macet; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3064,7 +4163,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini hanya implementasi sisi perangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3074,19 +4173,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: di sini hanya implementasi sisi perangkat dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada di sini hanya implementasi sisi perangkat bertumpu pada pakem kelompok ini: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal di sini hanya implementasi sisi perangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat diambil kasus yang memuat di sini hanya implementasi sisi perangkat, lalu di sini hanya implementasi sisi perangkat dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini hanya implementasi sisi perangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini hanya implementasi sisi perangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat dengan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3096,7 +4206,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat. Pada akhir subbab, pembaca sanggup membedakan di sini hanya implementasi sisi perangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3106,19 +4216,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Pembaca dikenalkan pada kosakata pokoknya — di sini hanya implementasi sisi perangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem flash menyimpan program, EEPROM data, SRAM variabel kerja diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar di sini hanya implementasi sisi perangkat untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem timer/counter dan PWM mengatur waktu serta lebar pulsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3135,7 +4256,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini hanya implementasi sisi perangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3147,19 +4268,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Ruang subbab berikutnya ("Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, di sini hanya implementasi sisi perangkat meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Ke depan, hasilnya diteruskan ke "Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3169,7 +4301,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini hanya implementasi sisi perangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3179,19 +4311,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Pembaca dikenalkan pada kosakata pokoknya — di sini hanya implementasi sisi perangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sistem hard real-time menuntut respons dalam tenggat tegas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada di sini hanya implementasi sisi perangkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3201,7 +4347,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini hanya implementasi sisi perangkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3211,19 +4357,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Pembaca dikenalkan pada kosakata pokoknya — di sini hanya implementasi sisi perangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan di sini hanya implementasi sisi perangkat pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem bus SPI, I2C, dan UART untuk komunikasi antar chip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada di sini hanya implementasi sisi perangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (watchdog timer memulihkan sistem yang macet); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3233,7 +4393,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini hanya implementasi sisi perangkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3243,19 +4403,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini hanya implementasi sisi perangkat, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Pembaca dikenalkan pada kosakata pokoknya — di sini hanya implementasi sisi perangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini hanya implementasi sisi perangkat.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini hanya implementasi sisi perangkat, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat yang memuat di sini hanya implementasi sisi perangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem interupsi eksternal membebaskan CPU dari polling diterapkan pada di sini hanya implementasi sisi perangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini hanya implementasi sisi perangkat diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini hanya implementasi sisi perangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3265,7 +4436,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini hanya implementasi sisi perangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3275,19 +4446,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti di sini hanya implementasi sisi perangkat sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: flash menyimpan program, EEPROM data, SRAM variabel kerja. Istilah penyusunnya — di sini hanya implementasi sisi perangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur di sini hanya implementasi sisi perangkat diringkas oleh pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi di sini hanya implementasi sisi perangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini hanya implementasi sisi perangkat dari awal sampai akhir: rumusan soal, penerapan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital pada di sini hanya implementasi sisi perangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data di sini hanya implementasi sisi perangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang di sini hanya implementasi sisi perangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat") dan subbab berikutnya ("Sintesis sementara mengenai di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai di sini hanya implementasi sisi perangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem bus SPI, I2C, dan UART untuk komunikasi antar chip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini hanya implementasi sisi perangkat sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3297,7 +4479,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini hanya implementasi sisi perangkat secara tepat dalam rangkaian besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini hanya implementasi sisi perangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3307,19 +4489,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: di sini hanya implementasi sisi perangkat dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — timer/counter dan PWM mengatur waktu serta lebar pulsa. Unsur istilah yang menyusunnya (di sini hanya implementasi sisi perangkat) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada di sini hanya implementasi sisi perangkat bertumpu pada pakem kelompok ini: watchdog timer memulihkan sistem yang macet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal di sini hanya implementasi sisi perangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat diambil kasus yang memuat di sini hanya implementasi sisi perangkat, lalu di sini hanya implementasi sisi perangkat dikerjakan mengikuti pakem bus SPI, I2C, dan UART untuk komunikasi antar chip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini hanya implementasi sisi perangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini hanya implementasi sisi perangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam di sini hanya implementasi sisi perangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam di sini hanya implementasi sisi perangkat" sebagai bekal masuk; tanpa bekal itu, di sini hanya implementasi sisi perangkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat untuk dipakai pada bab berikutnya, "Pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada di sini hanya implementasi sisi perangkat dengan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3336,7 +4529,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Pada akhir subbab, pembaca sanggup membedakan sertifikat — pengantar keamanan komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3348,19 +4541,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti TLS dan sertifikat — pengantar keamanan komunikasi sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur TLS dan sertifikat — pengantar keamanan komunikasi diringkas oleh pakem kelompok berikut: flash menyimpan program, EEPROM data, SRAM variabel kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi TLS dan sertifikat — pengantar keamanan komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sertifikat — pengantar keamanan komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa pada TLS dan sertifikat — pengantar keamanan komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sertifikat — pengantar keamanan komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang TLS dan sertifikat — pengantar keamanan komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab berikutnya ("Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, TLS dan sertifikat — pengantar keamanan komunikasi meletakkan bekal bagi seluruh rangkaian pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Ke depan, hasilnya diteruskan ke "Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem sistem hard real-time menuntut respons dalam tenggat tegas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil TLS dan sertifikat — pengantar keamanan komunikasi sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada TLS dan sertifikat — pengantar keamanan komunikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3370,7 +4577,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sertifikat — pengantar keamanan komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3381,19 +4588,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti TLS dan sertifikat — pengantar keamanan komunikasi sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Unsur istilah yang menyusunnya (sertifikat — pengantar keamanan komunikasi) diurai lebih dulu, sebab kekeliruan pada pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur TLS dan sertifikat — pengantar keamanan komunikasi diringkas oleh pakem kelompok berikut: sistem hard real-time menuntut respons dalam tenggat tegas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi TLS dan sertifikat — pengantar keamanan komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sertifikat — pengantar keamanan komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa pada TLS dan sertifikat — pengantar keamanan komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sertifikat — pengantar keamanan komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang TLS dan sertifikat — pengantar keamanan komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar TLS dan sertifikat — pengantar keamanan komunikasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem interupsi eksternal membebaskan CPU dari polling; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil TLS dan sertifikat — pengantar keamanan komunikasi sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada TLS dan sertifikat — pengantar keamanan komunikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hard real-time menuntut respons dalam tenggat tegas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3403,7 +4624,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sertifikat — pengantar keamanan komunikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3415,19 +4636,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: TLS dan sertifikat — pengantar keamanan komunikasi dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — bus SPI, I2C, dan UART untuk komunikasi antar chip. Unsur istilah yang menyusunnya (sertifikat — pengantar keamanan komunikasi) diurai lebih dulu, sebab kekeliruan pada pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada TLS dan sertifikat — pengantar keamanan komunikasi bertumpu pada pakem kelompok ini: interupsi eksternal membebaskan CPU dari polling. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal TLS dan sertifikat — pengantar keamanan komunikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi diambil kasus yang memuat sertifikat — pengantar keamanan komunikasi, lalu TLS dan sertifikat — pengantar keamanan komunikasi dikerjakan mengikuti pakem timer/counter dan PWM mengatur waktu serta lebar pulsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sertifikat — pengantar keamanan komunikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga TLS dan sertifikat — pengantar keamanan komunikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan TLS dan sertifikat — pengantar keamanan komunikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi dengan pakem sistem hard real-time menuntut respons dalam tenggat tegas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3437,7 +4669,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3448,19 +4680,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti TLS dan sertifikat — pengantar keamanan komunikasi sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur TLS dan sertifikat — pengantar keamanan komunikasi diringkas oleh pakem kelompok berikut: flash menyimpan program, EEPROM data, SRAM variabel kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi TLS dan sertifikat — pengantar keamanan komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sertifikat — pengantar keamanan komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem watchdog timer memulihkan sistem yang macet pada TLS dan sertifikat — pengantar keamanan komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sertifikat — pengantar keamanan komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang TLS dan sertifikat — pengantar keamanan komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil TLS dan sertifikat — pengantar keamanan komunikasi sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada TLS dan sertifikat — pengantar keamanan komunikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem flash menyimpan program, EEPROM data, SRAM variabel kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3470,7 +4716,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sertifikat — pengantar keamanan komunikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3481,19 +4727,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah TLS dan sertifikat — pengantar keamanan komunikasi, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks TLS dan sertifikat — pengantar keamanan komunikasi.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi yang memuat sertifikat — pengantar keamanan komunikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem interupsi eksternal membebaskan CPU dari polling diterapkan pada TLS dan sertifikat — pengantar keamanan komunikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sertifikat — pengantar keamanan komunikasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada TLS dan sertifikat — pengantar keamanan komunikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam TLS dan sertifikat — pengantar keamanan komunikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem sistem hard real-time menuntut respons dalam tenggat tegas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada TLS dan sertifikat — pengantar keamanan komunikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (normalisasi data ADC sebelum dipakai sebagai sinyal kendali); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3503,7 +4763,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan TLS dan sertifikat — pengantar keamanan komunikasi secara tepat dalam rangkaian pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Pada akhir subbab, pembaca sanggup membedakan sertifikat — pengantar keamanan komunikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3514,19 +4774,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti TLS dan sertifikat — pengantar keamanan komunikasi sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: bus SPI, I2C, dan UART untuk komunikasi antar chip. Pembaca dikenalkan pada kosakata pokoknya — sertifikat — pengantar keamanan komunikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur TLS dan sertifikat — pengantar keamanan komunikasi diringkas oleh pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi TLS dan sertifikat — pengantar keamanan komunikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sertifikat — pengantar keamanan komunikasi dari awal sampai akhir: rumusan soal, penerapan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali pada TLS dan sertifikat — pengantar keamanan komunikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sertifikat — pengantar keamanan komunikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang TLS dan sertifikat — pengantar keamanan komunikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan TLS dan sertifikat — pengantar keamanan komunikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan TLS dan sertifikat — pengantar keamanan komunikasi" sebagai bekal masuk; tanpa bekal itu, TLS dan sertifikat — pengantar keamanan komunikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: TLS dan sertifikat — pengantar keamanan komunikasi untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil TLS dan sertifikat — pengantar keamanan komunikasi sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3543,7 +4814,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Pada akhir subbab, pembaca sanggup membedakan OTA (over-the-air) update pengantar dari a/B partition dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3555,19 +4826,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah OTA (over-the-air) update pengantar dan A/B partition, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Pembaca dikenalkan pada kosakata pokoknya — OTA (over-the-air) update pengantar; a/B partition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interupsi eksternal membebaskan CPU dari polling. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks OTA (over-the-air) update pengantar dan A/B partition.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition yang memuat OTA (over-the-air) update pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem watchdog timer memulihkan sistem yang macet diterapkan pada OTA (over-the-air) update pengantar dan A/B partition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada OTA (over-the-air) update pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, OTA (over-the-air) update pengantar dan A/B partition meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem bus SPI, I2C, dan UART untuk komunikasi antar chip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3577,7 +4859,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil OTA (over-the-air) update pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3589,19 +4871,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah OTA (over-the-air) update pengantar dan A/B partition, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: timer/counter dan PWM mengatur waktu serta lebar pulsa. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks OTA (over-the-air) update pengantar dan A/B partition.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition yang memuat OTA (over-the-air) update pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hard real-time menuntut respons dalam tenggat tegas diterapkan pada OTA (over-the-air) update pengantar dan A/B partition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada OTA (over-the-air) update pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada OTA (over-the-air) update pengantar dan A/B partition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab sebelumnya ("Pengertian OTA (over-the-air) update pengantar dan A/B partition dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian OTA (over-the-air) update pengantar dan A/B partition dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada OTA (over-the-air) update pengantar dan A/B partition ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ADC 10-bit ATmega: 8 kanal analog menjadi angka digital); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3611,7 +4907,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai OTA (over-the-air) update pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3623,19 +4919,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti OTA (over-the-air) update pengantar dan A/B partition sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: normalisasi data ADC sebelum dipakai sebagai sinyal kendali. Unsur istilah yang menyusunnya (OTA (over-the-air) update pengantar; a/B partition) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur OTA (over-the-air) update pengantar dan A/B partition diringkas oleh pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi OTA (over-the-air) update pengantar dan A/B partition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus OTA (over-the-air) update pengantar dari awal sampai akhir: rumusan soal, penerapan pakem sistem hard real-time menuntut respons dalam tenggat tegas pada OTA (over-the-air) update pengantar dan A/B partition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data OTA (over-the-air) update pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang OTA (over-the-air) update pengantar dan A/B partition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar OTA (over-the-air) update pengantar dan A/B partition") dan subbab berikutnya ("Batas keabsahan dan kegagalan model OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem flash menyimpan program, EEPROM data, SRAM variabel kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil OTA (over-the-air) update pengantar dan A/B partition sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3645,7 +4952,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok OTA (over-the-air) update pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3657,19 +4964,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: OTA (over-the-air) update pengantar dan A/B partition dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — ADC 10-bit ATmega: 8 kanal analog menjadi angka digital. Pembaca dikenalkan pada kosakata pokoknya — OTA (over-the-air) update pengantar; a/B partition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada OTA (over-the-air) update pengantar dan A/B partition bertumpu pada pakem kelompok ini: interupsi eksternal membebaskan CPU dari polling. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal OTA (over-the-air) update pengantar dan A/B partition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition diambil kasus yang memuat OTA (over-the-air) update pengantar, lalu OTA (over-the-air) update pengantar dan A/B partition dikerjakan mengikuti pakem sistem hard real-time menuntut respons dalam tenggat tegas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data OTA (over-the-air) update pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga OTA (over-the-air) update pengantar dan A/B partition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam OTA (over-the-air) update pengantar dan A/B partition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition dengan pakem bus SPI, I2C, dan UART untuk komunikasi antar chip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3679,7 +4997,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan OTA (over-the-air) update pengantar dan A/B partition secara tepat dalam rangkaian pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition. Pada akhir subbab, pembaca sanggup membedakan OTA (over-the-air) update pengantar dari a/B partition dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3690,19 +5008,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti OTA (over-the-air) update pengantar dan A/B partition sebagaimana dirumuskan pakem kelompok Sistem Tertanam dan Mikrokontroler: interupsi eksternal membebaskan CPU dari polling. Pembaca dikenalkan pada kosakata pokoknya — OTA (over-the-air) update pengantar; a/B partition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur OTA (over-the-air) update pengantar dan A/B partition diringkas oleh pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi OTA (over-the-air) update pengantar dan A/B partition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus OTA (over-the-air) update pengantar dari awal sampai akhir: rumusan soal, penerapan pakem sistem hard real-time menuntut respons dalam tenggat tegas pada OTA (over-the-air) update pengantar dan A/B partition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data OTA (over-the-air) update pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang OTA (over-the-air) update pengantar dan A/B partition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model OTA (over-the-air) update pengantar dan A/B partition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model OTA (over-the-air) update pengantar dan A/B partition" sebagai bekal masuk; tanpa bekal itu, OTA (over-the-air) update pengantar dan A/B partition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar OTA (over-the-air) update pengantar dan A/B partition untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil OTA (over-the-air) update pengantar dan A/B partition sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3719,7 +5048,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3731,19 +5060,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — flash menyimpan program, EEPROM data, SRAM variabel kerja. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: timer/counter dan PWM mengatur waktu serta lebar pulsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh dengan pakem normalisasi data ADC sebelum dipakai sebagai sinyal kendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3753,7 +5093,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3764,19 +5104,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: sistem hard real-time menuntut respons dalam tenggat tegas. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: watchdog timer memulihkan sistem yang macet. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem bus SPI, I2C, dan UART untuk komunikasi antar chip diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem interupsi eksternal membebaskan CPU dari polling dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (watchdog timer memulihkan sistem yang macet); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3786,7 +5140,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3798,19 +5152,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — sistem hard real-time menuntut respons dalam tenggat tegas. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: bus SPI, I2C, dan UART untuk komunikasi antar chip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh dengan pakem timer/counter dan PWM mengatur waktu serta lebar pulsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3820,7 +5185,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3832,19 +5197,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: watchdog timer memulihkan sistem yang macet. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: timer/counter dan PWM mengatur waktu serta lebar pulsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem bus SPI, I2C, dan UART untuk komunikasi antar chip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3854,7 +5230,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3865,19 +5241,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sistem Tertanam dan Mikrokontroler — sistem hard real-time menuntut respons dalam tenggat tegas. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: watchdog timer memulihkan sistem yang macet. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem interupsi eksternal membebaskan CPU dari polling sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh dengan pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3887,7 +5277,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3898,19 +5288,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sistem Tertanam dan Mikrokontroler: timer/counter dan PWM mengatur waktu serta lebar pulsa. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bus SPI, I2C, dan UART untuk komunikasi antar chip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem flash menyimpan program, EEPROM data, SRAM variabel kerja diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: firmware di Jaringan: WiFi, MQTT, dan Pembaruan Jarak Jauh. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sistem Tertanam dan Mikrokontroler. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ADC 10-bit ATmega: 8 kanal analog menjadi angka digital dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 

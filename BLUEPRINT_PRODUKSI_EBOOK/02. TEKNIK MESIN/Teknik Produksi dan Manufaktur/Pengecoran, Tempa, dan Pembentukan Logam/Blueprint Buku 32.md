@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -27,19 +27,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -49,7 +60,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -61,19 +72,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -83,7 +105,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -94,19 +116,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (riser memberi makan penyusutan; gating mengatur aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -116,7 +152,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -127,19 +163,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -149,7 +196,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -160,19 +207,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: pasir, Pola, dan Cetakan: Pengecoran Rakyat untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang pencetakan manual versus mesin". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -189,7 +250,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian batas keabsahan uraian tentang pencetakan manual versus mesin. Pada akhir subbab, pembaca sanggup membedakan pencetakan manual versus mesin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pencetakan manual versus mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -201,19 +262,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pencetakan manual versus mesin meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang pencetakan manual versus mesin. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -223,7 +295,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian batas keabsahan uraian tentang pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -233,19 +305,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pencetakan manual versus mesin. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pencetakan manual versus mesin") dan subbab berikutnya ("Pertanyaan terbuka terkait pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pencetakan manual versus mesin dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pencetakan manual versus mesin, kekeliruan khas pembaca adalah tertukar antara pencetakan manual versus mesin dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -255,7 +341,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian batas keabsahan uraian tentang pencetakan manual versus mesin. Pada akhir subbab, pembaca sanggup membedakan pencetakan manual versus mesin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pencetakan manual versus mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -265,19 +351,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pencetakan manual versus mesin") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pencetakan manual versus mesin dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -287,7 +384,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian batas keabsahan uraian tentang pencetakan manual versus mesin. Pada akhir subbab, pembaca sanggup membedakan pencetakan manual versus mesin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang pencetakan manual versus mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -297,19 +394,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — pencetakan manual versus mesin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pencetakan manual versus mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pencetakan manual versus mesin. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencetakan manual versus mesin") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pencetakan manual versus mesin dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pencetakan manual versus mesin, kekeliruan khas pembaca adalah tertukar antara pencetakan manual versus mesin dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -319,7 +430,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian batas keabsahan uraian tentang pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -329,19 +440,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pencetakan manual versus mesin. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pencetakan manual versus mesin") dan subbab berikutnya ("Sintesis sementara mengenai pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang pencetakan manual versus mesin dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -351,7 +473,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian batas keabsahan uraian tentang pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -361,19 +483,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pencetakan manual versus mesin. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang pencetakan manual versus mesin untuk dipakai pada bab berikutnya, "Studi kasus: urutan pencetakan cetakan pisah pada sistem nyata". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -390,7 +523,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -400,19 +533,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Ruang subbab berikutnya ("Penerapan urutan pencetakan cetakan pisah pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, urutan pencetakan cetakan pisah meletakkan bekal bagi seluruh rangkaian studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan urutan pencetakan cetakan pisah pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada urutan pencetakan cetakan pisah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -422,7 +569,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -432,19 +579,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: urutan pencetakan cetakan pisah pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme urutan pencetakan cetakan pisah langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme urutan pencetakan cetakan pisah langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada urutan pencetakan cetakan pisah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deep drawing dan ekstrusi membentuk profil panjang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -454,7 +615,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pencetakan cetakan pisah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -465,19 +626,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: urutan pencetakan cetakan pisah pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: urutan pencetakan cetakan pisah pada sistem nyata yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: urutan pencetakan cetakan pisah pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan urutan pencetakan cetakan pisah pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan urutan pencetakan cetakan pisah pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -487,7 +659,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan pencetakan cetakan pisah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -497,19 +669,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: urutan pencetakan cetakan pisah pada sistem nyata yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -519,7 +702,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -529,19 +712,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: urutan pencetakan cetakan pisah pada sistem nyata yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: urutan pencetakan cetakan pisah pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: urutan pencetakan cetakan pisah pada sistem nyata untuk dipakai pada bab berikutnya, "Studi kasus: sistem gating dan riser pada sistem nyata". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -558,7 +752,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem gating — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -570,19 +764,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem gating dan riser, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sistem gating; riser — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: sistem gating dan riser pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem gating dan riser.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem gating dan riser, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sistem gating dan riser pada sistem nyata yang memuat sistem gating: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada sistem gating dan riser baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem gating diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem gating dan riser, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: sistem gating dan riser pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan sistem gating dan riser pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sistem gating dan riser meletakkan bekal bagi seluruh rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan sistem gating dan riser pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem deep drawing dan ekstrusi membentuk profil panjang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -592,7 +797,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem gating dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -603,19 +808,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada studi kasus: sistem gating dan riser pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: sistem gating dan riser pada sistem nyata. Ruang subbab sebelumnya ("Pengertian sistem gating dan riser dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sistem gating dan riser dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sistem gating dan riser rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: sistem gating dan riser pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -625,7 +844,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem gating dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -637,19 +856,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada studi kasus: sistem gating dan riser pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: sistem gating dan riser pada sistem nyata. Ruang subbab sebelumnya ("Penerapan sistem gating dan riser pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem gating dan riser pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -659,7 +889,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan sistem gating dari riser dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: sistem gating dan riser pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -670,19 +900,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem gating dan riser, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — sistem gating; riser — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: sistem gating dan riser pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem gating dan riser.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem gating dan riser, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sistem gating dan riser pada sistem nyata yang memuat sistem gating: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada sistem gating dan riser baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem gating diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem gating dan riser, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: sistem gating dan riser pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sistem gating dan riser") dan subbab berikutnya ("Pertanyaan terbuka terkait sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sistem gating dan riser ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas susut dan gas adalah cacat cor utama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -692,7 +936,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan sistem gating dari riser dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: sistem gating dan riser pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -703,19 +947,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — sistem gating; riser — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: sistem gating dan riser pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: sistem gating dan riser pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sistem gating dan riser") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -725,7 +980,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -736,19 +991,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sistem gating; riser — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: sistem gating dan riser pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: sistem gating dan riser pada sistem nyata diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: sistem gating dan riser pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sistem gating dan riser") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: sistem gating dan riser pada sistem nyata dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sistem gating dan riser, kekeliruan khas pembaca adalah tertukar antara sistem gating dan riser, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -758,7 +1027,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian studi kasus: sistem gating dan riser pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -769,19 +1038,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem gating dan riser, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada studi kasus: sistem gating dan riser pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem gating dan riser.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem gating dan riser, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sistem gating dan riser pada sistem nyata yang memuat sistem gating: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada sistem gating dan riser baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem gating diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem gating dan riser, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: sistem gating dan riser pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: sistem gating dan riser pada sistem nyata untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -798,7 +1078,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -809,19 +1089,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pencetakan cetakan pisah dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada urutan pencetakan cetakan pisah bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal urutan pencetakan cetakan pisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah diambil kasus yang memuat urutan pencetakan cetakan pisah, lalu urutan pencetakan cetakan pisah dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pencetakan cetakan pisah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pencetakan cetakan pisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, urutan pencetakan cetakan pisah meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -831,7 +1122,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -842,19 +1133,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian urutan pencetakan cetakan pisah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian urutan pencetakan cetakan pisah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada urutan pencetakan cetakan pisah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deep drawing dan ekstrusi membentuk profil panjang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -864,7 +1169,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -876,19 +1181,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -898,7 +1214,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -909,19 +1225,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") dan subbab berikutnya ("Pertanyaan terbuka terkait urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -931,7 +1258,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -941,19 +1268,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pencetakan cetakan pisah dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada urutan pencetakan cetakan pisah bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal urutan pencetakan cetakan pisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah diambil kasus yang memuat urutan pencetakan cetakan pisah, lalu urutan pencetakan cetakan pisah dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pencetakan cetakan pisah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pencetakan cetakan pisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -963,7 +1301,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -973,19 +1311,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait urutan pencetakan cetakan pisah") dan subbab berikutnya ("Sintesis sementara mengenai urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada urutan pencetakan cetakan pisah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas susut dan gas adalah cacat cor utama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -995,7 +1347,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pencetakan cetakan pisah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1005,19 +1357,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang urutan pencetakan cetakan pisah untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa)". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1034,7 +1397,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (blok mesin, rumah pompa) secara tepat dalam rangkaian batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh produk (blok mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1046,19 +1409,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh produk (blok mesin, rumah pompa), dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Istilah penyusunnya — contoh produk (blok mesin; rumah pompa) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh produk (blok mesin, rumah pompa).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh produk (blok mesin, rumah pompa), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) yang memuat contoh produk (blok mesin: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada contoh produk (blok mesin, rumah pompa) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh produk (blok mesin diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh produk (blok mesin, rumah pompa), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai contoh produk (blok mesin, rumah pompa)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, contoh produk (blok mesin, rumah pompa) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh produk (blok mesin, rumah pompa)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1068,7 +1442,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (blok mesin, rumah pompa) secara tepat dalam rangkaian batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh produk (blok mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1079,19 +1453,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti contoh produk (blok mesin, rumah pompa) sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (contoh produk (blok mesin; rumah pompa)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur contoh produk (blok mesin, rumah pompa) diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi contoh produk (blok mesin, rumah pompa) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh produk (blok mesin dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada contoh produk (blok mesin, rumah pompa), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data contoh produk (blok mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang contoh produk (blok mesin, rumah pompa) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Ruang subbab sebelumnya ("Pengertian contoh produk (blok mesin, rumah pompa) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh produk (blok mesin, rumah pompa)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh produk (blok mesin, rumah pompa) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh produk (blok mesin, rumah pompa) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh produk (blok mesin, rumah pompa)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh produk (blok mesin, rumah pompa) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada contoh produk (blok mesin, rumah pompa) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1101,7 +1489,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (blok mesin, rumah pompa) secara tepat dalam rangkaian batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh produk (blok mesin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1112,19 +1500,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: contoh produk (blok mesin, rumah pompa) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (contoh produk (blok mesin; rumah pompa)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada contoh produk (blok mesin, rumah pompa) bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal contoh produk (blok mesin, rumah pompa) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) diambil kasus yang memuat contoh produk (blok mesin, lalu contoh produk (blok mesin, rumah pompa) dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh produk (blok mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh produk (blok mesin, rumah pompa) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh produk (blok mesin, rumah pompa)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh produk (blok mesin, rumah pompa)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh produk (blok mesin, rumah pompa)" sebagai bekal masuk; tanpa bekal itu, contoh produk (blok mesin, rumah pompa) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh produk (blok mesin, rumah pompa)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1134,7 +1533,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (blok mesin, rumah pompa) secara tepat dalam rangkaian batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh produk (blok mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1145,19 +1544,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti contoh produk (blok mesin, rumah pompa) sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (contoh produk (blok mesin; rumah pompa)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur contoh produk (blok mesin, rumah pompa) diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi contoh produk (blok mesin, rumah pompa) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh produk (blok mesin dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada contoh produk (blok mesin, rumah pompa), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data contoh produk (blok mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang contoh produk (blok mesin, rumah pompa) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh produk (blok mesin, rumah pompa)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh produk (blok mesin, rumah pompa)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh produk (blok mesin, rumah pompa)" sebagai bekal masuk; tanpa bekal itu, contoh produk (blok mesin, rumah pompa) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh produk (blok mesin, rumah pompa)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh produk (blok mesin, rumah pompa) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1167,7 +1577,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (blok mesin, rumah pompa) secara tepat dalam rangkaian batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh produk (blok mesin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1178,19 +1588,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti contoh produk (blok mesin, rumah pompa) sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — contoh produk (blok mesin; rumah pompa) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur contoh produk (blok mesin, rumah pompa) diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi contoh produk (blok mesin, rumah pompa) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh produk (blok mesin dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada contoh produk (blok mesin, rumah pompa), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data contoh produk (blok mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang contoh produk (blok mesin, rumah pompa) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh produk (blok mesin, rumah pompa)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh produk (blok mesin, rumah pompa)" sebagai bekal masuk; tanpa bekal itu, contoh produk (blok mesin, rumah pompa) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang contoh produk (blok mesin, rumah pompa) untuk dipakai pada bab berikutnya, "Studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh produk (blok mesin, rumah pompa) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1207,7 +1628,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengecoran pasir (sand casting): pola (kayu, logam, plastik) secara tepat dalam rangkaian studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengecoran pasir (sand casting): pola (kayu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1219,19 +1640,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengecoran pasir (sand casting): pola (kayu, logam, plastik) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Istilah penyusunnya — pengecoran pasir (sand casting): pola (kayu; logam; plastik) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengecoran pasir (sand casting): pola (kayu, logam, plastik) bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengecoran pasir (sand casting): pola (kayu, logam, plastik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata diambil kasus yang memuat pengecoran pasir (sand casting): pola (kayu, lalu pengecoran pasir (sand casting): pola (kayu, logam, plastik) dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengecoran pasir (sand casting): pola (kayu dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengecoran pasir (sand casting): pola (kayu, logam, plastik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Ruang subbab berikutnya ("Mekanisme pengecoran pasir (sand casting): pola (kayu, logam, plastik) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengecoran pasir (sand casting): pola (kayu, logam, plastik) meletakkan bekal bagi seluruh rangkaian studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme pengecoran pasir (sand casting): pola (kayu, logam, plastik) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1241,7 +1673,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengecoran pasir (sand casting): pola (kayu, logam, plastik) secara tepat dalam rangkaian studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pengecoran pasir (sand casting): pola (kayu dari logam dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1253,19 +1685,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengecoran pasir (sand casting): pola (kayu, logam, plastik) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — pengecoran pasir (sand casting): pola (kayu; logam; plastik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengecoran pasir (sand casting): pola (kayu, logam, plastik) bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengecoran pasir (sand casting): pola (kayu, logam, plastik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata diambil kasus yang memuat pengecoran pasir (sand casting): pola (kayu, lalu pengecoran pasir (sand casting): pola (kayu, logam, plastik) dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengecoran pasir (sand casting): pola (kayu dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengecoran pasir (sand casting): pola (kayu, logam, plastik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pengecoran pasir (sand casting): pola (kayu, logam, plastik) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian pengecoran pasir (sand casting): pola (kayu, logam, plastik) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pengecoran pasir (sand casting): pola (kayu, logam, plastik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pengecoran pasir (sand casting): pola (kayu, logam, plastik), kekeliruan khas pembaca adalah tertukar antara pengecoran pasir (sand casting): pola (kayu dan logam, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1275,7 +1721,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengecoran pasir (sand casting): pola (kayu, logam, plastik) secara tepat dalam rangkaian studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengecoran pasir (sand casting): pola (kayu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1287,19 +1733,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengecoran pasir (sand casting): pola (kayu, logam, plastik) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — pengecoran pasir (sand casting): pola (kayu; logam; plastik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengecoran pasir (sand casting): pola (kayu, logam, plastik) bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengecoran pasir (sand casting): pola (kayu, logam, plastik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata diambil kasus yang memuat pengecoran pasir (sand casting): pola (kayu, lalu pengecoran pasir (sand casting): pola (kayu, logam, plastik) dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengecoran pasir (sand casting): pola (kayu dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengecoran pasir (sand casting): pola (kayu, logam, plastik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pengecoran pasir (sand casting): pola (kayu, logam, plastik) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pengecoran pasir (sand casting): pola (kayu, logam, plastik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengecoran pasir (sand casting): pola (kayu, logam, plastik) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengecoran pasir (sand casting): pola (kayu, logam, plastik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pengecoran pasir (sand casting): pola (kayu, logam, plastik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pengecoran pasir (sand casting): pola (kayu, logam, plastik), kekeliruan khas pembaca adalah tertukar antara pengecoran pasir (sand casting): pola (kayu dan logam, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1309,7 +1769,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengecoran pasir (sand casting): pola (kayu, logam, plastik) secara tepat dalam rangkaian studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pengecoran pasir (sand casting): pola (kayu dari logam dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1321,19 +1781,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengecoran pasir (sand casting): pola (kayu, logam, plastik) sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — pengecoran pasir (sand casting): pola (kayu; logam; plastik) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pengecoran pasir (sand casting): pola (kayu, logam, plastik) diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengecoran pasir (sand casting): pola (kayu dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada pengecoran pasir (sand casting): pola (kayu, logam, plastik), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pengecoran pasir (sand casting): pola (kayu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pengecoran pasir (sand casting): pola (kayu, logam, plastik) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Ruang subbab sebelumnya ("Penerapan pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengecoran pasir (sand casting): pola (kayu, logam, plastik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengecoran pasir (sand casting): pola (kayu, logam, plastik) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengecoran pasir (sand casting): pola (kayu, logam, plastik)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengecoran pasir (sand casting): pola (kayu, logam, plastik) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1343,7 +1814,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengecoran pasir (sand casting): pola (kayu, logam, plastik) secara tepat dalam rangkaian studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengecoran pasir (sand casting): pola (kayu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1355,19 +1826,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengecoran pasir (sand casting): pola (kayu, logam, plastik) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (pengecoran pasir (sand casting): pola (kayu; logam; plastik)) diurai lebih dulu, sebab kekeliruan pada studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengecoran pasir (sand casting): pola (kayu, logam, plastik) bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengecoran pasir (sand casting): pola (kayu, logam, plastik) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata diambil kasus yang memuat pengecoran pasir (sand casting): pola (kayu, lalu pengecoran pasir (sand casting): pola (kayu, logam, plastik) dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengecoran pasir (sand casting): pola (kayu dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengecoran pasir (sand casting): pola (kayu, logam, plastik) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pengecoran pasir (sand casting): pola (kayu, logam, plastik)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pengecoran pasir (sand casting): pola (kayu, logam, plastik)" sebagai bekal masuk; tanpa bekal itu, pengecoran pasir (sand casting): pola (kayu, logam, plastik) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami core dan chaplet". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: pengecoran pasir (sand casting): pola (kayu, logam, plastik) pada sistem nyata dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1384,7 +1866,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian perbandingan pendekatan dalam memahami core dan chaplet. Pada akhir subbab, pembaca sanggup membedakan core dari chaplet dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami core dan chaplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1396,19 +1878,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami core dan chaplet. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, core dan chaplet meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami core dan chaplet. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami core dan chaplet dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1418,7 +1911,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian perbandingan pendekatan dalam memahami core dan chaplet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai core — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1430,19 +1923,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami core dan chaplet. Ruang subbab sebelumnya ("Pengertian core dan chaplet dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian core dan chaplet dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami core dan chaplet dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada core dan chaplet, kekeliruan khas pembaca adalah tertukar antara core dan chaplet, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1452,7 +1959,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian perbandingan pendekatan dalam memahami core dan chaplet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil core dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1464,19 +1971,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti core dan chaplet sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur core dan chaplet diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi core dan chaplet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus core dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada core dan chaplet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data core yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang core dan chaplet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami core dan chaplet. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar core dan chaplet") dan subbab berikutnya ("Salah tafsir yang lazim mengenai core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil core dan chaplet sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1486,7 +2004,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian perbandingan pendekatan dalam memahami core dan chaplet. Pada akhir subbab, pembaca sanggup membedakan core dari chaplet dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami core dan chaplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1497,19 +2015,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah core dan chaplet, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks core dan chaplet.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada core dan chaplet, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami core dan chaplet yang memuat core: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada core dan chaplet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada core diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada core dan chaplet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami core dan chaplet. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung core dan chaplet") dan subbab berikutnya ("Sejarah singkat pemahaman tentang core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada core dan chaplet ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1519,7 +2051,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian perbandingan pendekatan dalam memahami core dan chaplet. Pada akhir subbab, pembaca sanggup membedakan core dari chaplet dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami core dan chaplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1530,19 +2062,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti core dan chaplet sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur core dan chaplet diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi core dan chaplet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus core dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada core dan chaplet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data core yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang core dan chaplet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami core dan chaplet. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai core dan chaplet") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil core dan chaplet sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1552,7 +2095,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian perbandingan pendekatan dalam memahami core dan chaplet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai core — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1563,19 +2106,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti core dan chaplet sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur core dan chaplet diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi core dan chaplet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus core dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada core dan chaplet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data core yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang core dan chaplet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami core dan chaplet. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami core dan chaplet untuk dipakai pada bab berikutnya, "Teknik analisis terkait urutan pencetakan cetakan pisah". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil core dan chaplet sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada core dan chaplet rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami core dan chaplet. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengerjaan panas di atas suhu rekristalisasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1592,7 +2149,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian teknik analisis terkait urutan pencetakan cetakan pisah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pencetakan cetakan pisah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1602,19 +2159,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pencetakan cetakan pisah dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada urutan pencetakan cetakan pisah bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal urutan pencetakan cetakan pisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait urutan pencetakan cetakan pisah diambil kasus yang memuat urutan pencetakan cetakan pisah, lalu urutan pencetakan cetakan pisah dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pencetakan cetakan pisah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pencetakan cetakan pisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait urutan pencetakan cetakan pisah. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, urutan pencetakan cetakan pisah meletakkan bekal bagi seluruh rangkaian teknik analisis terkait urutan pencetakan cetakan pisah. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait urutan pencetakan cetakan pisah dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada urutan pencetakan cetakan pisah, kekeliruan khas pembaca adalah tertukar antara urutan pencetakan cetakan pisah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1624,7 +2195,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian teknik analisis terkait urutan pencetakan cetakan pisah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pencetakan cetakan pisah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1636,19 +2207,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Mekanisme urutan pencetakan cetakan pisah langkah demi langkah") dan subbab berikutnya ("Penerapan urutan pencetakan cetakan pisah pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme urutan pencetakan cetakan pisah langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan urutan pencetakan cetakan pisah pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1658,7 +2240,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian teknik analisis terkait urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1668,19 +2250,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait urutan pencetakan cetakan pisah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") dan subbab berikutnya ("Pertanyaan terbuka terkait urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada urutan pencetakan cetakan pisah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1690,7 +2286,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian teknik analisis terkait urutan pencetakan cetakan pisah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pencetakan cetakan pisah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1700,19 +2296,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Penerapan urutan pencetakan cetakan pisah pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan urutan pencetakan cetakan pisah pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1722,7 +2329,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian teknik analisis terkait urutan pencetakan cetakan pisah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan pencetakan cetakan pisah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1732,19 +2339,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait urutan pencetakan cetakan pisah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait urutan pencetakan cetakan pisah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1754,7 +2372,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian teknik analisis terkait urutan pencetakan cetakan pisah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan pencetakan cetakan pisah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1764,19 +2382,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pencetakan cetakan pisah dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada urutan pencetakan cetakan pisah bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal urutan pencetakan cetakan pisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait urutan pencetakan cetakan pisah diambil kasus yang memuat urutan pencetakan cetakan pisah, lalu urutan pencetakan cetakan pisah dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pencetakan cetakan pisah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pencetakan cetakan pisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait urutan pencetakan cetakan pisah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait urutan pencetakan cetakan pisah untuk dipakai pada bab berikutnya, "Model teoretis untuk ekonomis untuk batch kecil". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait urutan pencetakan cetakan pisah dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada urutan pencetakan cetakan pisah, kekeliruan khas pembaca adalah tertukar antara urutan pencetakan cetakan pisah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1793,7 +2425,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian model teoretis untuk ekonomis untuk batch kecil. Pada akhir subbab, pembaca sanggup membedakan ekonomis untuk batch kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk ekonomis untuk batch kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1804,19 +2436,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ekonomis untuk batch kecil dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (ekonomis untuk batch kecil) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk ekonomis untuk batch kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ekonomis untuk batch kecil bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ekonomis untuk batch kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk ekonomis untuk batch kecil diambil kasus yang memuat ekonomis untuk batch kecil, lalu ekonomis untuk batch kecil dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekonomis untuk batch kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ekonomis untuk batch kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk ekonomis untuk batch kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme ekonomis untuk batch kecil langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, ekonomis untuk batch kecil meletakkan bekal bagi seluruh rangkaian model teoretis untuk ekonomis untuk batch kecil. Ke depan, hasilnya diteruskan ke "Mekanisme ekonomis untuk batch kecil langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk ekonomis untuk batch kecil dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1826,7 +2469,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian model teoretis untuk ekonomis untuk batch kecil. Pada akhir subbab, pembaca sanggup membedakan ekonomis untuk batch kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk ekonomis untuk batch kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1836,19 +2479,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah ekonomis untuk batch kecil, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekonomis untuk batch kecil.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekonomis untuk batch kecil, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk ekonomis untuk batch kecil yang memuat ekonomis untuk batch kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada ekonomis untuk batch kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekonomis untuk batch kecil diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekonomis untuk batch kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk ekonomis untuk batch kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ekonomis untuk batch kecil dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan ekonomis untuk batch kecil pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian ekonomis untuk batch kecil dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ekonomis untuk batch kecil pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada ekonomis untuk batch kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas susut dan gas adalah cacat cor utama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1858,7 +2515,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian model teoretis untuk ekonomis untuk batch kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekonomis untuk batch kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1868,19 +2525,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ekonomis untuk batch kecil dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ekonomis untuk batch kecil bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ekonomis untuk batch kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk ekonomis untuk batch kecil diambil kasus yang memuat ekonomis untuk batch kecil, lalu ekonomis untuk batch kecil dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekonomis untuk batch kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ekonomis untuk batch kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk ekonomis untuk batch kecil. Ruang subbab sebelumnya ("Mekanisme ekonomis untuk batch kecil langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ekonomis untuk batch kecil langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk ekonomis untuk batch kecil dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada ekonomis untuk batch kecil, kekeliruan khas pembaca adalah tertukar antara ekonomis untuk batch kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1890,7 +2561,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian model teoretis untuk ekonomis untuk batch kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekonomis untuk batch kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1900,19 +2571,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti ekonomis untuk batch kecil sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur ekonomis untuk batch kecil diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi ekonomis untuk batch kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekonomis untuk batch kecil dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada ekonomis untuk batch kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data ekonomis untuk batch kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang ekonomis untuk batch kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ekonomis untuk batch kecil. Ruang subbab sebelumnya ("Penerapan ekonomis untuk batch kecil pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan ekonomis untuk batch kecil pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekonomis untuk batch kecil sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada ekonomis untuk batch kecil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk ekonomis untuk batch kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengerjaan panas di atas suhu rekristalisasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1922,7 +2607,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian model teoretis untuk ekonomis untuk batch kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekonomis untuk batch kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1932,19 +2617,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ekonomis untuk batch kecil dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ekonomis untuk batch kecil bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ekonomis untuk batch kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk ekonomis untuk batch kecil diambil kasus yang memuat ekonomis untuk batch kecil, lalu ekonomis untuk batch kecil dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekonomis untuk batch kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ekonomis untuk batch kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ekonomis untuk batch kecil. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekonomis untuk batch kecil") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekonomis untuk batch kecil" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk ekonomis untuk batch kecil dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1954,7 +2650,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian model teoretis untuk ekonomis untuk batch kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekonomis untuk batch kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1964,19 +2660,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah ekonomis untuk batch kecil, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (ekonomis untuk batch kecil) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk ekonomis untuk batch kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekonomis untuk batch kecil.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekonomis untuk batch kecil, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk ekonomis untuk batch kecil yang memuat ekonomis untuk batch kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada ekonomis untuk batch kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekonomis untuk batch kecil diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekonomis untuk batch kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ekonomis untuk batch kecil. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ekonomis untuk batch kecil") dan subbab berikutnya ("Sintesis sementara mengenai ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ekonomis untuk batch kecil" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada ekonomis untuk batch kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas susut dan gas adalah cacat cor utama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1986,7 +2696,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian model teoretis untuk ekonomis untuk batch kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekonomis untuk batch kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1996,19 +2706,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti ekonomis untuk batch kecil sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur ekonomis untuk batch kecil diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi ekonomis untuk batch kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekonomis untuk batch kecil dari awal sampai akhir: rumusan soal, penerapan pakem riser memberi makan penyusutan; gating mengatur aliran pada ekonomis untuk batch kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data ekonomis untuk batch kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang ekonomis untuk batch kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk ekonomis untuk batch kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ekonomis untuk batch kecil" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk ekonomis untuk batch kecil untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang urutan pencetakan cetakan pisah". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekonomis untuk batch kecil sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2025,7 +2746,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2036,19 +2757,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pencetakan cetakan pisah dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada urutan pencetakan cetakan pisah bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal urutan pencetakan cetakan pisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang urutan pencetakan cetakan pisah diambil kasus yang memuat urutan pencetakan cetakan pisah, lalu urutan pencetakan cetakan pisah dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pencetakan cetakan pisah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pencetakan cetakan pisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang urutan pencetakan cetakan pisah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, urutan pencetakan cetakan pisah meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang urutan pencetakan cetakan pisah dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2058,7 +2790,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2069,19 +2801,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Pengertian urutan pencetakan cetakan pisah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme urutan pencetakan cetakan pisah langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian urutan pencetakan cetakan pisah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme urutan pencetakan cetakan pisah langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada urutan pencetakan cetakan pisah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2091,7 +2837,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pencetakan cetakan pisah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2101,19 +2847,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah") dan subbab berikutnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada urutan pencetakan cetakan pisah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2123,7 +2883,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2135,19 +2895,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Mekanisme urutan pencetakan cetakan pisah langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme urutan pencetakan cetakan pisah langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2157,7 +2928,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2168,19 +2939,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pencetakan cetakan pisah dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada urutan pencetakan cetakan pisah bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal urutan pencetakan cetakan pisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang urutan pencetakan cetakan pisah diambil kasus yang memuat urutan pencetakan cetakan pisah, lalu urutan pencetakan cetakan pisah dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pencetakan cetakan pisah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pencetakan cetakan pisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang urutan pencetakan cetakan pisah dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2190,7 +2972,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan pencetakan cetakan pisah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2200,19 +2982,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada urutan pencetakan cetakan pisah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2222,7 +3018,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2232,19 +3028,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang urutan pencetakan cetakan pisah untuk dipakai pada bab berikutnya, "Teknik analisis terkait ekonomis untuk batch kecil". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2261,7 +3068,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian teknik analisis terkait ekonomis untuk batch kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekonomis untuk batch kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2272,19 +3079,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti ekonomis untuk batch kecil sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur ekonomis untuk batch kecil diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi ekonomis untuk batch kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekonomis untuk batch kecil dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada ekonomis untuk batch kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data ekonomis untuk batch kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang ekonomis untuk batch kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait ekonomis untuk batch kecil. Ruang subbab berikutnya ("Mekanisme ekonomis untuk batch kecil langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, ekonomis untuk batch kecil meletakkan bekal bagi seluruh rangkaian teknik analisis terkait ekonomis untuk batch kecil. Ke depan, hasilnya diteruskan ke "Mekanisme ekonomis untuk batch kecil langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekonomis untuk batch kecil sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2294,7 +3112,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian teknik analisis terkait ekonomis untuk batch kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekonomis untuk batch kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2304,19 +3122,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ekonomis untuk batch kecil dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (ekonomis untuk batch kecil) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait ekonomis untuk batch kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ekonomis untuk batch kecil bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ekonomis untuk batch kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait ekonomis untuk batch kecil diambil kasus yang memuat ekonomis untuk batch kecil, lalu ekonomis untuk batch kecil dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekonomis untuk batch kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ekonomis untuk batch kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait ekonomis untuk batch kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ekonomis untuk batch kecil dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian ekonomis untuk batch kecil dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait ekonomis untuk batch kecil dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada ekonomis untuk batch kecil, kekeliruan khas pembaca adalah tertukar antara ekonomis untuk batch kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2326,7 +3158,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian teknik analisis terkait ekonomis untuk batch kecil. Pada akhir subbab, pembaca sanggup membedakan ekonomis untuk batch kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait ekonomis untuk batch kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2338,19 +3170,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah ekonomis untuk batch kecil, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekonomis untuk batch kecil.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekonomis untuk batch kecil, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait ekonomis untuk batch kecil yang memuat ekonomis untuk batch kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada ekonomis untuk batch kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekonomis untuk batch kecil diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekonomis untuk batch kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait ekonomis untuk batch kecil. Ruang subbab sebelumnya ("Mekanisme ekonomis untuk batch kecil langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ekonomis untuk batch kecil langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2360,7 +3203,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian teknik analisis terkait ekonomis untuk batch kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekonomis untuk batch kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2371,19 +3214,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ekonomis untuk batch kecil dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — ekonomis untuk batch kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait ekonomis untuk batch kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ekonomis untuk batch kecil bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ekonomis untuk batch kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait ekonomis untuk batch kecil diambil kasus yang memuat ekonomis untuk batch kecil, lalu ekonomis untuk batch kecil dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekonomis untuk batch kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ekonomis untuk batch kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait ekonomis untuk batch kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ekonomis untuk batch kecil") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ekonomis untuk batch kecil" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait ekonomis untuk batch kecil dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2393,7 +3247,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian teknik analisis terkait ekonomis untuk batch kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekonomis untuk batch kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2403,19 +3257,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ekonomis untuk batch kecil dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ekonomis untuk batch kecil bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ekonomis untuk batch kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait ekonomis untuk batch kecil diambil kasus yang memuat ekonomis untuk batch kecil, lalu ekonomis untuk batch kecil dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekonomis untuk batch kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ekonomis untuk batch kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait ekonomis untuk batch kecil. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ekonomis untuk batch kecil") dan subbab berikutnya ("Pertanyaan terbuka terkait ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ekonomis untuk batch kecil" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ekonomis untuk batch kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait ekonomis untuk batch kecil dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada ekonomis untuk batch kecil, kekeliruan khas pembaca adalah tertukar antara ekonomis untuk batch kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2425,7 +3293,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekonomis untuk batch kecil secara tepat dalam rangkaian teknik analisis terkait ekonomis untuk batch kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekonomis untuk batch kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2435,19 +3303,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ekonomis untuk batch kecil dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — ekonomis untuk batch kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait ekonomis untuk batch kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ekonomis untuk batch kecil bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ekonomis untuk batch kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait ekonomis untuk batch kecil diambil kasus yang memuat ekonomis untuk batch kecil, lalu ekonomis untuk batch kecil dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekonomis untuk batch kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ekonomis untuk batch kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait ekonomis untuk batch kecil. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekonomis untuk batch kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekonomis untuk batch kecil" sebagai bekal masuk; tanpa bekal itu, ekonomis untuk batch kecil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait ekonomis untuk batch kecil untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang sistem gating dan riser". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait ekonomis untuk batch kecil dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2464,7 +3343,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian batas keabsahan uraian tentang sistem gating dan riser. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2475,19 +3354,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem gating dan riser, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang sistem gating dan riser umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem gating dan riser.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem gating dan riser, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang sistem gating dan riser yang memuat sistem gating: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada sistem gating dan riser baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem gating diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem gating dan riser, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang sistem gating dan riser. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sistem gating dan riser meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang sistem gating dan riser. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sistem gating dan riser ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas susut dan gas adalah cacat cor utama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2497,7 +3390,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian batas keabsahan uraian tentang sistem gating dan riser. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem gating — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2509,19 +3402,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sistem gating; riser — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang sistem gating dan riser. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang sistem gating dan riser dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sistem gating dan riser langkah demi langkah") dan subbab berikutnya ("Penerapan sistem gating dan riser pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sistem gating dan riser langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sistem gating dan riser pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2531,7 +3435,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian batas keabsahan uraian tentang sistem gating dan riser. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2542,19 +3446,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang sistem gating dan riser umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang sistem gating dan riser. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sistem gating dan riser") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang sistem gating dan riser dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sistem gating dan riser, kekeliruan khas pembaca adalah tertukar antara sistem gating dan riser, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2564,7 +3482,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian batas keabsahan uraian tentang sistem gating dan riser. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2575,19 +3493,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sistem gating; riser — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang sistem gating dan riser. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang sistem gating dan riser. Ruang subbab sebelumnya ("Penerapan sistem gating dan riser pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem gating dan riser pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2597,7 +3526,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian batas keabsahan uraian tentang sistem gating dan riser. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2608,19 +3537,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — sistem gating; riser — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang sistem gating dan riser, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang sistem gating dan riser dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sistem gating dan riser") dan subbab berikutnya ("Sintesis sementara mengenai sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2630,7 +3570,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian batas keabsahan uraian tentang sistem gating dan riser. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem gating — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2641,19 +3581,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sistem gating; riser — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang sistem gating dan riser. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang sistem gating dan riser dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang sistem gating dan riser untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang core dan chaplet". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2670,7 +3621,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian salah tafsir yang lazim tentang core dan chaplet. Pada akhir subbab, pembaca sanggup membedakan core dari chaplet dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang core dan chaplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2682,19 +3633,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — core; chaplet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang core dan chaplet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang core dan chaplet. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, core dan chaplet meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang core dan chaplet. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang core dan chaplet dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada core dan chaplet, kekeliruan khas pembaca adalah tertukar antara core dan chaplet, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2704,7 +3669,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian salah tafsir yang lazim tentang core dan chaplet. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok core tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2716,19 +3681,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Istilah penyusunnya — core; chaplet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang core dan chaplet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang core dan chaplet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar core dan chaplet") dan subbab berikutnya ("Batas keabsahan dan kegagalan model core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang core dan chaplet dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2738,7 +3714,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian salah tafsir yang lazim tentang core dan chaplet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil core dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2750,19 +3726,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang core dan chaplet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung core dan chaplet") dan subbab berikutnya ("Pertanyaan terbuka terkait core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang core dan chaplet dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2772,7 +3759,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian salah tafsir yang lazim tentang core dan chaplet. Pada akhir subbab, pembaca sanggup membedakan core dari chaplet dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang core dan chaplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2783,19 +3770,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti core dan chaplet sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur core dan chaplet diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi core dan chaplet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus core dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada core dan chaplet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data core yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang core dan chaplet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang core dan chaplet. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model core dan chaplet") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil core dan chaplet sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2805,7 +3803,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian salah tafsir yang lazim tentang core dan chaplet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil core dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2816,19 +3814,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah core dan chaplet, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks core dan chaplet.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada core dan chaplet, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang core dan chaplet yang memuat core: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada core dan chaplet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada core diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada core dan chaplet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang core dan chaplet. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang core dan chaplet untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang jenis pasir cetak dan binder". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada core dan chaplet ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengerjaan panas di atas suhu rekristalisasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2845,7 +3857,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis pasir cetak dan binder secara tepat dalam rangkaian salah tafsir yang lazim tentang jenis pasir cetak dan binder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jenis pasir cetak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2857,19 +3869,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis pasir cetak dan binder, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (jenis pasir cetak; binder) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang jenis pasir cetak dan binder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis pasir cetak dan binder.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis pasir cetak dan binder, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang jenis pasir cetak dan binder yang memuat jenis pasir cetak: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada jenis pasir cetak dan binder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis pasir cetak diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis pasir cetak dan binder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar jenis pasir cetak dan binder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, jenis pasir cetak dan binder meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang jenis pasir cetak dan binder. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar jenis pasir cetak dan binder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2879,7 +3902,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis pasir cetak dan binder secara tepat dalam rangkaian salah tafsir yang lazim tentang jenis pasir cetak dan binder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jenis pasir cetak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2891,19 +3914,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti jenis pasir cetak dan binder sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — jenis pasir cetak; binder — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur jenis pasir cetak dan binder diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi jenis pasir cetak dan binder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jenis pasir cetak dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada jenis pasir cetak dan binder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data jenis pasir cetak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang jenis pasir cetak dan binder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Ruang subbab sebelumnya ("Pengertian jenis pasir cetak dan binder dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme jenis pasir cetak dan binder langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian jenis pasir cetak dan binder dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, jenis pasir cetak dan binder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme jenis pasir cetak dan binder langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jenis pasir cetak dan binder sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada jenis pasir cetak dan binder rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2913,7 +3950,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis pasir cetak dan binder secara tepat dalam rangkaian salah tafsir yang lazim tentang jenis pasir cetak dan binder. Pada akhir subbab, pembaca sanggup membedakan jenis pasir cetak dari binder dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2924,19 +3961,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis pasir cetak dan binder, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — jenis pasir cetak; binder — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis pasir cetak dan binder.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis pasir cetak dan binder, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang jenis pasir cetak dan binder yang memuat jenis pasir cetak: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada jenis pasir cetak dan binder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis pasir cetak diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis pasir cetak dan binder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar jenis pasir cetak dan binder") dan subbab berikutnya ("Bukti, data, dan contoh pendukung jenis pasir cetak dan binder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar jenis pasir cetak dan binder" sebagai bekal masuk; tanpa bekal itu, jenis pasir cetak dan binder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung jenis pasir cetak dan binder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada jenis pasir cetak dan binder ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2946,7 +3997,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis pasir cetak dan binder secara tepat dalam rangkaian salah tafsir yang lazim tentang jenis pasir cetak dan binder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis pasir cetak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2958,19 +4009,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis pasir cetak dan binder, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — jenis pasir cetak; binder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang jenis pasir cetak dan binder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis pasir cetak dan binder.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis pasir cetak dan binder, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang jenis pasir cetak dan binder yang memuat jenis pasir cetak: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada jenis pasir cetak dan binder baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis pasir cetak diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis pasir cetak dan binder, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang jenis pasir cetak dan binder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme jenis pasir cetak dan binder langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model jenis pasir cetak dan binder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme jenis pasir cetak dan binder langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, jenis pasir cetak dan binder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model jenis pasir cetak dan binder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2980,7 +4042,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis pasir cetak dan binder secara tepat dalam rangkaian salah tafsir yang lazim tentang jenis pasir cetak dan binder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jenis pasir cetak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2992,19 +4054,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: jenis pasir cetak dan binder dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (jenis pasir cetak; binder) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang jenis pasir cetak dan binder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada jenis pasir cetak dan binder bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal jenis pasir cetak dan binder dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang jenis pasir cetak dan binder diambil kasus yang memuat jenis pasir cetak, lalu jenis pasir cetak dan binder dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis pasir cetak dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis pasir cetak dan binder harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung jenis pasir cetak dan binder") dan subbab berikutnya ("Pertanyaan terbuka terkait jenis pasir cetak dan binder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung jenis pasir cetak dan binder" sebagai bekal masuk; tanpa bekal itu, jenis pasir cetak dan binder kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait jenis pasir cetak dan binder", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang jenis pasir cetak dan binder dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3014,7 +4087,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis pasir cetak dan binder secara tepat dalam rangkaian salah tafsir yang lazim tentang jenis pasir cetak dan binder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis pasir cetak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3025,19 +4098,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti jenis pasir cetak dan binder sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — jenis pasir cetak; binder — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang jenis pasir cetak dan binder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur jenis pasir cetak dan binder diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi jenis pasir cetak dan binder pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jenis pasir cetak dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada jenis pasir cetak dan binder, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data jenis pasir cetak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang jenis pasir cetak dan binder dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang jenis pasir cetak dan binder. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model jenis pasir cetak dan binder") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model jenis pasir cetak dan binder" sebagai bekal masuk; tanpa bekal itu, jenis pasir cetak dan binder kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang jenis pasir cetak dan binder untuk dipakai pada bab berikutnya, "Pencetakan manual versus mesin". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jenis pasir cetak dan binder sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3054,7 +4138,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3065,19 +4149,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — pencetakan manual versus mesin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pencetakan manual versus mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pencetakan manual versus mesin meletakkan bekal bagi seluruh rangkaian pencetakan manual versus mesin. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pencetakan manual versus mesin dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3087,7 +4182,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pencetakan manual versus mesin. Pada akhir subbab, pembaca sanggup membedakan pencetakan manual versus mesin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pencetakan manual versus mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3099,19 +4194,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pencetakan manual versus mesin dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pencetakan manual versus mesin pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencetakan manual versus mesin dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pencetakan manual versus mesin pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3121,7 +4227,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pencetakan manual versus mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan manual versus mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3131,19 +4237,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pencetakan manual versus mesin. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pencetakan manual versus mesin") dan subbab berikutnya ("Pertanyaan terbuka terkait pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pencetakan manual versus mesin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pencetakan manual versus mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3153,7 +4273,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pencetakan manual versus mesin. Pada akhir subbab, pembaca sanggup membedakan pencetakan manual versus mesin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pencetakan manual versus mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3163,19 +4283,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pencetakan manual versus mesin. Ruang subbab sebelumnya ("Penerapan pencetakan manual versus mesin pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencetakan manual versus mesin pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pencetakan manual versus mesin dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3185,7 +4316,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pencetakan manual versus mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencetakan manual versus mesin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3195,19 +4326,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencetakan manual versus mesin") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pencetakan manual versus mesin dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3217,7 +4359,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pencetakan manual versus mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan manual versus mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3227,19 +4369,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pencetakan manual versus mesin. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pencetakan manual versus mesin untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang sistem gating dan riser". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3256,7 +4409,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian salah tafsir yang lazim tentang sistem gating dan riser. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem gating — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3268,19 +4421,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — sistem gating; riser — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sistem gating dan riser, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang sistem gating dan riser. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sistem gating dan riser meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang sistem gating dan riser. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sistem gating dan riser rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang sistem gating dan riser. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem die casting: siklus detik sampai menit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3290,7 +4457,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian salah tafsir yang lazim tentang sistem gating dan riser. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3302,19 +4469,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sistem gating; riser — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang sistem gating dan riser. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang sistem gating dan riser dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem gating dan riser") dan subbab berikutnya ("Penerapan sistem gating dan riser pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sistem gating dan riser pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang sistem gating dan riser dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3324,7 +4502,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian salah tafsir yang lazim tentang sistem gating dan riser. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem gating dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3335,19 +4513,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — sistem gating; riser — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sistem gating dan riser, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang sistem gating dan riser. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sistem gating dan riser") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang sistem gating dan riser dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sistem gating dan riser, kekeliruan khas pembaca adalah tertukar antara sistem gating dan riser, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3357,7 +4549,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian salah tafsir yang lazim tentang sistem gating dan riser. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem gating dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3369,19 +4561,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sistem gating dan riser umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang sistem gating dan riser. Ruang subbab sebelumnya ("Penerapan sistem gating dan riser pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem gating dan riser pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang sistem gating dan riser dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3391,7 +4594,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian salah tafsir yang lazim tentang sistem gating dan riser. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem gating tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3402,19 +4605,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sistem gating dan riser umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang sistem gating dan riser. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sistem gating dan riser") dan subbab berikutnya ("Sintesis sementara mengenai sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang sistem gating dan riser dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sistem gating dan riser, kekeliruan khas pembaca adalah tertukar antara sistem gating dan riser, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3424,7 +4641,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian salah tafsir yang lazim tentang sistem gating dan riser. Pada akhir subbab, pembaca sanggup membedakan sistem gating dari riser dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang sistem gating dan riser.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3435,19 +4652,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem gating dan riser, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sistem gating dan riser umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem gating dan riser.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem gating dan riser, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang sistem gating dan riser yang memuat sistem gating: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada sistem gating dan riser baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem gating diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem gating dan riser, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang sistem gating dan riser dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang sistem gating dan riser untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar core dan chaplet". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3464,7 +4692,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian pertanyaan terbuka seputar core dan chaplet. Pada akhir subbab, pembaca sanggup membedakan core dari chaplet dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar core dan chaplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3476,19 +4704,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar core dan chaplet dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme core dan chaplet langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, core dan chaplet meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar core dan chaplet. Ke depan, hasilnya diteruskan ke "Mekanisme core dan chaplet langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar core dan chaplet dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada core dan chaplet, kekeliruan khas pembaca adalah tertukar antara core dan chaplet, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3498,7 +4740,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian pertanyaan terbuka seputar core dan chaplet. Pada akhir subbab, pembaca sanggup membedakan core dari chaplet dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar core dan chaplet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3509,19 +4751,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar core dan chaplet. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar core dan chaplet") dan subbab berikutnya ("Penerapan core dan chaplet pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan core dan chaplet pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar core dan chaplet dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada core dan chaplet, kekeliruan khas pembaca adalah tertukar antara core dan chaplet, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3531,7 +4787,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian pertanyaan terbuka seputar core dan chaplet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil core dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3542,19 +4798,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah core dan chaplet, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks core dan chaplet.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada core dan chaplet, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar core dan chaplet yang memuat core: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada core dan chaplet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada core diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada core dan chaplet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar core dan chaplet. Ruang subbab sebelumnya ("Mekanisme core dan chaplet langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme core dan chaplet langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada core dan chaplet ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deep drawing dan ekstrusi membentuk profil panjang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3564,7 +4834,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian pertanyaan terbuka seputar core dan chaplet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai core — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3575,19 +4845,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — core; chaplet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar core dan chaplet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar core dan chaplet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan core dan chaplet pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan core dan chaplet pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar core dan chaplet dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada core dan chaplet, kekeliruan khas pembaca adalah tertukar antara core dan chaplet, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3597,7 +4881,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian pertanyaan terbuka seputar core dan chaplet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai core — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3608,19 +4892,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah core dan chaplet, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Istilah penyusunnya — core; chaplet — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar core dan chaplet. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks core dan chaplet.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada core dan chaplet, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar core dan chaplet yang memuat core: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada core dan chaplet baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada core diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada core dan chaplet, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar core dan chaplet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar core dan chaplet untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan core dan chaplet". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3637,7 +4932,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian contoh penerapan gagasan core dan chaplet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil core dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3649,19 +4944,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti core dan chaplet sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur core dan chaplet diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi core dan chaplet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus core dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada core dan chaplet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data core yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang core dan chaplet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan core dan chaplet. Ruang subbab berikutnya ("Penerapan core dan chaplet pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, core dan chaplet meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan core dan chaplet. Ke depan, hasilnya diteruskan ke "Penerapan core dan chaplet pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil core dan chaplet sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada core dan chaplet rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan core dan chaplet. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengerjaan panas di atas suhu rekristalisasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3671,7 +4980,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian contoh penerapan gagasan core dan chaplet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai core — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3682,19 +4991,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti core dan chaplet sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur core dan chaplet diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi core dan chaplet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus core dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada core dan chaplet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data core yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang core dan chaplet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan core dan chaplet. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar core dan chaplet") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil core dan chaplet sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada core dan chaplet rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan core dan chaplet. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3704,7 +5027,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian contoh penerapan gagasan core dan chaplet. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil core dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3715,19 +5038,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pengerjaan panas di atas suhu rekristalisasi. Unsur istilah yang menyusunnya (core; chaplet) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan core dan chaplet umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan core dan chaplet dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan core dan chaplet pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan core dan chaplet pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan core dan chaplet dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada core dan chaplet, kekeliruan khas pembaca adalah tertukar antara core dan chaplet, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3737,7 +5074,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian contoh penerapan gagasan core dan chaplet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai core — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3748,19 +5085,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti core dan chaplet sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur core dan chaplet diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi core dan chaplet pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus core dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada core dan chaplet, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data core yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang core dan chaplet dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan core dan chaplet. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan core dan chaplet") dan subbab berikutnya ("Sintesis sementara mengenai core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai core dan chaplet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil core dan chaplet sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3770,7 +5118,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan core dan chaplet secara tepat dalam rangkaian contoh penerapan gagasan core dan chaplet. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai core — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3781,19 +5129,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: core dan chaplet dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — core; chaplet — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan core dan chaplet, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada core dan chaplet bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal core dan chaplet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan core dan chaplet diambil kasus yang memuat core, lalu core dan chaplet dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data core dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga core dan chaplet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan core dan chaplet. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam core dan chaplet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam core dan chaplet" sebagai bekal masuk; tanpa bekal itu, core dan chaplet kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan core dan chaplet untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pencetakan manual versus mesin". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan core dan chaplet dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3810,7 +5169,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencetakan manual versus mesin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3820,19 +5179,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pencetakan manual versus mesin, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencetakan manual versus mesin.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencetakan manual versus mesin, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pencetakan manual versus mesin yang memuat pencetakan manual versus mesin: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada pencetakan manual versus mesin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencetakan manual versus mesin diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencetakan manual versus mesin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan pencetakan manual versus mesin pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pencetakan manual versus mesin meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Ke depan, hasilnya diteruskan ke "Penerapan pencetakan manual versus mesin pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada pencetakan manual versus mesin ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (riser memberi makan penyusutan; gating mengatur aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3842,7 +5215,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3852,19 +5225,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pencetakan manual versus mesin langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pencetakan manual versus mesin langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pencetakan manual versus mesin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pencetakan manual versus mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3874,7 +5261,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Pada akhir subbab, pembaca sanggup membedakan pencetakan manual versus mesin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pencetakan manual versus mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3885,19 +5272,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pencetakan manual versus mesin pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencetakan manual versus mesin pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pencetakan manual versus mesin dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3907,7 +5305,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan manual versus mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3917,19 +5315,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pencetakan manual versus mesin") dan subbab berikutnya ("Pertanyaan terbuka terkait pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pencetakan manual versus mesin dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pencetakan manual versus mesin, kekeliruan khas pembaca adalah tertukar antara pencetakan manual versus mesin dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3939,7 +5351,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan manual versus mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3949,19 +5361,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pencetakan manual versus mesin. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pencetakan manual versus mesin") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pencetakan manual versus mesin dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3971,7 +5394,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3981,19 +5404,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pencetakan manual versus mesin dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — pencetakan manual versus mesin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pencetakan manual versus mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pencetakan manual versus mesin bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pencetakan manual versus mesin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pencetakan manual versus mesin diambil kasus yang memuat pencetakan manual versus mesin, lalu pencetakan manual versus mesin dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencetakan manual versus mesin dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pencetakan manual versus mesin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pencetakan manual versus mesin. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencetakan manual versus mesin") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pencetakan manual versus mesin dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4003,7 +5437,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian contoh penerapan gagasan pencetakan manual versus mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan manual versus mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4013,19 +5447,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — pencetakan manual versus mesin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pencetakan manual versus mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pencetakan manual versus mesin. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pencetakan manual versus mesin untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang urutan pencetakan cetakan pisah". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pencetakan manual versus mesin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pencetakan manual versus mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4042,7 +5490,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan pencetakan cetakan pisah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4053,19 +5501,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, urutan pencetakan cetakan pisah meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4075,7 +5534,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4087,19 +5546,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — urutan pencetakan cetakan pisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang urutan pencetakan cetakan pisah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Pengertian urutan pencetakan cetakan pisah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan urutan pencetakan cetakan pisah pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian urutan pencetakan cetakan pisah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan urutan pencetakan cetakan pisah pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4109,7 +5579,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan pencetakan cetakan pisah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4119,19 +5589,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti urutan pencetakan cetakan pisah sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur urutan pencetakan cetakan pisah diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi urutan pencetakan cetakan pisah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pencetakan cetakan pisah dari awal sampai akhir: rumusan soal, penerapan pakem riser memberi makan penyusutan; gating mengatur aliran pada urutan pencetakan cetakan pisah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data urutan pencetakan cetakan pisah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang urutan pencetakan cetakan pisah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pencetakan cetakan pisah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada urutan pencetakan cetakan pisah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4141,7 +5625,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Pada akhir subbab, pembaca sanggup membedakan urutan pencetakan cetakan pisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4152,19 +5636,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pencetakan cetakan pisah, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Istilah penyusunnya — urutan pencetakan cetakan pisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pencetakan cetakan pisah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pencetakan cetakan pisah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang urutan pencetakan cetakan pisah yang memuat urutan pencetakan cetakan pisah: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada urutan pencetakan cetakan pisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pencetakan cetakan pisah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pencetakan cetakan pisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Penerapan urutan pencetakan cetakan pisah pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan urutan pencetakan cetakan pisah pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai urutan pencetakan cetakan pisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4174,7 +5669,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pencetakan cetakan pisah secara tepat dalam rangkaian salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pencetakan cetakan pisah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4184,19 +5679,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: urutan pencetakan cetakan pisah dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (urutan pencetakan cetakan pisah) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang urutan pencetakan cetakan pisah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada urutan pencetakan cetakan pisah bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal urutan pencetakan cetakan pisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang urutan pencetakan cetakan pisah diambil kasus yang memuat urutan pencetakan cetakan pisah, lalu urutan pencetakan cetakan pisah dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan pencetakan cetakan pisah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan pencetakan cetakan pisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang urutan pencetakan cetakan pisah. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model urutan pencetakan cetakan pisah" sebagai bekal masuk; tanpa bekal itu, urutan pencetakan cetakan pisah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang urutan pencetakan cetakan pisah untuk dipakai pada bab berikutnya, "Pendalaman: pencetakan manual versus mesin". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang urutan pencetakan cetakan pisah dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4213,7 +5719,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pendalaman: pencetakan manual versus mesin. Pada akhir subbab, pembaca sanggup membedakan pencetakan manual versus mesin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: pencetakan manual versus mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4224,19 +5730,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada pendalaman: pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pencetakan manual versus mesin langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pencetakan manual versus mesin meletakkan bekal bagi seluruh rangkaian pendalaman: pencetakan manual versus mesin. Ke depan, hasilnya diteruskan ke "Mekanisme pencetakan manual versus mesin langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4246,7 +5763,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pendalaman: pencetakan manual versus mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan manual versus mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4256,19 +5773,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (pencetakan manual versus mesin) diurai lebih dulu, sebab kekeliruan pada pendalaman: pencetakan manual versus mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: pencetakan manual versus mesin. Ruang subbab sebelumnya ("Pengertian pencetakan manual versus mesin dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pencetakan manual versus mesin pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencetakan manual versus mesin dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pencetakan manual versus mesin pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pencetakan manual versus mesin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: pencetakan manual versus mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengerjaan panas di atas suhu rekristalisasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4278,7 +5809,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pendalaman: pencetakan manual versus mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencetakan manual versus mesin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4288,19 +5819,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pencetakan manual versus mesin, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencetakan manual versus mesin.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencetakan manual versus mesin, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: pencetakan manual versus mesin yang memuat pencetakan manual versus mesin: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada pencetakan manual versus mesin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencetakan manual versus mesin diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencetakan manual versus mesin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: pencetakan manual versus mesin. Ruang subbab sebelumnya ("Mekanisme pencetakan manual versus mesin langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pencetakan manual versus mesin langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada pencetakan manual versus mesin ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (riser memberi makan penyusutan; gating mengatur aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4310,7 +5855,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pendalaman: pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4321,19 +5866,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pencetakan manual versus mesin sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — pencetakan manual versus mesin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: pencetakan manual versus mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pencetakan manual versus mesin diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pencetakan manual versus mesin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencetakan manual versus mesin dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada pencetakan manual versus mesin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pencetakan manual versus mesin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pencetakan manual versus mesin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: pencetakan manual versus mesin. Ruang subbab sebelumnya ("Penerapan pencetakan manual versus mesin pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencetakan manual versus mesin pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencetakan manual versus mesin sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4343,7 +5899,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pendalaman: pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4353,19 +5909,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pencetakan manual versus mesin, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — pencetakan manual versus mesin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: pencetakan manual versus mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencetakan manual versus mesin.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencetakan manual versus mesin, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: pencetakan manual versus mesin yang memuat pencetakan manual versus mesin: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada pencetakan manual versus mesin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencetakan manual versus mesin diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencetakan manual versus mesin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pencetakan manual versus mesin") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada pencetakan manual versus mesin ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4375,7 +5945,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pendalaman: pencetakan manual versus mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencetakan manual versus mesin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4385,19 +5955,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pencetakan manual versus mesin, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencetakan manual versus mesin.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencetakan manual versus mesin, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: pencetakan manual versus mesin yang memuat pencetakan manual versus mesin: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada pencetakan manual versus mesin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencetakan manual versus mesin diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencetakan manual versus mesin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: pencetakan manual versus mesin. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pencetakan manual versus mesin") dan subbab berikutnya ("Sintesis sementara mengenai pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pencetakan manual versus mesin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4407,7 +5988,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencetakan manual versus mesin secara tepat dalam rangkaian pendalaman: pencetakan manual versus mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencetakan manual versus mesin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4417,19 +5998,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pencetakan manual versus mesin, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — pencetakan manual versus mesin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: pencetakan manual versus mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencetakan manual versus mesin.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencetakan manual versus mesin, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: pencetakan manual versus mesin yang memuat pencetakan manual versus mesin: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada pencetakan manual versus mesin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencetakan manual versus mesin diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencetakan manual versus mesin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: pencetakan manual versus mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pencetakan manual versus mesin" sebagai bekal masuk; tanpa bekal itu, pencetakan manual versus mesin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: pencetakan manual versus mesin untuk dipakai pada bab berikutnya, "Model teoretis untuk sistem gating dan riser". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4446,7 +6038,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian model teoretis untuk sistem gating dan riser. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem gating — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4458,19 +6050,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sistem gating dan riser sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sistem gating; riser — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk sistem gating dan riser. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sistem gating dan riser diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sistem gating dan riser pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem gating dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada sistem gating dan riser, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sistem gating yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sistem gating dan riser dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sistem gating dan riser. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sistem gating dan riser meletakkan bekal bagi seluruh rangkaian model teoretis untuk sistem gating dan riser. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem gating dan riser sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4480,7 +6083,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian model teoretis untuk sistem gating dan riser. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem gating dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4492,19 +6095,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sistem gating dan riser umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sistem gating dan riser. Ruang subbab sebelumnya ("Pengertian sistem gating dan riser dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sistem gating dan riser dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk sistem gating dan riser dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sistem gating dan riser, kekeliruan khas pembaca adalah tertukar antara sistem gating dan riser, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4514,7 +6131,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian model teoretis untuk sistem gating dan riser. Pada akhir subbab, pembaca sanggup membedakan sistem gating dari riser dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk sistem gating dan riser.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4526,19 +6143,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (sistem gating; riser) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sistem gating dan riser umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sistem gating dan riser. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem gating dan riser") dan subbab berikutnya ("Pertanyaan terbuka terkait sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk sistem gating dan riser dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4548,7 +6176,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian model teoretis untuk sistem gating dan riser. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem gating — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4559,19 +6187,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — sistem gating; riser — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sistem gating dan riser, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sistem gating dan riser. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sistem gating dan riser") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sistem gating dan riser", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk sistem gating dan riser dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4581,7 +6220,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem gating dan riser secara tepat dalam rangkaian model teoretis untuk sistem gating dan riser. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem gating — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4592,19 +6231,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sistem gating dan riser dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Pembaca dikenalkan pada kosakata pokoknya — sistem gating; riser — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sistem gating dan riser, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sistem gating dan riser bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sistem gating dan riser dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sistem gating dan riser diambil kasus yang memuat sistem gating, lalu sistem gating dan riser dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem gating dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem gating dan riser harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk sistem gating dan riser dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sistem gating dan riser") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sistem gating dan riser" sebagai bekal masuk; tanpa bekal itu, sistem gating dan riser kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk sistem gating dan riser untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk sistem gating dan riser dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sistem gating dan riser, kekeliruan khas pembaca adalah tertukar antara sistem gating dan riser, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4621,7 +6274,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4633,19 +6286,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4655,7 +6319,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4666,19 +6330,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengerjaan panas di atas suhu rekristalisasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4688,7 +6366,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4700,19 +6378,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4722,7 +6411,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4733,19 +6422,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas susut dan gas adalah cacat cor utama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4755,7 +6458,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4766,19 +6469,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4788,7 +6502,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4799,19 +6513,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deep drawing dan ekstrusi membentuk profil panjang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4821,7 +6549,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4832,19 +6560,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem riser memberi makan penyusutan; gating mengatur aliran pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pasir, Pola, dan Cetakan: Pengecoran Rakyat. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Pengecoran, Tempa, dan Pembentukan Logam. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 

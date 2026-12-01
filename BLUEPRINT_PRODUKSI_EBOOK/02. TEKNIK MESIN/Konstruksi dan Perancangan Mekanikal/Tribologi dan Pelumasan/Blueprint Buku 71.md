@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Gesekan Amonton dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -26,19 +26,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — hukum Gesekan Amonton; coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gesekan Amonton dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gesekan Amonton yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Ke depan, hasilnya diteruskan ke "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -48,7 +59,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gesekan Amonton tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -59,19 +70,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (hukum Gesekan Amonton; coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gesekan Amonton dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gesekan Amonton yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -81,7 +106,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gesekan Amonton tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -92,19 +117,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — hukum Gesekan Amonton; coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan yang memuat hukum Gesekan Amonton: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gesekan Amonton diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -114,7 +150,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Pada akhir subbab, pembaca sanggup membedakan hukum Gesekan Amonton dari coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -125,19 +161,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — hukum Gesekan Amonton; coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Gesekan Amonton dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum Gesekan Amonton yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -147,7 +194,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Gesekan Amonton — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -158,19 +205,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — hukum Gesekan Amonton; coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan diambil kasus yang memuat hukum Gesekan Amonton, lalu hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum Gesekan Amonton dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -180,7 +238,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gesekan Amonton tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -191,19 +249,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — hukum Gesekan Amonton; coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan yang memuat hukum Gesekan Amonton: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gesekan Amonton diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -213,7 +282,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Gesekan Amonton tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -224,19 +293,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — hukum Gesekan Amonton; coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan yang memuat hukum Gesekan Amonton: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Gesekan Amonton diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan untuk dipakai pada bab berikutnya, "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum Gesekan Amonton dan Coulomb untuk Dua Permukaan Kering Bersentuhan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori Reynolds menjelaskan tekanan lapisan tipis pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -253,7 +336,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koefisien Gesekan Statik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -264,19 +347,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — koefisien Gesekan Statik; kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan diambil kasus yang memuat koefisien Gesekan Statik, lalu koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koefisien Gesekan Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Ke depan, hasilnya diteruskan ke "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -286,7 +380,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koefisien Gesekan Statik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -297,19 +391,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (koefisien Gesekan Statik; kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koefisien Gesekan Statik dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data koefisien Gesekan Statik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada mode gagal yang dicegah untuk koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -319,7 +424,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koefisien Gesekan Statik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -330,19 +435,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — koefisien Gesekan Statik; kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan diambil kasus yang memuat koefisien Gesekan Statik, lalu koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koefisien Gesekan Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -352,7 +468,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Pada akhir subbab, pembaca sanggup membedakan koefisien Gesekan Statik dari kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -363,19 +479,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (koefisien Gesekan Statik; kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan yang memuat koefisien Gesekan Statik: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koefisien Gesekan Statik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -385,7 +515,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koefisien Gesekan Statik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -396,19 +526,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — koefisien Gesekan Statik; kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan diambil kasus yang memuat koefisien Gesekan Statik, lalu koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koefisien Gesekan Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan untuk dipakai pada bab berikutnya, "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada koefisien Gesekan Statik dan Kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara koefisien Gesekan Statik dan kinetik serta Selisih Nilainya pada Satu Pasangan Bahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -425,7 +569,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Pada akhir subbab, pembaca sanggup membedakan faktor yang Memengaruhi Gesekan: Material dari beban dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -437,19 +581,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — faktor yang Memengaruhi Gesekan: Material; beban; kecepatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas diambil kasus yang memuat faktor yang Memengaruhi Gesekan: Material, lalu faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor yang Memengaruhi Gesekan: Material dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Ke depan, hasilnya diteruskan ke "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara faktor yang Memengaruhi Gesekan: Material dan beban, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -459,7 +617,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor yang Memengaruhi Gesekan: Material — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -471,19 +629,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — faktor yang Memengaruhi Gesekan: Material; beban; kecepatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas yang memuat faktor yang Memengaruhi Gesekan: Material: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor yang Memengaruhi Gesekan: Material diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -493,7 +665,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor yang Memengaruhi Gesekan: Material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -505,19 +677,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — faktor yang Memengaruhi Gesekan: Material; beban; kecepatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor yang Memengaruhi Gesekan: Material dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data faktor yang Memengaruhi Gesekan: Material yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -527,7 +710,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor yang Memengaruhi Gesekan: Material dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -539,19 +722,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — faktor yang Memengaruhi Gesekan: Material; beban; kecepatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas yang memuat faktor yang Memengaruhi Gesekan: Material: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor yang Memengaruhi Gesekan: Material diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -561,7 +755,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor yang Memengaruhi Gesekan: Material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -573,19 +767,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — faktor yang Memengaruhi Gesekan: Material; beban; kecepatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas diambil kasus yang memuat faktor yang Memengaruhi Gesekan: Material, lalu faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor yang Memengaruhi Gesekan: Material dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -595,7 +800,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor yang Memengaruhi Gesekan: Material dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -607,19 +812,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (faktor yang Memengaruhi Gesekan: Material; beban; kecepatan) diurai lebih dulu, sebab kekeliruan pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas diambil kasus yang memuat faktor yang Memengaruhi Gesekan: Material, lalu faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor yang Memengaruhi Gesekan: Material dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas untuk dipakai pada bab berikutnya, "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity)". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada faktor yang Memengaruhi Gesekan: Material, Beban, Kecepatan, dan Kehadiran Pelumas Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara faktor yang Memengaruhi Gesekan: Material dan beban, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -636,7 +855,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teori Adhesi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -647,19 +866,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — teori Adhesi; sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teori Adhesi dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data teori Adhesi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Ke depan, hasilnya diteruskan ke "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -669,7 +899,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok teori Adhesi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -680,19 +910,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (teori Adhesi; sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) diambil kasus yang memuat teori Adhesi, lalu teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data teori Adhesi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -702,7 +943,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok teori Adhesi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -713,19 +954,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — teori Adhesi; sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) yang memuat teori Adhesi: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teori Adhesi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan Sommerfeld menandai titik kerja bantalan luncur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -735,7 +990,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Pada akhir subbab, pembaca sanggup membedakan teori Adhesi dari sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -746,19 +1001,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — teori Adhesi; sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) yang memuat teori Adhesi: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teori Adhesi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -768,7 +1034,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil teori Adhesi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -779,19 +1045,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (teori Adhesi; sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) yang memuat teori Adhesi: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada teori Adhesi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -801,7 +1078,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil teori Adhesi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -812,19 +1089,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (teori Adhesi; sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) diambil kasus yang memuat teori Adhesi, lalu teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data teori Adhesi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -834,7 +1122,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai teori Adhesi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -845,19 +1133,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — teori Adhesi; sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teori Adhesi dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data teori Adhesi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity) untuk dipakai pada bab berikutnya, "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil teori Adhesi dan Sambungan Mikro (Junction) pada Puncak Kekasaran (Asperity): Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -874,7 +1173,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Pada akhir subbab, pembaca sanggup membedakan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -884,19 +1183,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal diambil kasus yang memuat luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel, lalu luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Ke depan, hasilnya diteruskan ke "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -906,7 +1216,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -916,19 +1226,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal yang memuat luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -938,7 +1259,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -948,19 +1269,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada mode gagal yang dicegah untuk luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -970,7 +1302,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -980,19 +1312,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal yang memuat luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1002,7 +1345,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1012,19 +1355,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal diambil kasus yang memuat luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan, lalu luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal untuk dipakai pada bab berikutnya, "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara luas Kontak Nyata versus Luas Kontak Semu pada Beban Normal: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1041,7 +1398,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Pada akhir subbab, pembaca sanggup membedakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1051,19 +1408,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Ke depan, hasilnya diteruskan ke "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1073,7 +1441,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Pada akhir subbab, pembaca sanggup membedakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1083,19 +1451,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas diambil kasus yang memuat pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1105,7 +1487,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1115,19 +1497,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas diambil kasus yang memuat pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1137,7 +1533,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1147,19 +1543,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas diambil kasus yang memuat pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir, lalu pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1169,7 +1576,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1179,19 +1586,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas yang memuat pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada notasi dan satuan untuk pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1201,7 +1619,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Pada akhir subbab, pembaca sanggup membedakan pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1211,19 +1629,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas untuk dipakai pada bab berikutnya, "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pertumbuhan Sambungan Mikro (Junction Growth) di Bawah Beban Tangensial Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1240,7 +1669,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gesekan Gulir versus Gesekan Geser dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1251,19 +1680,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (gesekan Gulir versus Gesekan Geser; mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Gulir versus Gesekan Geser dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Gulir versus Gesekan Geser yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Ke depan, hasilnya diteruskan ke "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1273,7 +1713,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Pada akhir subbab, pembaca sanggup membedakan gesekan Gulir versus Gesekan Geser dari mengapa Nilainya Berbeda Jauh: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1284,19 +1724,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan Gulir versus Gesekan Geser; mengapa Nilainya Berbeda Jauh: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh yang memuat gesekan Gulir versus Gesekan Geser: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Gulir versus Gesekan Geser diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1306,7 +1757,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Gulir versus Gesekan Geser — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1317,19 +1768,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan Gulir versus Gesekan Geser; mengapa Nilainya Berbeda Jauh: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Gulir versus Gesekan Geser dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Gulir versus Gesekan Geser yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1339,7 +1801,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Gulir versus Gesekan Geser — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1350,19 +1812,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan Gulir versus Gesekan Geser; mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Gulir versus Gesekan Geser dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Gulir versus Gesekan Geser yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1372,7 +1848,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Gulir versus Gesekan Geser — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1383,19 +1859,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (gesekan Gulir versus Gesekan Geser; mengapa Nilainya Berbeda Jauh: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh yang memuat gesekan Gulir versus Gesekan Geser: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Gulir versus Gesekan Geser diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1405,7 +1892,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gesekan Gulir versus Gesekan Geser tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1416,19 +1903,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan Gulir versus Gesekan Geser; mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Gulir versus Gesekan Geser dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Gulir versus Gesekan Geser yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1438,7 +1936,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Gulir versus Gesekan Geser — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1449,19 +1947,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (gesekan Gulir versus Gesekan Geser; mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh yang memuat gesekan Gulir versus Gesekan Geser: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Gulir versus Gesekan Geser diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gesekan Gulir versus Gesekan Geser dan Mengapa Nilainya Berbeda Jauh untuk dipakai pada bab berikutnya, "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1478,7 +1987,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Ulir dari roda Gigi dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1490,19 +1999,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — gesekan pada Ulir; roda Gigi; bantalan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan yang memuat gesekan pada Ulir: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan pada Ulir diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Ke depan, hasilnya diteruskan ke "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1512,7 +2035,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Ulir dari roda Gigi dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1524,19 +2047,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (gesekan pada Ulir; roda Gigi; bantalan) diurai lebih dulu, sebab kekeliruan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan diambil kasus yang memuat gesekan pada Ulir, lalu gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan pada Ulir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar, kekeliruan khas pembaca adalah tertukar antara gesekan pada Ulir dan roda Gigi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1546,7 +2083,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Ulir dari roda Gigi dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1558,19 +2095,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — gesekan pada Ulir; roda Gigi; bantalan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan diambil kasus yang memuat gesekan pada Ulir, lalu gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan pada Ulir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara gesekan pada Ulir dan roda Gigi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1580,7 +2131,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gesekan pada Ulir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1592,19 +2143,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — gesekan pada Ulir; roda Gigi; bantalan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan diambil kasus yang memuat gesekan pada Ulir, lalu gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan pada Ulir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara gesekan pada Ulir dan roda Gigi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1614,7 +2179,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Ulir dari roda Gigi dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1626,19 +2191,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — gesekan pada Ulir; roda Gigi; bantalan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan yang memuat gesekan pada Ulir: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan pada Ulir diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan untuk dipakai pada bab berikutnya, "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada gesekan pada Ulir, Roda Gigi, Bantalan, dan Mekanisme Sekilas Penerapan: Pemilihan Komponen dari Katalog Pabrikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1655,7 +2234,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Pada akhir subbab, pembaca sanggup membedakan sudut Gesek dari kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1666,19 +2245,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — sudut Gesek; kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban yang memuat sudut Gesek: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut Gesek diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Ke depan, hasilnya diteruskan ke "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1688,7 +2278,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut Gesek — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1699,19 +2289,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — sudut Gesek; kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut Gesek dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sudut Gesek yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1721,7 +2322,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Pada akhir subbab, pembaca sanggup membedakan sudut Gesek dari kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1732,19 +2333,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — sudut Gesek; kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut Gesek dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sudut Gesek yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1754,7 +2369,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sudut Gesek dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1765,19 +2380,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (sudut Gesek; kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban yang memuat sudut Gesek: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut Gesek diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan Sommerfeld menandai titik kerja bantalan luncur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1787,7 +2416,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut Gesek — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1798,19 +2427,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — sudut Gesek; kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban diambil kasus yang memuat sudut Gesek, lalu sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut Gesek dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1820,7 +2460,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut Gesek — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1831,19 +2471,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — sudut Gesek; kerucut Gesek pada Bidang Miring Berbeban: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban yang memuat sudut Gesek: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut Gesek diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut Gesek dan Kerucut Gesek pada Bidang Miring Berbeban untuk dipakai pada bab berikutnya, "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1860,7 +2511,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1871,19 +2522,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik; kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas diambil kasus yang memuat stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik, lalu stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Ke depan, hasilnya diteruskan ke "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1893,7 +2558,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1904,19 +2569,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik; kinetik Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas diambil kasus yang memuat stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik, lalu stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1926,7 +2602,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Pada akhir subbab, pembaca sanggup membedakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dari kinetik Sekilas: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1937,19 +2613,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik; kinetik Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas yang memuat stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1959,7 +2646,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Pada akhir subbab, pembaca sanggup membedakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dari kinetik Sekilas: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1970,19 +2657,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik; kinetik Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas diambil kasus yang memuat stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik, lalu stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1992,7 +2690,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Pada akhir subbab, pembaca sanggup membedakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dari kinetik Sekilas: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2003,19 +2701,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik; kinetik Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas yang memuat stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2025,7 +2737,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2036,19 +2748,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik; kinetik Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas yang memuat stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2058,7 +2781,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2069,19 +2792,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik; kinetik Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas yang memuat stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal stick-Slip (Gerak Sentak) akibat Selisih Gesek Statik dan Kinetik Sekilas untuk dipakai pada bab berikutnya, "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2098,7 +2832,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2108,19 +2842,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan diambil kasus yang memuat kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja, lalu kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2130,7 +2875,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2140,19 +2885,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan yang memuat kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori Reynolds menjelaskan tekanan lapisan tipis pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2162,7 +2921,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2172,19 +2931,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2194,7 +2964,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2204,19 +2974,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan diambil kasus yang memuat kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman, lalu kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2226,7 +3007,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2236,19 +3017,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan diambil kasus yang memuat kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah, lalu kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan untuk dipakai pada bab berikutnya, "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Satu Koefisien Gesek untuk Semua Kondisi Permukaan dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2265,7 +3057,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2275,19 +3067,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme yang memuat hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Ke depan, hasilnya diteruskan ke "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2297,7 +3100,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2307,19 +3110,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme diambil kasus yang memuat hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah, lalu hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada mode gagal yang dicegah untuk hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2329,7 +3143,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2339,19 +3153,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2361,7 +3186,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2371,19 +3196,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2393,7 +3232,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2403,19 +3242,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme yang memuat hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2425,7 +3278,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2435,19 +3288,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme diambil kasus yang memuat hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir, lalu hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme untuk dipakai pada bab berikutnya, "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Adhesi dengan Keausan Adesif Buku 77 sebagai Lanjutan Mekanisme dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2464,7 +3328,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Baut yang Memuntir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2476,19 +3340,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — studi Penutup: Baut yang Memuntir; rem yang Menggigit; dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Baut yang Memuntir dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Baut yang Memuntir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Ke depan, hasilnya diteruskan ke "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2498,7 +3376,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Baut yang Memuntir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2510,19 +3388,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Baut yang Memuntir; rem yang Menggigit; dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip yang memuat studi Penutup: Baut yang Memuntir: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Baut yang Memuntir diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2532,7 +3424,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Baut yang Memuntir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2544,19 +3436,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Baut yang Memuntir; rem yang Menggigit; dan Sabuk yang Selip: Keputusan Desain Akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip diambil kasus yang memuat studi Penutup: Baut yang Memuntir, lalu studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Baut yang Memuntir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2566,7 +3469,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Baut yang Memuntir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2578,19 +3481,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — studi Penutup: Baut yang Memuntir; rem yang Menggigit; dan Sabuk yang Selip: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip diambil kasus yang memuat studi Penutup: Baut yang Memuntir, lalu studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Baut yang Memuntir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2600,7 +3514,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Baut yang Memuntir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2612,19 +3526,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — studi Penutup: Baut yang Memuntir; rem yang Menggigit; dan Sabuk yang Selip: Persamaan Kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip diambil kasus yang memuat studi Penutup: Baut yang Memuntir, lalu studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Baut yang Memuntir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2634,7 +3559,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Baut yang Memuntir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2646,19 +3571,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Baut yang Memuntir; rem yang Menggigit; dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Baut yang Memuntir dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Baut yang Memuntir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada prosedur hitung bertahap untuk studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2668,7 +3607,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Baut yang Memuntir dari rem yang Menggigit dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2680,19 +3619,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — studi Penutup: Baut yang Memuntir; rem yang Menggigit; dan Sabuk yang Selip: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip yang memuat studi Penutup: Baut yang Memuntir: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Baut yang Memuntir diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Baut yang Memuntir, Rem yang Menggigit, dan Sabuk yang Selip untuk dipakai pada bab berikutnya, "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2709,7 +3659,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menentukan Gaya Gesek Batas dari Koefisien dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2720,19 +3670,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — latihan Menentukan Gaya Gesek Batas dari Koefisien; beban Normal Satu Meja Mesin: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menentukan Gaya Gesek Batas dari Koefisien dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menentukan Gaya Gesek Batas dari Koefisien yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2742,7 +3706,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menentukan Gaya Gesek Batas dari Koefisien — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2753,19 +3717,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — latihan Menentukan Gaya Gesek Batas dari Koefisien; beban Normal Satu Meja Mesin: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin yang memuat latihan Menentukan Gaya Gesek Batas dari Koefisien: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menentukan Gaya Gesek Batas dari Koefisien diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan Sommerfeld menandai titik kerja bantalan luncur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2775,7 +3753,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Pada akhir subbab, pembaca sanggup membedakan latihan Menentukan Gaya Gesek Batas dari Koefisien dari beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2786,19 +3764,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (latihan Menentukan Gaya Gesek Batas dari Koefisien; beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin yang memuat latihan Menentukan Gaya Gesek Batas dari Koefisien: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menentukan Gaya Gesek Batas dari Koefisien diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rezim batas, campuran, hidrodinamik berurutan pada Stribeck); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2808,7 +3800,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menentukan Gaya Gesek Batas dari Koefisien — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2819,19 +3811,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (latihan Menentukan Gaya Gesek Batas dari Koefisien; beban Normal Satu Meja Mesin: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menentukan Gaya Gesek Batas dari Koefisien dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menentukan Gaya Gesek Batas dari Koefisien yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2841,7 +3847,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menentukan Gaya Gesek Batas dari Koefisien — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2852,19 +3858,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (latihan Menentukan Gaya Gesek Batas dari Koefisien; beban Normal Satu Meja Mesin: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menentukan Gaya Gesek Batas dari Koefisien dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menentukan Gaya Gesek Batas dari Koefisien yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin untuk dipakai pada bab berikutnya, "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menentukan Gaya Gesek Batas dari Koefisien dan Beban Normal Satu Meja Mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2881,7 +3901,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Lapisan Oksida dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2892,19 +3912,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (pengaruh Lapisan Oksida; kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan diambil kasus yang memuat pengaruh Lapisan Oksida, lalu pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Lapisan Oksida dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Ke depan, hasilnya diteruskan ke "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2914,7 +3945,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Pada akhir subbab, pembaca sanggup membedakan pengaruh Lapisan Oksida dari kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2925,19 +3956,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pengaruh Lapisan Oksida; kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan yang memuat pengaruh Lapisan Oksida: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Lapisan Oksida diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2947,7 +3989,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Lapisan Oksida dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2958,19 +4000,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (pengaruh Lapisan Oksida; kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan yang memuat pengaruh Lapisan Oksida: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Lapisan Oksida diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2980,7 +4033,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Pada akhir subbab, pembaca sanggup membedakan pengaruh Lapisan Oksida dari kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2991,19 +4044,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pengaruh Lapisan Oksida; kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan yang memuat pengaruh Lapisan Oksida: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Lapisan Oksida diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3013,7 +4077,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Lapisan Oksida dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3024,19 +4088,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (pengaruh Lapisan Oksida; kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan diambil kasus yang memuat pengaruh Lapisan Oksida, lalu pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Lapisan Oksida dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pengaruh Lapisan Oksida dan kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3046,7 +4124,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Lapisan Oksida dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3057,19 +4135,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Lapisan Oksida; kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan diambil kasus yang memuat pengaruh Lapisan Oksida, lalu pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Lapisan Oksida dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan untuk dipakai pada bab berikutnya, "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pengaruh Lapisan Oksida dan Kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pengaruh Lapisan Oksida dan kontaminasi terhadap Gesekan Logam Lapangan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3086,7 +4178,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Temperatur Tinggi dari permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3097,19 +4189,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (gesekan pada Temperatur Tinggi; permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan pada Temperatur Tinggi dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan pada Temperatur Tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Ke depan, hasilnya diteruskan ke "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3119,7 +4222,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Temperatur Tinggi dari permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3130,19 +4233,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan pada Temperatur Tinggi; permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan pada Temperatur Tinggi dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan pada Temperatur Tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3152,7 +4269,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan pada Temperatur Tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3163,19 +4280,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — gesekan pada Temperatur Tinggi; permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas diambil kasus yang memuat gesekan pada Temperatur Tinggi, lalu gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan pada Temperatur Tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara gesekan pada Temperatur Tinggi dan permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3185,7 +4316,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan pada Temperatur Tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3196,19 +4327,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — gesekan pada Temperatur Tinggi; permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas yang memuat gesekan pada Temperatur Tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan pada Temperatur Tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3218,7 +4360,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gesekan pada Temperatur Tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3229,19 +4371,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan pada Temperatur Tinggi; permukaan Sangat Bersih Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas yang memuat gesekan pada Temperatur Tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan pada Temperatur Tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3251,7 +4404,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Temperatur Tinggi dari permukaan Sangat Bersih Sekilas: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3262,19 +4415,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (gesekan pada Temperatur Tinggi; permukaan Sangat Bersih Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas yang memuat gesekan pada Temperatur Tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan pada Temperatur Tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3284,7 +4448,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gesekan pada Temperatur Tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3295,19 +4459,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (gesekan pada Temperatur Tinggi; permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas yang memuat gesekan pada Temperatur Tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan pada Temperatur Tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada prosedur hitung bertahap untuk gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas untuk dipakai pada bab berikutnya, "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada gesekan pada Temperatur Tinggi dan Permukaan Sangat Bersih Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3324,7 +4502,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Pada akhir subbab, pembaca sanggup membedakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam anisotropi Gesekan pada Permukaan Berarah Proses Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3334,19 +4512,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di anisotropi Gesekan pada Permukaan Berarah Proses Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi anisotropi Gesekan pada Permukaan Berarah Proses Sekilas diambil kasus yang memuat anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir, lalu anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Ke depan, hasilnya diteruskan ke "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3356,7 +4545,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Pada akhir subbab, pembaca sanggup membedakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam anisotropi Gesekan pada Permukaan Berarah Proses Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3366,19 +4555,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi anisotropi Gesekan pada Permukaan Berarah Proses Sekilas diambil kasus yang memuat anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, lalu anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3388,7 +4588,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Pada akhir subbab, pembaca sanggup membedakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam anisotropi Gesekan pada Permukaan Berarah Proses Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3398,19 +4598,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di anisotropi Gesekan pada Permukaan Berarah Proses Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3420,7 +4631,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3430,19 +4641,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi anisotropi Gesekan pada Permukaan Berarah Proses Sekilas diambil kasus yang memuat anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah, lalu anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini anisotropi Gesekan pada Permukaan Berarah Proses Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3452,7 +4677,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian anisotropi Gesekan pada Permukaan Berarah Proses Sekilas. Pada akhir subbab, pembaca sanggup membedakan anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam anisotropi Gesekan pada Permukaan Berarah Proses Sekilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3462,19 +4687,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di anisotropi Gesekan pada Permukaan Berarah Proses Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini anisotropi Gesekan pada Permukaan Berarah Proses Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal anisotropi Gesekan pada Permukaan Berarah Proses Sekilas untuk dipakai pada bab berikutnya, "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anisotropi Gesekan pada Permukaan Berarah Proses Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3491,7 +4727,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok gesekan Karet pada Ban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3502,19 +4738,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — gesekan Karet pada Ban; jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Karet pada Ban dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Karet pada Ban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Ke depan, hasilnya diteruskan ke "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3524,7 +4774,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gesekan Karet pada Ban dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3535,19 +4785,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — gesekan Karet pada Ban; jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Karet pada Ban dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Karet pada Ban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3557,7 +4818,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Karet pada Ban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3568,19 +4829,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (gesekan Karet pada Ban; jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Karet pada Ban dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Karet pada Ban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3590,7 +4862,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gesekan Karet pada Ban dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3601,19 +4873,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan Karet pada Ban; jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata yang memuat gesekan Karet pada Ban: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan Karet pada Ban diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada mode gagal yang dicegah untuk gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3623,7 +4906,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Karet pada Ban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3634,19 +4917,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — gesekan Karet pada Ban; jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan Karet pada Ban dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan Karet pada Ban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3656,7 +4950,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan Karet pada Ban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3667,19 +4961,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — gesekan Karet pada Ban; jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata diambil kasus yang memuat gesekan Karet pada Ban, lalu gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan Karet pada Ban dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata untuk dipakai pada bab berikutnya, "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada gesekan Karet pada Ban dan Jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara gesekan Karet pada Ban dan jalan Sekilas sebagai Gesekan yang Bergantung Beban Nyata: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3696,7 +5004,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Hukum Coulomb untuk Beban Sangat Ringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3707,19 +5015,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (batas Hukum Coulomb untuk Beban Sangat Ringan; sangat Berat: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Hukum Coulomb untuk Beban Sangat Ringan dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data batas Hukum Coulomb untuk Beban Sangat Ringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Ke depan, hasilnya diteruskan ke "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3729,7 +5048,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Hukum Coulomb untuk Beban Sangat Ringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3740,19 +5059,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — batas Hukum Coulomb untuk Beban Sangat Ringan; sangat Berat: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Hukum Coulomb untuk Beban Sangat Ringan dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data batas Hukum Coulomb untuk Beban Sangat Ringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3762,7 +5092,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Hukum Coulomb untuk Beban Sangat Ringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3773,19 +5103,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — batas Hukum Coulomb untuk Beban Sangat Ringan; sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Hukum Coulomb untuk Beban Sangat Ringan dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data batas Hukum Coulomb untuk Beban Sangat Ringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3795,7 +5139,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Pada akhir subbab, pembaca sanggup membedakan batas Hukum Coulomb untuk Beban Sangat Ringan dari sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3806,19 +5150,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (batas Hukum Coulomb untuk Beban Sangat Ringan; sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat yang memuat batas Hukum Coulomb untuk Beban Sangat Ringan: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Hukum Coulomb untuk Beban Sangat Ringan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3828,7 +5186,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Pada akhir subbab, pembaca sanggup membedakan batas Hukum Coulomb untuk Beban Sangat Ringan dari sangat Berat: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3839,19 +5197,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — batas Hukum Coulomb untuk Beban Sangat Ringan; sangat Berat: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat yang memuat batas Hukum Coulomb untuk Beban Sangat Ringan: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Hukum Coulomb untuk Beban Sangat Ringan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3861,7 +5230,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Pada akhir subbab, pembaca sanggup membedakan batas Hukum Coulomb untuk Beban Sangat Ringan dari sangat Berat: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3872,19 +5241,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — batas Hukum Coulomb untuk Beban Sangat Ringan; sangat Berat: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat yang memuat batas Hukum Coulomb untuk Beban Sangat Ringan: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Hukum Coulomb untuk Beban Sangat Ringan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3894,7 +5274,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Hukum Coulomb untuk Beban Sangat Ringan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3905,19 +5285,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — batas Hukum Coulomb untuk Beban Sangat Ringan; sangat Berat: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Hukum Coulomb untuk Beban Sangat Ringan dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data batas Hukum Coulomb untuk Beban Sangat Ringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat. Hal-hal di luar itu, termasuk perluasan ke rezim pelumasan (milik Buku 73 (Konstruksi dan Perancangan Mekanikal)), mekanisme keausan (milik Buku 77 (Konstruksi dan Perancangan Mekanikal)), dan pengukuran koefisien gesekan eksperimen (milik Buku 80 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Tribologi dan Pelumasan. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Hukum Coulomb untuk Beban Sangat Ringan dan Sangat Berat: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
 
   </details>
 

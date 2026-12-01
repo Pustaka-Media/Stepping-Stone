@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fungsi Pengatur Kecepatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -26,19 +26,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — fungsi Pengatur Kecepatan; perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban yang memuat fungsi Pengatur Kecepatan: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi Pengatur Kecepatan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Ke depan, hasilnya diteruskan ke "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -48,7 +59,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Pada akhir subbab, pembaca sanggup membedakan fungsi Pengatur Kecepatan dari perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -59,19 +70,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — fungsi Pengatur Kecepatan; perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban yang memuat fungsi Pengatur Kecepatan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi Pengatur Kecepatan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -81,7 +103,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fungsi Pengatur Kecepatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -92,19 +114,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — fungsi Pengatur Kecepatan; perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi Pengatur Kecepatan dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data fungsi Pengatur Kecepatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -114,7 +147,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi Pengatur Kecepatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -125,19 +158,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (fungsi Pengatur Kecepatan; perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban diambil kasus yang memuat fungsi Pengatur Kecepatan, lalu fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi Pengatur Kecepatan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -147,7 +191,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fungsi Pengatur Kecepatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -158,19 +202,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — fungsi Pengatur Kecepatan; perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban diambil kasus yang memuat fungsi Pengatur Kecepatan, lalu fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fungsi Pengatur Kecepatan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara fungsi Pengatur Kecepatan dan perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -180,7 +238,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Pada akhir subbab, pembaca sanggup membedakan fungsi Pengatur Kecepatan dari perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -191,19 +249,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — fungsi Pengatur Kecepatan; perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi Pengatur Kecepatan dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data fungsi Pengatur Kecepatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -213,7 +285,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fungsi Pengatur Kecepatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -224,19 +296,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (fungsi Pengatur Kecepatan; perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fungsi Pengatur Kecepatan dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data fungsi Pengatur Kecepatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban untuk dipakai pada bab berikutnya, "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fungsi Pengatur Kecepatan dan Perbedaannya dengan Roda Gila terhadap Gangguan Beban: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -253,7 +336,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Sentrifugal Watt Berbola Terbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -264,19 +347,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — governor Sentrifugal Watt Berbola Terbang; lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Sentrifugal Watt Berbola Terbang dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Sentrifugal Watt Berbola Terbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Ke depan, hasilnya diteruskan ke "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -286,7 +380,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Sentrifugal Watt Berbola Terbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -297,19 +391,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — governor Sentrifugal Watt Berbola Terbang; lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya diambil kasus yang memuat governor Sentrifugal Watt Berbola Terbang, lalu governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor Sentrifugal Watt Berbola Terbang dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara governor Sentrifugal Watt Berbola Terbang dan lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -319,7 +427,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil governor Sentrifugal Watt Berbola Terbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -330,19 +438,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (governor Sentrifugal Watt Berbola Terbang; lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Sentrifugal Watt Berbola Terbang dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Sentrifugal Watt Berbola Terbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -352,7 +474,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil governor Sentrifugal Watt Berbola Terbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -363,19 +485,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — governor Sentrifugal Watt Berbola Terbang; lengan Engselnya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya diambil kasus yang memuat governor Sentrifugal Watt Berbola Terbang, lalu governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor Sentrifugal Watt Berbola Terbang dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -385,7 +518,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Sentrifugal Watt Berbola Terbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -396,19 +529,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — governor Sentrifugal Watt Berbola Terbang; lengan Engselnya: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya yang memuat governor Sentrifugal Watt Berbola Terbang: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Sentrifugal Watt Berbola Terbang diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal governor Sentrifugal Watt Berbola Terbang dan Lengan Engselnya untuk dipakai pada bab berikutnya, "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -425,7 +569,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -435,19 +579,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang yang memuat governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Ke depan, hasilnya diteruskan ke "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -457,7 +612,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -467,19 +622,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang yang memuat governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -489,7 +655,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -499,19 +665,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang yang memuat governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -521,7 +698,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -531,19 +708,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang diambil kasus yang memuat governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah, lalu governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -553,7 +744,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -563,19 +754,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang diambil kasus yang memuat governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel, lalu governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -585,7 +787,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -595,19 +797,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang untuk dipakai pada bab berikutnya, "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Porter dengan Beban Tengah Tambahan pada Lengan Bola Terbang: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -624,7 +837,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -634,19 +847,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor Proell dengan Bola pada Perpanjangan Lengan Ayun diambil kasus yang memuat governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah, lalu governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada prosedur hitung bertahap untuk governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Ke depan, hasilnya diteruskan ke "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor Proell dengan Bola pada Perpanjangan Lengan Ayun dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -656,7 +883,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -666,19 +893,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Proell dengan Bola pada Perpanjangan Lengan Ayun hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -688,7 +926,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Pada akhir subbab, pembaca sanggup membedakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam governor Proell dengan Bola pada Perpanjangan Lengan Ayun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -698,19 +936,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Proell dengan Bola pada Perpanjangan Lengan Ayun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Proell dengan Bola pada Perpanjangan Lengan Ayun yang memuat governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -720,7 +969,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Pada akhir subbab, pembaca sanggup membedakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam governor Proell dengan Bola pada Perpanjangan Lengan Ayun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -730,19 +979,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -752,7 +1012,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -762,19 +1022,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Proell dengan Bola pada Perpanjangan Lengan Ayun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -784,7 +1055,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -794,19 +1065,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Proell dengan Bola pada Perpanjangan Lengan Ayun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Proell dengan Bola pada Perpanjangan Lengan Ayun yang memuat governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -816,7 +1101,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -826,19 +1111,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor Proell dengan Bola pada Perpanjangan Lengan Ayun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Proell dengan Bola pada Perpanjangan Lengan Ayun yang memuat governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk governor Proell dengan Bola pada Perpanjangan Lengan Ayun. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal governor Proell dengan Bola pada Perpanjangan Lengan Ayun untuk dipakai pada bab berikutnya, "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada governor Proell dengan Bola pada Perpanjangan Lengan Ayun: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -855,7 +1154,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Pada akhir subbab, pembaca sanggup membedakan governor Berpegas Hartnell dari tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -866,19 +1165,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (governor Berpegas Hartnell; tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya diambil kasus yang memuat governor Berpegas Hartnell, lalu governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor Berpegas Hartnell dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Ke depan, hasilnya diteruskan ke "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -888,7 +1198,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor Berpegas Hartnell — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -899,19 +1209,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (governor Berpegas Hartnell; tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Berpegas Hartnell dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Berpegas Hartnell yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -921,7 +1242,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor Berpegas Hartnell — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -932,19 +1253,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — governor Berpegas Hartnell; tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Berpegas Hartnell dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Berpegas Hartnell yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -954,7 +1289,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor Berpegas Hartnell — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -965,19 +1300,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — governor Berpegas Hartnell; tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya yang memuat governor Berpegas Hartnell: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor Berpegas Hartnell diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -987,7 +1336,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor Berpegas Hartnell tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -998,19 +1347,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — governor Berpegas Hartnell; tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor Berpegas Hartnell dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor Berpegas Hartnell yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya untuk dipakai pada bab berikutnya, "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor Berpegas Hartnell dan Tuas Bell-Crank Penekan Pegasnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1027,7 +1387,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Pada akhir subbab, pembaca sanggup membedakan ketinggian Governor dari hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1038,19 +1398,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (ketinggian Governor; hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran diambil kasus yang memuat ketinggian Governor, lalu ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian Governor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Ke depan, hasilnya diteruskan ke "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara ketinggian Governor dan hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1060,7 +1434,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian Governor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1071,19 +1445,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — ketinggian Governor; hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian Governor dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian Governor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1093,7 +1478,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Pada akhir subbab, pembaca sanggup membedakan ketinggian Governor dari hubungan Posisi Lengan Peluncur dengan Putaran: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1104,19 +1489,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — ketinggian Governor; hubungan Posisi Lengan Peluncur dengan Putaran: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian Governor dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian Governor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada notasi dan satuan untuk ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1126,7 +1522,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian Governor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1137,19 +1533,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (ketinggian Governor; hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran yang memuat ketinggian Governor: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian Governor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1159,7 +1566,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Pada akhir subbab, pembaca sanggup membedakan ketinggian Governor dari hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1170,19 +1577,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (ketinggian Governor; hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran diambil kasus yang memuat ketinggian Governor, lalu ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian Governor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada prosedur hitung bertahap untuk ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara ketinggian Governor dan hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1192,7 +1613,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian Governor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1203,19 +1624,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — ketinggian Governor; hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran yang memuat ketinggian Governor: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian Governor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketinggian Governor dan Hubungan Posisi Lengan Peluncur dengan Putaran untuk dipakai pada bab berikutnya, "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1232,7 +1664,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1242,19 +1674,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Ke depan, hasilnya diteruskan ke "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1264,7 +1707,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1274,19 +1717,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil yang memuat sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada prosedur hitung bertahap untuk sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1296,7 +1753,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1306,19 +1763,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1328,7 +1796,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Pada akhir subbab, pembaca sanggup membedakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1338,19 +1806,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil diambil kasus yang memuat sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman, lalu sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1360,7 +1839,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1370,19 +1849,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil yang memuat sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1392,7 +1882,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1402,19 +1892,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1424,7 +1925,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Pada akhir subbab, pembaca sanggup membedakan sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1434,19 +1935,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil yang memuat sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil untuk dipakai pada bab berikutnya, "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sifat Kepekaan (Sensitiveness) Governor terhadap Perubahan Putaran Kecil: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1463,7 +1978,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat Kestabilan Governor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1474,19 +1989,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (sifat Kestabilan Governor; perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat Kestabilan Governor dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat Kestabilan Governor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Ke depan, hasilnya diteruskan ke "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1496,7 +2022,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat Kestabilan Governor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1507,19 +2033,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (sifat Kestabilan Governor; perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas yang memuat sifat Kestabilan Governor: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat Kestabilan Governor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada mode gagal yang dicegah untuk sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1529,7 +2066,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat Kestabilan Governor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1540,19 +2077,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (sifat Kestabilan Governor; perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat Kestabilan Governor dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat Kestabilan Governor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1562,7 +2110,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat Kestabilan Governor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1573,19 +2121,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (sifat Kestabilan Governor; perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat Kestabilan Governor dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat Kestabilan Governor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1595,7 +2157,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat Kestabilan Governor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1606,19 +2168,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — sifat Kestabilan Governor; perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat Kestabilan Governor dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sifat Kestabilan Governor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas untuk dipakai pada bab berikutnya, "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sifat Kestabilan Governor dan Perburuan (Hunting) Kecepatan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1635,7 +2211,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1645,19 +2221,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Ke depan, hasilnya diteruskan ke "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1667,7 +2257,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1677,19 +2267,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas diambil kasus yang memuat isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1699,7 +2303,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1709,19 +2313,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas diambil kasus yang memuat isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir, lalu isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1731,7 +2346,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1741,19 +2356,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas diambil kasus yang memuat isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, lalu isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada notasi dan satuan untuk isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1763,7 +2389,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1773,19 +2399,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas diambil kasus yang memuat isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja, lalu isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1795,7 +2432,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1805,19 +2442,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas untuk dipakai pada bab berikutnya, "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam isochronism: Governor yang Mempertahankan Satu Putaran untuk Semua Beban Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1834,7 +2485,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Pada akhir subbab, pembaca sanggup membedakan usaha Governor (Governor Effort) dari daya Governor untuk Menggerakkan Katup: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1845,19 +2496,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — usaha Governor (Governor Effort); daya Governor untuk Menggerakkan Katup: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup diambil kasus yang memuat usaha Governor (Governor Effort), lalu usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data usaha Governor (Governor Effort) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Ke depan, hasilnya diteruskan ke "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1867,7 +2529,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil usaha Governor (Governor Effort) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1878,19 +2540,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — usaha Governor (Governor Effort); daya Governor untuk Menggerakkan Katup: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup diambil kasus yang memuat usaha Governor (Governor Effort), lalu usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data usaha Governor (Governor Effort) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1900,7 +2573,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil usaha Governor (Governor Effort) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1911,19 +2584,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (usaha Governor (Governor Effort); daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup diambil kasus yang memuat usaha Governor (Governor Effort), lalu usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data usaha Governor (Governor Effort) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara usaha Governor (Governor Effort) dan daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1933,7 +2620,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok usaha Governor (Governor Effort) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1944,19 +2631,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — usaha Governor (Governor Effort); daya Governor untuk Menggerakkan Katup: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus usaha Governor (Governor Effort) dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data usaha Governor (Governor Effort) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1966,7 +2664,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Pada akhir subbab, pembaca sanggup membedakan usaha Governor (Governor Effort) dari daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1977,19 +2675,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (usaha Governor (Governor Effort); daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus usaha Governor (Governor Effort) dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data usaha Governor (Governor Effort) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1999,7 +2708,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil usaha Governor (Governor Effort) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2010,19 +2719,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — usaha Governor (Governor Effort); daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus usaha Governor (Governor Effort) dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data usaha Governor (Governor Effort) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2032,7 +2752,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil usaha Governor (Governor Effort) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2043,19 +2763,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — usaha Governor (Governor Effort); daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus usaha Governor (Governor Effort) dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data usaha Governor (Governor Effort) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup untuk dipakai pada bab berikutnya, "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil usaha Governor (Governor Effort) dan Daya Governor untuk Menggerakkan Katup: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2072,7 +2803,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2082,19 +2813,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan diambil kasus yang memuat gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel, lalu gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Ke depan, hasilnya diteruskan ke "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2104,7 +2846,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2114,19 +2856,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2136,7 +2889,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2146,19 +2899,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan diambil kasus yang memuat gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah, lalu gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2168,7 +2932,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2178,19 +2942,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan diambil kasus yang memuat gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan, lalu gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2200,7 +2975,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan. Pada akhir subbab, pembaca sanggup membedakan gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2210,19 +2985,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan yang memuat gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan untuk dipakai pada bab berikutnya, "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada gesekan pada Peluncur Governor sebagai Penyebab Daerah Mati Kecepatan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2239,7 +3028,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2249,19 +3038,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor diambil kasus yang memuat kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan, lalu kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Ke depan, hasilnya diteruskan ke "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2271,7 +3071,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Pada akhir subbab, pembaca sanggup membedakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2281,19 +3081,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2303,7 +3117,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2313,19 +3127,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor diambil kasus yang memuat kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2335,7 +3163,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Pada akhir subbab, pembaca sanggup membedakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2345,19 +3173,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2367,7 +3206,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2377,19 +3216,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2399,7 +3249,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2409,19 +3259,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor yang memuat kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Menyamakan Kenaikan Putaran Bebas dengan Kestabilan Governor untuk dipakai pada bab berikutnya, "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2438,7 +3299,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2448,19 +3309,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada keputusan desain akhir untuk hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Ke depan, hasilnya diteruskan ke "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2470,7 +3342,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2480,19 +3352,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2502,7 +3385,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Pada akhir subbab, pembaca sanggup membedakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2512,19 +3395,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini yang memuat hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2534,7 +3428,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2544,19 +3438,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini diambil kasus yang memuat hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah, lalu hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2566,7 +3474,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2576,19 +3484,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini diambil kasus yang memuat hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel, lalu hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2598,7 +3517,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Pada akhir subbab, pembaca sanggup membedakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2608,19 +3527,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini diambil kasus yang memuat hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman, lalu hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2630,7 +3560,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2640,19 +3570,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini untuk dipakai pada bab berikutnya, "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Governor Mekanis dengan Kendali Kecepatan Elektronik di Luar Buku Ini: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2669,7 +3610,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Governor Mesin Uap Kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2680,19 +3621,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Governor Mesin Uap Kecil; mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Governor Mesin Uap Kecil dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Governor Mesin Uap Kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Ke depan, hasilnya diteruskan ke "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2702,7 +3657,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Governor Mesin Uap Kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2713,19 +3668,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — studi Penutup: Governor Mesin Uap Kecil; mesin Diesel Stasioner: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner yang memuat studi Penutup: Governor Mesin Uap Kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Governor Mesin Uap Kecil diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2735,7 +3701,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Governor Mesin Uap Kecil dari mesin Diesel Stasioner: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2746,19 +3712,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Governor Mesin Uap Kecil; mesin Diesel Stasioner: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner yang memuat studi Penutup: Governor Mesin Uap Kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Governor Mesin Uap Kecil diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2768,7 +3745,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Governor Mesin Uap Kecil dari mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2779,19 +3756,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Governor Mesin Uap Kecil; mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Governor Mesin Uap Kecil dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Governor Mesin Uap Kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2801,7 +3789,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Governor Mesin Uap Kecil dari mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2812,19 +3800,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (studi Penutup: Governor Mesin Uap Kecil; mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner yang memuat studi Penutup: Governor Mesin Uap Kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Governor Mesin Uap Kecil diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Governor Mesin Uap Kecil dan Mesin Diesel Stasioner untuk dipakai pada bab berikutnya, "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2841,7 +3840,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2851,19 +3850,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target yang memuat latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2873,7 +3886,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2883,19 +3896,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target diambil kasus yang memuat latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan, lalu latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2905,7 +3932,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2915,19 +3942,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target diambil kasus yang memuat latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan, lalu latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2937,7 +3978,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2947,19 +3988,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2969,7 +4024,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2979,19 +4034,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3001,7 +4070,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3011,19 +4080,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target diambil kasus yang memuat latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, lalu latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada notasi dan satuan untuk latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target untuk dipakai pada bab berikutnya, "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi, Simbol, dan Satuannya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Ketinggian Governor Watt dari Putaran Kerja Target: Notasi dan simbol, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3040,7 +4123,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Massa Bola Terbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3051,19 +4134,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Massa Bola Terbang; pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja diambil kasus yang memuat pengaruh Massa Bola Terbang, lalu pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Massa Bola Terbang dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Ke depan, hasilnya diteruskan ke "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pengaruh Massa Bola Terbang dan pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3073,7 +4170,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Massa Bola Terbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3084,19 +4181,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (pengaruh Massa Bola Terbang; pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Massa Bola Terbang dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Massa Bola Terbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3106,7 +4214,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Pada akhir subbab, pembaca sanggup membedakan pengaruh Massa Bola Terbang dari pegas terhadap Rentang Putaran Kerja: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3117,19 +4225,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (pengaruh Massa Bola Terbang; pegas terhadap Rentang Putaran Kerja: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja yang memuat pengaruh Massa Bola Terbang: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Massa Bola Terbang diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada notasi dan satuan untuk pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3139,7 +4258,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Pada akhir subbab, pembaca sanggup membedakan pengaruh Massa Bola Terbang dari pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3150,19 +4269,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pengaruh Massa Bola Terbang; pegas terhadap Rentang Putaran Kerja: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja diambil kasus yang memuat pengaruh Massa Bola Terbang, lalu pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Massa Bola Terbang dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3172,7 +4302,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Massa Bola Terbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3183,19 +4313,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (pengaruh Massa Bola Terbang; pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Massa Bola Terbang dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Massa Bola Terbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3205,7 +4349,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Massa Bola Terbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3216,19 +4360,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — pengaruh Massa Bola Terbang; pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Massa Bola Terbang dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Massa Bola Terbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3238,7 +4393,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Massa Bola Terbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3249,19 +4404,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — pengaruh Massa Bola Terbang; pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja yang memuat pengaruh Massa Bola Terbang: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Massa Bola Terbang diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Massa Bola Terbang dan Pegas terhadap Rentang Putaran Kerja untuk dipakai pada bab berikutnya, "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3278,7 +4444,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor sebagai Umpan Balik Mekanis Murni: Sensor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3290,19 +4456,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — governor sebagai Umpan Balik Mekanis Murni: Sensor; penggerak; dan Katupnya: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya diambil kasus yang memuat governor sebagai Umpan Balik Mekanis Murni: Sensor, lalu governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor sebagai Umpan Balik Mekanis Murni: Sensor dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Ke depan, hasilnya diteruskan ke "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3312,7 +4489,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Pada akhir subbab, pembaca sanggup membedakan governor sebagai Umpan Balik Mekanis Murni: Sensor dari penggerak dan memilih pendekatan yang tepat untuk masing-masing di dalam governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3324,19 +4501,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — governor sebagai Umpan Balik Mekanis Murni: Sensor; penggerak; dan Katupnya: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor sebagai Umpan Balik Mekanis Murni: Sensor dari awal sampai akhir: rumusan soal, penerapan pakem penyeimbangan (balancing) menekan gaya gemetar mesin pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor sebagai Umpan Balik Mekanis Murni: Sensor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3346,7 +4537,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Pada akhir subbab, pembaca sanggup membedakan governor sebagai Umpan Balik Mekanis Murni: Sensor dari penggerak dan memilih pendekatan yang tepat untuk masing-masing di dalam governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3358,19 +4549,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — governor sebagai Umpan Balik Mekanis Murni: Sensor; penggerak; dan Katupnya: Pembacaan Tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya yang memuat governor sebagai Umpan Balik Mekanis Murni: Sensor: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor sebagai Umpan Balik Mekanis Murni: Sensor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3380,7 +4582,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Pada akhir subbab, pembaca sanggup membedakan governor sebagai Umpan Balik Mekanis Murni: Sensor dari penggerak dan memilih pendekatan yang tepat untuk masing-masing di dalam governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3392,19 +4594,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (governor sebagai Umpan Balik Mekanis Murni: Sensor; penggerak; dan Katupnya: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya yang memuat governor sebagai Umpan Balik Mekanis Murni: Sensor: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor sebagai Umpan Balik Mekanis Murni: Sensor diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3414,7 +4627,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Pada akhir subbab, pembaca sanggup membedakan governor sebagai Umpan Balik Mekanis Murni: Sensor dari penggerak dan memilih pendekatan yang tepat untuk masing-masing di dalam governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3426,19 +4639,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — governor sebagai Umpan Balik Mekanis Murni: Sensor; penggerak; dan Katupnya: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor sebagai Umpan Balik Mekanis Murni: Sensor dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor sebagai Umpan Balik Mekanis Murni: Sensor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada mode gagal yang dicegah untuk governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya untuk dipakai pada bab berikutnya, "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor sebagai Umpan Balik Mekanis Murni: Sensor, Penggerak, dan Katupnya: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3455,7 +4679,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3465,19 +4689,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Pembaca dikenalkan pada kosakata pokoknya — governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya diambil kasus yang memuat governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman, lalu governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Ke depan, hasilnya diteruskan ke "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3487,7 +4722,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3497,19 +4732,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya diambil kasus yang memuat governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah, lalu governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3519,7 +4765,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3529,19 +4775,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3551,7 +4808,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3561,19 +4818,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya yang memuat governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3583,7 +4854,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3593,19 +4864,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya yang memuat governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3615,7 +4900,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3625,19 +4910,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya untuk dipakai pada bab berikutnya, "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil governor pada Turbin Air Kecil Sekilas Penyesuaian Tuas Katupnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3654,7 +4950,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Pada akhir subbab, pembaca sanggup membedakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3664,19 +4960,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh yang memuat uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Ke depan, hasilnya diteruskan ke "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3686,7 +4996,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3696,19 +5006,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh yang memuat uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3718,7 +5042,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Pada akhir subbab, pembaca sanggup membedakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3728,19 +5052,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh diambil kasus yang memuat uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir, lalu uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3750,7 +5085,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3760,19 +5095,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah notasi dan satuan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3782,7 +5128,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3792,19 +5138,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh yang memuat uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3814,7 +5171,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Pada akhir subbab, pembaca sanggup membedakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3824,19 +5181,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh yang memuat uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3846,7 +5217,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Pada akhir subbab, pembaca sanggup membedakan uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3856,19 +5227,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh yang memuat uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji Droop Governor: Penurunan Putaran dari Beban Nol ke Beban Penuh untuk dipakai pada bab berikutnya, "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3885,7 +5267,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3895,19 +5277,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas diambil kasus yang memuat perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, lalu perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada notasi dan satuan untuk perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Ke depan, hasilnya diteruskan ke "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3917,7 +5310,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3927,19 +5320,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas yang memuat perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3949,7 +5353,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3959,19 +5363,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada prosedur hitung bertahap untuk perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3981,7 +5399,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3991,19 +5409,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas diambil kasus yang memuat perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel, lalu perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4013,7 +5442,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4023,19 +5452,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas diambil kasus yang memuat perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman, lalu perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas untuk dipakai pada bab berikutnya, "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perawatan Peluncur Governor yang Macet akibat Gemuk Kering Sekilas dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4052,7 +5492,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4062,19 +5502,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah yang memuat batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Ke depan, hasilnya diteruskan ke "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4084,7 +5535,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Pada akhir subbab, pembaca sanggup membedakan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4094,19 +5545,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah diambil kasus yang memuat batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman, lalu batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4116,7 +5578,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4126,19 +5588,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4148,7 +5621,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4158,19 +5631,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah yang memuat batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4180,7 +5664,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4190,19 +5674,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah yang memuat batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4212,7 +5710,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4222,19 +5720,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah yang memuat batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke sistem kontrol kecepatan elektronik/modern dan teori kontrol otomatis modern (milik rumpun Teori Sistem Kendali), dan tidak membahas governor hidrolik tingkat lanjut (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kinematika dan Dinamika Mesin. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada batas Governor Sentrifugal untuk Mesin Berputaran Sangat Rendah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pusat sesaat mempercepat analisis kecepatan mekanisme); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
