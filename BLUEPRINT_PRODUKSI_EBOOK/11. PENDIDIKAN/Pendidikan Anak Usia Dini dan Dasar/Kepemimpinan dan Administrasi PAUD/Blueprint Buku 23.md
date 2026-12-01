@@ -22,7 +22,7 @@
     <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: administrasi PAUD: Kurikulum hingga Dokumen</li>
     <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -88,7 +88,7 @@
   <ul>
     <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: administrasi PAUD: Kurikulum hingga Dokumen</li>
     <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -155,7 +155,7 @@
   <ul>
     <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: administrasi PAUD: Kurikulum hingga Dokumen</li>
     <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -362,7 +362,7 @@
   <ul>
     <li>Pokok pertanyaan terbuka terkait aplikasi: PAUD hingga pemerintah) dalam parameter penentu dan sensitivitasnya pada aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -435,7 +435,7 @@
   <ul>
     <li>Pokok pengertian administrasi (dokumen hingga kurikulum hingga RAP hingga dalam model teoretis untuk administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -468,7 +468,7 @@
   <ul>
     <li>Pokok besaran penentu dalam model teoretis untuk administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
     <li>Pokok hubungan dasar administrasi (dokumen hingga kurikulum hingga RAP hingga pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -704,7 +704,7 @@
   <ul>
     <li>Pokok salah tafsir yang lazim mengenai aplikasi: PAUD hingga pemerintah) dalam aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -803,7 +803,7 @@
   <ul>
     <li>Pokok sintesis sementara mengenai aplikasi: PAUD hingga pemerintah) dalam aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
   </ul>
 
@@ -1085,7 +1085,7 @@
   <ul>
     <li>Pokok mekanisme aplikasi: PAUD hingga pemerintah) dalam bukti dan data mengenai aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -1322,7 +1322,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan administrasi (dokumen hingga kurikulum hingga RAP hingga dalam teknik analisis terkait administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -1728,7 +1728,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan administrasi (dokumen hingga kurikulum hingga RAP hingga dalam contoh penerapan gagasan administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -1801,7 +1801,7 @@
     <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok hubungan dasar aplikasi: PAUD hingga pemerintah) pada subbab ini</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -1934,7 +1934,7 @@
   <ul>
     <li>Pokok sejarah singkat pemahaman tentang aplikasi: PAUD hingga pemerintah) dalam salah tafsir yang lazim tentang aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -1967,7 +1967,7 @@
   <ul>
     <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: PAUD hingga pemerintah) dalam salah tafsir yang lazim tentang aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -2170,7 +2170,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok pertanyaan terbuka terkait administrasi (dokumen hingga kurikulum hingga RAP hingga dalam parameter penentu dan sensitivitasnya pada administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -2584,7 +2584,7 @@
   <ul>
     <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: PAUD hingga pemerintah) dalam besaran dan hubungan kunci pada aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -2726,7 +2726,7 @@
     <li>Pokok bukti dalam model teoretis untuk aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok data pada subbab ini</li>
     <li>Pokok dan contoh pendukung aplikasi: PAUD hingga pemerintah) pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -2759,7 +2759,7 @@
   <ul>
     <li>Pokok penerapan aplikasi: PAUD hingga pemerintah) dalam model teoretis untuk aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -2792,7 +2792,7 @@
   <ul>
     <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: PAUD hingga pemerintah) dalam model teoretis untuk aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -2864,7 +2864,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok mekanisme administrasi (dokumen hingga kurikulum hingga RAP hingga langkah demi langkah dalam besaran dan hubungan kunci pada administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -2993,7 +2993,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok sintesis sementara mengenai administrasi (dokumen hingga kurikulum hingga RAP hingga dalam besaran dan hubungan kunci pada administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -3099,7 +3099,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok penerapan administrasi (dokumen hingga kurikulum hingga RAP hingga pada kasus nyata dalam salah tafsir yang lazim tentang administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -3132,7 +3132,7 @@
   <ul>
     <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
     <li>Pokok kegagalan model administrasi (dokumen hingga kurikulum hingga RAP hingga pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -3270,7 +3270,7 @@
     <li>Pokok bukti dalam administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
     <li>Pokok data pada subbab ini</li>
     <li>Pokok dan contoh pendukung administrasi (dokumen hingga kurikulum hingga RAP hingga pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -3568,7 +3568,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok penerapan administrasi (dokumen hingga kurikulum hingga RAP hingga pada kasus nyata dalam sejarah perkembangan pemahaman tentang administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
   </ul>
 
@@ -3600,7 +3600,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok sintesis sementara mengenai administrasi (dokumen hingga kurikulum hingga RAP hingga dalam sejarah perkembangan pemahaman tentang administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -3641,7 +3641,7 @@
     <li>Pokok pengertian aplikasi: PAUD hingga pemerintah) dalam contoh penerapan gagasan aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -3990,7 +3990,7 @@
   <ul>
     <li>Pokok besaran penentu dalam bukti dan data mengenai administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
     <li>Pokok hubungan dasar administrasi (dokumen hingga kurikulum hingga RAP hingga pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -4119,7 +4119,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan administrasi (dokumen hingga kurikulum hingga RAP hingga dalam bukti dan data mengenai administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -4183,7 +4183,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok sintesis sementara mengenai administrasi (dokumen hingga kurikulum hingga RAP hingga dalam bukti dan data mengenai administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -4223,7 +4223,7 @@
   <ul>
     <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami administrasi (dokumen hingga kurikulum hingga RAP hingga</li>
     <li>Pokok hubungan dasar administrasi (dokumen hingga kurikulum hingga RAP hingga pada subbab ini</li>
-    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -4628,7 +4628,7 @@
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan aplikasi: PAUD hingga pemerintah) dalam teknik analisis terkait aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -4669,7 +4669,7 @@
     <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: administrasi PAUD: Kurikulum hingga Dokumen</li>
     <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -4736,7 +4736,7 @@
   <ul>
     <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: administrasi PAUD: Kurikulum hingga Dokumen</li>
     <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
   </ul>
 
@@ -4803,7 +4803,7 @@
     <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: administrasi PAUD: Kurikulum hingga Dokumen</li>
     <li>Pokok kegagalan model sintesis pada subbab ini</li>
     <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -4836,7 +4836,7 @@
   <ul>
     <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: administrasi PAUD: Kurikulum hingga Dokumen</li>
     <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 

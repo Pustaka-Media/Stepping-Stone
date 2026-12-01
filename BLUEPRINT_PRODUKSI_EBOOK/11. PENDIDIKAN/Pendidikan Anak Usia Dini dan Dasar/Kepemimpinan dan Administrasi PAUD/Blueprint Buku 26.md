@@ -55,7 +55,7 @@
     <li>Pokok bukti dalam peta dan kedudukan bahasan: kualitas PAUD: Akreditasi hingga PORTI</li>
     <li>Pokok data pada subbab ini</li>
     <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -323,7 +323,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan PORTI: standar dalam pertanyaan terbuka seputar PORTI: standar</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -396,7 +396,7 @@
     <li>Pokok pengertian aplikasi: PAUD hingga pemerintah) dalam bukti dan data mengenai aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -570,7 +570,7 @@
     <li>Pokok pengertian aplikasi: PAUD hingga pemerintah) dalam contoh penerapan gagasan aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -671,7 +671,7 @@
     <li>Pokok batas keabsahan dalam contoh penerapan gagasan aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok kegagalan model aplikasi: PAUD hingga pemerintah) pada subbab ini</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -978,7 +978,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok mekanisme PORTI: standar langkah demi langkah dalam batas keabsahan uraian tentang PORTI: standar</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -1114,7 +1114,7 @@
   <ul>
     <li>Pokok besaran penentu dalam PORTI: standar</li>
     <li>Pokok hubungan dasar PORTI: standar pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -1148,7 +1148,7 @@
     <li>Pokok bukti dalam PORTI: standar</li>
     <li>Pokok data pada subbab ini</li>
     <li>Pokok dan contoh pendukung PORTI: standar pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -1414,7 +1414,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok pertanyaan terbuka terkait kualitas (akreditasi: BAN-PNF hingga SNMF dalam salah tafsir yang lazim tentang kualitas (akreditasi: BAN-PNF hingga SNMF</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -1486,7 +1486,7 @@
   <ul>
     <li>Pokok pengertian kualitas (akreditasi: BAN-PNF hingga SNMF dalam bukti dan data mengenai kualitas (akreditasi: BAN-PNF hingga SNMF</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -1519,7 +1519,7 @@
   <ul>
     <li>Pokok batas keabsahan dalam bukti dan data mengenai kualitas (akreditasi: BAN-PNF hingga SNMF</li>
     <li>Pokok kegagalan model kualitas (akreditasi: BAN-PNF hingga SNMF pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -1583,7 +1583,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok pertanyaan terbuka terkait kualitas (akreditasi: BAN-PNF hingga SNMF dalam bukti dan data mengenai kualitas (akreditasi: BAN-PNF hingga SNMF</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -1720,7 +1720,7 @@
     <li>Pokok pengertian aplikasi: PAUD hingga pemerintah) dalam sejarah perkembangan pemahaman tentang aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -1853,7 +1853,7 @@
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan aplikasi: PAUD hingga pemerintah) dalam sejarah perkembangan pemahaman tentang aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -1919,7 +1919,7 @@
   <ul>
     <li>Pokok sintesis sementara mengenai aplikasi: PAUD hingga pemerintah) dalam sejarah perkembangan pemahaman tentang aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -1993,7 +1993,7 @@
   <ul>
     <li>Pokok mekanisme aplikasi: PAUD hingga pemerintah) dalam keterkaitan aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia dengan bahasan lain di buku ini</li>
     <li>Pokok aplikasi di Indonesia langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -2268,7 +2268,7 @@
     <li>Pokok batas keabsahan dalam aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok kegagalan model aplikasi: PAUD hingga pemerintah) pada subbab ini</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -2301,7 +2301,7 @@
   <ul>
     <li>Pokok pertanyaan terbuka terkait aplikasi: PAUD hingga pemerintah) dalam aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -2334,7 +2334,7 @@
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan aplikasi: PAUD hingga pemerintah) dalam aplikasi: PAUD hingga pemerintah), aplikasi di Indonesia</li>
     <li>Pokok aplikasi di Indonesia pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
   </ul>
 
@@ -2374,7 +2374,7 @@
   <ul>
     <li>Pokok besaran penentu dalam pendalaman: PORTI: standar</li>
     <li>Pokok hubungan dasar PORTI: standar pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -2472,7 +2472,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan PORTI: standar dalam pendalaman: PORTI: standar</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -2543,7 +2543,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok mekanisme kualitas (akreditasi: BAN-PNF hingga SNMF langkah demi langkah dalam studi kasus: kualitas (akreditasi: BAN-PNF hingga SNMF pada sistem nyata</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -2639,7 +2639,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan kualitas (akreditasi: BAN-PNF hingga SNMF dalam studi kasus: kualitas (akreditasi: BAN-PNF hingga SNMF pada sistem nyata</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -2671,7 +2671,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok perbandingan dengan pendekatan lain dalam kualitas (akreditasi: BAN-PNF hingga SNMF dalam studi kasus: kualitas (akreditasi: BAN-PNF hingga SNMF pada sistem nyata</li>
-    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -2745,7 +2745,7 @@
     <li>Pokok bukti dalam perbandingan pendekatan dalam memahami kualitas (akreditasi: BAN-PNF hingga SNMF</li>
     <li>Pokok data pada subbab ini</li>
     <li>Pokok dan contoh pendukung kualitas (akreditasi: BAN-PNF hingga SNMF pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -2842,7 +2842,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok teknik pengukuran yang terkait dengan kualitas (akreditasi: BAN-PNF hingga SNMF dalam perbandingan pendekatan dalam memahami kualitas (akreditasi: BAN-PNF hingga SNMF</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -2882,7 +2882,7 @@
   <ul>
     <li>Pokok pengertian PORTI: standar dalam studi kasus: PORTI: standar pada sistem nyata</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -2915,7 +2915,7 @@
   <ul>
     <li>Pokok besaran penentu dalam studi kasus: PORTI: standar pada sistem nyata</li>
     <li>Pokok hubungan dasar PORTI: standar pada subbab ini</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -3013,7 +3013,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok salah tafsir yang lazim mengenai PORTI: standar dalam studi kasus: PORTI: standar pada sistem nyata</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -3077,7 +3077,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok sintesis sementara mengenai PORTI: standar dalam studi kasus: PORTI: standar pada sistem nyata</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -3150,7 +3150,7 @@
     <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada PORTI: standar</li>
     <li>Pokok data pada subbab ini</li>
     <li>Pokok dan contoh pendukung PORTI: standar pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -3215,7 +3215,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok salah tafsir yang lazim mengenai PORTI: standar dalam parameter penentu dan sensitivitasnya pada PORTI: standar</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
   </ul>
 
@@ -3279,7 +3279,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok sintesis sementara mengenai PORTI: standar dalam parameter penentu dan sensitivitasnya pada PORTI: standar</li>
-    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
   </ul>
 
@@ -3553,7 +3553,7 @@
   <ul>
     <li>Pokok pengertian PORTI: standar dalam mekanisme di balik PORTI: standar</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -3586,7 +3586,7 @@
   <ul>
     <li>Pokok besaran penentu dalam mekanisme di balik PORTI: standar</li>
     <li>Pokok hubungan dasar PORTI: standar pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga</li>
     <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
   </ul>
 
@@ -3683,7 +3683,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok perbandingan dengan pendekatan lain dalam PORTI: standar dalam mekanisme di balik PORTI: standar</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: tim kurikulum empat guru menyusun administrasi pembelajaran</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -3715,7 +3715,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok sintesis sementara mengenai PORTI: standar dalam mekanisme di balik PORTI: standar</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: akreditasi PAUD dilakukan BAN PDM secara independen</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -3755,7 +3755,7 @@
   <ul>
     <li>Pokok pengertian PORTI: standar dalam keterkaitan PORTI: standar dengan bahasan lain di buku ini</li>
     <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
     <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
   </ul>
 
@@ -3820,7 +3820,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok mekanisme PORTI: standar langkah demi langkah dalam keterkaitan PORTI: standar dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -3916,7 +3916,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok sejarah singkat pemahaman tentang PORTI: standar dalam keterkaitan PORTI: standar dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: tim kurikulum empat guru menyusun administrasi pembelajaran; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
   </ul>
 
@@ -4053,7 +4053,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok penerapan PORTI: standar pada kasus nyata dalam model teoretis untuk PORTI: standar</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; kerangka kerja terkait: guru pendamping minimal D-II PGTK terakreditasi</li>
     <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
   </ul>
 
@@ -4085,7 +4085,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok salah tafsir yang lazim mengenai PORTI: standar dalam model teoretis untuk PORTI: standar</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -4221,7 +4221,7 @@
   <ul>
     <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang PORTI: standar</li>
     <li>Pokok kegagalan model PORTI: standar pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -4349,7 +4349,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pokok perbandingan dengan pendekatan lain dalam PORTI: standar dalam salah tafsir yang lazim tentang PORTI: standar</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
   </ul>
 
@@ -4456,7 +4456,7 @@
     <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: kualitas PAUD: Akreditasi hingga PORTI</li>
     <li>Pokok hubungan dasar sintesis pada subbab ini</li>
     <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: akreditasi PAUD dilakukan BAN PDM secara independen; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
   </ul>
 
@@ -4489,7 +4489,7 @@
   <ul>
     <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: kualitas PAUD: Akreditasi hingga PORTI</li>
     <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: guru pendamping minimal D-II PGTK terakreditasi; kerangka kerja terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -4522,7 +4522,7 @@
   <ul>
     <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: kualitas PAUD: Akreditasi hingga PORTI</li>
     <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; dimensi hitung terkait: catatan anekdot dan checklist adalah asesmen harian PAUD</li>
+    <li>Kerangka: kepala PAUD bertanggung jawab penuh penyelenggaraan lembaga; dimensi hitung terkait: rekaman anekdot dan checklist adalah asesmen harian PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
@@ -4588,7 +4588,7 @@
   <ul>
     <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: kualitas PAUD: Akreditasi hingga PORTI</li>
     <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: catatan anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
+    <li>Kerangka: rekaman anekdot dan checklist adalah asesmen harian PAUD; dimensi hitung terkait: kualifikasi guru PAUD: S1 PAUD atau PPG PAUD</li>
     <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
   </ul>
 
