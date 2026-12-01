@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -27,19 +27,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G dengan pakem kaskade Kolmogorov berspektrum k pangkat -5/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -49,7 +60,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -61,19 +72,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -83,7 +105,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -94,19 +116,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G dengan pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -116,7 +152,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -127,19 +163,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kaskade Kolmogorov berspektrum k pangkat -5/3 pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kekekalan momentum sudut setara Hukum II Kepler, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -149,7 +199,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -160,19 +210,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: gravitasi Newton: Hukum dan Konstanta G untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada hukum gravitasi universal". Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem percepatan sentripetal v kuadrat/r selalu menuju pusat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -189,7 +250,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -200,19 +261,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada hukum gravitasi universal. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada hukum gravitasi universal dengan pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -222,7 +294,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -233,19 +305,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada hukum gravitasi universal. Ruang subbab sebelumnya ("Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum gravitasi universal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada hukum gravitasi universal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -255,7 +341,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -267,19 +353,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Coriolis membelokkan gerak pada kerangka berotasi diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada hukum gravitasi universal. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hukum gravitasi universal") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -289,7 +386,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -299,19 +396,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem percepatan sentripetal v kuadrat/r selalu menuju pusat diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada hukum gravitasi universal. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") dan subbab berikutnya ("Pertanyaan terbuka terkait hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -321,7 +432,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -331,19 +442,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -353,7 +475,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -363,19 +485,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada hukum gravitasi universal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hukum gravitasi universal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada hukum gravitasi universal dengan pakem percepatan sentripetal v kuadrat/r selalu menuju pusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -385,7 +518,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian besaran dan hubungan kunci pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -395,19 +528,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada hukum gravitasi universal untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s²". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada hukum gravitasi universal dengan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hukum gravitasi universal, kekeliruan khas pembaca adalah tertukar antara hukum gravitasi universal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -424,7 +571,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -436,19 +583,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, percepatan gravitasi g = 9,8 m/s² meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -458,7 +616,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -470,19 +628,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Pengertian percepatan gravitasi g = 9,8 m/s² dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian percepatan gravitasi g = 9,8 m/s² dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s² dengan pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada percepatan gravitasi g = 9,8 m/s², kekeliruan khas pembaca adalah tertukar antara percepatan gravitasi g = 9 dan 8 m/s², serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -492,7 +664,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -503,19 +675,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem gaya Coriolis membelokkan gerak pada kerangka berotasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada percepatan gravitasi g = 9,8 m/s² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -525,7 +711,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -536,19 +722,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -558,7 +755,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -569,19 +766,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: kaskade Kolmogorov berspektrum k pangkat -5/3. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s² untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s²". Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada percepatan gravitasi g = 9,8 m/s² rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang percepatan gravitasi g = 9,8 m/s². Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kaskade Kolmogorov berspektrum k pangkat -5/3, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -598,7 +809,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -609,19 +820,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, percepatan gravitasi g = 9,8 m/s² meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² dengan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada percepatan gravitasi g = 9,8 m/s², kekeliruan khas pembaca adalah tertukar antara percepatan gravitasi g = 9 dan 8 m/s², serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -631,7 +856,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -642,19 +867,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -664,7 +900,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -675,19 +911,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem kaskade Kolmogorov berspektrum k pangkat -5/3 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -697,7 +944,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -708,19 +955,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaskade Kolmogorov berspektrum k pangkat -5/3. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Sintesis sementara mengenai percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada percepatan gravitasi g = 9,8 m/s² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kaskade Kolmogorov berspektrum k pangkat -5/3); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -730,7 +991,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -741,19 +1002,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem kaskade Kolmogorov berspektrum k pangkat -5/3 pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan percepatan gravitasi g = 9,8 m/s² untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang". Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -770,7 +1042,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil variasi g dengan ketinggian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -782,19 +1054,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: periode massa-pegas 2 pi akar (m/k) pada simpangan kecil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Coriolis membelokkan gerak pada kerangka berotasi diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, variasi g dengan ketinggian dan lintang meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -804,7 +1087,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variasi g dengan ketinggian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -816,19 +1099,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: periode massa-pegas 2 pi akar (m/k) pada simpangan kecil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada variasi g dengan ketinggian dan lintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (periode massa-pegas 2 pi akar (m/k) pada simpangan kecil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -838,7 +1135,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -850,19 +1147,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem kekekalan momentum sudut setara Hukum II Kepler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -872,7 +1180,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -883,19 +1191,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: presesi giroskop Omega=tau/L; spin cepat menahan presesi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang dengan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada variasi g dengan ketinggian dan lintang, kekeliruan khas pembaca adalah tertukar antara variasi g dengan ketinggian dan lintang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -905,7 +1227,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -916,19 +1238,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti variasi g dengan ketinggian dan lintang sebagaimana dirumuskan pakem cabang Mekanika Klasik: G=6,674e-11 pertama diukur Cavendish tahun 1798. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur variasi g dengan ketinggian dan lintang diringkas oleh pakem cabang berikut: percepatan sentripetal v kuadrat/r selalu menuju pusat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi variasi g dengan ketinggian dan lintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi g dengan ketinggian dari awal sampai akhir: rumusan soal, penerapan pakem kaskade Kolmogorov berspektrum k pangkat -5/3 pada variasi g dengan ketinggian dan lintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data variasi g dengan ketinggian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang variasi g dengan ketinggian dan lintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi g dengan ketinggian dan lintang sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -938,7 +1271,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -949,19 +1282,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti variasi g dengan ketinggian dan lintang sebagaimana dirumuskan pakem cabang Mekanika Klasik: Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur variasi g dengan ketinggian dan lintang diringkas oleh pakem cabang berikut: gaya Coriolis membelokkan gerak pada kerangka berotasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi variasi g dengan ketinggian dan lintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi g dengan ketinggian dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W pada variasi g dengan ketinggian dan lintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data variasi g dengan ketinggian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang variasi g dengan ketinggian dan lintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang untuk dipakai pada bab berikutnya, "Teknik analisis terkait percepatan gravitasi g = 9,8 m/s²". Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi g dengan ketinggian dan lintang sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada variasi g dengan ketinggian dan lintang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang variasi g dengan ketinggian dan lintang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -978,7 +1325,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -990,19 +1337,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, percepatan gravitasi g = 9,8 m/s² meletakkan bekal bagi seluruh rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1012,7 +1370,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1024,19 +1382,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Pengertian percepatan gravitasi g = 9,8 m/s² dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian percepatan gravitasi g = 9,8 m/s² dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1046,7 +1415,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1057,19 +1426,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: presesi giroskop Omega=tau/L; spin cepat menahan presesi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait percepatan gravitasi g = 9,8 m/s² dengan pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada percepatan gravitasi g = 9,8 m/s², kekeliruan khas pembaca adalah tertukar antara percepatan gravitasi g = 9 dan 8 m/s², serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1079,7 +1462,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1090,19 +1473,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem kekekalan momentum sudut setara Hukum II Kepler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait percepatan gravitasi g = 9,8 m/s² dengan pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1112,7 +1506,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1123,19 +1517,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1145,7 +1550,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1156,19 +1561,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: kaskade Kolmogorov berspektrum k pangkat -5/3. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Sintesis sementara mengenai percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada percepatan gravitasi g = 9,8 m/s² rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kaskade Kolmogorov berspektrum k pangkat -5/3, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1178,7 +1597,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1189,19 +1608,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait percepatan gravitasi g = 9,8 m/s² untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang hukum gravitasi universal". Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem kaskade Kolmogorov berspektrum k pangkat -5/3 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1218,7 +1648,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian salah tafsir yang lazim tentang hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1229,19 +1659,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang hukum gravitasi universal. Ruang subbab berikutnya ("Mekanisme hukum gravitasi universal langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Mekanisme hukum gravitasi universal langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1251,7 +1692,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian salah tafsir yang lazim tentang hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1261,19 +1702,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekekalan momentum sudut setara Hukum II Kepler); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1283,7 +1738,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian salah tafsir yang lazim tentang hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1293,19 +1748,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem percepatan sentripetal v kuadrat/r selalu menuju pusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme hukum gravitasi universal langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hukum gravitasi universal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang hukum gravitasi universal dengan pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hukum gravitasi universal, kekeliruan khas pembaca adalah tertukar antara hukum gravitasi universal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1315,7 +1784,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian salah tafsir yang lazim tentang hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1325,19 +1794,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang hukum gravitasi universal dengan pakem percepatan sentripetal v kuadrat/r selalu menuju pusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1347,7 +1827,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian salah tafsir yang lazim tentang hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1357,19 +1837,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem percepatan sentripetal v kuadrat/r selalu menuju pusat diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang hukum gravitasi universal. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") dan subbab berikutnya ("Sintesis sementara mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1379,7 +1870,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian salah tafsir yang lazim tentang hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1389,19 +1880,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang hukum gravitasi universal. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang hukum gravitasi universal untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s²". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang hukum gravitasi universal dengan pakem kaskade Kolmogorov berspektrum k pangkat -5/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1418,7 +1920,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1429,19 +1931,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Coriolis membelokkan gerak pada kerangka berotasi diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, percepatan gravitasi g = 9,8 m/s² meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada percepatan gravitasi g = 9,8 m/s² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1451,7 +1967,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1463,19 +1979,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah") dan subbab berikutnya ("Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1485,7 +2012,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1496,19 +2023,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada percepatan gravitasi g = 9,8 m/s² rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1518,7 +2059,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1530,19 +2071,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: presesi giroskop Omega=tau/L; spin cepat menahan presesi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² dengan pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1552,7 +2104,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1563,19 +2115,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem kaskade Kolmogorov berspektrum k pangkat -5/3; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1585,7 +2148,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1596,19 +2159,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: presesi giroskop Omega=tau/L; spin cepat menahan presesi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² untuk dipakai pada bab berikutnya, "Mekanisme di balik variasi g dengan ketinggian dan lintang". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada percepatan gravitasi g = 9,8 m/s² dengan pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1625,7 +2199,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1636,19 +2210,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — variasi g dengan ketinggian; lintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik variasi g dengan ketinggian dan lintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: periode massa-pegas 2 pi akar (m/k) pada simpangan kecil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik variasi g dengan ketinggian dan lintang. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, variasi g dengan ketinggian dan lintang meletakkan bekal bagi seluruh rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada variasi g dengan ketinggian dan lintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (periode massa-pegas 2 pi akar (m/k) pada simpangan kecil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1658,7 +2246,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1670,19 +2258,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: gaya Coriolis membelokkan gerak pada kerangka berotasi. Pembaca dikenalkan pada kosakata pokoknya — variasi g dengan ketinggian; lintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik variasi g dengan ketinggian dan lintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Mekanisme variasi g dengan ketinggian dan lintang langkah demi langkah") dan subbab berikutnya ("Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme variasi g dengan ketinggian dan lintang langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1692,7 +2291,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1703,19 +2302,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem percepatan sentripetal v kuadrat/r selalu menuju pusat diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik variasi g dengan ketinggian dan lintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem gaya Coriolis membelokkan gerak pada kerangka berotasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada variasi g dengan ketinggian dan lintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (G=6,674e-11 pertama diukur Cavendish tahun 1798); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1725,7 +2338,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variasi g dengan ketinggian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1736,19 +2349,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — G=6,674e-11 pertama diukur Cavendish tahun 1798. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem kaskade Kolmogorov berspektrum k pangkat -5/3 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan mekanisme di balik variasi g dengan ketinggian dan lintang dengan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1758,7 +2382,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1769,19 +2393,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti variasi g dengan ketinggian dan lintang sebagaimana dirumuskan pakem cabang Mekanika Klasik: impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur variasi g dengan ketinggian dan lintang diringkas oleh pakem cabang berikut: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi variasi g dengan ketinggian dan lintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi g dengan ketinggian dari awal sampai akhir: rumusan soal, penerapan pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi pada variasi g dengan ketinggian dan lintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data variasi g dengan ketinggian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang variasi g dengan ketinggian dan lintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi g dengan ketinggian dan lintang sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1791,7 +2426,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1802,19 +2437,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Sintesis sementara mengenai variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada variasi g dengan ketinggian dan lintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (G=6,674e-11 pertama diukur Cavendish tahun 1798); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1824,7 +2473,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian mekanisme di balik variasi g dengan ketinggian dan lintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variasi g dengan ketinggian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1835,19 +2484,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik variasi g dengan ketinggian dan lintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik variasi g dengan ketinggian dan lintang untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang". Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1864,7 +2524,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variasi g dengan ketinggian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1876,19 +2536,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti variasi g dengan ketinggian dan lintang sebagaimana dirumuskan pakem cabang Mekanika Klasik: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur variasi g dengan ketinggian dan lintang diringkas oleh pakem cabang berikut: kaskade Kolmogorov berspektrum k pangkat -5/3. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi variasi g dengan ketinggian dan lintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi g dengan ketinggian dari awal sampai akhir: rumusan soal, penerapan pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa pada variasi g dengan ketinggian dan lintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data variasi g dengan ketinggian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang variasi g dengan ketinggian dan lintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, variasi g dengan ketinggian dan lintang meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi g dengan ketinggian dan lintang sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1898,7 +2569,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1910,19 +2581,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — variasi g dengan ketinggian; lintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: percepatan sentripetal v kuadrat/r selalu menuju pusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem kekekalan momentum sudut setara Hukum II Kepler diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1932,7 +2614,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variasi g dengan ketinggian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1943,19 +2625,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaskade Kolmogorov berspektrum k pangkat -5/3. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem kekekalan momentum sudut setara Hukum II Kepler diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem gaya Coriolis membelokkan gerak pada kerangka berotasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada variasi g dengan ketinggian dan lintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kaskade Kolmogorov berspektrum k pangkat -5/3); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1965,7 +2661,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1976,19 +2672,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: periode massa-pegas 2 pi akar (m/k) pada simpangan kecil. Pembaca dikenalkan pada kosakata pokoknya — variasi g dengan ketinggian; lintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade Kolmogorov berspektrum k pangkat -5/3 diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada variasi g dengan ketinggian dan lintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1998,7 +2708,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variasi g dengan ketinggian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2009,19 +2719,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Pembaca dikenalkan pada kosakata pokoknya — variasi g dengan ketinggian; lintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Sintesis sementara mengenai variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2031,7 +2752,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2042,19 +2763,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang untuk dipakai pada bab berikutnya, "Model teoretis untuk hukum gravitasi universal". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada variasi g dengan ketinggian dan lintang dengan pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2071,7 +2803,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian model teoretis untuk hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2082,19 +2814,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk hukum gravitasi universal. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian model teoretis untuk hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem kaskade Kolmogorov berspektrum k pangkat -5/3; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum gravitasi universal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk hukum gravitasi universal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kekekalan momentum sudut setara Hukum II Kepler, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2104,7 +2850,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian model teoretis untuk hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2116,19 +2862,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hukum gravitasi universal") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2138,7 +2895,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian model teoretis untuk hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2149,19 +2906,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk hukum gravitasi universal. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem percepatan sentripetal v kuadrat/r selalu menuju pusat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2171,7 +2939,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian model teoretis untuk hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2181,19 +2949,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") dan subbab berikutnya ("Pertanyaan terbuka terkait hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan model teoretis untuk hukum gravitasi universal dengan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hukum gravitasi universal, kekeliruan khas pembaca adalah tertukar antara hukum gravitasi universal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2203,7 +2985,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian model teoretis untuk hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2213,19 +2995,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk hukum gravitasi universal. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2235,7 +3028,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian model teoretis untuk hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2245,19 +3038,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk hukum gravitasi universal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hukum gravitasi universal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum gravitasi universal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk hukum gravitasi universal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2267,7 +3074,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian model teoretis untuk hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2277,19 +3084,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk hukum gravitasi universal untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s²". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan model teoretis untuk hukum gravitasi universal dengan pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2306,7 +3124,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2318,19 +3136,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab berikutnya ("Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, percepatan gravitasi g = 9,8 m/s² meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Ke depan, hasilnya diteruskan ke "Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² dengan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada percepatan gravitasi g = 9,8 m/s², kekeliruan khas pembaca adalah tertukar antara percepatan gravitasi g = 9 dan 8 m/s², serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2340,7 +3172,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2351,19 +3183,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: gaya Coriolis membelokkan gerak pada kerangka berotasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem kaskade Kolmogorov berspektrum k pangkat -5/3 pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem kekekalan momentum sudut setara Hukum II Kepler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada percepatan gravitasi g = 9,8 m/s² rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2373,7 +3219,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2385,19 +3231,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2407,7 +3264,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2418,19 +3275,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada percepatan gravitasi g = 9,8 m/s² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2440,7 +3311,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2451,19 +3322,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2473,7 +3355,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2484,19 +3366,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem kekekalan momentum sudut setara Hukum II Kepler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada percepatan gravitasi g = 9,8 m/s² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (G=6,674e-11 pertama diukur Cavendish tahun 1798); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2506,7 +3402,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2517,19 +3413,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami hukum gravitasi universal". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang percepatan gravitasi g = 9,8 m/s² dengan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2546,7 +3453,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian perbandingan pendekatan dalam memahami hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2557,19 +3464,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem gaya Coriolis membelokkan gerak pada kerangka berotasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal. Ruang subbab berikutnya ("Mekanisme hukum gravitasi universal langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Mekanisme hukum gravitasi universal langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami hukum gravitasi universal dengan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2579,7 +3497,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian perbandingan pendekatan dalam memahami hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2589,19 +3507,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekekalan momentum sudut setara Hukum II Kepler); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2611,7 +3543,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian perbandingan pendekatan dalam memahami hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2622,19 +3554,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem gaya Coriolis membelokkan gerak pada kerangka berotasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme hukum gravitasi universal langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hukum gravitasi universal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami hukum gravitasi universal dengan pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2644,7 +3587,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian perbandingan pendekatan dalam memahami hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2654,19 +3597,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum gravitasi universal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2676,7 +3633,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian perbandingan pendekatan dalam memahami hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2686,19 +3643,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami hukum gravitasi universal. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2708,7 +3676,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian perbandingan pendekatan dalam memahami hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2718,19 +3686,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami hukum gravitasi universal. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami hukum gravitasi universal untuk dipakai pada bab berikutnya, "Studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata". Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2747,7 +3726,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2759,19 +3738,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Ruang subbab berikutnya ("Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, percepatan gravitasi g = 9,8 m/s² meletakkan bekal bagi seluruh rangkaian studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata dengan pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2781,7 +3771,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2792,19 +3782,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: percepatan sentripetal v kuadrat/r selalu menuju pusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian percepatan gravitasi g = 9,8 m/s² dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian percepatan gravitasi g = 9,8 m/s² dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada percepatan gravitasi g = 9,8 m/s² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (percepatan sentripetal v kuadrat/r selalu menuju pusat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2814,7 +3818,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok percepatan gravitasi g = 9 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2825,19 +3829,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Ruang subbab sebelumnya ("Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan percepatan gravitasi g = 9,8 m/s² pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2847,7 +3862,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2858,19 +3873,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: percepatan sentripetal v kuadrat/r selalu menuju pusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Sintesis sementara mengenai percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2880,7 +3906,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2891,19 +3917,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: percepatan sentripetal v kuadrat/r selalu menuju pusat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: percepatan gravitasi g = 9,8 m/s² pada sistem nyata untuk dipakai pada bab berikutnya, "Bukti dan data mengenai percepatan gravitasi g = 9,8 m/s²". Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2920,7 +3957,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2931,19 +3968,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade Kolmogorov berspektrum k pangkat -5/3 diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, percepatan gravitasi g = 9,8 m/s² meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada percepatan gravitasi g = 9,8 m/s² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2953,7 +4004,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil percepatan gravitasi g = 9 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2965,19 +4016,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Unsur istilah yang menyusunnya (percepatan gravitasi g = 9; 8 m/s²) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai percepatan gravitasi g = 9,8 m/s² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade Kolmogorov berspektrum k pangkat -5/3 diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme percepatan gravitasi g = 9,8 m/s² langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2987,7 +4049,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2999,19 +4061,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: percepatan gravitasi g = 9,8 m/s² dipahami mengikuti pakem cabang Mekanika Klasik — percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada percepatan gravitasi g = 9,8 m/s² bertumpu pada pakem cabang ini: gaya Coriolis membelokkan gerak pada kerangka berotasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal percepatan gravitasi g = 9,8 m/s² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai percepatan gravitasi g = 9,8 m/s² diambil kasus yang memuat percepatan gravitasi g = 9, lalu percepatan gravitasi g = 9,8 m/s² dikerjakan mengikuti pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data percepatan gravitasi g = 9 dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga percepatan gravitasi g = 9,8 m/s² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai percepatan gravitasi g = 9,8 m/s² dengan pakem kekekalan momentum sudut setara Hukum II Kepler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3021,7 +4094,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai percepatan gravitasi g = 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3032,19 +4105,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti percepatan gravitasi g = 9,8 m/s² sebagaimana dirumuskan pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Istilah penyusunnya — percepatan gravitasi g = 9; 8 m/s² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur percepatan gravitasi g = 9,8 m/s² diringkas oleh pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi percepatan gravitasi g = 9,8 m/s² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus percepatan gravitasi g = 9 dari awal sampai akhir: rumusan soal, penerapan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi pada percepatan gravitasi g = 9,8 m/s², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data percepatan gravitasi g = 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang percepatan gravitasi g = 9,8 m/s² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam percepatan gravitasi g = 9,8 m/s²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil percepatan gravitasi g = 9,8 m/s² sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada percepatan gravitasi g = 9,8 m/s² rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem G=6,674e-11 pertama diukur Cavendish tahun 1798, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3054,7 +4141,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan percepatan gravitasi g = 9,8 m/s² secara tepat dalam rangkaian bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Pada akhir subbab, pembaca sanggup membedakan percepatan gravitasi g = 9 dari 8 m/s² dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3065,19 +4152,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah percepatan gravitasi g = 9,8 m/s², dibaca persis dalam pakem cabang Mekanika Klasik: percepatan sentripetal v kuadrat/r selalu menuju pusat. Pembaca dikenalkan pada kosakata pokoknya — percepatan gravitasi g = 9; 8 m/s² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai percepatan gravitasi g = 9,8 m/s², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks percepatan gravitasi g = 9,8 m/s².</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai percepatan gravitasi g = 9,8 m/s² yang memuat percepatan gravitasi g = 9: diketahui dan ditanyakan ditulis lebih dulu, pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 diterapkan pada percepatan gravitasi g = 9,8 m/s² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada percepatan gravitasi g = 9 diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada percepatan gravitasi g = 9,8 m/s², lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai percepatan gravitasi g = 9,8 m/s². Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan percepatan gravitasi g = 9,8 m/s²" sebagai bekal masuk; tanpa bekal itu, percepatan gravitasi g = 9,8 m/s² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai percepatan gravitasi g = 9,8 m/s² untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang". Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3094,7 +4192,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok variasi g dengan ketinggian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3106,19 +4204,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem kekekalan momentum sudut setara Hukum II Kepler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, variasi g dengan ketinggian dan lintang meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang dengan pakem percepatan sentripetal v kuadrat/r selalu menuju pusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3128,7 +4237,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3140,19 +4249,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti variasi g dengan ketinggian dan lintang sebagaimana dirumuskan pakem cabang Mekanika Klasik: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur variasi g dengan ketinggian dan lintang diringkas oleh pakem cabang berikut: Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi variasi g dengan ketinggian dan lintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi g dengan ketinggian dari awal sampai akhir: rumusan soal, penerapan pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat pada variasi g dengan ketinggian dan lintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data variasi g dengan ketinggian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang variasi g dengan ketinggian dan lintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi g dengan ketinggian dan lintang sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada variasi g dengan ketinggian dan lintang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3162,7 +4285,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil variasi g dengan ketinggian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3173,19 +4296,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — gaya Coriolis membelokkan gerak pada kerangka berotasi. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang dengan pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3195,7 +4329,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil variasi g dengan ketinggian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3206,19 +4340,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Sintesis sementara mengenai variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang dengan pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3228,7 +4373,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3239,19 +4384,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang hukum gravitasi universal". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar variasi g dengan ketinggian dan lintang dengan pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3268,7 +4424,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3279,19 +4435,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan hukum gravitasi universal pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Penerapan hukum gravitasi universal pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3301,7 +4468,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3311,19 +4478,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang hukum gravitasi universal. Ruang subbab sebelumnya ("Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum gravitasi universal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang hukum gravitasi universal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kekekalan momentum sudut setara Hukum II Kepler, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3333,7 +4514,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3343,19 +4524,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem gaya Coriolis membelokkan gerak pada kerangka berotasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan hukum gravitasi universal pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan hukum gravitasi universal pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang hukum gravitasi universal dengan pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hukum gravitasi universal, kekeliruan khas pembaca adalah tertukar antara hukum gravitasi universal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3365,7 +4560,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3375,19 +4570,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang hukum gravitasi universal dengan pakem kaskade Kolmogorov berspektrum k pangkat -5/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3397,7 +4603,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3407,19 +4613,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang hukum gravitasi universal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hukum gravitasi universal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang hukum gravitasi universal dengan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hukum gravitasi universal, kekeliruan khas pembaca adalah tertukar antara hukum gravitasi universal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3429,7 +4649,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3439,19 +4659,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang hukum gravitasi universal. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang hukum gravitasi universal untuk dipakai pada bab berikutnya, "Hukum gravitasi universal". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang hukum gravitasi universal dengan pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3468,7 +4699,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3478,19 +4709,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan hukum gravitasi universal pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Penerapan hukum gravitasi universal pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3500,7 +4745,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3510,19 +4755,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme hukum gravitasi universal langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hukum gravitasi universal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan hukum gravitasi universal dengan pakem kaskade Kolmogorov berspektrum k pangkat -5/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hukum gravitasi universal, kekeliruan khas pembaca adalah tertukar antara hukum gravitasi universal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3532,7 +4791,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3543,19 +4802,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum gravitasi universal. Ruang subbab sebelumnya ("Penerapan hukum gravitasi universal pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan hukum gravitasi universal pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3565,7 +4835,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3575,19 +4845,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem kaskade Kolmogorov berspektrum k pangkat -5/3 pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3597,7 +4878,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3607,19 +4888,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum gravitasi universal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hukum gravitasi universal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem gaya Coriolis membelokkan gerak pada kerangka berotasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3629,7 +4921,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3639,19 +4931,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum gravitasi universal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hukum gravitasi universal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kekekalan momentum sudut setara Hukum II Kepler, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3661,7 +4967,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3671,19 +4977,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum gravitasi universal untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan hukum gravitasi universal". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan hukum gravitasi universal dengan pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3700,7 +5017,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian contoh penerapan gagasan hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3710,19 +5027,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan hukum gravitasi universal. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekekalan momentum sudut setara Hukum II Kepler); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3732,7 +5063,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian contoh penerapan gagasan hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3744,19 +5075,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan hukum gravitasi universal. Ruang subbab sebelumnya ("Mekanisme hukum gravitasi universal langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hukum gravitasi universal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3766,7 +5108,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian contoh penerapan gagasan hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3776,19 +5118,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan hukum gravitasi universal. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") dan subbab berikutnya ("Pertanyaan terbuka terkait hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada hukum gravitasi universal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan hukum gravitasi universal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kekekalan momentum sudut setara Hukum II Kepler, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3798,7 +5154,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian contoh penerapan gagasan hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3808,19 +5164,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan hukum gravitasi universal. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hukum gravitasi universal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan hukum gravitasi universal dengan pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3830,7 +5197,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian contoh penerapan gagasan hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3840,19 +5207,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hukum gravitasi universal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem percepatan sentripetal v kuadrat/r selalu menuju pusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekekalan momentum sudut setara Hukum II Kepler); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3862,7 +5243,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian contoh penerapan gagasan hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3872,19 +5253,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan hukum gravitasi universal untuk dipakai pada bab berikutnya, "Bukti dan data mengenai hukum gravitasi universal". Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3901,7 +5293,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian bukti dan data mengenai hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3912,19 +5304,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3934,7 +5340,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian bukti dan data mengenai hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3946,19 +5352,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem kaskade Kolmogorov berspektrum k pangkat -5/3 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hukum gravitasi universal") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hukum gravitasi universal dengan pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3968,7 +5385,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian bukti dan data mengenai hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3979,19 +5396,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hukum gravitasi universal. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") dan subbab berikutnya ("Pertanyaan terbuka terkait hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4001,7 +5429,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian bukti dan data mengenai hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4011,19 +5439,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4033,7 +5472,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian bukti dan data mengenai hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4043,19 +5482,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai hukum gravitasi universal. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hukum gravitasi universal") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4065,7 +5515,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian bukti dan data mengenai hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4075,19 +5525,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai hukum gravitasi universal. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hukum gravitasi universal") dan subbab berikutnya ("Sintesis sementara mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hukum gravitasi universal dengan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4097,7 +5558,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian bukti dan data mengenai hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4107,19 +5568,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem gaya Coriolis membelokkan gerak pada kerangka berotasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai hukum gravitasi universal untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada hukum gravitasi universal". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hukum gravitasi universal dengan pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4136,7 +5608,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4147,19 +5619,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Ruang subbab berikutnya ("Mekanisme hukum gravitasi universal langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, hukum gravitasi universal meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Ke depan, hasilnya diteruskan ke "Mekanisme hukum gravitasi universal langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem percepatan sentripetal v kuadrat/r selalu menuju pusat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4169,7 +5652,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4179,19 +5662,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Unsur istilah yang menyusunnya (hukum gravitasi universal) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada hukum gravitasi universal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade Kolmogorov berspektrum k pangkat -5/3 diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian hukum gravitasi universal dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada hukum gravitasi universal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4201,7 +5698,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum gravitasi universal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4213,19 +5710,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum gravitasi universal, dibaca persis dalam pakem cabang Mekanika Klasik: kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum gravitasi universal.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum gravitasi universal, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada hukum gravitasi universal yang memuat hukum gravitasi universal: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W diterapkan pada hukum gravitasi universal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum gravitasi universal diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum gravitasi universal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Ruang subbab sebelumnya ("Mekanisme hukum gravitasi universal langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hukum gravitasi universal langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4235,7 +5743,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Pada akhir subbab, pembaca sanggup membedakan hukum gravitasi universal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada hukum gravitasi universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4246,19 +5754,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti hukum gravitasi universal sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Pembaca dikenalkan pada kosakata pokoknya — hukum gravitasi universal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada hukum gravitasi universal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur hukum gravitasi universal diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi hukum gravitasi universal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum gravitasi universal dari awal sampai akhir: rumusan soal, penerapan pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi pada hukum gravitasi universal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data hukum gravitasi universal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang hukum gravitasi universal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hukum gravitasi universal") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum gravitasi universal sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4268,7 +5787,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum gravitasi universal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4278,19 +5797,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hukum gravitasi universal") dan subbab berikutnya ("Sintesis sementara mengenai hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hukum gravitasi universal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada hukum gravitasi universal dengan pakem gaya Coriolis membelokkan gerak pada kerangka berotasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada hukum gravitasi universal, kekeliruan khas pembaca adalah tertukar antara hukum gravitasi universal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4300,7 +5833,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum gravitasi universal secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum gravitasi universal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4310,19 +5843,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: hukum gravitasi universal dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — hukum gravitasi universal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada hukum gravitasi universal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada hukum gravitasi universal bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal hukum gravitasi universal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada hukum gravitasi universal diambil kasus yang memuat hukum gravitasi universal, lalu hukum gravitasi universal dikerjakan mengikuti pakem gaya Coriolis membelokkan gerak pada kerangka berotasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hukum gravitasi universal dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga hukum gravitasi universal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada hukum gravitasi universal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hukum gravitasi universal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hukum gravitasi universal" sebagai bekal masuk; tanpa bekal itu, hukum gravitasi universal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada hukum gravitasi universal untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan variasi g dengan ketinggian dan lintang". Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada hukum gravitasi universal dengan pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4339,7 +5883,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4351,19 +5895,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti variasi g dengan ketinggian dan lintang sebagaimana dirumuskan pakem cabang Mekanika Klasik: persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur variasi g dengan ketinggian dan lintang diringkas oleh pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi variasi g dengan ketinggian dan lintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi g dengan ketinggian dari awal sampai akhir: rumusan soal, penerapan pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil pada variasi g dengan ketinggian dan lintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data variasi g dengan ketinggian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang variasi g dengan ketinggian dan lintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, variasi g dengan ketinggian dan lintang meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem presesi giroskop Omega=tau/L; spin cepat menahan presesi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi g dengan ketinggian dan lintang sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4373,7 +5928,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4385,19 +5940,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti variasi g dengan ketinggian dan lintang sebagaimana dirumuskan pakem cabang Mekanika Klasik: sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat. Istilah penyusunnya — variasi g dengan ketinggian; lintang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur variasi g dengan ketinggian dan lintang diringkas oleh pakem cabang berikut: gesek statis &lt;= mu-s N umumnya di atas gesek kinetik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi variasi g dengan ketinggian dan lintang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi g dengan ketinggian dari awal sampai akhir: rumusan soal, penerapan pakem Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol pada variasi g dengan ketinggian dan lintang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data variasi g dengan ketinggian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang variasi g dengan ketinggian dan lintang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan variasi g dengan ketinggian dan lintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian variasi g dengan ketinggian dan lintang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi g dengan ketinggian dan lintang sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4407,7 +5973,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4418,19 +5984,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: G=6,674e-11 pertama diukur Cavendish tahun 1798. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Batas keabsahan dan kegagalan model variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem tau=I alfa analog rotasi F=ma; Ek rotasi setengah I omega kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada variasi g dengan ketinggian dan lintang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (G=6,674e-11 pertama diukur Cavendish tahun 1798); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4440,7 +6020,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4452,19 +6032,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan variasi g dengan ketinggian dan lintang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem gaya Coriolis membelokkan gerak pada kerangka berotasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4474,7 +6065,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Pada akhir subbab, pembaca sanggup membedakan variasi g dengan ketinggian dari lintang dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4485,19 +6076,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: variasi g dengan ketinggian dan lintang dipahami mengikuti pakem cabang Mekanika Klasik — relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat. Pembaca dikenalkan pada kosakata pokoknya — variasi g dengan ketinggian; lintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan variasi g dengan ketinggian dan lintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada variasi g dengan ketinggian dan lintang bertumpu pada pakem cabang ini: Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal variasi g dengan ketinggian dan lintang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan variasi g dengan ketinggian dan lintang diambil kasus yang memuat variasi g dengan ketinggian, lalu variasi g dengan ketinggian dan lintang dikerjakan mengikuti pakem periode massa-pegas 2 pi akar (m/k) pada simpangan kecil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data variasi g dengan ketinggian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga variasi g dengan ketinggian dan lintang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan variasi g dengan ketinggian dan lintang dengan pakem kaskade Kolmogorov berspektrum k pangkat -5/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada variasi g dengan ketinggian dan lintang, kekeliruan khas pembaca adalah tertukar antara variasi g dengan ketinggian dan lintang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4507,7 +6112,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil variasi g dengan ketinggian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4518,19 +6123,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W. Unsur istilah yang menyusunnya (variasi g dengan ketinggian; lintang) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan variasi g dengan ketinggian dan lintang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: presesi giroskop Omega=tau/L; spin cepat menahan presesi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli: p + setengah rho v kuadrat + rho g h tetap di garis arus diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan variasi g dengan ketinggian dan lintang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam variasi g dengan ketinggian dan lintang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4540,7 +6156,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi g dengan ketinggian dan lintang secara tepat dalam rangkaian contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi g dengan ketinggian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4551,19 +6167,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah variasi g dengan ketinggian dan lintang, dibaca persis dalam pakem cabang Mekanika Klasik: G=6,674e-11 pertama diukur Cavendish tahun 1798. Pembaca dikenalkan pada kosakata pokoknya — variasi g dengan ketinggian; lintang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan variasi g dengan ketinggian dan lintang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Hamilton-Jacobi memisahkan variabel lewat fungsi W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks variasi g dengan ketinggian dan lintang.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada variasi g dengan ketinggian dan lintang, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan variasi g dengan ketinggian dan lintang yang memuat variasi g dengan ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem gesek statis &lt;= mu-s N umumnya di atas gesek kinetik diterapkan pada variasi g dengan ketinggian dan lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada variasi g dengan ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada variasi g dengan ketinggian dan lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan variasi g dengan ketinggian dan lintang. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang variasi g dengan ketinggian dan lintang" sebagai bekal masuk; tanpa bekal itu, variasi g dengan ketinggian dan lintang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan variasi g dengan ketinggian dan lintang untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G". Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem kekekalan momentum sudut setara Hukum II Kepler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4580,7 +6207,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4592,19 +6219,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem sumbu sejajar Huygens-Steiner I=Ipm+Md kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4614,7 +6252,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4626,19 +6264,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem kaskade Kolmogorov berspektrum k pangkat -5/3 diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem Reynolds di bawah ±2300 laminar, di atas ±4000 turbulen di pipa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekekalan momentum sudut setara Hukum II Kepler); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4648,7 +6300,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4659,19 +6311,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mekanika Klasik, pokok ini bertumpu pada pakem relasi energi-momentum E kuadrat=(pc) kuadrat+(mc kuadrat) kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kekekalan momentum sudut setara Hukum II Kepler); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4681,7 +6347,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4692,19 +6358,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Mekanika Klasik — kekekalan momentum sudut setara Hukum II Kepler. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem gaya Coriolis membelokkan gerak pada kerangka berotasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G dengan pakem kaskade Kolmogorov berspektrum k pangkat -5/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4714,7 +6394,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4725,19 +6405,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Mekanika Klasik: Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: kekekalan momentum sudut setara Hukum II Kepler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mekanika Klasik ditopang oleh pakem G=6,674e-11 pertama diukur Cavendish tahun 1798; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kekekalan momentum sudut setara Hukum II Kepler, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4747,7 +6441,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4758,19 +6452,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Mekanika Klasik — Hukum II F=ma hanya pada kerangka inersia; Hukum I kasus jumlah F nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: kekekalan momentum sudut setara Hukum II Kepler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem G=6,674e-11 pertama diukur Cavendish tahun 1798 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Mekanika Newton dan Dinamika Partikel. Dalam susunan cabang Mekanika Klasik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: gravitasi Newton: Hukum dan Konstanta G dengan pakem impuls = perubahan momentum; restitusi e=1 lenting, e=0 melekat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
