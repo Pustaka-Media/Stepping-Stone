@@ -775,7 +775,7 @@
   <p>mulai baris terakhir → substitusi nilai yang telah diketahui → bagi pivot.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>z=3, y+z=5, x+y+z=6 memberi (1,2,3).</p>
+  <p>z=3, y+z=5, x+y+z=6 memberi (1,2,3). Sistem segitiga ini contoh teknik tersendiri untuk melatih substitusi balik, bukan bentuk eselon dari sistem Bab 5C; hasil yang sama sengaja dipilih agar mudah diperiksa silang pada Bab 5E.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Jika variabel bebas ada, nilai pivot dinyatakan sebagai fungsi parameter, bukan dipaksa angka.</p>

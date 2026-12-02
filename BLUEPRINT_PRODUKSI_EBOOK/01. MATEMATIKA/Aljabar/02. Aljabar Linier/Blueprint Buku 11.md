@@ -2094,10 +2094,10 @@
   <p>diag(J₂(0),0) mempunyai chain (e₁,e₂) dan chain tunggal (e₃).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Keberadaan basis rantai dinyatakan sebagai teorema dari sumber bentuk kanonik Jordan pada Bab 17A (MIT OpenCourseWare 18.06); konstruksi lokal ukuran kecil disertai cek rank, bukan klaim bukti umum digandakan di sini.</p>
+  <p>Keberadaan basis rantai dinyatakan sebagai teorema bentuk kanonik Jordan dari Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 8C (Jordan Form); konstruksi lokal ukuran kecil disertai cek rank, bukan klaim bukti umum digandakan di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi basis kanonik Bab 14A. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 8.</p>
+  <p>Menjadi basis kanonik Bab 14A. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 8, khususnya 8C (Jordan Form).</p>
 
   </details>
 
@@ -2949,7 +2949,7 @@
   <p>Bukan bentuk bilinear kompleks; konvensi slot harus konsisten sepanjang buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bekal real Buku 09 dan konjugasi Buku 10. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 5.</p>
+  <p>Bekal real Buku 09 dan konjugasi Buku 10. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 6A (Inner Products and Norms).</p>
 
   </details>
 
@@ -2979,7 +2979,7 @@
   <p>√2 boleh disimpan simbolik; tidak membagi norma nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi kolom matriks uniter Bab 19D. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 5.</p>
+  <p>Menjadi kolom matriks uniter Bab 19D. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 6B (Orthonormal Bases).</p>
 
   </details>
 
@@ -3009,7 +3009,7 @@
   <p>Inner product berbobot memerlukan rumus lain; yang dibahas standar koordinat ortonormal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dipakai mendefinisikan Hermitian Bab 21A. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 5.</p>
+  <p>Dipakai mendefinisikan Hermitian Bab 21A. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 7A (Adjoints).</p>
 
   </details>
 
@@ -3039,7 +3039,7 @@
   <p>Untuk matriks persegi panjang, U*U=I tidak menjamin UU*=I.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Diagonalisasi Hermitian memakai U pada Bab 21C. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 5.</p>
+  <p>Diagonalisasi Hermitian memakai U pada Bab 21C. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 7D (Unitary Operators).</p>
 
   </details>
 
@@ -3069,7 +3069,7 @@
   <p>Bukan setiap inverse matriks sama dengan transpose; perlu ortonormal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi alat diagonalisasi simetris Bab 20C. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 5.</p>
+  <p>Menjadi alat diagonalisasi simetris Bab 20C. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 7D (Unitary Operators), dibaca pada kasus real: matriks ortogonal adalah operator uniter atas ℝ.</p>
 
   </details>
 
@@ -3099,7 +3099,7 @@
   <p>Input bebas menjamin residu nonnol; memakai ⟨u₁,v₂⟩ dapat salah tanda untuk kasus kompleks umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bekal konstruksi eigenbasis Hermitian Bab 21C. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 5.</p>
+  <p>Bekal konstruksi eigenbasis Hermitian Bab 21C. Sumber: Sheldon Axler, Linear Algebra Done Right, 4th ed. (2024), Bab 6B (Orthonormal Bases, termasuk Gram–Schmidt).</p>
 
   </details>
 
@@ -3341,7 +3341,7 @@
   <p>orthonormal basis; real diagonal; inverse.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>H=UDU*, U*U=I.</p>
+  <p>H Hermitian (H*=H): H=UDU*, U*U=I, D diagonal real.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>cari nilai eigen → vektor eigen → normalisasi → cek HU=UD dan U*U=I.</p>
@@ -3350,7 +3350,7 @@
   <p>U=(1/√2)[i,−i;1,1],D=diag(3,1) merekonstruksi [2,i;−i,2].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Semua matriks persegi; bukan Uᵀ sebagai inverse bila ada entri imajiner.</p>
+  <p>Berlaku untuk semua matriks Hermitian persegi atas ℂ (hipotesis H*=H); bukan Uᵀ sebagai inverse bila ada entri imajiner — invers uniter adalah U*.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggunakan Bab 19D dan argumen Hermitian Bab 21D. Sumber: Gilbert Strang, Introduction to Linear Algebra, 5th ed. (2016), pembahasan matriks Hermitian dan diagonalisasi uniter dengan hipotesis H*=H — penanda lama "S36" tidak dipakai lagi.</p>

@@ -3026,7 +3026,7 @@
   <p>perluas basis U → pilih fungsional dual untuk vektor tambahan → buktikan basis annihilator.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>U=span(1,1,0)≤ℝ³ memberi U°={(a,−a,c):a,c∈ℝ}, dimensi 2.</p>
+  <p>U=span(1,1,0)≤ℝ³: tulis fungsional umum f_{a,b,c}(x,y,z)=ax+by+cz; syarat f(1,1,0)=a+b=0 memberi b=−a, jadi U°={f_{a,−a,c} : a,c∈ℝ} berdimensi 2. Tripel (a,−a,c) di sini adalah koordinat fungsional pada basis dual standar, bukan vektor ortogonal di ℝ³.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Anggota U° adalah fungsional, bukan otomatis vektor ortogonal dalam V.</p>

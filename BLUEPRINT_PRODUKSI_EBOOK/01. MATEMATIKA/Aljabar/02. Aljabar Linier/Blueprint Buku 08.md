@@ -528,7 +528,7 @@
   <p>tulis dua sisi → tukar urutan jumlah berhingga → samakan setiap entri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>A=[2,1;1,1], B=[1,2;0,1], C=I₂ memberi (AB)C=A(BC)=AB.</p>
+  <p>A=[2,1;1,1], B=[1,2;0,1], C=[1,1;0,2]: AB=[2,5;1,3] sehingga (AB)C=[2,12;1,7]; BC=[1,5;0,2] sehingga A(BC)=[2,12;1,7]. Entri (1,2) lewat dua pengelompokan: ((AB)C)₁₂ = 2·1 + 5·2 = 12 dan (A(BC))₁₂ = 2·5 + 1·2 = 12; secara umum entri (i,l) kedua sisi sama-sama jumlah ganda Σⱼ Σₖ AᵢⱼBⱼₖCₖₗ, dan jumlah berhingga boleh disusun ulang — contoh angka ini ilustrasi, bukti umumnya adalah penyusunan ulang indeks tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ukuran harus kompatibel; asosiatif tidak berarti komutatif.</p>
@@ -2398,7 +2398,7 @@
   <p>buktikan multilinear dengan induksi → buktikan nol bila dua baris sama dan tanda pertukaran → cek det(I)=1 → gunakan reduksi untuk keunikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>fungsi yang hanya mengalikan diagonal gagal pada [0,1;1,0] karena memberi 0 alih-alih −1.</p>
+  <p>langkah dasar konstruksi: det([a b;c d]) = a·det([d]) − c·det([b]) = ad − bc. Ilustrasi multilinear pada ukuran 2: mengganti baris pertama dengan jumlah (a+a′, b+b′) memberi (a+a′)d − c(b+b′) = (ad − cb) + (a′d − cb′), yaitu jumlah kedua determinan; dua baris sama [a,b;a,b] memberi ab − ab = 0 (alternasi). Titik induksi: andaikan sifat multilinear dan alternasi berlaku bagi minor (n−1)×(n−1); ekspansi kolom pertama mewariskannya ke baris pertama, dan pertukaran dua baris lain diwarisi dari tanda minor yang bersesuaian. Sebagai pelengkap (bukan bukti): fungsi yang hanya mengalikan diagonal gagal pada [0,1;1,0] karena memberi 0 alih-alih −1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti harus mencakup baris pertama dan baris lain dalam rekursi; contoh angka bukan bukti eksistensi.</p>
