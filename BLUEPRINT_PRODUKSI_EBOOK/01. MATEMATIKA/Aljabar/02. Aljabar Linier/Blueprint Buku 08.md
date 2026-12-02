@@ -17,7 +17,7 @@
 - **Poin bahasan:** posisi; baris; kolom; penulisan berurutan.
 - **Definisi & notasi:** A=(aᵢⱼ) berukuran m×n dengan 1≤i≤m,1≤j≤n.
 - **Rumus & prosedur:** hitung baris dan kolom → cocokkan indeks → ambil entri.
-- **Contoh & latihan:** A=[1,2,3;4,5,6] mempunyai a₂₃=6 dan a₁₂=2.
+- **Contoh & latihan:** A=[1,2,3;4,5,6] mempunyai a₂₃=6 dan a₁₂=2. Latihan: untuk B=[7,−1;0,5;2,9] tentukan ukuran, b₃₂, dan b₂₁ (kunci: 3×2, 9, dan 0).
 - **Batas & asumsi:** Semua entri real; matriks tidak diperlakukan sebagai tabel data Markdown.
 - **Keterkaitan:** Indeks ini digunakan dalam aturan baris-kolom pada Bab 3B.
 

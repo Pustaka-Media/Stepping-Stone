@@ -481,7 +481,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan kelengkapan serta keunikan daftar indeks.
-- **Poin bahasan:** kongruensi; n akar; multiplicity.
+- **Poin bahasan:** kongruensi; n akar; multiplisitas.
 - **Definisi & notasi:** z_k=z_l iff k≡l modulo n untuk w≠0.
 - **Rumus & prosedur:** bandingkan fase → batasi indeks → tangani w=0 langsung.
 - **Contoh & latihan:** z³=0 hanya mempunyai akar berbeda 0 dengan multiplisitas 3.
@@ -501,8 +501,8 @@
 - **Definisi & notasi:** z_k=2^(1/10)e^(i(π/20+2πk/5)).
 - **Rumus & prosedur:** ambil (√2)^(1/5) → bagi fase → substitusi.
 - **Contoh & latihan:** kelima akar memenuhi |z_k|^5=√2.
-- **Batas & asumsi:** Tidak menyalin radius 2^(1/5) dari ekstraksi sumber yang rusak.
-- **Keterkaitan:** Memakai modulus Bab 2B dan sumber yang telah dikoreksi di ledger.
+- **Batas & asumsi:** Radius akar adalah (√2)^(1/5)=2^(1/10); jangan memakai 2^(1/5).
+- **Keterkaitan:** Memakai modulus Bab 2B. Sumber: Gilbert Strang, Introduction to Linear Algebra, 5th ed. (2016), bab bilangan kompleks dan akar kesatuan; klaim |z_k|^5=√2 diverifikasi pada label Contoh & latihan.
 
 </details>
 
@@ -674,7 +674,7 @@
 - **Poin bahasan:** e^(iz); e^(−iz); identitas.
 - **Definisi & notasi:** cos z=(e^(iz)+e^(−iz))/2, sin z=(e^(iz)−e^(−iz))/(2i).
 - **Rumus & prosedur:** cocokkan pada z real → turunkan identitas jumlah kuadrat.
-- **Contoh & latihan:** sin(i)=i sinh(1).
+- **Contoh & latihan:** cos(i)=(e+e⁻¹)/2 (nama cosh(1) baru diperkenalkan pada Bab 8E); latihan: hitung cos(0) dan sin(0) dari definisi eksponensial dan cocokkan dengan nilai realnya.
 - **Batas & asumsi:** Fungsi trig kompleks umumnya tidak dibatasi modulus satu.
 - **Keterkaitan:** Derivatif fungsi ini dipakai Bab 12D.
 
@@ -1054,7 +1054,7 @@
 - **Poin bahasan:** e^z; sin; cos; cabang.
 - **Definisi & notasi:** (e^z)′=e^z, (sin z)′=cos z, Log′=1/z.
 - **Rumus & prosedur:** verifikasi e^z dengan CR Bab 13 → turunkan sin/cos dari eksponensial → batasi Log.
-- **Contoh & latihan:** (Log z²) ditafsirkan sebagai Log(z²), domainnya perlu z²∈D.
+- **Contoh & latihan:** tetapkan D=ℂ\(−∞,0]; untuk F(z)=Log(z²), domainnya {z: z²∈D}=ℂ\iℝ dan F′(z)=2/z pada domain itu. Latihan: hitung F′(1+i)=1−i; jelaskan mengapa z=i tidak boleh dipakai (i²=−1 berada pada potongan cabang).
 - **Batas & asumsi:** Bekal aturan kompleks; jangan menerapkan Log pada cut.
 - **Keterkaitan:** Menyediakan koefisien Cauchy/Taylor Bab 16–17.
 
@@ -1834,7 +1834,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menentukan kapan citra berupa garis atau lingkaran tanpa kursus geometri tambahan.
-- **Poin bahasan:** inversion; pole; generalized circle.
+- **Poin bahasan:** inversion; pole; tergeneralisasi circle.
 - **Definisi & notasi:** substitusi inverse pada persamaan garis/lingkaran.
 - **Rumus & prosedur:** gunakan w=1/z → ubah persamaan → periksa titik ∞.
 - **Contoh & latihan:** Re z=1 dipetakan 1/z ke |w−1/2|=1/2 tanpa w=0 untuk z finite.
@@ -1956,7 +1956,7 @@
 - **Poin bahasan:** Calculus; Geometri; Buku 11; matrices.
 - **Definisi & notasi:** aljabar kompleks → analitik → Möbius; kompleks sebagai skalar untuk eigen.
 - **Rumus & prosedur:** tandai kebutuhan limit/deret sebelum analitik → pisahkan penggunaan matriks dari teori spektral.
-- **Contoh & latihan:** matriks [0,−1;1,0] mewakili perkalian i; eigenvalues ±i dibahas Buku 11.
+- **Contoh & latihan:** matriks [0,−1;1,0] mewakili perkalian i; nilai eigen ±i dibahas Buku 11.
 - **Batas & asumsi:** Tidak membangun integral vektor real, PDE, FFT, SVD atau teori geometri kompleks mendalam.
 - **Keterkaitan:** Menutup Buku 10 sebagai bekal medan dan konjugasi bagi Buku 11.
 

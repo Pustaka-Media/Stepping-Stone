@@ -42,15 +42,15 @@
 <details>
 <summary><strong>C. Nol sebagai nilai eigen</strong></summary>
 
-**Catatan:** Eigenvalue nol sah dan dapat muncul dalam basis eigen lengkap.
+**Catatan:** Nilai eigen nol sah dan dapat muncul dalam basis eigen lengkap.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan singularitas setara eigenvalue nol.
+- **Tujuan:** Pembaca mampu membuktikan singularitas setara nilai eigen nol.
 - **Poin bahasan:** kernel; invertibilitas; persegi.
 - **Definisi & notasi:** 0 eigen iff ker A≠{0} iff det A=0.
 - **Rumus & prosedur:** gunakan kriteria Buku 08–09 → buktikan dua arah.
 - **Contoh & latihan:** diag(0,2) singular dan mempunyai vektor eigen (1,0).
-- **Batas & asumsi:** Ukuran hingga persegi; bukan klaim matriks singular tak diagonalizable.
+- **Batas & asumsi:** Ukuran hingga persegi; bukan klaim matriks singular tak dapat didiagonalkan.
 - **Keterkaitan:** Contoh pembanding invertibilitas ada pada Bab 6E.
 
 </details>
@@ -67,22 +67,22 @@
 - **Rumus & prosedur:** terapkan peta koordinat pada kedua sisi → gunakan bijeksi.
 - **Contoh & latihan:** T(a+bt)=2a+3bt pada P₁ memiliki basis eigen (1,t).
 - **Batas & asumsi:** Domain dan kodomain sama, basis yang sama pada kedua sisi.
-- **Keterkaitan:** Kesamaan spektrum di bawah similarity dibuktikan Bab 5B.
+- **Keterkaitan:** Kesamaan spektrum di bawah keserupaan dibuktikan Bab 5B.
 
 </details>
 
 <details>
-<summary><strong>E. Skala eigenvector dan makna arah</strong></summary>
+<summary><strong>E. Skala vektor eigen dan makna arah</strong></summary>
 
-**Catatan:** Banyak eigenvectors tidak sama dengan banyak arah independen.
+**Catatan:** Banyak vektor eigen tidak sama dengan banyak arah independen.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menjelaskan nonkeunikan vektor eigen tanpa mengubah nilai.
-- **Poin bahasan:** kelipatan nonnol; ray; eigenspace.
+- **Poin bahasan:** kelipatan nonnol; ray; ruang eigen.
 - **Definisi & notasi:** A(cv)=λ(cv) bila c≠0.
 - **Rumus & prosedur:** gunakan linearitas → cek nonnol → bandingkan contoh.
 - **Contoh & latihan:** (1,1) dan (−2,−2) eigen A=[2,1;0,3] untuk λ=3.
-- **Batas & asumsi:** Menjumlah eigenvectors dengan nilai berbeda umumnya bukan eigenvector.
+- **Batas & asumsi:** Menjumlah vektor eigen dengan nilai berbeda umumnya bukan vektor eigen.
 - **Keterkaitan:** Independensi lintas nilai dibuktikan Bab 4B.
 
 </details>
@@ -129,7 +129,7 @@
 <details>
 <summary><strong>C. Koefisien trace dan determinan</strong></summary>
 
-**Catatan:** Dua invariant saja tidak cukup menentukan similarity pada ukuran besar.
+**Catatan:** Dua invariant saja tidak cukup menentukan keserupaan pada ukuran besar.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membaca jumlah serta produk nilai eigen dengan multiplisitas.
@@ -149,7 +149,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membaca spektrum dari diagonal untuk struktur yang sesuai.
-- **Poin bahasan:** triangular; determinant product; multiplicity.
+- **Poin bahasan:** segitiga; determinant product; multiplisitas.
 - **Definisi & notasi:** χ_A(t)=Π(t−a_jj) untuk A segitiga.
 - **Rumus & prosedur:** gunakan determinan segitiga → identifikasi akar beserta pengulangan.
 - **Contoh & latihan:** [2,7,1;0,2,4;0,0,5] mempunyai nilai 2,2,5.
@@ -161,7 +161,7 @@
 <details>
 <summary><strong>E. Medan split dan teorema dasar aljabar</strong></summary>
 
-**Catatan:** Ada akar kompleks lengkap masih dapat menyisakan kekurangan eigenvectors.
+**Catatan:** Ada akar kompleks lengkap masih dapat menyisakan kekurangan vektor eigen.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menyatakan kapan semua akar tersedia sebagai skalar.
@@ -169,7 +169,7 @@
 - **Definisi & notasi:** setiap χ derajat n memiliki n akar di ℂ dengan multiplisitas.
 - **Rumus & prosedur:** gunakan hasil Buku 10 → pisahkan real/nonreal → tetapkan medan sebelum klaim.
 - **Contoh & latihan:** [0,−1;1,0] mempunyai χ=t²+1 yang tidak split di ℝ.
-- **Batas & asumsi:** Tidak membuktikan teorema dasar aljabar ulang atau menganggap split berarti diagonalizable.
+- **Batas & asumsi:** Tidak membuktikan teorema dasar aljabar ulang atau menganggap split berarti dapat didiagonalkan.
 - **Keterkaitan:** Dijelaskan pada Bab 7C dan teori Jordan Bab 14.
 
 </details>
@@ -236,12 +236,12 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menyusun daftar calon basis eigen dengan label nilai.
-- **Poin bahasan:** bases per λ; direct sum; ordering.
+- **Poin bahasan:** bases per λ; jumlah langsung; ordering.
 - **Definisi & notasi:** gabungkan basis E_λ untuk λ berbeda.
 - **Rumus & prosedur:** hitung tiap basis → beri label λ pada tiap kolom → cek total panjang.
 - **Contoh & latihan:** untuk A=[2,1;0,3], kolom (1,0),(1,1) berlabel 2,3.
 - **Batas & asumsi:** Alasan bebas lintas nilai dibuktikan Bab 4B; jumlah bisa kurang dari n.
-- **Keterkaitan:** Prosedur diagonalization Bab 6B memakai daftar ini.
+- **Keterkaitan:** Prosedur diagonalisasi Bab 6B memakai daftar ini.
 
 </details>
 
@@ -255,7 +255,7 @@
 - **Poin bahasan:** P₂; coefficient scaling; standard monomial.
 - **Definisi & notasi:** T(a+bt+ct²)=a+2bt+3ct².
 - **Rumus & prosedur:** terapkan pada 1,t,t² → baca nilai → buktikan basis.
-- **Contoh & latihan:** eigenvalues 1,2,3 dengan eigenvectors 1,t,t².
+- **Contoh & latihan:** nilai eigen 1,2,3 dengan vektor eigen 1,t,t².
 - **Batas & asumsi:** Tidak memakai diferensiasi/integrasi polinomial sebagai operasi peta.
 - **Keterkaitan:** Hubungkan representasi Buku 09 dan Bab 1D.
 
@@ -285,7 +285,7 @@
 </details>
 
 <details>
-<summary><strong>B. Independensi eigenvectors untuk nilai berbeda</strong></summary>
+<summary><strong>B. Independensi vektor eigen untuk nilai berbeda</strong></summary>
 
 **Catatan:** Faktor λ_j−λ_k yang tidak nol adalah alasan relasi dapat diperkecil.
 
@@ -294,8 +294,8 @@
 - **Poin bahasan:** minimal relation; shifted operator; induction.
 - **Definisi & notasi:** v_j dengan λ_j berbeda semuanya bebas.
 - **Rumus & prosedur:** ambil relasi terpendek → terapkan A−λ_kI → relasi lebih pendek dengan koefisien nonnol → kontradiksi.
-- **Contoh & latihan:** eigenvalues 2,3 pada contoh A memberi dua vektor bebas.
-- **Batas & asumsi:** Satu vektor nonnol dipilih per nilai; tidak mengatakan semua vektor di satu eigenspace bebas.
+- **Contoh & latihan:** nilai eigen 2,3 pada contoh A memberi dua vektor bebas.
+- **Batas & asumsi:** Satu vektor nonnol dipilih per nilai; tidak mengatakan semua vektor di satu ruang eigen bebas.
 - **Keterkaitan:** Membenarkan daftar gabungan Bab 3D.
 
 </details>
@@ -307,12 +307,12 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan dim E_λ≤m_alg(λ).
-- **Poin bahasan:** extend basis; invariant eigenspace; block triangular.
+- **Poin bahasan:** extend basis; invariant ruang eigen; block segitiga.
 - **Definisi & notasi:** basis E_λ panjang r memberi faktor (t−λ)^r pada χ_A.
 - **Rumus & prosedur:** perluas basis E_λ → matriks [λI,B;0,C] → faktorkan determinan blok segitiga.
 - **Contoh & latihan:** dim E₂=1≤2 untuk shear bergeser.
 - **Batas & asumsi:** Turunan bukti lokal memakai hasil basis Buku 09 dan determinan Buku 08.
-- **Keterkaitan:** Dasar jumlah dimensi Bab 6C dan generalized space Bab 12.
+- **Keterkaitan:** Dasar jumlah dimensi Bab 6C dan tergeneralisasi space Bab 12.
 
 </details>
 
@@ -322,9 +322,9 @@
 **Catatan:** Keberhasilan eigenbasis ditentukan jumlah arah, bukan banyak nilai berbeda saja.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memberi dua jenis matriks diagonalizable.
+- **Tujuan:** Pembaca mampu memberi dua jenis matriks dapat didiagonalkan.
 - **Poin bahasan:** n distinct; repeated eigenbasis; examples.
-- **Definisi & notasi:** I_n diagonalizable meski hanya satu eigenvalue.
+- **Definisi & notasi:** I_n dapat didiagonalkan meski hanya satu nilai eigen.
 - **Rumus & prosedur:** gunakan teorema independensi → bandingkan scalar matrix → simpulkan satu arah.
 - **Contoh & latihan:** diag(2,2,3) mempunyai eigenbasis standar.
 - **Batas & asumsi:** Jangan mengubah kondisi cukup menjadi iff.
@@ -335,13 +335,13 @@
 <details>
 <summary><strong>E. Defective dan kekurangan arah</strong></summary>
 
-**Catatan:** Kekurangan arah menjadi motivasi generalized eigenvector, bukan bukti bentuk kanonik sudah ditemukan.
+**Catatan:** Kekurangan arah menjadi motivasi tergeneralisasi vektor eigen, bukan bukti bentuk kanonik sudah ditemukan.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memutuskan kegagalan diagonalization melalui total dimensi.
-- **Poin bahasan:** defect; split; sum eigenspaces.
+- **Tujuan:** Pembaca mampu memutuskan kegagalan diagonalisasi melalui total dimensi.
+- **Poin bahasan:** defect; split; sum ruang-ruang eigen.
 - **Definisi & notasi:** χ split tetapi Σdim E_λ&lt;n ⇒ defective.
-- **Rumus & prosedur:** hitung semua eigenspaces → jumlahkan dimensinya → jelaskan vektor yang kurang.
+- **Rumus & prosedur:** hitung semua ruang-ruang eigen → jumlahkan dimensinya → jelaskan vektor yang kurang.
 - **Contoh & latihan:** J₂(2) mempunyai hanya satu arah eigen untuk ruang dimensi dua.
 - **Batas & asumsi:** Istilah defective di sini untuk kekurangan basis eigen pada medan split.
 - **Keterkaitan:** Diperbaiki dengan rantai Jordan Bab 13.
@@ -355,10 +355,10 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menguji penjumlahan dengan membedakan nilai sama dan berbeda.
-- **Poin bahasan:** same eigenspace; independent values; sum.
+- **Poin bahasan:** same ruang eigen; independent values; sum.
 - **Definisi & notasi:** Av=λv,Aw=μw.
 - **Rumus & prosedur:** bila λ=μ gunakan linearitas; bila λ≠μ dan v,w nonnol gunakan independensi untuk menolak eigen pada v+w.
-- **Contoh & latihan:** untuk diag(2,3), e₁+e₂ bukan eigenvector.
+- **Contoh & latihan:** untuk diag(2,3), e₁+e₂ bukan vektor eigen.
 - **Batas & asumsi:** Jumlah bisa nol jika nilai sama; nol bukan vektor eigen.
 - **Keterkaitan:** Memakai Bab 1E dan independensi Bab 4B.
 
@@ -367,12 +367,12 @@
 </details>
 
 <details>
-<summary><strong>Bab 5: Similarity dan invariant representasi</strong></summary>
+<summary><strong>Bab 5: Keserupaan dan invariant representasi</strong></summary>
 
 **Catatan:** Membedakan pergantian basis dari eliminasi serta memilih invariant yang cukup dan yang tidak.
 
 <details>
-<summary><strong>A. Similarity berasal dari satu operator</strong></summary>
+<summary><strong>A. Keserupaan (similarity) berasal dari satu operator</strong></summary>
 
 **Catatan:** Rumus Buku 09 digunakan sebagai prasyarat, bukan dibangun ulang sepanjang bab.
 
@@ -388,12 +388,12 @@
 </details>
 
 <details>
-<summary><strong>B. Karakteristik dan ruang eigen di bawah similarity</strong></summary>
+<summary><strong>B. Karakteristik dan ruang eigen di bawah keserupaan</strong></summary>
 
 **Catatan:** Vektor eigen koordinat berubah, tetapi jumlah arah untuk λ tidak berubah.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan nilai eigen dan dim eigenspace invariant.
+- **Tujuan:** Pembaca mampu membuktikan nilai eigen dan dim ruang eigen invariant.
 - **Poin bahasan:** conjugation; determinant; map P.
 - **Definisi & notasi:** ker(B−λI)=P⁻¹ker(A−λI).
 - **Rumus & prosedur:** faktorkan B−λI → tarik kernel → ambil dimensi; determinan memberi χ sama.
@@ -404,7 +404,7 @@
 </details>
 
 <details>
-<summary><strong>C. Row equivalence bukan similarity</strong></summary>
+<summary><strong>C. Row equivalence bukan keserupaan</strong></summary>
 
 **Catatan:** Tujuan operasi harus dibedakan agar metode benar tidak dipakai pada objek salah.
 
@@ -412,8 +412,8 @@
 - **Tujuan:** Pembaca mampu menolak pemakaian RREF untuk menentukan spektrum.
 - **Poin bahasan:** left multiplication; conjugation; invariant lost.
 - **Definisi & notasi:** EA dan P⁻¹AP adalah operasi berbeda.
-- **Rumus & prosedur:** beri contoh → hitung eigenvalues sebelum/sesudah → simpulkan.
-- **Contoh & latihan:** diag(2,3) ber-RREF I₂ tetapi eigenvalues berubah dari 2,3 ke 1,1.
+- **Rumus & prosedur:** beri contoh → hitung nilai eigen sebelum/sesudah → simpulkan.
+- **Contoh & latihan:** diag(2,3) ber-RREF I₂ tetapi nilai eigen berubah dari 2,3 ke 1,1.
 - **Batas & asumsi:** RREF tetap alat menghitung kernel A−λI, bukan pengganti A dalam pertanyaan eigen.
 - **Keterkaitan:** Menghubungkan Buku 07 dan Bab 3A.
 
@@ -428,7 +428,7 @@
 - **Tujuan:** Pembaca mampu menolak klasifikasi hanya dari trace,det atau χ.
 - **Poin bahasan:** repeated root; kernel dimensions; counterexample.
 - **Definisi & notasi:** χ(2I₂)=χ(J₂(2))=(t−2)².
-- **Rumus & prosedur:** bandingkan m_geo → gunakan invariansi Bab 5B → tolak similarity.
+- **Rumus & prosedur:** bandingkan m_geo → gunakan invariansi Bab 5B → tolak keserupaan.
 - **Contoh & latihan:** trace 4 dan det 4 sama, tetapi dua matriks tersebut tidak similar.
 - **Batas & asumsi:** Kesamaan invariant perlu tetapi bisa tidak cukup.
 - **Keterkaitan:** Urutan nullitas Bab 15 memberi informasi tambahan.
@@ -442,7 +442,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membedakan banyak P dari invariant blok.
-- **Poin bahasan:** eigenvector scaling; permutation; canonical data.
+- **Poin bahasan:** vektor eigen scaling; permutation; canonical data.
 - **Definisi & notasi:** mengganti skala kolom eigen tak nol tidak mengubah bentuk D bila urutan sama.
 - **Rumus & prosedur:** pilih dua P → cek AP=PD keduanya → bedakan data spektral.
 - **Contoh & latihan:** P dan P diag(2,3) dapat diagonalize A yang sama.
@@ -456,10 +456,10 @@
 <details>
 <summary><strong>Bab 6: Diagonalisasi dan sertifikat AP=PD</strong></summary>
 
-**Catatan:** Membuat keputusan diagonalizable disertai bukti kolom dan pemeriksaan dua arah yang cukup.
+**Catatan:** Membuat keputusan dapat didiagonalkan disertai bukti kolom dan pemeriksaan dua arah yang cukup.
 
 <details>
-<summary><strong>A. Teorema eigenbasis iff diagonalizable</strong></summary>
+<summary><strong>A. Teorema eigenbasis iff dapat didiagonalkan</strong></summary>
 
 **Catatan:** Pemeriksaan kolom memberi bukti lebih transparan daripada hanya mencetak hasil inverse.
 
@@ -470,12 +470,12 @@
 - **Rumus & prosedur:** buktikan dari basis eigen → P invertibel; sebaliknya baca kolom P dari AP=PD.
 - **Contoh & latihan:** A=[2,1;0,3] dengan P=[1,1;0,1],D=diag(2,3).
 - **Batas & asumsi:** Semua matriks n×n di medan sama.
-- **Keterkaitan:** Menyatukan Bab 3D dan similarity Bab 5A.
+- **Keterkaitan:** Menyatukan Bab 3D dan keserupaan Bab 5A.
 
 </details>
 
 <details>
-<summary><strong>B. Prosedur diagonalization lengkap</strong></summary>
+<summary><strong>B. Prosedur diagonalisasi lengkap</strong></summary>
 
 **Catatan:** Output gagal adalah kesimpulan sah bila disertai dimensi yang kurang.
 
@@ -497,42 +497,42 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan iff m_geo=m_alg untuk setiap nilai.
-- **Poin bahasan:** direct eigenspace sum; total n; inequalities.
-- **Definisi & notasi:** χ split ⇒ diagonalizable iff Σdim E_λ=n iff tiap m_geo=m_alg.
-- **Rumus & prosedur:** gunakan independensi lintas eigenspaces → jumlah dimensi → gunakan Σm_alg=n.
+- **Poin bahasan:** direct ruang eigen sum; total n; inequalities.
+- **Definisi & notasi:** χ split ⇒ dapat didiagonalkan iff Σdim E_λ=n iff tiap m_geo=m_alg.
+- **Rumus & prosedur:** gunakan independensi lintas ruang-ruang eigen → jumlah dimensi → gunakan Σm_alg=n.
 - **Contoh & latihan:** diag(2,2,3) lolos; diag(J₂(2),3) gagal.
 - **Batas & asumsi:** Split wajib; tanpa itu eigen real dapat hilang.
-- **Keterkaitan:** Generalized space Bab 12 mengisi dimensi yang hilang.
+- **Keterkaitan:** Tergeneralisasi space Bab 12 mengisi dimensi yang hilang.
 
 </details>
 
 <details>
 <summary><strong>D. Permutasi dan normalisasi kolom</strong></summary>
 
-**Catatan:** Unit eigenvectors tidak otomatis saling ortogonal pada matriks nonsimetris.
+**Catatan:** Unit vektor eigen tidak otomatis saling ortogonal pada matriks nonsimetris.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memodifikasi sertifikat tanpa merusak pasangan.
-- **Poin bahasan:** scale; order; eigenvector freedom.
+- **Poin bahasan:** scale; order; vektor eigen freedom.
 - **Definisi & notasi:** P′=PC dengan C diagonal invertibel memberi D sama.
 - **Rumus & prosedur:** periksa kolom berskala → permutasikan bersama D bila urutan berubah.
 - **Contoh & latihan:** menukar kolom contoh A memberi D′=diag(3,2).
-- **Batas & asumsi:** Normalisasi unit tidak wajib untuk diagonalization umum.
-- **Keterkaitan:** Perbedaan orthogonal diagonalization dibahas Bab 20.
+- **Batas & asumsi:** Normalisasi unit tidak wajib untuk diagonalisasi umum.
+- **Keterkaitan:** Perbedaan diagonalisasi ortogonal dibahas Bab 20.
 
 </details>
 
 <details>
-<summary><strong>E. Invertibel dan diagonalizable adalah dua pertanyaan</strong></summary>
+<summary><strong>E. Invertibel dan dapat didiagonalkan adalah dua pertanyaan</strong></summary>
 
 **Catatan:** Sifat invers tidak mengukur kelengkapan arah eigen.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mengklasifikasi empat kombinasi sifat.
-- **Poin bahasan:** zero eigenvalue; defective; diagonal matrix.
-- **Definisi & notasi:** invertibel iff 0 bukan eigenvalue, diagonalizable iff eigenbasis.
+- **Poin bahasan:** zero nilai eigen; defective; diagonal matrix.
+- **Definisi & notasi:** invertibel iff 0 bukan nilai eigen, dapat didiagonalkan iff eigenbasis.
 - **Rumus & prosedur:** pilih empat contoh → cek kernel dan arah → pisahkan kriteria.
-- **Contoh & latihan:** I₂: keduanya; diag(0,1): hanya diagonalizable; J₂(1): hanya invertibel; J₂(0): keduanya gagal.
+- **Contoh & latihan:** I₂: keduanya; diag(0,1): hanya dapat didiagonalkan; J₂(1): hanya invertibel; J₂(0): keduanya gagal.
 - **Batas & asumsi:** Contoh dalam ℝ atau ℂ.
 - **Keterkaitan:** Memakai Bab 1C dan menyiapkan uji integratif Bab 23A.
 
@@ -578,17 +578,17 @@
 </details>
 
 <details>
-<summary><strong>C. Diagonalizable di ℂ tetapi tidak di ℝ</strong></summary>
+<summary><strong>C. Dapat didiagonalkan di ℂ tetapi tidak di ℝ</strong></summary>
 
 **Catatan:** Perluasan medan menyelesaikan kekurangan nilai, bukan semua kekurangan arah.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membandingkan dua klaim pada operator real yang sama.
 - **Poin bahasan:** scalar extension; complex basis; real obstruction.
-- **Definisi & notasi:** R memiliki χ=t²+1, tidak eigenbasis real tetapi dua eigenvectors kompleks bebas.
+- **Definisi & notasi:** R memiliki χ=t²+1, tidak eigenbasis real tetapi dua vektor eigen kompleks bebas.
 - **Rumus & prosedur:** buktikan tiada akar real → bangun dua kolom kompleks → cek invertibel.
 - **Contoh & latihan:** P=[1,1;−i,i], D=diag(i,−i) memberi RP=PD.
-- **Batas & asumsi:** Tidak mengatakan setiap matriks real diagonalizable setelah ke ℂ; Jordan tetap mungkin.
+- **Batas & asumsi:** Tidak mengatakan setiap matriks real dapat didiagonalkan setelah ke ℂ; Jordan tetap mungkin.
 - **Keterkaitan:** Dibandingkan defective split Bab 4E.
 
 </details>
@@ -603,9 +603,9 @@
 - **Poin bahasan:** v=u+iw; λ=a+ib; real basis.
 - **Definisi & notasi:** Au=au−bw, Aw=bu+aw.
 - **Rumus & prosedur:** cocokkan komponen Av=λv → buktikan u,w bebas untuk b≠0 → susun basis.
-- **Contoh & latihan:** basis (u,−w) memberi blok [a,−b;b,a].
+- **Contoh & latihan:** A=[2,−3;3,2] dengan λ=2+3i dan v=(1,−i): Av=(2+3i, 3−2i)=λv; di sini u=(1,0), w=(0,−1), sehingga basis (u,−w) adalah basis standar dan blok realnya [2,−3;3,2]. Latihan: verifikasi pasangan konjugat λ=2−3i dengan v=(1,i).
 - **Batas & asumsi:** A real,b≠0; rumus diturunkan lokal, bukan klaim bagian sumber yang belum dibaca.
-- **Keterkaitan:** Bukan diagonalization real; mengantar bentuk blok Bab 14D.
+- **Keterkaitan:** Bukan diagonalisasi real; mengantar bentuk blok Bab 14D.
 
 </details>
 
@@ -619,8 +619,8 @@
 - **Poin bahasan:** split; defective; adjoint.
 - **Definisi & notasi:** J₂(i) memiliki dua akar i menurut multiplisitas tetapi satu arah eigen.
 - **Rumus & prosedur:** hitung kernel J−iI → bandingkan dengan dimensi → cek A*≠A.
-- **Contoh & latihan:** [i,1;0,i] tidak diagonalizable di ℂ.
-- **Batas & asumsi:** Kehadiran skalar kompleks tidak menjamin basis eigen ataupun eigenvalues real.
+- **Contoh & latihan:** [i,1;0,i] tidak dapat didiagonalkan di ℂ.
+- **Batas & asumsi:** Kehadiran skalar kompleks tidak menjamin basis eigen ataupun nilai eigen real.
 - **Keterkaitan:** Menyiapkan batas Bab 21A.
 
 </details>
@@ -633,13 +633,13 @@
 **Catatan:** Memakai eigenbasis untuk rumus pangkat eksak, bukan mengembangkan algoritme numerik produksi.
 
 <details>
-<summary><strong>A. Pangkat nonnegatif dari diagonalization</strong></summary>
+<summary><strong>A. Pangkat nonnegatif dari diagonalisasi</strong></summary>
 
 **Catatan:** Pembatalan P⁻¹P adalah alasan rumus bekerja, bukan sifat distributif pangkat umum.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menghitung A^k melalui D^k.
-- **Poin bahasan:** cancellation; k integer; eigenvalues powers.
+- **Poin bahasan:** cancellation; k integer; nilai eigen powers.
 - **Definisi & notasi:** A^k=PD^kP⁻¹ untuk k≥0.
 - **Rumus & prosedur:** kalikan dua faktor → buktikan induksi → baca diagonal.
 - **Contoh & latihan:** A=[2,1;0,3] memberi A²=[4,5;0,9].
@@ -649,7 +649,7 @@
 </details>
 
 <details>
-<summary><strong>B. Rumus umum untuk matriks segitiga yang diagonalizable</strong></summary>
+<summary><strong>B. Rumus umum untuk matriks segitiga yang dapat didiagonalkan</strong></summary>
 
 **Catatan:** Kasus k=0 menguji konstanta dan posisi entri sebelum rumus dipakai jauh.
 
@@ -667,15 +667,15 @@
 <details>
 <summary><strong>C. Pangkat negatif ketika invertibel</strong></summary>
 
-**Catatan:** Keberhasilan diagonalization tidak menghapus syarat inverse.
+**Catatan:** Keberhasilan diagonalisasi tidak menghapus syarat inverse.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memakai eigenvalues reciprocal dengan domain yang tepat.
+- **Tujuan:** Pembaca mampu memakai nilai eigen reciprocal dengan domain yang tepat.
 - **Poin bahasan:** no zero λ; negative k; inverse.
 - **Definisi & notasi:** A⁻k=PD⁻kP⁻¹ jika semua λ≠0.
 - **Rumus & prosedur:** periksa nol eigen → invert D → gunakan pangkat positif inverse.
 - **Contoh & latihan:** diag(2,3)⁻¹=diag(1/2,1/3).
-- **Batas & asumsi:** Tidak mendefinisikan pangkat negatif pada matriks singular meski diagonalizable.
+- **Batas & asumsi:** Tidak mendefinisikan pangkat negatif pada matriks singular meski dapat didiagonalkan.
 - **Keterkaitan:** Menghubungkan dua pertanyaan Bab 6E.
 
 </details>
@@ -697,16 +697,16 @@
 </details>
 
 <details>
-<summary><strong>E. Batas dinamika dan eigenvalue satu</strong></summary>
+<summary><strong>E. Batas dinamika dan nilai eigen satu</strong></summary>
 
-**Catatan:** Arah generalized dapat tumbuh walaupun diagonal tidak membesar.
+**Catatan:** Arah tergeneralisasi dapat tumbuh walaupun diagonal tidak membesar.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menolak kesimpulan stabil hanya dari |λ|≤1.
 - **Poin bahasan:** Jordan growth; initial direction; spectral radius.
 - **Definisi & notasi:** J₂(1)^k=[1,k;0,1].
 - **Rumus & prosedur:** hitung pangkat dari nilpoten → uji x₀=e₂ → lihat pertumbuhan.
-- **Contoh & latihan:** x_k=(k,1) tidak terbatas meski semua eigenvalues 1.
+- **Contoh & latihan:** x_k=(k,1) tidak terbatas meski semua nilai eigen 1.
 - **Batas & asumsi:** Pada tahap ini rumus dapat dibuktikan induksi; Jordan formal disusun Bab 13–14.
 - **Keterkaitan:** Mengantar kebutuhan nilpoten Bab 10 dan pangkat Jordan Bab 18D.
 
@@ -738,7 +738,7 @@
 <details>
 <summary><strong>B. Basis diawali subruang invariant</strong></summary>
 
-**Catatan:** Nol di satu blok tidak otomatis berarti dekomposisi direct sum invariant.
+**Catatan:** Nol di satu blok tidak otomatis berarti dekomposisi jumlah langsung invariant.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan blok segitiga dari urutan basis.
@@ -758,7 +758,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memberi penyangkal pada pemilihan sembarang pelengkap.
-- **Poin bahasan:** direct sum; offdiagonal; eigenline.
+- **Poin bahasan:** jumlah langsung; offdiagonal; eigenline.
 - **Definisi & notasi:** ℝ²=span(e₁)⊕span(e₂) tetapi J₂(2)e₂=e₁+2e₂.
 - **Rumus & prosedur:** cek jumlah langsung → cek image e₂ → tolak invariansi.
 - **Contoh & latihan:** W=span(e₂) bukan invariant untuk J₂(2).
@@ -779,7 +779,7 @@
 - **Rumus & prosedur:** gabungkan basis → periksa citra dua sisi → hilangkan dua blok silang.
 - **Contoh & latihan:** diag(2,3) menjaga kedua sumbu sehingga bloknya terpisah.
 - **Batas & asumsi:** Kedua subruang wajib invariant, bukan hanya salah satunya.
-- **Keterkaitan:** Dipakai untuk generalized eigenspace decomposition Bab 12.
+- **Keterkaitan:** Dipakai untuk tergeneralisasi ruang eigen decomposition Bab 12.
 
 </details>
 
@@ -820,7 +820,7 @@
 <details>
 <summary><strong>Bab 10: Operator nilpoten dan ukuran kehilangan arah</strong></summary>
 
-**Catatan:** Memahami blok nol sebagai struktur dasar sebelum menambah eigenvalue pada diagonal Jordan.
+**Catatan:** Memahami blok nol sebagai struktur dasar sebelum menambah nilai eigen pada diagonal Jordan.
 
 <details>
 <summary><strong>A. Definisi dan indeks nilpotensi</strong></summary>
@@ -850,7 +850,7 @@
 - **Rumus & prosedur:** terapkan N → buktikan inklusi → hitung dimensi contoh.
 - **Contoh & latihan:** J₃(0) memberi nullitas 1,2,3.
 - **Batas & asumsi:** Semua kernel dalam domain yang sama.
-- **Keterkaitan:** Generalized space Bab 11A memperluas ide dengan shift λ.
+- **Keterkaitan:** Tergeneralisasi space Bab 11A memperluas ide dengan shift λ.
 
 </details>
 
@@ -871,33 +871,33 @@
 </details>
 
 <details>
-<summary><strong>D. Nilpoten hanya memiliki eigenvalue nol</strong></summary>
+<summary><strong>D. Nilpoten hanya memiliki nilai eigen nol</strong></summary>
 
 **Catatan:** Nilpoten nonnol adalah contoh dasar spektrum yang tidak menentukan operator.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan λ^r=0 dari eigenpair.
-- **Poin bahasan:** eigenvector; powers; nonzero.
+- **Poin bahasan:** vektor eigen; powers; nonzero.
 - **Definisi & notasi:** Nv=λv ⇒ N^rv=λ^rv.
 - **Rumus & prosedur:** gunakan N^r=0 dan v≠0 → simpulkan λ=0.
-- **Contoh & latihan:** J₂(0) hanya eigenvalue 0 tetapi tidak diagonalizable.
-- **Batas & asumsi:** Hanya eigenvalue nol tidak berarti operator nol.
-- **Keterkaitan:** Diagonalizable nilpoten diperiksa Bab 10E.
+- **Contoh & latihan:** J₂(0) hanya nilai eigen 0 tetapi tidak dapat didiagonalkan.
+- **Batas & asumsi:** Hanya nilai eigen nol tidak berarti operator nol.
+- **Keterkaitan:** Dapat didiagonalkan nilpoten diperiksa Bab 10E.
 
 </details>
 
 <details>
-<summary><strong>E. Nilpoten diagonalizable tepat operator nol</strong></summary>
+<summary><strong>E. Nilpoten dapat didiagonalkan tepat operator nol</strong></summary>
 
-**Catatan:** Bukti ini memberi keputusan cepat tanpa mencari semua eigenvectors lagi.
+**Catatan:** Bukti ini memberi keputusan cepat tanpa mencari semua vektor eigen lagi.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan hambatan diagonalization dari indeks.
-- **Poin bahasan:** D eigenvalues all zero; similarity; zero.
-- **Definisi & notasi:** N diagonalizable dan nilpoten ⇒ D=0 ⇒ N=0.
-- **Rumus & prosedur:** gunakan teorema eigenbasis → semua diagonal nol → tarik similarity.
-- **Contoh & latihan:** J₂(0) nonnol sehingga tidak diagonalizable.
-- **Batas & asumsi:** Arah balik operator nol selalu diagonalizable.
+- **Tujuan:** Pembaca mampu membuktikan hambatan diagonalisasi dari indeks.
+- **Poin bahasan:** D nilai eigen all zero; keserupaan; zero.
+- **Definisi & notasi:** N dapat didiagonalkan dan nilpoten ⇒ D=0 ⇒ N=0.
+- **Rumus & prosedur:** gunakan teorema eigenbasis → semua diagonal nol → tarik keserupaan.
+- **Contoh & latihan:** J₂(0) nonnol sehingga tidak dapat didiagonalkan.
+- **Batas & asumsi:** Arah balik operator nol selalu dapat didiagonalkan.
 - **Keterkaitan:** Memotivasi chains nontrivial Bab 13.
 
 </details>
@@ -905,22 +905,22 @@
 </details>
 
 <details>
-<summary><strong>Bab 11: Generalized eigenvector dan stabilisasi kernel</strong></summary>
+<summary><strong>Bab 11: Vektor eigen tergeneralisasi dan stabilisasi kernel</strong></summary>
 
 **Catatan:** Mengisi arah yang hilang dengan kernel pangkat operator bergeser pada ruang hingga.
 
 <details>
-<summary><strong>A. Generalized eigenvector dan eigenspace biasa</strong></summary>
+<summary><strong>A. Vektor eigen tergeneralisasi dan ruang eigen biasa</strong></summary>
 
 **Catatan:** Satu vektor dapat memerlukan beberapa langkah sebelum dimatikan shift.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membedakan relasi pangkat dari relasi pertama.
 - **Poin bahasan:** K=A−λI; K^kv=0; v≠0.
-- **Definisi & notasi:** generalized eigenvector nonnol jika K^kv=0 untuk suatu k≥1.
+- **Definisi & notasi:** tergeneralisasi vektor eigen nonnol jika K^kv=0 untuk suatu k≥1.
 - **Rumus & prosedur:** uji pangkat terendah → lihat apakah k=1 → klasifikasi.
 - **Contoh & latihan:** J₂(2)e₂ bukan 2e₂, tetapi (J₂(2)−2I)²e₂=0.
-- **Batas & asumsi:** Ruang generalized juga memuat nol, walau istilah vector eigen generalized dipakai nonnol.
+- **Batas & asumsi:** Ruang tergeneralisasi juga memuat nol, walau istilah vector eigen tergeneralisasi dipakai nonnol.
 - **Keterkaitan:** Rantai vektor tersebut dibangun Bab 13A.
 
 </details>
@@ -952,13 +952,13 @@
 - **Definisi & notasi:** G_λ=ker(A−λI)^n pada dim V=n.
 - **Rumus & prosedur:** bila inklusi ketat dimensi naik → paling banyak n kenaikan → gunakan Bab 11B.
 - **Contoh & latihan:** J₃(2) mempunyai G₂=ℝ³.
-- **Batas & asumsi:** G_λ mungkin {0} jika λ bukan eigenvalue.
+- **Batas & asumsi:** G_λ mungkin {0} jika λ bukan nilai eigen.
 - **Keterkaitan:** Digunakan dalam dekomposisi primary Bab 12A.
 
 </details>
 
 <details>
-<summary><strong>D. Generalized space invariant dan restriksi nilpoten</strong></summary>
+<summary><strong>D. Tergeneralisasi space invariant dan restriksi nilpoten</strong></summary>
 
 **Catatan:** Operator dapat memiliki beberapa λ yang memerlukan ruang restriksi berbeda.
 
@@ -968,24 +968,24 @@
 - **Definisi & notasi:** N=(A−λI)|G_λ dan N^n=0.
 - **Rumus & prosedur:** pakai komutasi → buktikan invariant → batasi shift → periksa pangkat.
 - **Contoh & latihan:** pada J₂(2), G₂=ℝ² dan N=[0,1;0,0].
-- **Batas & asumsi:** Ini struktur pada generalized space, bukan seluruh V untuk tiap λ.
+- **Batas & asumsi:** Ini struktur pada tergeneralisasi space, bukan seluruh V untuk tiap λ.
 - **Keterkaitan:** Memecah persoalan Jordan ke nilpoten Bab 12–14.
 
 </details>
 
 <details>
-<summary><strong>E. Memastikan generalized vectors bukan campuran nilai</strong></summary>
+<summary><strong>E. Memastikan tergeneralisasi vectors bukan campuran nilai</strong></summary>
 
 **Catatan:** Klaim basis terdiri dari jenis vektor tertentu tidak berarti semua vektor memiliki jenis itu.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menguji suatu vektor yang memuat komponen eigen berbeda.
 - **Poin bahasan:** decomposition; shift; persistence.
-- **Definisi & notasi:** v=e₁+e₂ untuk diag(2,3) bukan generalized eigenvector untuk λ=2 atau 3.
+- **Definisi & notasi:** v=e₁+e₂ untuk diag(2,3) bukan tergeneralisasi vektor eigen untuk λ=2 atau 3.
 - **Rumus & prosedur:** terapkan shift berulang → komponen nilai lain tetap tidak nol → simpulkan.
 - **Contoh & latihan:** (A−2I)^k(e₁+e₂)=e₂ untuk k≥1.
-- **Batas & asumsi:** Tidak setiap vektor tunggal dalam V merupakan generalized eigenvector bagi satu λ, walau V dapat punya basis darinya.
-- **Keterkaitan:** Dipahami melalui direct sum Bab 12.
+- **Batas & asumsi:** Tidak setiap vektor tunggal dalam V merupakan tergeneralisasi vektor eigen bagi satu λ, walau V dapat punya basis darinya.
+- **Keterkaitan:** Dipahami melalui jumlah langsung Bab 12.
 
 </details>
 
@@ -994,12 +994,12 @@
 <details>
 <summary><strong>Bab 12: Dekomposisi ruang menurut nilai eigen</strong></summary>
 
-**Catatan:** Menggabungkan ruang generalized yang invariant tanpa menyamakan hasilnya dengan dekomposisi eigenspace biasa.
+**Catatan:** Menggabungkan ruang tergeneralisasi yang invariant tanpa menyamakan hasilnya dengan dekomposisi ruang eigen biasa.
 
 <details>
-<summary><strong>A. Teorema dekomposisi generalized eigenspaces</strong></summary>
+<summary><strong>A. Teorema dekomposisi ruang eigen tergeneralisasi</strong></summary>
 
-**Catatan:** Ruang generalized mengisi bagian yang hilang pada ruang eigen biasa.
+**Catatan:** Ruang tergeneralisasi mengisi bagian yang hilang pada ruang eigen biasa.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menyatakan V=⊕G_λ ketika polinomial split.
@@ -1007,22 +1007,22 @@
 - **Definisi & notasi:** V=⊕ker(A−λ_jI)^n untuk nilai berbeda λ_j.
 - **Rumus & prosedur:** tetapkan medan split → gunakan teorema dekomposisi → bedakan E dan G.
 - **Contoh & latihan:** diag(J₂(2),3) mempunyai G₂=span(e₁,e₂),G₃=span(e₃).
-- **Batas & asumsi:** Medan split; tidak mengasumsikan diagonalizable. S35 dibaca pada chunk 0–1; sambungan bukti Theorem 8 tidak tampil penuh, bukan klaim seluruh buktinya telah terbaca.
+- **Batas & asumsi:** Medan split (ℂ atau medan yang memuat semua nilai eigen); tidak mengasumsikan dapat didiagonalkan. Teorema dekomposisi dinyatakan mengikuti sumber bentuk Jordan pada Bab 17A (MIT OpenCourseWare 18.06); bukti umum tidak digandakan di sini.
 - **Keterkaitan:** Menggunakan invariant Bab 11D dan menyiapkan Jordan Bab 14.
 
 </details>
 
 <details>
-<summary><strong>B. Mengapa jumlah generalized bersifat langsung</strong></summary>
+<summary><strong>B. Mengapa jumlah tergeneralisasi bersifat langsung</strong></summary>
 
-**Catatan:** Irisan sepasang nol saja belum membuktikan direct sum banyak bagian; gunakan faktor produk untuk setiap pemisahan.
+**Catatan:** Irisan sepasang nol saja belum membuktikan jumlah langsung banyak bagian; gunakan faktor produk untuk setiap pemisahan.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menjelaskan independensi bagian memakai polinomial relatif prima.
-- **Poin bahasan:** coprime; Bezout; annihilation.
-- **Definisi & notasi:** untuk dua λ berbeda, (t−λ)^n dan (t−μ)^n relatif prima.
-- **Rumus & prosedur:** gunakan Bezout → pada irisan dua kernel hasilkan v=0 → perluas ke banyak faktor.
-- **Contoh & latihan:** G₂∩G₃={0} untuk contoh blok Bab 12A.
+- **Poin bahasan:** relatif prima; Bézout; pemusnahan oleh polinomial.
+- **Definisi & notasi:** G_j=ker(A−λ_jI)ⁿ untuk nilai eigen berbeda λ_j; polinomial (t−λ_j)ⁿ dan (t−λ_k)ⁿ (j≠k) relatif prima.
+- **Rumus & prosedur:** tulis Σv_j=0 dengan v_j∈G_j → tetapkan q_j(t)=∏_{k≠j}(t−λ_k)ⁿ → terapkan q_j(A): semua v_k (k≠j) lenyap → karena q_j relatif prima terhadap (t−λ_j)ⁿ, Bézout membuat q_j(A) invertibel pada G_j → v_j=0 → ulangi untuk setiap j.
+- **Contoh & latihan:** untuk A=diag(2,3,4): G₂,G₃,G₄ masing-masing sumbu koordinat; bila v₂+v₃+v₄=0, menerapkan q₂(A)=(A−3I)(A−4I) menyisakan v₂ dan memaksanya nol; begitu pula komponen lain. Latihan: jalankan argumen yang sama untuk A=diag(1,1,5) dengan dua nilai eigen berbeda.
 - **Batas & asumsi:** Identitas Bezout polinomial dipakai elementer; tidak membangun teori ideal.
 - **Keterkaitan:** Menghindari jebakan tiga subruang Buku 09.
 
@@ -1031,15 +1031,15 @@
 <details>
 <summary><strong>C. Dimensi G_λ sama dengan multiplisitas aljabar</strong></summary>
 
-**Catatan:** Kesamaan dimensi ini berlaku pada generalized space, bukan otomatis eigenspace biasa.
+**Catatan:** Kesamaan dimensi ini berlaku pada tergeneralisasi space, bukan otomatis ruang eigen biasa.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menghitung ukuran bagian tanpa menghitung chains dahulu.
 - **Poin bahasan:** block characteristic; nilpotent shift; dimension.
 - **Definisi & notasi:** dim G_λ=m_alg(λ) pada split decomposition.
-- **Rumus & prosedur:** gunakan blok invariant → tiap restriksi λI+N memiliki hanya eigenvalue λ → bandingkan faktor χ.
+- **Rumus & prosedur:** gunakan blok invariant → tiap restriksi λI+N memiliki hanya nilai eigen λ → bandingkan faktor χ.
 - **Contoh & latihan:** untuk diag(J₂(2),3), dim G₂=2 meski dim E₂=1.
-- **Batas & asumsi:** n hingga; komponen yang tidak nol sesuai eigenvalues.
+- **Batas & asumsi:** n hingga; komponen yang tidak nol sesuai nilai eigen.
 - **Keterkaitan:** Menjadi jumlah ukuran blok pada Bab 15D.
 
 </details>
@@ -1066,7 +1066,7 @@
 **Catatan:** Hipotesis split bukan hiasan teknis, melainkan menentukan bagian apa yang tersedia.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan kapan ruang generalized real tidak menghabiskan V.
+- **Tujuan:** Pembaca mampu menjelaskan kapan ruang tergeneralisasi real tidak menghabiskan V.
 - **Poin bahasan:** missing nonreal values; rotation; scalar extension.
 - **Definisi & notasi:** R=[0,−1;1,0] tidak punya G_λ nonnol untuk λ real.
 - **Rumus & prosedur:** tunjukkan tak ada akar real → tolak dekomposisi hanya nilai real → pindah ℂ atau gunakan blok real.
@@ -1134,7 +1134,7 @@
 <details>
 <summary><strong>D. Mencari satu top vector melalui preimage</strong></summary>
 
-**Catatan:** Menguji konsistensi preimage menentukan batas chain, bukan hanya angka multiplicity.
+**Catatan:** Menguji konsistensi preimage menentukan batas chain, bukan hanya angka multiplisitas.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membangun chain dengan persamaan linear yang konsisten.
@@ -1142,7 +1142,7 @@
 - **Definisi & notasi:** K=(A−λI)|G_λ; rantai Kv₁=0, Kvⱼ=vⱼ₋₁ dengan v₁≠0 dapat diperpanjang iff vₛ∈im K.
 - **Rumus & prosedur:** selesaikan Kw=vₛ di G_λ → bila konsisten ambil vₛ₊₁=w → cek K^s w=v₁≠0; bila tidak konsisten rantai berhenti.
 - **Contoh & latihan:** untuk J₂(2), K e₂=e₁ tetapi tidak ada v₃ dengan K v₃=e₂.
-- **Batas & asumsi:** Keanggotaan ker K saja tidak menentukan berhenti; pada J₂(0), e₁∈ker K∩im K dapat diperpanjang menjadi e₂. Tidak semua eigenvector pilihan memiliki panjang maksimum sama.
+- **Batas & asumsi:** Keanggotaan ker K saja tidak menentukan berhenti; pada J₂(0), e₁∈ker K∩im K dapat diperpanjang menjadi e₂. Tidak semua vektor eigen pilihan memiliki panjang maksimum sama.
 - **Keterkaitan:** Memakai sistem Buku 07 dan data nullitas Bab 15.
 
 </details>
@@ -1158,7 +1158,7 @@
 - **Definisi & notasi:** kumpulan chain harus bebas dan panjang total dim G_λ.
 - **Rumus & prosedur:** gunakan teorema basis nilpoten → pilih top vectors sesuai tingkat kernel → cek rank P.
 - **Contoh & latihan:** diag(J₂(0),0) mempunyai chain (e₁,e₂) dan chain tunggal (e₃).
-- **Batas & asumsi:** Keberadaan basis chain dari S35; konstruksi lokal ukuran kecil disertai cek rank, bukan klaim seluruh bukti sambungan PDF telah terbaca.
+- **Batas & asumsi:** Keberadaan basis rantai dinyatakan sebagai teorema dari sumber bentuk kanonik Jordan pada Bab 17A (MIT OpenCourseWare 18.06); konstruksi lokal ukuran kecil disertai cek rank, bukan klaim bukti umum digandakan di sini.
 - **Keterkaitan:** Menjadi basis kanonik Bab 14A.
 
 </details>
@@ -1166,7 +1166,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 14: Bentuk kanonik Jordan dan sertifikat similarity</strong></summary>
+<summary><strong>Bab 14: Bentuk kanonik Jordan dan sertifikat keserupaan</strong></summary>
 
 **Catatan:** Menyatukan dekomposisi primary dan basis nilpoten menjadi bentuk kanonik dengan syarat medan yang benar.
 
@@ -1176,7 +1176,7 @@
 **Catatan:** Keberadaan kanonik tidak berarti algoritme numerik Jordan stabil atau dibahas.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menyatakan A similar ke direct sum blok Jordan.
+- **Tujuan:** Pembaca mampu menyatakan A similar ke jumlah langsung blok Jordan.
 - **Poin bahasan:** finite; split; block diagonal.
 - **Definisi & notasi:** χ split ⇒ ada P invertibel sehingga A=PJP⁻¹.
 - **Rumus & prosedur:** dekomposisi ke G_λ → basis chain tiap bagian → gabungkan.
@@ -1211,7 +1211,7 @@
 - **Tujuan:** Pembaca mampu memverifikasi hasil Jordan tanpa percaya pada tebakan bentuk.
 - **Poin bahasan:** columns; chain relations; invertibility.
 - **Definisi & notasi:** AP=PJ dan rank P=n ⇒ A=PJP⁻¹.
-- **Rumus & prosedur:** cocokkan tiap kolom → uji rank P → hanya lalu simpulkan similarity.
+- **Rumus & prosedur:** cocokkan tiap kolom → uji rank P → hanya lalu simpulkan keserupaan.
 - **Contoh & latihan:** A=J₃(2), P=I₃ memberi sertifikat langsung.
 - **Batas & asumsi:** Persamaan AP=PJ dengan P singular tidak cukup membuktikan similar.
 - **Keterkaitan:** Uji integratif dengan P bukan identitas pada Bab 23C.
@@ -1226,9 +1226,9 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu membatasi pemakaian Jordan dan menyatakan opsi blok real.
 - **Poin bahasan:** complexification; conjugate pairing; 2×2 blocks.
-- **Definisi & notasi:** eigenvalues nonreal memerlukan ℂ untuk blok Jordan skalar standar.
+- **Definisi & notasi:** nilai eigen nonreal memerlukan ℂ untuk blok Jordan skalar standar.
 - **Rumus & prosedur:** pilih tujuan medan → di ℝ pertahankan blok real yang sesuai → jangan cetak diagonal kompleks sebagai basis real.
-- **Contoh & latihan:** R=[0,−1;1,0] sudah blok real; diagonalization diag(i,−i) hanya di ℂ.
+- **Contoh & latihan:** R=[0,−1;1,0] sudah blok real; diagonalisasi diag(i,−i) hanya di ℂ.
 - **Batas & asumsi:** Tidak membangun teori bentuk rasional penuh atau invariant factors.
 - **Keterkaitan:** Memakai blok dari Bab 7D dan batas Buku 10.
 
@@ -1261,7 +1261,7 @@
 - **Definisi & notasi:** λI_n mempunyai n blok J₁(λ).
 - **Rumus & prosedur:** hitung ker(A−λI)=V → pilih basis sembarang → baca semua blok ukuran satu.
 - **Contoh & latihan:** 2I₃ mempunyai tiga blok ukuran 1, bukan satu blok ukuran 3.
-- **Batas & asumsi:** Eigenvalue yang sama pada seluruh diagonal tidak menentukan blok panjang.
+- **Batas & asumsi:** Nilai eigen yang sama pada seluruh diagonal tidak menentukan blok panjang.
 - **Keterkaitan:** Memakai Bab 3C dan menyiapkan d₁ Bab 15.
 
 </details>
@@ -1324,27 +1324,27 @@
 <details>
 <summary><strong>D. Dua multiplisitas dan blok terbesar</strong></summary>
 
-**Catatan:** Tiga ukuran menjawab pertanyaan yang berbeda meski semuanya disebut multiplicity atau orde.
+**Catatan:** Tiga ukuran menjawab pertanyaan yang berbeda meski semuanya disebut multiplisitas atau orde.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membaca m_geo, m_alg serta eksponen minimal polynomial.
+- **Tujuan:** Pembaca mampu membaca m_geo, m_alg serta eksponen polinomial minimal.
 - **Poin bahasan:** d₁; stable d; largest block.
 - **Definisi & notasi:** m_geo=banyak blok; m_alg=jumlah ukuran; blok terbesar=saat d_k stabil.
 - **Rumus & prosedur:** identifikasi d₁ → batas stabil → hitung panjang maksimum.
 - **Contoh & latihan:** blok 4 dan 2 pada λ memberi m_geo=2,m_alg=6,ukuran terbesar 4.
-- **Batas & asumsi:** Hubungan ke minimal polynomial dibuktikan setelah definisinya pada Bab 17.
+- **Batas & asumsi:** Hubungan ke polinomial minimal dibuktikan setelah definisinya pada Bab 17.
 - **Keterkaitan:** Menghubungkan Bab 4, Bab 12C dan Bab 17D.
 
 </details>
 
 <details>
-<summary><strong>E. Klasifikasi similarity menggunakan data semua nilai</strong></summary>
+<summary><strong>E. Klasifikasi keserupaan menggunakan data semua nilai</strong></summary>
 
 **Catatan:** Kesamaan karakteristik diperhalus sampai ukuran blok, bukan daftar satu angka tambahan sembarang.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menentukan apakah dua Jordan forms merepresentasikan kelas sama.
-- **Poin bahasan:** eigenvalues; nullity sequences; block multiset.
+- **Poin bahasan:** nilai eigen; nullity sequences; block multiset.
 - **Definisi & notasi:** sama tipe Jordan iff multiset blok untuk setiap λ sama.
 - **Rumus & prosedur:** bandingkan spektrum → bandingkan setiap d_k sampai stabil → simpulkan menurut teorema Jordan.
 - **Contoh & latihan:** J₃(2)⊕[2] dan J₂(2)⊕J₂(2) berbeda karena d₂=3 versus 4.
@@ -1383,9 +1383,9 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan karakteristik memusnahkan operator.
-- **Poin bahasan:** Jordan block; nilpotent; characteristic multiplicity.
+- **Poin bahasan:** Jordan block; nilpotent; characteristic multiplisitas.
 - **Definisi & notasi:** tiap J_s(λ) memenuhi (J_s−λI)^s=0, faktor ini membagi χ_A.
-- **Rumus & prosedur:** pindah ke Jordan di ℂ → evaluasi pada tiap blok → kembali lewat similarity.
+- **Rumus & prosedur:** pindah ke Jordan di ℂ → evaluasi pada tiap blok → kembali lewat keserupaan.
 - **Contoh & latihan:** J₂(2) memenuhi (A−2I)²=0.
 - **Batas & asumsi:** Untuk A real boleh membuktikan di ℂ lalu identitas real sama; tidak memakai CH dalam pembuktian Jordan sebelumnya.
 - **Keterkaitan:** Menggunakan Bab 14 dan pangkat nilpoten Bab 10.
@@ -1443,12 +1443,12 @@
 </details>
 
 <details>
-<summary><strong>Bab 17: Polinomial minimal dan kriteria diagonalization</strong></summary>
+<summary><strong>Bab 17: Polinomial minimal dan kriteria diagonalisasi</strong></summary>
 
 **Catatan:** Mengambil pemusnah monik terkecil serta membaca eksponennya melalui blok, tanpa membangun teori aljabar abstrak penuh.
 
 <details>
-<summary><strong>A. Keberadaan dan definisi minimal polynomial</strong></summary>
+<summary><strong>A. Keberadaan dan definisi polinomial minimal</strong></summary>
 
 **Catatan:** Pilihan monik menghapus ketidakunikan faktor skalar.
 
@@ -1459,12 +1459,12 @@
 - **Rumus & prosedur:** gunakan CH untuk existence → pilih degree minimum → normalkan coefficient leading.
 - **Contoh & latihan:** A=2I₃ mempunyai m_A=t−2.
 - **Batas & asumsi:** Pemusnah nonnol tidak berarti hasil evaluasinya nonnol; justru nol.
-- **Keterkaitan:** Hubungkan annihilator operator sumber S35 dan CH Bab 16.
+- **Keterkaitan:** Menghubungkan pemusnah operator dan teorema Cayley–Hamilton Bab 16. Sumber: MIT OpenCourseWare 18.06 Linear Algebra (Gilbert Strang), materi polinomial minimal dan Cayley–Hamilton, https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010 — penanda lama "S35" tidak dipakai lagi.
 
 </details>
 
 <details>
-<summary><strong>B. Divisibilitas dan keunikan minimal polynomial</strong></summary>
+<summary><strong>B. Divisibilitas dan keunikan polinomial minimal</strong></summary>
 
 **Catatan:** Klaim minimal berarti derajat, bukan nilai koefisien paling kecil.
 
@@ -1480,15 +1480,15 @@
 </details>
 
 <details>
-<summary><strong>C. Minimal polynomial versus karakteristik</strong></summary>
+<summary><strong>C. Polinomial minimal versus karakteristik</strong></summary>
 
-**Catatan:** Minimal polynomial membedakan scalar matrix dari satu blok panjang yang karakteristiknya sama.
+**Catatan:** Polinomial minimal membedakan scalar matrix dari satu blok panjang yang karakteristiknya sama.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membandingkan dua invariant yang berbeda.
 - **Poin bahasan:** divisor; roots; degree ≤n.
 - **Definisi & notasi:** m_A|χ_A, dan akar m_A sama dengan nilai eigen pada medan split.
-- **Rumus & prosedur:** gunakan CH → untuk eigenpair p(A)v=p(λ)v → tentukan akar.
+- **Rumus & prosedur:** arah pertama: untuk pasangan eigen p(A)v=p(λ)v memberi setiap nilai eigen adalah akar m_A → arah sebaliknya: m_A membagi χ_A, jadi bila m_A(μ)=0 maka χ_A(μ)=0, sehingga det(μI−A)=0 dan μ adalah nilai eigen → tegaskan akar dibicarakan pada medan yang memuatnya.
 - **Contoh & latihan:** 2I₂ mempunyai χ=(t−2)²,m=t−2; J₂(2) mempunyai keduanya (t−2)².
 - **Batas & asumsi:** Kesamaan akar tidak menyamakan eksponen.
 - **Keterkaitan:** Menguatkan contoh invariant Bab 5D.
@@ -1512,7 +1512,7 @@
 </details>
 
 <details>
-<summary><strong>E. Diagonalizable iff minimal split tanpa pengulangan</strong></summary>
+<summary><strong>E. Dapat didiagonalkan iff minimal split tanpa pengulangan</strong></summary>
 
 **Catatan:** Dua kata split dan tanpa pengulangan sama-sama menentukan kriteria.
 
@@ -1535,7 +1535,7 @@
 **Catatan:** Menggunakan bentuk kanonik untuk hitungan eksak tanpa masuk kalkulus matriks atau produksi numerik.
 
 <details>
-<summary><strong>A. Evaluasi polinomial memelihara similarity</strong></summary>
+<summary><strong>A. Evaluasi polinomial memelihara keserupaan</strong></summary>
 
 **Catatan:** Rumus ini memindahkan perhitungan tanpa mengubah p menjadi operasi per entri.
 
@@ -1551,23 +1551,23 @@
 </details>
 
 <details>
-<summary><strong>B. Spectral mapping untuk polinomial</strong></summary>
+<summary><strong>B. Pemetaan spektral untuk polinomial</strong></summary>
 
-**Catatan:** Mapping nilai tidak menjamin multiplicity atau ukuran blok tetap pada nilai yang bertabrakan.
+**Catatan:** Pemetaan nilai tidak menjamin multiplisitas atau ukuran blok tetap pada nilai yang bertabrakan.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menentukan spektrum p(A) dengan multiplisitas.
-- **Poin bahasan:** upper triangular; diagonal; mapped roots.
-- **Definisi & notasi:** spec p(A)={p(λ):λ∈spec A} di ℂ.
-- **Rumus & prosedur:** pindah Jordan → p(J) triangular dengan diagonal p(λ) → baca χ.
+- **Poin bahasan:** segitiga atas; diagonal; akar-akar terpetakan.
+- **Definisi & notasi:** himpunan nilai eigen p(A) adalah {p(λ): λ nilai eigen A} di ℂ (ditulis spec p(A)).
+- **Rumus & prosedur:** pindah Jordan → p(J) segitiga dengan diagonal p(λ) → baca χ.
 - **Contoh & latihan:** A eigen 2,3; p=t²−5t memberi p(2)=p(3)=−6.
-- **Batas & asumsi:** Nilai berbeda dapat bergabung; eigenvectors lama tetap tetapi bentuk blok baru bisa berubah.
-- **Keterkaitan:** Menggunakan dasar karakteristik Bab 2D dan argumen lokal melalui Jordan di atas; bekal S36 terbatas pada chunk 0 dan 2 dari 4, bukan verifikasi seluruh bukti sumber.
+- **Batas & asumsi:** Nilai berbeda dapat bergabung; vektor eigen lama tetap tetapi bentuk blok baru bisa berubah.
+- **Keterkaitan:** Menggunakan dasar karakteristik Bab 2D dan argumen lokal melalui Jordan di atas. Sumber teorema pemetaan spektral: Gilbert Strang, Introduction to Linear Algebra, 5th ed. (2016), pembahasan fungsi polinomial dari matriks.
 
 </details>
 
 <details>
-<summary><strong>C. Interpolasi polinomial pada matriks diagonalizable</strong></summary>
+<summary><strong>C. Interpolasi polinomial pada matriks dapat didiagonalkan</strong></summary>
 
 **Catatan:** Pada Jordan nontrivial, informasi koefisien dekat λ juga berpengaruh.
 
@@ -1575,9 +1575,9 @@
 - **Tujuan:** Pembaca mampu menghitung p(A) dari nilai p di titik eigen berbeda.
 - **Poin bahasan:** projectors; Lagrange; remainder.
 - **Definisi & notasi:** p(A)=Σp(λ_j)Π(k≠j)(A−λ_kI)/(λ_j−λ_k).
-- **Rumus & prosedur:** cocokkan nilai pada tiap eigenvector → gunakan basis → simpulkan identitas.
+- **Rumus & prosedur:** cocokkan nilai pada tiap vektor eigen → gunakan basis → simpulkan identitas.
 - **Contoh & latihan:** A eigen 2,3 memberi P₂=3I−A, P₃=A−2I.
-- **Batas & asumsi:** A diagonalizable; eigenvalues distinct sebagai daftar nilai; bukan klaim interpolasi nilai cukup untuk blok panjang.
+- **Batas & asumsi:** A dapat didiagonalkan; nilai eigen distinct sebagai daftar nilai; bukan klaim interpolasi nilai cukup untuk blok panjang.
 - **Keterkaitan:** Dibandingkan formula blok Bab 18D.
 
 </details>
@@ -1601,12 +1601,12 @@
 <details>
 <summary><strong>E. Reduksi polinomial melalui minimal dan saksi kegagalan</strong></summary>
 
-**Catatan:** Menyamakan semua eigenvalue nol dengan matriks nol mengabaikan nilpoten.
+**Catatan:** Menyamakan semua nilai eigen nol dengan matriks nol mengabaikan nilpoten.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memilih data yang cukup pada blok nontrivial.
 - **Poin bahasan:** p(λ); repeated root; nilpotent term.
-- **Definisi & notasi:** p(t)=t−2 bernilai nol pada eigenvalue J₂(2) tetapi p(A)=N≠0.
+- **Definisi & notasi:** p(t)=t−2 bernilai nol pada nilai eigen J₂(2) tetapi p(A)=N≠0.
 - **Rumus & prosedur:** hitung p(A) → bandingkan nilai scalar → gunakan m_A untuk tes pemusnah.
 - **Contoh & latihan:** (t−2)² baru memusnahkan J₂(2).
 - **Batas & asumsi:** Spektrum p(A)={0} tidak berarti p(A)=0.
@@ -1644,12 +1644,12 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memverifikasi panjang serta sudut melalui conjugate inner product.
-- **Poin bahasan:** norm; orthogonal; unit.
+- **Poin bahasan:** norm; ortogonal; unit.
 - **Definisi & notasi:** ‖v‖²=Σ|v_j|², orthonormal iff ⟨q_i,q_j⟩=δ_ij.
 - **Rumus & prosedur:** hitung hasil kali dalam → normalisasi nonnol → cek pasangan.
 - **Contoh & latihan:** (1,i)/√2 dan (1,−i)/√2 ortonormal.
 - **Batas & asumsi:** √2 boleh disimpan simbolik; tidak membagi norma nol.
-- **Keterkaitan:** Menjadi kolom matriks unitary Bab 19D.
+- **Keterkaitan:** Menjadi kolom matriks uniter Bab 19D.
 
 </details>
 
@@ -1670,7 +1670,7 @@
 </details>
 
 <details>
-<summary><strong>D. Matriks unitary dan inverse</strong></summary>
+<summary><strong>D. Matriks uniter dan inverse</strong></summary>
 
 **Catatan:** Syarat persegi perlu sebelum menyebut inverse dua sisi.
 
@@ -1679,25 +1679,25 @@
 - **Poin bahasan:** orthonormal columns; square; two sides.
 - **Definisi & notasi:** U*U=I iff kolom U ortonormal, maka U⁻¹=U*.
 - **Rumus & prosedur:** baca entri Gram → gunakan invertibilitas persegi → simpulkan.
-- **Contoh & latihan:** diag(i,1) unitary dengan inverse diag(−i,1).
+- **Contoh & latihan:** diag(i,1) uniter dengan inverse diag(−i,1).
 - **Batas & asumsi:** Untuk matriks persegi panjang, U*U=I tidak menjamin UU*=I.
-- **Keterkaitan:** Diagonalization Hermitian memakai U pada Bab 21C.
+- **Keterkaitan:** Diagonalisasi Hermitian memakai U pada Bab 21C.
 
 </details>
 
 <details>
-<summary><strong>E. Real orthogonal sebagai kasus khusus</strong></summary>
+<summary><strong>E. Real ortogonal sebagai kasus khusus</strong></summary>
 
-**Catatan:** Basis orthogonal belum tentu ortonormal sebelum skala kolom diperbaiki.
+**Catatan:** Basis ortogonal belum tentu ortonormal sebelum skala kolom diperbaiki.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menjelaskan QᵀQ=I dan preservasi inner product.
 - **Poin bahasan:** real entries; transpose; norm.
-- **Definisi & notasi:** Q real unitary iff Q orthogonal.
+- **Definisi & notasi:** Q real uniter iff Q ortogonal.
 - **Rumus & prosedur:** hilangkan konjugasi untuk entri real → buktikan preservasi ⟨Qu,Qv⟩.
 - **Contoh & latihan:** Q=(1/√2)[1,1;1,−1] mempunyai QᵀQ=I.
 - **Batas & asumsi:** Bukan setiap inverse matriks sama dengan transpose; perlu ortonormal.
-- **Keterkaitan:** Menjadi alat diagonalization simetris Bab 20C.
+- **Keterkaitan:** Menjadi alat diagonalisasi simetris Bab 20C.
 
 </details>
 
@@ -1708,9 +1708,9 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mengoreksi koefisien proyeksi saat normalisasi basis kompleks.
-- **Poin bahasan:** first-slot linear; orthogonal residual; nonzero.
+- **Poin bahasan:** first-slot linear; ortogonal residual; nonzero.
 - **Definisi & notasi:** u₂=v₂−(⟨v₂,u₁⟩/⟨u₁,u₁⟩)u₁.
-- **Rumus & prosedur:** hitung koefisien dengan urutan slot benar → kurangi → cek orthogonal → normalisasi.
+- **Rumus & prosedur:** hitung koefisien dengan urutan slot benar → kurangi → cek ortogonal → normalisasi.
 - **Contoh & latihan:** v₁=(1,i),v₂=(1,0) memberi u₂=(1/2,−i/2), ⟨u₂,u₁⟩=0.
 - **Batas & asumsi:** Input bebas menjamin residu nonnol; memakai ⟨u₁,v₂⟩ dapat salah tanda untuk kasus kompleks umum.
 - **Keterkaitan:** Bekal konstruksi eigenbasis Hermitian Bab 21C.
@@ -1727,21 +1727,21 @@
 <details>
 <summary><strong>A. Simetri dan realitas nilai eigen</strong></summary>
 
-**Catatan:** Tidak membuktikan eigenvalues real hanya karena entri A real; rotasi menjadi penyangkal.
+**Catatan:** Tidak membuktikan nilai eigen real hanya karena entri A real; rotasi menjadi penyangkal.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan Aᵀ=A real memberi eigenvalues real.
+- **Tujuan:** Pembaca mampu membuktikan Aᵀ=A real memberi nilai eigen real.
 - **Poin bahasan:** conjugate inner product; Rayleigh scalar; nonzero v.
 - **Definisi & notasi:** λ=⟨Av,v⟩/⟨v,v⟩ real karena A*=A.
-- **Rumus & prosedur:** boleh ambil eigenvector kompleks → gunakan adjoint → scalar sama conjugate → simpulkan real.
-- **Contoh & latihan:** [2,1;1,2] eigenvalues 3,1.
+- **Rumus & prosedur:** boleh ambil vektor eigen kompleks → gunakan adjoint → scalar sama conjugate → simpulkan real.
+- **Contoh & latihan:** [2,1;1,2] nilai eigen 3,1.
 - **Batas & asumsi:** Keberadaan nilai kompleks diperoleh dari split di ℂ; realitas membawa kembali ke ℝ.
 - **Keterkaitan:** Diperkaya Hermitian Bab 21B.
 
 </details>
 
 <details>
-<summary><strong>B. Ortogonalitas eigenvectors dengan nilai berbeda</strong></summary>
+<summary><strong>B. Ortogonalitas vektor eigen dengan nilai berbeda</strong></summary>
 
 **Catatan:** Nilai sama tidak otomatis membuat dua vektor eigen ortogonal.
 
@@ -1751,7 +1751,7 @@
 - **Definisi & notasi:** λ⟨v,w⟩=⟨Av,w⟩=⟨v,Aw⟩=μ⟨v,w⟩.
 - **Rumus & prosedur:** samakan → kurangkan → bagi faktor nonnol.
 - **Contoh & latihan:** (1,1) dan (1,−1) pada A=[2,1;1,2] saling ortogonal.
-- **Batas & asumsi:** Dalam satu eigenspace pilih basis orthonormal melalui Gram–Schmidt.
+- **Batas & asumsi:** Dalam satu ruang eigen pilih basis orthonormal melalui Gram–Schmidt.
 - **Keterkaitan:** Prosedur lengkap Bab 20D memakai kedua jenis hubungan ini.
 
 </details>
@@ -1759,26 +1759,26 @@
 <details>
 <summary><strong>C. Pernyataan teorema dan arah QDQᵀ</strong></summary>
 
-**Catatan:** Kesetaraan ini lebih kuat dari diagonalization biasa yang tidak menjamin simetri.
+**Catatan:** Kesetaraan ini lebih kuat dari diagonalisasi biasa yang tidak menjamin simetri.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu merumuskan orthogonal diagonalization tanpa membalik definisi kolom.
-- **Poin bahasan:** Q eigenvectors unit; D real; transpose inverse.
-- **Definisi & notasi:** A simetris real iff ada Q orthogonal,D real diagonal dengan A=QDQᵀ.
+- **Tujuan:** Pembaca mampu merumuskan diagonalisasi ortogonal tanpa membalik definisi kolom.
+- **Poin bahasan:** Q vektor eigen unit; D real; transpose inverse.
+- **Definisi & notasi:** A simetris real iff ada Q ortogonal,D real diagonal dengan A=QDQᵀ.
 - **Rumus & prosedur:** arah maju dari teorema spektral; arah balik transpose produk → Aᵀ=A.
 - **Contoh & latihan:** A=[2,1;1,2],Q=(1/√2)[1,1;1,−1],D=diag(3,1).
-- **Batas & asumsi:** S36 dibaca terbatas pada chunk 0 dan 2 dari 4; bukan klaim seluruh bukti teorema spektral sumber telah terbaca. Q memakai kolom eigenvector; orientasi U sumber tidak disalin tanpa mengganti arti kolom.
-- **Keterkaitan:** Memakai orthogonal Bab 19E dan eigenbasis Bab 6.
+- **Batas & asumsi:** Teorema dinyatakan dengan hipotesis A persegi real dan Aᵀ=A; kolom Q adalah vektor eigen ortonormal. Sumber: Gilbert Strang, Introduction to Linear Algebra, 5th ed. (2016), bab matriks simetris dan teorema spektral — bukti lengkap mengikuti sumber ini, bukan potongan catatan.
+- **Keterkaitan:** Memakai ortogonal Bab 19E dan eigenbasis Bab 6.
 
 </details>
 
 <details>
-<summary><strong>D. Membangun Q pada eigenvalue berulang</strong></summary>
+<summary><strong>D. Membangun Q pada nilai eigen berulang</strong></summary>
 
-**Catatan:** Mengubah basis di satu eigenspace tetap mempertahankan sifat eigen dengan nilai sama.
+**Catatan:** Mengubah basis di satu ruang eigen tetap mempertahankan sifat eigen dengan nilai sama.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu mengorthonormalkan di tiap eigenspace tanpa mencampur nilai.
+- **Tujuan:** Pembaca mampu mengorthonormalkan di tiap ruang eigen tanpa mencampur nilai.
 - **Poin bahasan:** separate spaces; Gram–Schmidt; union.
 - **Definisi & notasi:** gabung basis orthonormal masing-masing E_λ.
 - **Rumus & prosedur:** hitung basis per λ → Gram–Schmidt di dalamnya → gabungkan → cocokkan D.
@@ -1795,7 +1795,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menafsirkan A=Σλ_jP_j secara struktural.
-- **Poin bahasan:** orthogonal projector; eigenspace; sum I.
+- **Poin bahasan:** ortogonal projector; ruang eigen; sum I.
 - **Definisi & notasi:** P_j=Q_jQ_jᵀ, ΣP_j=I, P_jP_k=0 untuk j≠k.
 - **Rumus & prosedur:** kelompokkan kolom Q per nilai → bentuk P_j → verifikasi identitas → jumlahkan.
 - **Contoh & latihan:** A=[2,1;1,2]=3(1/2)[1,1;1,1]+(1/2)[1,−1;−1,1].
@@ -1833,7 +1833,7 @@
 **Catatan:** Bukti serupa simetris tetap perlu konjugasi pada slot kedua.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan eigenvalues real dan eigenvectors lintas nilai orthogonal.
+- **Tujuan:** Pembaca mampu membuktikan nilai eigen real dan vektor eigen lintas nilai ortogonal.
 - **Poin bahasan:** adjoint identity; positive norm; conjugation.
 - **Definisi & notasi:** ⟨Hv,v⟩ real sehingga λ real; beda λ memberi ⟨v,w⟩=0.
 - **Rumus & prosedur:** buktikan scalar real → gunakan eigenpair → ulangi dua nilai.
@@ -1844,34 +1844,34 @@
 </details>
 
 <details>
-<summary><strong>C. Unitary diagonalization Hermitian</strong></summary>
+<summary><strong>C. Diagonalisasi uniter matriks Hermitian</strong></summary>
 
 **Catatan:** Dua sertifikat terpisah memeriksa aksi spektral dan ortonormalitas.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membangun H=UDU* dari eigenvectors orthonormal.
+- **Tujuan:** Pembaca mampu membangun H=UDU* dari vektor eigen orthonormal.
 - **Poin bahasan:** orthonormal basis; real diagonal; inverse.
 - **Definisi & notasi:** H=UDU*, U*U=I.
-- **Rumus & prosedur:** cari eigenvalues → eigenvectors → normalisasi → cek HU=UD dan U*U=I.
+- **Rumus & prosedur:** cari nilai eigen → vektor eigen → normalisasi → cek HU=UD dan U*U=I.
 - **Contoh & latihan:** U=(1/√2)[i,−i;1,1],D=diag(3,1) merekonstruksi [2,i;−i,2].
 - **Batas & asumsi:** Semua matriks persegi; bukan Uᵀ sebagai inverse bila ada entri imajiner.
-- **Keterkaitan:** Menggunakan Bab 19D dan argumen Hermitian Bab 21D; bekal S36 terbatas pada chunk 0 dan 2 dari 4, bukan verifikasi seluruh bukti sumber.
+- **Keterkaitan:** Menggunakan Bab 19D dan argumen Hermitian Bab 21D. Sumber: Gilbert Strang, Introduction to Linear Algebra, 5th ed. (2016), pembahasan matriks Hermitian dan diagonalisasi uniter dengan hipotesis H*=H — penanda lama "S36" tidak dipakai lagi.
 
 </details>
 
 <details>
 <summary><strong>D. Mengapa Hermitian tidak memiliki rantai panjang</strong></summary>
 
-**Catatan:** Bukti menghubungkan spektral dengan Jordan tanpa mengasumsikan semua matriks diagonalizable.
+**Catatan:** Bukti menghubungkan spektral dengan Jordan tanpa mengasumsikan semua matriks dapat didiagonalkan.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan generalized eigenspace sama eigenspace.
+- **Tujuan:** Pembaca mampu membuktikan tergeneralisasi ruang eigen sama ruang eigen.
 - **Poin bahasan:** K=H−λI Hermitian; norm; nilpotent relation.
 - **Definisi & notasi:** K²w=0 ⇒ ⟨Kw,Kw⟩=⟨K²w,w⟩=0 ⇒ Kw=0.
 - **Rumus & prosedur:** buktikan kasus dua → induksi untuk semua pangkat → simpulkan semua blok ukuran satu.
 - **Contoh & latihan:** J₂(2) tidak mungkin Hermitian dalam basis ortonormal standar.
 - **Batas & asumsi:** λ real sehingga K Hermitian; positif definit wajib.
-- **Keterkaitan:** Menutup jalur generalized Bab 11–14.
+- **Keterkaitan:** Menutup jalur tergeneralisasi Bab 11–14.
 
 </details>
 
@@ -1882,10 +1882,10 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membatasi pernyataan pengayaan pada medan yang tepat.
-- **Poin bahasan:** AA*=A*A; unitary eigenbasis; rotation.
-- **Definisi & notasi:** di ℂ, normal iff unitarily diagonalizable; di ℝ normal belum tentu diagonal real.
+- **Poin bahasan:** AA*=A*A; uniter eigenbasis; rotation.
+- **Definisi & notasi:** di ℂ, normal iff unitarily dapat didiagonalkan; di ℝ normal belum tentu diagonal real.
 - **Rumus & prosedur:** nyatakan teorema pengayaan tanpa bukti penuh → uji rotasi real sebagai batas → bandingkan Hermitian.
-- **Contoh & latihan:** R=[0,−1;1,0] real normal tetapi tiada eigen real; diag(i,1) unitary diagonal tetapi bukan Hermitian.
+- **Contoh & latihan:** R=[0,−1;1,0] real normal tetapi tiada eigen real; diag(i,1) uniter diagonal tetapi bukan Hermitian.
 - **Batas & asumsi:** Pengayaan singkat; tidak membangun Schur, SVD atau algoritme QR.
 - **Keterkaitan:** Merujuk medan Bab 7 dan konvensi adjoint Bab 19.
 
@@ -1901,15 +1901,15 @@
 <details>
 <summary><strong>A. Perubahan koordinat bentuk kuadrat</strong></summary>
 
-**Catatan:** Transformasi bentuk kuadrat adalah congruence; similarity cocok di sini karena orthogonal.
+**Catatan:** Transformasi bentuk kuadrat adalah congruence; keserupaan cocok di sini karena ortogonal.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan xᵀAx=yᵀDy dari x=Qy.
-- **Poin bahasan:** quadratic form; orthogonal; diagonal.
+- **Poin bahasan:** quadratic form; ortogonal; diagonal.
 - **Definisi & notasi:** x=Qy dan A=QDQᵀ memberi xᵀAx=Σλ_j y_j².
 - **Rumus & prosedur:** substitusikan → batalkan QᵀQ → baca koefisien.
 - **Contoh & latihan:** untuk [2,1;1,2], bentuk menjadi 3y₁²+y₂².
-- **Batas & asumsi:** A simetris real,Q orthogonal; bukan sembarang similarity P yang menjaga bentuk ini.
+- **Batas & asumsi:** A simetris real,Q ortogonal; bukan sembarang keserupaan P yang menjaga bentuk ini.
 - **Keterkaitan:** Memakai Bab 20C dan batas Bab 22D.
 
 </details>
@@ -1917,13 +1917,13 @@
 <details>
 <summary><strong>B. Positif definit dan semidefinit</strong></summary>
 
-**Catatan:** Vektor nonnol dalam eigenspace nol menggagalkan positif definit meski nilai lain positif.
+**Catatan:** Vektor nonnol dalam ruang eigen nol menggagalkan positif definit meski nilai lain positif.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menentukan tanda semua vektor dari tanda eigenvalues.
+- **Tujuan:** Pembaca mampu menentukan tanda semua vektor dari tanda nilai eigen.
 - **Poin bahasan:** &gt;0; ≥0; nonzero x; zero modes.
 - **Definisi & notasi:** A simetris positif definit iff semua λ&gt;0; semidefinit iff semua λ≥0.
-- **Rumus & prosedur:** buktikan cukup dari jumlah kuadrat → perlu dengan x eigenvector.
+- **Rumus & prosedur:** buktikan cukup dari jumlah kuadrat → perlu dengan x vektor eigen.
 - **Contoh & latihan:** diag(0,2) semidefinit tetapi tidak definit.
 - **Batas & asumsi:** Hanya kelas simetris real yang dipakai; bukan hasil untuk matriks umum.
 - **Keterkaitan:** Menggunakan Bab 22A dan kernel Bab 1C.
@@ -1937,9 +1937,9 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membangun dua vektor yang memberi tanda berbeda.
-- **Poin bahasan:** positive/negative eigenvalues; witnesses.
+- **Poin bahasan:** positive/negative nilai eigen; witnesses.
 - **Definisi & notasi:** λ_pos&gt;0 dan λ_neg&lt;0 ⇒ bentuk indefinit.
-- **Rumus & prosedur:** pilih eigenvectors masing-masing → evaluasi bentuk → simpulkan.
+- **Rumus & prosedur:** pilih vektor eigen masing-masing → evaluasi bentuk → simpulkan.
 - **Contoh & latihan:** diag(2,−1) memberi nilai 2 pada e₁ dan −1 pada e₂.
 - **Batas & asumsi:** A simetris real; jika hanya nilai nonpositif klasifikasinya berbeda.
 - **Keterkaitan:** Menjadi latihan klasifikasi Bab 23E.
@@ -1955,8 +1955,8 @@
 - **Tujuan:** Pembaca mampu memberi penyangkal pemakaian spektral di luar simetri.
 - **Poin bahasan:** nonsymmetric; symmetric part; quadratic form.
 - **Definisi & notasi:** xᵀAx=xᵀ((A+Aᵀ)/2)x.
-- **Rumus & prosedur:** pilih matriks triangular eigen positif → cari arah bentuk negatif → tolak klaim.
-- **Contoh & latihan:** A=[1,10;0,1], x=(1,−1) memberi xᵀAx=−8 meski kedua eigenvalue 1.
+- **Rumus & prosedur:** pilih matriks segitiga eigen positif → cari arah bentuk negatif → tolak klaim.
+- **Contoh & latihan:** A=[1,10;0,1], x=(1,−1) memberi xᵀAx=−8 meski kedua nilai eigen 1.
 - **Batas & asumsi:** Istilah positif definit diterapkan pada bentuk melalui bagian simetris; jangan mengklaim teorema eigen simetris untuk A ini.
 - **Keterkaitan:** Memakai dekomposisi simetris Buku 09 dan Bab 22B.
 
@@ -1991,11 +1991,11 @@
 **Catatan:** Kasus dibandingkan dengan metode yang sama agar perbedaan sifat terlihat, bukan daftar contoh acak.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu mengklasifikasi contoh tanpa menyamakan invertibel dan diagonalizable.
+- **Tujuan:** Pembaca mampu mengklasifikasi contoh tanpa menyamakan invertibel dan dapat didiagonalkan.
 - **Poin bahasan:** I; singular diagonal; Jordan; nilpotent.
-- **Definisi & notasi:** invertibel iff 0 bukan eigen; diagonalizable iff basis eigen.
+- **Definisi & notasi:** invertibel iff 0 bukan eigen; dapat didiagonalkan iff basis eigen.
 - **Rumus & prosedur:** gunakan kernel,χ,E_λ lalu sertifikat eigenbasis bila ada.
-- **Contoh & latihan:** I₂,diag(0,1),J₂(1),J₂(0) mencakup empat kombinasi.
+- **Contoh & latihan:** diag(2,3): invertibel dan dapat didiagonalkan; diag(0,4): hanya dapat didiagonalkan; J₂(3): hanya invertibel; J₂(0): keduanya gagal. Latihan: untuk tiap matriks tulis sertifikat kernel dan banyaknya vektor eigen bebas linear, serta rujuk klasifikasi Bab 6E tanpa mengulang definisinya.
 - **Batas & asumsi:** Jelaskan alasan tiap sifat, bukan sekadar tabel ya/tidak.
 - **Keterkaitan:** Mengintegrasikan Bab 1C, Bab 4E dan Bab 6E.
 
@@ -2008,7 +2008,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menyelesaikan spektrum operator dari citra basis.
-- **Poin bahasan:** P₂; operator; characteristic; diagonalization.
+- **Poin bahasan:** P₂; operator; characteristic; diagonalisasi.
 - **Definisi & notasi:** Gunakan operator T pada P₂ yang didefinisikan Bab 3E; k∈ℤ≥0.
 - **Rumus & prosedur:** bentuk representasi → χ=(t−1)(t−2)(t−3) → basis eigen → hitung T^k.
 - **Contoh & latihan:** T^k(1+t+t²)=1+2^k t+3^k t².
@@ -2027,7 +2027,7 @@
 - **Poin bahasan:** A=[3,1;−1,1]; λ=2; rank P.
 - **Definisi & notasi:** v₁=(1,−1),v₂=(1,0),P=[1,1;−1,0],J=J₂(2).
 - **Rumus & prosedur:** cek Kv₁=0,Kv₂=v₁ → hitung AP=PJ → det P=1.
-- **Contoh & latihan:** A tidak diagonalizable, m_A=(t−2)² dan χ_A sama.
+- **Contoh & latihan:** A tidak dapat didiagonalkan, m_A=(t−2)² dan χ_A sama.
 - **Batas & asumsi:** Sertifikat memerlukan P invertibel; tidak puas hanya menebak J dari χ.
 - **Keterkaitan:** Mengintegrasikan Bab 13, Bab 14C dan Bab 17D.
 

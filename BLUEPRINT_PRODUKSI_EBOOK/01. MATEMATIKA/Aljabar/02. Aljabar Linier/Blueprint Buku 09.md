@@ -270,10 +270,10 @@
 - **Tujuan:** Pembaca mampu membedakan pembangkit tak hingga dari kombinasi tak hingga.
 - **Poin bahasan:** 1,t,t²,…; koefisien hampir semua nol; tiada basis hingga.
 - **Definisi & notasi:** 𝔽[t]=span{tᵏ:k≥0}.
-- **Rumus & prosedur:** ambil polinomial sembarang → tulis kombinasi hingga → buktikan batas derajat pembangkit hingga tidak mencakup semua.
-- **Contoh & latihan:** {1,t,t²} tidak membangun t³.
+- **Rumus & prosedur:** ambil polinomial sembarang → tulis sebagai kombinasi berhingga dari {tᵏ:k≥0} → simpulkan setiap anggota 𝔽[t] berderajat berhingga; bukti bahwa tidak ada pembangkit berhingga dibuktikan umum pada Bab 6F.
+- **Contoh & latihan:** 3−2t+5t⁴=3·1−2·t+5·t⁴ adalah satu kombinasi berhingga; latihan: tulis t⁷−4t²+1 sebagai kombinasi berhingga dan sebutkan suku-suku tak nolnya.
 - **Batas & asumsi:** Tidak menganggap deret formal atau fungsi analitik sebagai polinomial.
-- **Keterkaitan:** Syarat hingga dinyatakan kembali pada Bab 6F dan rank–nullity Bab 12.
+- **Keterkaitan:** Pembuktian 𝔽[t] tak berdimensi hingga menjadi milik Bab 6F; syarat hingga juga dipakai pada rank–nullity Bab 12.
 
 </details>
 
@@ -825,7 +825,7 @@
 - **Poin bahasan:** A=(A+Aᵀ)/2+(A−Aᵀ)/2; irisan nol; dimensi.
 - **Definisi & notasi:** Sᵀ=S,Kᵀ=−K.
 - **Rumus & prosedur:** bangun dua komponen → cek sifat → buktikan irisan hanya nol → jumlahkan dimensi.
-- **Contoh & latihan:** A=[1,3;1,2] memberi S=[1,2;2,2],K=[0,1;−1,0]; dimensi 3+1=4.
+- **Contoh & latihan:** rujuk S=(A+Aᵀ)/2 dan K=(A−Aᵀ)/2 dari Buku 08 Bab 5D; contoh baru A=[2,4;0,−1] memberi S=[2,2;2,−1] dan K=[0,2;−2,0]; latihan: buktikan Sym₂∩Skew₂={0} dan keunikan dekomposisi tanpa mengulang derivasi transpose.
 - **Batas & asumsi:** Medan ℝ, sehingga pembagian dua sah; tidak dibawa ke karakteristik dua.
 - **Keterkaitan:** Menggunakan basis matriks Bab 5C dan proyeksi aljabar Bab 9E.
 
@@ -864,7 +864,7 @@
 - **Poin bahasan:** domain; kodomain; medan sama; universalitas.
 - **Definisi & notasi:** T:V→W linear bila identitas berlaku untuk semua a,b,u,v.
 - **Rumus & prosedur:** nyatakan domain/kodomain → substitusi kombinasi umum → pisahkan dua suku.
-- **Contoh & latihan:** T(x,y,z)=(x+y,y+z) linear ℝ³→ℝ².
+- **Contoh & latihan:** untuk T(x,y,z)=(x+y,y+z): T(au+bv)=(a(u₁+u₂)+b(v₁+v₂), a(u₂+u₃)+b(v₂+v₃))=aT(u)+bT(v), jadi T linear ℝ³→ℝ². Latihan ilustrasi (bukan bukti): hitung T(1,2,3)=(3,5) dan T(−1,2,0)=(1,2), lalu nyatakan mengapa dua uji angka saja tidak membuktikan linearitas.
 - **Batas & asumsi:** Menguji beberapa pasangan saja tidak membuktikan linearitas.
 - **Keterkaitan:** Kernel dan image peta ini dipelajari pada Bab 11C.
 

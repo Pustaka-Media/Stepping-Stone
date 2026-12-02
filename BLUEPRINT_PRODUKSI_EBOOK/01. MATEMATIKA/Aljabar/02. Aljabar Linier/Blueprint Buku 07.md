@@ -412,8 +412,8 @@
 - **Tujuan:** Pembaca mampu menyelesaikan eliminasi maju tanpa merusak pivot lama.
 - **Poin bahasan:** baris aktif bertambah; nol lama dipertahankan; berhenti saat habis.
 - **Definisi & notasi:** blok aktif adalah baris di bawah pivot terakhir dan kolom di kanannya.
-- **Rumus & prosedur:** ulangi cari pivot dan eliminasi → hentikan setelah semua baris/kolom dipindai.
-- **Contoh & latihan:** kerjakan sistem (x+y+z=6, 2x−y+z=3, x+2y−z=2) sampai REF.
+- **Rumus & prosedur:** cari pivot pada blok aktif → eliminasi di bawahnya → jaga nol lama → ulangi pada blok tersisa → substitusi balik dari baris terbawah.
+- **Contoh & latihan:** contoh terhitung: [1,1,1|6]; [2,−1,1|3]; [1,2,−1|2] → R₂←R₂−2R₁, R₃←R₃−R₁ memberi [1,1,1|6]; [0,−3,−1|−9]; [0,1,−2|−4] → R₃←R₃+(1/3)R₂ memberi baris [0,0,−7/3|−7]; substitusi balik: z=3, y=2, x=1. Latihan: selesaikan x+y+z=5, 2x−y=1, x+2y+z=6 dan tulis REF-nya (kunci: (1,1,3)).
 - **Batas & asumsi:** Tidak mengklaim semua sistem menjadi segitiga persegi; baris nol mungkin muncul.
 - **Keterkaitan:** Menggabungkan syarat REF Bab 4C dengan substitusi balik pada Bab 5D.
 
@@ -1278,7 +1278,7 @@
 - **Rumus & prosedur:** selesaikan SPL → cek unit dan tanda → nyatakan ketidaklayakan, bukan salah eliminasi.
 - **Contoh & latihan:** target zat 8 pada total massa 10 dengan kadar 0,2 dan 0,5 memberi x=−10,y=20, tidak layak.
 - **Batas & asumsi:** Tidak menyelesaikan optimasi atau program linear; hanya menyaring solusi.
-- **Keterkaitan:** Pemisahan solusi aljabar dan kelayakan dipakai kembali pada aliran Bab 15C serta tugas Bab 19D.
+- **Keterkaitan:** Pemisahan solusi aljabar dan kelayakan dipakai kembali pada aliran Bab 15B serta tugas Bab 19D.
 
 </details>
 
@@ -1365,7 +1365,7 @@
 - **Rumus & prosedur:** selesaikan aljabar → kemudian iris t dengan syarat arah fisik.
 - **Contoh & latihan:** untuk aliran nonnegatif, 0≤t≤10; tunjukkan t=3 dan t=7 sama-sama layak.
 - **Batas & asumsi:** Eliminasi tidak memilih pembagian terbaik tanpa fungsi tujuan.
-- **Keterkaitan:** Menggunakan parameterisasi Bab 7B dan menyiapkan pembatasan nonnegatif pada Bab 15C.
+- **Keterkaitan:** Menggunakan parameterisasi Bab 7B; pembatasan nonnegatif ini diterapkan pada tugas Bab 19D.
 
 </details>
 
@@ -1672,7 +1672,7 @@
 - **Poin bahasan:** indeks pivot benar; vektor asli; dimensi ruang ambien.
 - **Definisi & notasi:** basis Col(A) berasal kolom A, bukan sembarang kolom RREF.
 - **Rumus & prosedur:** cek ukuran dan keanggotaan vektor yang diklaim → ambil ulang kolom asli.
-- **Contoh & latihan:** A berkolom (1,2),(2,4): klaim basis {(1,0)} salah; {(1,2)} benar.
+- **Contoh & latihan:** A berkolom (1,3),(2,6): RREF memberi kolom pivot (1,0), tetapi (1,0)∉Col(A); klaim basis {(1,0)} salah dan basis kolom asli yang benar {(1,3)}.
 - **Batas & asumsi:** Teori basis abstrak tidak diulang; cukup penyangkal numerik.
 - **Keterkaitan:** Memakai aturan kolom asli Bab 11D dan contoh perubahan ruang kolom Bab 11F.
 
@@ -1761,7 +1761,7 @@
 - **Rumus & prosedur:** f₃=t → f₂=5+t,f₁=7−t → iris nonnegatif.
 - **Contoh & latihan:** keluarga (7−t,5+t,t), t∈ℝ secara aljabar; layak tepat 0≤t≤7.
 - **Batas & asumsi:** Tanpa optimasi; tidak memilih satu t sebagai terbaik.
-- **Keterkaitan:** Menggabungkan neraca Bab 15A–B, pembatasan parameter Bab 15C, dan kelayakan Bab 14C.
+- **Keterkaitan:** Menggabungkan neraca Bab 15A–B, pembatasan parameter Bab 15B, dan kelayakan Bab 14C.
 
 </details>
 
