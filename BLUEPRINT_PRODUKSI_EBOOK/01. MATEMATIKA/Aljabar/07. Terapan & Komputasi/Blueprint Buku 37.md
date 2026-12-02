@@ -1,1848 +1,2122 @@
-# Kriptografi Pasca-Kuantum Berbasis Kisi: SIS, LWE, dan Kandidat Modern
-
-## Daftar Bab Buku 37
-
-<details>
-<summary><strong>Bab 1: Lattice Euclidean sebagai integer span</strong></summary>
-
-**Catatan:** Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas bab: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.
-
-<details>
-<summary><strong>A. Integer coefficients</strong></summary>
-
-**Catatan:** B37-01A — Integer coefficients: contoh exact terikat pada B37-01A-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Integer coefficients pada Bab 1 (Lattice Euclidean sebagai integer span), menyebut batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Integer coefficients; • L(B)={Bz:z∈Z^n}; • Membolehkan koefisien real mengubah lattice diskret menjadi span real (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Integer coefficients. Dalam konteks bab, Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Tetapkan notasi L(B)={Bz:z∈Z^n}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33; definisikan Integer coefficients dengan notasi L(B)={Bz:z∈Z^n}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-01A-EX, lalu periksa miskonsepsi: Membolehkan koefisien real mengubah lattice diskret menjadi span real (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-01A-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[1, 1]: Bz=[3, 1], |det B|=2, ||Bz||_2^2=10. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [1, 1], "Bz": [3, 1], "det_B": 2, "norm_squared": 10}. [Bukti lokal terikat teks: B37-01A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Integer coefficients: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Jangan menyimpulkan Membolehkan koefisien real mengubah lattice diskret menjadi span real. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: —; Pemakai: B37-01B; Orientasi: Pada B37-01B, bekal B37-01A tentang Integer coefficients menyiapkan langkah berikutnya; bawa hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 tanpa memperluasnya. Catatan: Edge B37-01A→B37-01B dicatat sebagai urutan pedagogis lokal: Integer coefficients ditempatkan sebelum B37-01B dalam Bab Lattice Euclidean sebagai integer span; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Basis matrix B</strong></summary>
-
-**Catatan:** B37-01B — Basis matrix B: contoh exact terikat pada B37-01B-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Basis matrix B pada Bab 1 (Lattice Euclidean sebagai integer span), menyebut batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Basis matrix B; • L(B)={Bz:z∈Z^n}; • Membolehkan koefisien real mengubah lattice diskret menjadi span real (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Basis matrix B. Dalam konteks bab, Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Tetapkan notasi L(B)={Bz:z∈Z^n}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33; definisikan Basis matrix B dengan notasi L(B)={Bz:z∈Z^n}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-01B-EX, lalu periksa miskonsepsi: Membolehkan koefisien real mengubah lattice diskret menjadi span real (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-01B-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[0, 2]: Bz=[2, 2], |det B|=2, ||Bz||_2^2=8. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [0, 2], "Bz": [2, 2], "det_B": 2, "norm_squared": 8}. [Bukti lokal terikat teks: B37-01B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Basis matrix B: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Jangan menyimpulkan Membolehkan koefisien real mengubah lattice diskret menjadi span real. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-01A; Pemakai: B37-01C; Orientasi: Pada B37-01C, bekal B37-01B tentang Basis matrix B menyiapkan langkah berikutnya; bawa hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 tanpa memperluasnya. Catatan: Edge B37-01B→B37-01C dicatat sebagai urutan pedagogis lokal: Basis matrix B ditempatkan sebelum B37-01C dalam Bab Lattice Euclidean sebagai integer span; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Titik lattice</strong></summary>
-
-**Catatan:** B37-01C — Titik lattice: contoh exact terikat pada B37-01C-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Titik lattice pada Bab 1 (Lattice Euclidean sebagai integer span), menyebut batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Titik lattice; • L(B)={Bz:z∈Z^n}; • Membolehkan koefisien real mengubah lattice diskret menjadi span real (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Titik lattice. Dalam konteks bab, Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Tetapkan notasi L(B)={Bz:z∈Z^n}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33; definisikan Titik lattice dengan notasi L(B)={Bz:z∈Z^n}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-01C-EX, lalu periksa miskonsepsi: Membolehkan koefisien real mengubah lattice diskret menjadi span real (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-01C-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[-1, 3]: Bz=[1, 3], |det B|=2, ||Bz||_2^2=10. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [-1, 3], "Bz": [1, 3], "det_B": 2, "norm_squared": 10}. [Bukti lokal terikat teks: B37-01C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Titik lattice: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Jangan menyimpulkan Membolehkan koefisien real mengubah lattice diskret menjadi span real. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-01B; Pemakai: B37-01D; Orientasi: Pada B37-01D, bekal B37-01C tentang Titik lattice menyiapkan langkah berikutnya; bawa hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 tanpa memperluasnya. Catatan: Edge B37-01C→B37-01D dicatat sebagai urutan pedagogis lokal: Titik lattice ditempatkan sebelum B37-01D dalam Bab Lattice Euclidean sebagai integer span; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Pembedaan span real</strong></summary>
-
-**Catatan:** B37-01D — Pembedaan span real: contoh exact terikat pada B37-01D-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Pembedaan span real pada Bab 1 (Lattice Euclidean sebagai integer span), menyebut batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Pembedaan span real; • L(B)={Bz:z∈Z^n}; • Membolehkan koefisien real mengubah lattice diskret menjadi span real (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Pembedaan span real. Dalam konteks bab, Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Tetapkan notasi L(B)={Bz:z∈Z^n}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33; definisikan Pembedaan span real dengan notasi L(B)={Bz:z∈Z^n}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-01D-EX, lalu periksa miskonsepsi: Membolehkan koefisien real mengubah lattice diskret menjadi span real (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-01D-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[-2, 4]: Bz=[0, 4], |det B|=2, ||Bz||_2^2=16. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [-2, 4], "Bz": [0, 4], "det_B": 2, "norm_squared": 16}. [Bukti lokal terikat teks: B37-01D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Pembedaan span real: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Jangan menyimpulkan Membolehkan koefisien real mengubah lattice diskret menjadi span real. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-01C; Pemakai: B37-01E; Orientasi: Pada B37-01E, bekal B37-01D tentang Pembedaan span real menyiapkan langkah berikutnya; bawa hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 tanpa memperluasnya. Catatan: Edge B37-01D→B37-01E dicatat sebagai urutan pedagogis lokal: Pembedaan span real ditempatkan sebelum B37-01E dalam Bab Lattice Euclidean sebagai integer span; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Contoh Z^2</strong></summary>
-
-**Catatan:** B37-01E — Contoh Z^2: contoh exact terikat pada B37-01E-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Contoh Z^2 pada Bab 1 (Lattice Euclidean sebagai integer span), menyebut batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Contoh Z^2; • L(B)={Bz:z∈Z^n}; • Membolehkan koefisien real mengubah lattice diskret menjadi span real (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Contoh Z^2. Dalam konteks bab, Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Tetapkan notasi L(B)={Bz:z∈Z^n}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33; definisikan Contoh Z^2 dengan notasi L(B)={Bz:z∈Z^n}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-01E-EX, lalu periksa miskonsepsi: Membolehkan koefisien real mengubah lattice diskret menjadi span real (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-01E-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[-3, 5]: Bz=[-1, 5], |det B|=2, ||Bz||_2^2=26. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [-3, 5], "Bz": [-1, 5], "det_B": 2, "norm_squared": 26}. [Bukti lokal terikat teks: B37-01E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Contoh Z^2: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Jangan menyimpulkan Membolehkan koefisien real mengubah lattice diskret menjadi span real. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-01D; Pemakai: B37-02A; Orientasi: Pada B37-02A, bekal B37-01E tentang Contoh Z^2 menyiapkan langkah berikutnya; bawa hipotesis Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33 tanpa memperluasnya. Catatan: Edge B37-01E→B37-02A dicatat sebagai urutan pedagogis lokal: Contoh Z^2 ditempatkan sebelum B37-02A dalam Bab Lattice Euclidean sebagai integer span; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 2: Basis dan representasi lattice</strong></summary>
-
-**Catatan:** Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas bab: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.
-
-<details>
-<summary><strong>A. Kolom basis</strong></summary>
-
-**Catatan:** B37-02A — Kolom basis: contoh exact terikat pada B37-02A-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Kolom basis pada Bab 2 (Basis dan representasi lattice), menyebut batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Poin bahasan:** • Kolom basis; • B'=BU dengan U∈GL_n(Z), det U=±1; • Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (Rujukan: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kolom basis. Dalam konteks bab, Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Tetapkan notasi B'=BU dengan U∈GL_n(Z), det U=±1; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real; definisikan Kolom basis dengan notasi B'=BU dengan U∈GL_n(Z), det U=±1; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-02A-EX, lalu periksa miskonsepsi: Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]; fixture lokal B37-02A-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[2, 1]: Bz=[5, 1], |det B|=2, ||Bz||_2^2=26. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [2, 1], "Bz": [5, 1], "det_B": 2, "norm_squared": 26}. [Bukti lokal terikat teks: B37-02A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kolom basis: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Jangan menyimpulkan Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-01E; Pemakai: B37-02B; Orientasi: Pada B37-02B, bekal B37-02A tentang Kolom basis menyiapkan langkah berikutnya; bawa hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real tanpa memperluasnya. Catatan: Edge B37-02A→B37-02B dicatat sebagai urutan pedagogis lokal: Kolom basis ditempatkan sebelum B37-02B dalam Bab Basis dan representasi lattice; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Koordinat integer</strong></summary>
-
-**Catatan:** B37-02B — Koordinat integer: contoh exact terikat pada B37-02B-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Koordinat integer pada Bab 2 (Basis dan representasi lattice), menyebut batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Poin bahasan:** • Koordinat integer; • B'=BU dengan U∈GL_n(Z), det U=±1; • Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (Rujukan: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Koordinat integer. Dalam konteks bab, Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Tetapkan notasi B'=BU dengan U∈GL_n(Z), det U=±1; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real; definisikan Koordinat integer dengan notasi B'=BU dengan U∈GL_n(Z), det U=±1; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-02B-EX, lalu periksa miskonsepsi: Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]; fixture lokal B37-02B-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[1, 2]: Bz=[4, 2], |det B|=2, ||Bz||_2^2=20. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [1, 2], "Bz": [4, 2], "det_B": 2, "norm_squared": 20}. [Bukti lokal terikat teks: B37-02B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Koordinat integer: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Jangan menyimpulkan Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-02A; Pemakai: B37-02C; Orientasi: Pada B37-02C, bekal B37-02B tentang Koordinat integer menyiapkan langkah berikutnya; bawa hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real tanpa memperluasnya. Catatan: Edge B37-02B→B37-02C dicatat sebagai urutan pedagogis lokal: Koordinat integer ditempatkan sebelum B37-02C dalam Bab Basis dan representasi lattice; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Transformasi unimodular</strong></summary>
-
-**Catatan:** B37-02C — Transformasi unimodular: contoh exact terikat pada B37-02C-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Transformasi unimodular pada Bab 2 (Basis dan representasi lattice), menyebut batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Poin bahasan:** • Transformasi unimodular; • B'=BU dengan U∈GL_n(Z), det U=±1; • Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (Rujukan: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Transformasi unimodular. Dalam konteks bab, Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Tetapkan notasi B'=BU dengan U∈GL_n(Z), det U=±1; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real; definisikan Transformasi unimodular dengan notasi B'=BU dengan U∈GL_n(Z), det U=±1; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-02C-EX, lalu periksa miskonsepsi: Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]; fixture lokal B37-02C-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[0, 3]: Bz=[3, 3], |det B|=2, ||Bz||_2^2=18. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [0, 3], "Bz": [3, 3], "det_B": 2, "norm_squared": 18}. [Bukti lokal terikat teks: B37-02C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Transformasi unimodular: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Jangan menyimpulkan Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-02B; Pemakai: B37-02D; Orientasi: Pada B37-02D, bekal B37-02C tentang Transformasi unimodular menyiapkan langkah berikutnya; bawa hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real tanpa memperluasnya. Catatan: Edge B37-02C→B37-02D dicatat sebagai urutan pedagogis lokal: Transformasi unimodular ditempatkan sebelum B37-02D dalam Bab Basis dan representasi lattice; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Determinant ±1</strong></summary>
-
-**Catatan:** B37-02D — Determinant ±1: contoh exact terikat pada B37-02D-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Determinant ±1 pada Bab 2 (Basis dan representasi lattice), menyebut batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Poin bahasan:** • Determinant ±1; • B'=BU dengan U∈GL_n(Z), det U=±1; • Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (Rujukan: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Determinant ±1. Dalam konteks bab, Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Tetapkan notasi B'=BU dengan U∈GL_n(Z), det U=±1; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real; definisikan Determinant ±1 dengan notasi B'=BU dengan U∈GL_n(Z), det U=±1; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-02D-EX, lalu periksa miskonsepsi: Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]; fixture lokal B37-02D-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[-1, 4]: Bz=[2, 4], |det B|=2, ||Bz||_2^2=20. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [-1, 4], "Bz": [2, 4], "det_B": 2, "norm_squared": 20}. [Bukti lokal terikat teks: B37-02D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Determinant ±1: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Jangan menyimpulkan Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-02C; Pemakai: B37-02E; Orientasi: Pada B37-02E, bekal B37-02D tentang Determinant ±1 menyiapkan langkah berikutnya; bawa hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real tanpa memperluasnya. Catatan: Edge B37-02D→B37-02E dicatat sebagai urutan pedagogis lokal: Determinant ±1 ditempatkan sebelum B37-02E dalam Bab Basis dan representasi lattice; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Basis buruk dan baik</strong></summary>
-
-**Catatan:** B37-02E — Basis buruk dan baik: contoh exact terikat pada B37-02E-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Basis buruk dan baik pada Bab 2 (Basis dan representasi lattice), menyebut batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Poin bahasan:** • Basis buruk dan baik; • B'=BU dengan U∈GL_n(Z), det U=±1; • Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (Rujukan: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Basis buruk dan baik. Dalam konteks bab, Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Tetapkan notasi B'=BU dengan U∈GL_n(Z), det U=±1; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real; definisikan Basis buruk dan baik dengan notasi B'=BU dengan U∈GL_n(Z), det U=±1; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-02E-EX, lalu periksa miskonsepsi: Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]; fixture lokal B37-02E-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[-2, 5]: Bz=[1, 5], |det B|=2, ||Bz||_2^2=26. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [-2, 5], "Bz": [1, 5], "det_B": 2, "norm_squared": 26}. [Bukti lokal terikat teks: B37-02E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Basis buruk dan baik: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Jangan menyimpulkan Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-02D; Pemakai: B37-03A; Orientasi: Pada B37-03A, bekal B37-02E tentang Basis buruk dan baik menyiapkan langkah berikutnya; bawa hipotesis Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real tanpa memperluasnya. Catatan: Edge B37-02E→B37-03A dicatat sebagai urutan pedagogis lokal: Basis buruk dan baik ditempatkan sebelum B37-03A dalam Bab Basis dan representasi lattice; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S14], S3 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 3: Rank, determinant, dan covolume</strong></summary>
-
-**Catatan:** Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas bab: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.
-
-<details>
-<summary><strong>A. Rank basis</strong></summary>
-
-**Catatan:** B37-03A — Rank basis: contoh exact terikat pada B37-03A-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Rank basis pada Bab 3 (Rank, determinant, dan covolume), menyebut batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Rank basis; • det(L)=|det B|; • Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Rank basis. Dalam konteks bab, Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Tetapkan notasi det(L)=|det B|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan; definisikan Rank basis dengan notasi det(L)=|det B|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-03A-EX, lalu periksa miskonsepsi: Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-03A-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[3, 1]: Bz=[7, 1], |det B|=2, ||Bz||_2^2=50. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [3, 1], "Bz": [7, 1], "det_B": 2, "norm_squared": 50}. [Bukti lokal terikat teks: B37-03A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Rank basis: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Jangan menyimpulkan Volume satu cell tidak menyatakan panjang shortest vector secara sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-02E; Pemakai: B37-03B; Orientasi: Pada B37-03B, bekal B37-03A tentang Rank basis menyiapkan langkah berikutnya; bawa hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan tanpa memperluasnya. Catatan: Edge B37-03A→B37-03B dicatat sebagai urutan pedagogis lokal: Rank basis ditempatkan sebelum B37-03B dalam Bab Rank, determinant, dan covolume; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Fundamental parallelepiped</strong></summary>
-
-**Catatan:** B37-03B — Fundamental parallelepiped: contoh exact terikat pada B37-03B-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Fundamental parallelepiped pada Bab 3 (Rank, determinant, dan covolume), menyebut batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Fundamental parallelepiped; • det(L)=|det B|; • Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Fundamental parallelepiped. Dalam konteks bab, Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Tetapkan notasi det(L)=|det B|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan; definisikan Fundamental parallelepiped dengan notasi det(L)=|det B|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-03B-EX, lalu periksa miskonsepsi: Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-03B-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[2, 2]: Bz=[6, 2], |det B|=2, ||Bz||_2^2=40. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [2, 2], "Bz": [6, 2], "det_B": 2, "norm_squared": 40}. [Bukti lokal terikat teks: B37-03B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Fundamental parallelepiped: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Jangan menyimpulkan Volume satu cell tidak menyatakan panjang shortest vector secara sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-03A; Pemakai: B37-03C; Orientasi: Pada B37-03C, bekal B37-03B tentang Fundamental parallelepiped menyiapkan langkah berikutnya; bawa hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan tanpa memperluasnya. Catatan: Edge B37-03B→B37-03C dicatat sebagai urutan pedagogis lokal: Fundamental parallelepiped ditempatkan sebelum B37-03C dalam Bab Rank, determinant, dan covolume; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Nilai determinant</strong></summary>
-
-**Catatan:** B37-03C — Nilai determinant: contoh exact terikat pada B37-03C-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Nilai determinant pada Bab 3 (Rank, determinant, dan covolume), menyebut batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Nilai determinant; • det(L)=|det B|; • Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Nilai determinant. Dalam konteks bab, Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Tetapkan notasi det(L)=|det B|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan; definisikan Nilai determinant dengan notasi det(L)=|det B|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-03C-EX, lalu periksa miskonsepsi: Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-03C-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[1, 3]: Bz=[5, 3], |det B|=2, ||Bz||_2^2=34. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [1, 3], "Bz": [5, 3], "det_B": 2, "norm_squared": 34}. [Bukti lokal terikat teks: B37-03C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Nilai determinant: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Jangan menyimpulkan Volume satu cell tidak menyatakan panjang shortest vector secara sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-03B; Pemakai: B37-03D; Orientasi: Pada B37-03D, bekal B37-03C tentang Nilai determinant menyiapkan langkah berikutnya; bawa hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan tanpa memperluasnya. Catatan: Edge B37-03C→B37-03D dicatat sebagai urutan pedagogis lokal: Nilai determinant ditempatkan sebelum B37-03D dalam Bab Rank, determinant, dan covolume; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Invariansi basis</strong></summary>
-
-**Catatan:** B37-03D — Invariansi basis: contoh exact terikat pada B37-03D-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Invariansi basis pada Bab 3 (Rank, determinant, dan covolume), menyebut batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Invariansi basis; • det(L)=|det B|; • Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Invariansi basis. Dalam konteks bab, Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Tetapkan notasi det(L)=|det B|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan; definisikan Invariansi basis dengan notasi det(L)=|det B|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-03D-EX, lalu periksa miskonsepsi: Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-03D-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[0, 4]: Bz=[4, 4], |det B|=2, ||Bz||_2^2=32. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [0, 4], "Bz": [4, 4], "det_B": 2, "norm_squared": 32}. [Bukti lokal terikat teks: B37-03D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Invariansi basis: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Jangan menyimpulkan Volume satu cell tidak menyatakan panjang shortest vector secara sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-03C; Pemakai: B37-03E; Orientasi: Pada B37-03E, bekal B37-03D tentang Invariansi basis menyiapkan langkah berikutnya; bawa hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan tanpa memperluasnya. Catatan: Edge B37-03D→B37-03E dicatat sebagai urutan pedagogis lokal: Invariansi basis ditempatkan sebelum B37-03E dalam Bab Rank, determinant, dan covolume; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Beda volume dan shortest vector</strong></summary>
-
-**Catatan:** B37-03E — Beda volume dan shortest vector: contoh exact terikat pada B37-03E-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Beda volume dan shortest vector pada Bab 3 (Rank, determinant, dan covolume), menyebut batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Beda volume dan shortest vector; • det(L)=|det B|; • Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Beda volume dan shortest vector. Dalam konteks bab, Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Tetapkan notasi det(L)=|det B|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan; definisikan Beda volume dan shortest vector dengan notasi det(L)=|det B|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-03E-EX, lalu periksa miskonsepsi: Volume satu cell tidak menyatakan panjang shortest vector secara sendiri (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-03E-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[-1, 5]: Bz=[3, 5], |det B|=2, ||Bz||_2^2=34. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [-1, 5], "Bz": [3, 5], "det_B": 2, "norm_squared": 34}. [Bukti lokal terikat teks: B37-03E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Beda volume dan shortest vector: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Jangan menyimpulkan Volume satu cell tidak menyatakan panjang shortest vector secara sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-03D; Pemakai: B37-04A; Orientasi: Pada B37-04A, bekal B37-03E tentang Beda volume dan shortest vector menyiapkan langkah berikutnya; bawa hipotesis Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan tanpa memperluasnya. Catatan: Edge B37-03E→B37-04A dicatat sebagai urutan pedagogis lokal: Beda volume dan shortest vector ditempatkan sebelum B37-04A dalam Bab Rank, determinant, dan covolume; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 4: Norm dan vektor pendek</strong></summary>
-
-**Catatan:** Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas bab: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.
-
-<details>
-<summary><strong>A. Norm Euclidean</strong></summary>
-
-**Catatan:** B37-04A — Norm Euclidean: contoh exact terikat pada B37-04A-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Norm Euclidean pada Bab 4 (Norm dan vektor pendek), menyebut batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Norm Euclidean; • ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; • Menghilangkan syarat nonzero atau bound β mengubah problem SIS (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Norm Euclidean. Dalam konteks bab, Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Tetapkan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem; definisikan Norm Euclidean dengan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-04A-EX, lalu periksa miskonsepsi: Menghilangkan syarat nonzero atau bound β mengubah problem SIS (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-04A-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[4, 1]: Bz=[9, 1], |det B|=2, ||Bz||_2^2=82. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [4, 1], "Bz": [9, 1], "det_B": 2, "norm_squared": 82}. [Bukti lokal terikat teks: B37-04A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Norm Euclidean: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Jangan menyimpulkan Menghilangkan syarat nonzero atau bound β mengubah problem SIS. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-03E; Pemakai: B37-04B; Orientasi: Pada B37-04B, bekal B37-04A tentang Norm Euclidean menyiapkan langkah berikutnya; bawa hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem tanpa memperluasnya. Catatan: Edge B37-04A→B37-04B dicatat sebagai urutan pedagogis lokal: Norm Euclidean ditempatkan sebelum B37-04B dalam Bab Norm dan vektor pendek; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Norm infinity</strong></summary>
-
-**Catatan:** B37-04B — Norm infinity: contoh exact terikat pada B37-04B-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Norm infinity pada Bab 4 (Norm dan vektor pendek), menyebut batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Norm infinity; • ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; • Menghilangkan syarat nonzero atau bound β mengubah problem SIS (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Norm infinity. Dalam konteks bab, Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Tetapkan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem; definisikan Norm infinity dengan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-04B-EX, lalu periksa miskonsepsi: Menghilangkan syarat nonzero atau bound β mengubah problem SIS (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-04B-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[3, 2]: Bz=[8, 2], |det B|=2, ||Bz||_2^2=68. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [3, 2], "Bz": [8, 2], "det_B": 2, "norm_squared": 68}. [Bukti lokal terikat teks: B37-04B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Norm infinity: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Jangan menyimpulkan Menghilangkan syarat nonzero atau bound β mengubah problem SIS. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-04A; Pemakai: B37-04C; Orientasi: Pada B37-04C, bekal B37-04B tentang Norm infinity menyiapkan langkah berikutnya; bawa hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem tanpa memperluasnya. Catatan: Edge B37-04B→B37-04C dicatat sebagai urutan pedagogis lokal: Norm infinity ditempatkan sebelum B37-04C dalam Bab Norm dan vektor pendek; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Bound β</strong></summary>
-
-**Catatan:** B37-04C — Bound β: contoh exact terikat pada B37-04C-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Bound β pada Bab 4 (Norm dan vektor pendek), menyebut batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Bound β; • ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; • Menghilangkan syarat nonzero atau bound β mengubah problem SIS (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Bound β. Dalam konteks bab, Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Tetapkan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem; definisikan Bound β dengan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-04C-EX, lalu periksa miskonsepsi: Menghilangkan syarat nonzero atau bound β mengubah problem SIS (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-04C-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[2, 3]: Bz=[7, 3], |det B|=2, ||Bz||_2^2=58. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [2, 3], "Bz": [7, 3], "det_B": 2, "norm_squared": 58}. [Bukti lokal terikat teks: B37-04C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Bound β: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Jangan menyimpulkan Menghilangkan syarat nonzero atau bound β mengubah problem SIS. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-04B; Pemakai: B37-04D; Orientasi: Pada B37-04D, bekal B37-04C tentang Bound β menyiapkan langkah berikutnya; bawa hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem tanpa memperluasnya. Catatan: Edge B37-04C→B37-04D dicatat sebagai urutan pedagogis lokal: Bound β ditempatkan sebelum B37-04D dalam Bab Norm dan vektor pendek; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Nonzero witness</strong></summary>
-
-**Catatan:** B37-04D — Nonzero witness: contoh exact terikat pada B37-04D-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Nonzero witness pada Bab 4 (Norm dan vektor pendek), menyebut batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Nonzero witness; • ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; • Menghilangkan syarat nonzero atau bound β mengubah problem SIS (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Nonzero witness. Dalam konteks bab, Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Tetapkan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem; definisikan Nonzero witness dengan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-04D-EX, lalu periksa miskonsepsi: Menghilangkan syarat nonzero atau bound β mengubah problem SIS (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-04D-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[1, 4]: Bz=[6, 4], |det B|=2, ||Bz||_2^2=52. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [1, 4], "Bz": [6, 4], "det_B": 2, "norm_squared": 52}. [Bukti lokal terikat teks: B37-04D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Nonzero witness: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Jangan menyimpulkan Menghilangkan syarat nonzero atau bound β mengubah problem SIS. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-04C; Pemakai: B37-04E; Orientasi: Pada B37-04E, bekal B37-04D tentang Nonzero witness menyiapkan langkah berikutnya; bawa hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem tanpa memperluasnya. Catatan: Edge B37-04D→B37-04E dicatat sebagai urutan pedagogis lokal: Nonzero witness ditempatkan sebelum B37-04E dalam Bab Norm dan vektor pendek; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Perbandingan norm pada contoh</strong></summary>
-
-**Catatan:** B37-04E — Perbandingan norm pada contoh: contoh exact terikat pada B37-04E-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Perbandingan norm pada contoh pada Bab 4 (Norm dan vektor pendek), menyebut batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Perbandingan norm pada contoh; • ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; • Menghilangkan syarat nonzero atau bound β mengubah problem SIS (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Perbandingan norm pada contoh. Dalam konteks bab, Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Tetapkan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem; definisikan Perbandingan norm pada contoh dengan notasi ||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B| pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-04E-EX, lalu periksa miskonsepsi: Menghilangkan syarat nonzero atau bound β mengubah problem SIS (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-04E-EX).
-- **Contoh &amp; latihan:** Contoh: B=[[2,1],[0,1]], z=[0, 5]: Bz=[5, 5], |det B|=2, ||Bz||_2^2=50. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. Hasil yang diharapkan: {"z": [0, 5], "Bz": [5, 5], "det_B": 2, "norm_squared": 50}. [Bukti lokal terikat teks: B37-04E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Perbandingan norm pada contoh: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Jangan menyimpulkan Menghilangkan syarat nonzero atau bound β mengubah problem SIS. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-04D; Pemakai: B37-05A; Orientasi: Pada B37-05A, bekal B37-04E tentang Perbandingan norm pada contoh menyiapkan langkah berikutnya; bawa hipotesis Syarat β, nonzero dan pilihan norm adalah bagian definisi problem tanpa memperluasnya. Catatan: Edge B37-04E→B37-05A dicatat sebagai urutan pedagogis lokal: Perbandingan norm pada contoh ditempatkan sebelum B37-05A dalam Bab Norm dan vektor pendek; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 5: SVP dan CVP sebagai problem geometri</strong></summary>
-
-**Catatan:** SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas bab: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.
-
-<details>
-<summary><strong>A. Short vector nonzero</strong></summary>
-
-**Catatan:** B37-05A — Short vector nonzero: contoh exact terikat pada B37-05A-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Short vector nonzero pada Bab 5 (SVP dan CVP sebagai problem geometri), menyebut batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Short vector nonzero; • λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; • Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Short vector nonzero. Dalam konteks bab, SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Tetapkan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter; definisikan Short vector nonzero dengan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur SVP minimizes nonzero ||v||; CVP minimizes ||v−t|| for a stated target and lattice pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-05A-EX, lalu periksa miskonsepsi: Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-05A-EX).
-- **Contoh &amp; latihan:** Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP distance²=1 with nearest points [[0, 0], [1, -1], [1, 1], [2, 0]]. Pemeriksaan eksak: Enumerate integer coordinates in the displayed finite search box; this is a toy search, not a general SVP/CVP algorithm. Hasil yang diharapkan: {"search_box_z": [-4, 4], "svp_min_norm_squared": 2, "shortest_vectors": [[-1, -1], [-1, 1], [1, -1], [1, 1]], "cvp_target": [1, 0], "cvp_min_distance_squared": 1, "nearest_lattice_points": [[0, 0], [1, -1], [1, 1], [2, 0]]}. [Bukti lokal terikat teks: B37-05A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Short vector nonzero: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Jangan menyimpulkan Mencari titik terdekat ke target tidak identik dengan mencari shortest vector. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-04E; Pemakai: B37-05B; Orientasi: Pada B37-05B, bekal B37-05A tentang Short vector nonzero menyiapkan langkah berikutnya; bawa hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter tanpa memperluasnya. Catatan: Edge B37-05A→B37-05B dicatat sebagai urutan pedagogis lokal: Short vector nonzero ditempatkan sebelum B37-05B dalam Bab SVP dan CVP sebagai problem geometri; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Target CVP</strong></summary>
-
-**Catatan:** B37-05B — Target CVP: contoh exact terikat pada B37-05B-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Target CVP pada Bab 5 (SVP dan CVP sebagai problem geometri), menyebut batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Target CVP; • λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; • Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Target CVP. Dalam konteks bab, SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Tetapkan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter; definisikan Target CVP dengan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur SVP minimizes nonzero ||v||; CVP minimizes ||v−t|| for a stated target and lattice pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-05B-EX, lalu periksa miskonsepsi: Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-05B-EX).
-- **Contoh &amp; latihan:** Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP distance²=1 with nearest points [[0, 0], [1, -1], [1, 1], [2, 0]]. Pemeriksaan eksak: Enumerate integer coordinates in the displayed finite search box; this is a toy search, not a general SVP/CVP algorithm. Hasil yang diharapkan: {"search_box_z": [-4, 4], "svp_min_norm_squared": 2, "shortest_vectors": [[-1, -1], [-1, 1], [1, -1], [1, 1]], "cvp_target": [1, 0], "cvp_min_distance_squared": 1, "nearest_lattice_points": [[0, 0], [1, -1], [1, 1], [2, 0]]}. [Bukti lokal terikat teks: B37-05B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Target CVP: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Jangan menyimpulkan Mencari titik terdekat ke target tidak identik dengan mencari shortest vector. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-05A; Pemakai: B37-05C; Orientasi: Pada B37-05C, bekal B37-05B tentang Target CVP menyiapkan langkah berikutnya; bawa hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter tanpa memperluasnya. Catatan: Edge B37-05B→B37-05C dicatat sebagai urutan pedagogis lokal: Target CVP ditempatkan sebelum B37-05C dalam Bab SVP dan CVP sebagai problem geometri; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Objective SVP</strong></summary>
-
-**Catatan:** B37-05C — Objective SVP: contoh exact terikat pada B37-05C-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Objective SVP pada Bab 5 (SVP dan CVP sebagai problem geometri), menyebut batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Objective SVP; • λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; • Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Objective SVP. Dalam konteks bab, SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Tetapkan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter; definisikan Objective SVP dengan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur SVP minimizes nonzero ||v||; CVP minimizes ||v−t|| for a stated target and lattice pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-05C-EX, lalu periksa miskonsepsi: Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-05C-EX).
-- **Contoh &amp; latihan:** Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP distance²=1 with nearest points [[0, 0], [1, -1], [1, 1], [2, 0]]. Pemeriksaan eksak: Enumerate integer coordinates in the displayed finite search box; this is a toy search, not a general SVP/CVP algorithm. Hasil yang diharapkan: {"search_box_z": [-4, 4], "svp_min_norm_squared": 2, "shortest_vectors": [[-1, -1], [-1, 1], [1, -1], [1, 1]], "cvp_target": [1, 0], "cvp_min_distance_squared": 1, "nearest_lattice_points": [[0, 0], [1, -1], [1, 1], [2, 0]]}. [Bukti lokal terikat teks: B37-05C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Objective SVP: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Jangan menyimpulkan Mencari titik terdekat ke target tidak identik dengan mencari shortest vector. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-05B; Pemakai: B37-05D; Orientasi: Pada B37-05D, bekal B37-05C tentang Objective SVP menyiapkan langkah berikutnya; bawa hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter tanpa memperluasnya. Catatan: Edge B37-05C→B37-05D dicatat sebagai urutan pedagogis lokal: Objective SVP ditempatkan sebelum B37-05D dalam Bab SVP dan CVP sebagai problem geometri; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Objective CVP</strong></summary>
-
-**Catatan:** B37-05D — Objective CVP: contoh exact terikat pada B37-05D-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Objective CVP pada Bab 5 (SVP dan CVP sebagai problem geometri), menyebut batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Objective CVP; • λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; • Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Objective CVP. Dalam konteks bab, SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Tetapkan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter; definisikan Objective CVP dengan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur SVP minimizes nonzero ||v||; CVP minimizes ||v−t|| for a stated target and lattice pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-05D-EX, lalu periksa miskonsepsi: Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-05D-EX).
-- **Contoh &amp; latihan:** Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP distance²=1 with nearest points [[0, 0], [1, -1], [1, 1], [2, 0]]. Pemeriksaan eksak: Enumerate integer coordinates in the displayed finite search box; this is a toy search, not a general SVP/CVP algorithm. Hasil yang diharapkan: {"search_box_z": [-4, 4], "svp_min_norm_squared": 2, "shortest_vectors": [[-1, -1], [-1, 1], [1, -1], [1, 1]], "cvp_target": [1, 0], "cvp_min_distance_squared": 1, "nearest_lattice_points": [[0, 0], [1, -1], [1, 1], [2, 0]]}. [Bukti lokal terikat teks: B37-05D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Objective CVP: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Jangan menyimpulkan Mencari titik terdekat ke target tidak identik dengan mencari shortest vector. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-05C; Pemakai: B37-05E; Orientasi: Pada B37-05E, bekal B37-05D tentang Objective CVP menyiapkan langkah berikutnya; bawa hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter tanpa memperluasnya. Catatan: Edge B37-05D→B37-05E dicatat sebagai urutan pedagogis lokal: Objective CVP ditempatkan sebelum B37-05E dalam Bab SVP dan CVP sebagai problem geometri; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas contoh dimensi kecil</strong></summary>
-
-**Catatan:** B37-05E — Batas contoh dimensi kecil: contoh exact terikat pada B37-05E-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas contoh dimensi kecil pada Bab 5 (SVP dan CVP sebagai problem geometri), menyebut batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S17]).
-- **Poin bahasan:** • Batas contoh dimensi kecil; • λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; • Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (Rujukan: S1 [R07-S08], S2 [R07-S17]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas contoh dimensi kecil. Dalam konteks bab, SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Tetapkan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S17]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter; definisikan Batas contoh dimensi kecil dengan notasi λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S17]). 2) Gunakan relasi/prosedur SVP minimizes nonzero ||v||; CVP minimizes ||v−t|| for a stated target and lattice pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-05E-EX, lalu periksa miskonsepsi: Mencari titik terdekat ke target tidak identik dengan mencari shortest vector (S1 [R07-S08], S2 [R07-S17]; fixture lokal B37-05E-EX).
-- **Contoh &amp; latihan:** Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP distance²=1 with nearest points [[0, 0], [1, -1], [1, 1], [2, 0]]. Pemeriksaan eksak: Enumerate integer coordinates in the displayed finite search box; this is a toy search, not a general SVP/CVP algorithm. Hasil yang diharapkan: {"search_box_z": [-4, 4], "svp_min_norm_squared": 2, "shortest_vectors": [[-1, -1], [-1, 1], [1, -1], [1, 1]], "cvp_target": [1, 0], "cvp_min_distance_squared": 1, "nearest_lattice_points": [[0, 0], [1, -1], [1, 1], [2, 0]]}. [Bukti lokal terikat teks: B37-05E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S17]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas contoh dimensi kecil: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Jangan menyimpulkan Mencari titik terdekat ke target tidak identik dengan mencari shortest vector. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S17]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-05D; Pemakai: B37-06A; Orientasi: Pada B37-06A, bekal B37-05E tentang Batas contoh dimensi kecil menyiapkan langkah berikutnya; bawa hipotesis Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter tanpa memperluasnya. Catatan: Edge B37-05E→B37-06A dicatat sebagai urutan pedagogis lokal: Batas contoh dimensi kecil ditempatkan sebelum B37-06A dalam Bab SVP dan CVP sebagai problem geometri; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S17]). Rujukan konteks: S1 [R07-S08], S2 [R07-S17]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 6: Lattice q-ary</strong></summary>
-
-**Catatan:** Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas bab: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.
-
-<details>
-<summary><strong>A. Matriks A modulo q</strong></summary>
-
-**Catatan:** B37-06A — Matriks A modulo q: contoh exact terikat pada B37-06A-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Matriks A modulo q pada Bab 6 (Lattice q-ary), menyebut batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Matriks A modulo q; • Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; • Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Matriks A modulo q. Dalam konteks bab, Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Tetapkan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A; definisikan Matriks A modulo q dengan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-06A-EX, lalu periksa miskonsepsi: Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-06A-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-06A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Matriks A modulo q: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Jangan menyimpulkan Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-05E; Pemakai: B37-06B; Orientasi: Pada B37-06B, bekal B37-06A tentang Matriks A modulo q menyiapkan langkah berikutnya; bawa hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A tanpa memperluasnya. Catatan: Edge B37-06A→B37-06B dicatat sebagai urutan pedagogis lokal: Matriks A modulo q ditempatkan sebelum B37-06B dalam Bab Lattice q-ary; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Kernel kongruensi</strong></summary>
-
-**Catatan:** B37-06B — Kernel kongruensi: contoh exact terikat pada B37-06B-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Kernel kongruensi pada Bab 6 (Lattice q-ary), menyebut batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Kernel kongruensi; • Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; • Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kernel kongruensi. Dalam konteks bab, Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Tetapkan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A; definisikan Kernel kongruensi dengan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-06B-EX, lalu periksa miskonsepsi: Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-06B-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-06B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kernel kongruensi: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Jangan menyimpulkan Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-06A; Pemakai: B37-06C; Orientasi: Pada B37-06C, bekal B37-06B tentang Kernel kongruensi menyiapkan langkah berikutnya; bawa hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A tanpa memperluasnya. Catatan: Edge B37-06B→B37-06C dicatat sebagai urutan pedagogis lokal: Kernel kongruensi ditempatkan sebelum B37-06C dalam Bab Lattice q-ary; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Integer lift x</strong></summary>
-
-**Catatan:** B37-06C — Integer lift x: contoh exact terikat pada B37-06C-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Integer lift x pada Bab 6 (Lattice q-ary), menyebut batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Integer lift x; • Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; • Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Integer lift x. Dalam konteks bab, Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Tetapkan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A; definisikan Integer lift x dengan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-06C-EX, lalu periksa miskonsepsi: Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-06C-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-06C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Integer lift x: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Jangan menyimpulkan Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-06B; Pemakai: B37-06D; Orientasi: Pada B37-06D, bekal B37-06C tentang Integer lift x menyiapkan langkah berikutnya; bawa hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A tanpa memperluasnya. Catatan: Edge B37-06C→B37-06D dicatat sebagai urutan pedagogis lokal: Integer lift x ditempatkan sebelum B37-06D dalam Bab Lattice q-ary; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Vektor q e_i</strong></summary>
-
-**Catatan:** B37-06D — Vektor q e_i: contoh exact terikat pada B37-06D-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Vektor q e_i pada Bab 6 (Lattice q-ary), menyebut batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Vektor q e_i; • Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; • Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Vektor q e_i. Dalam konteks bab, Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Tetapkan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A; definisikan Vektor q e_i dengan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-06D-EX, lalu periksa miskonsepsi: Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-06D-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-06D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Vektor q e_i: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Jangan menyimpulkan Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-06C; Pemakai: B37-06E; Orientasi: Pada B37-06E, bekal B37-06D tentang Vektor q e_i menyiapkan langkah berikutnya; bawa hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A tanpa memperluasnya. Catatan: Edge B37-06D→B37-06E dicatat sebagai urutan pedagogis lokal: Vektor q e_i ditempatkan sebelum B37-06E dalam Bab Lattice q-ary; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Orientasi row dan column</strong></summary>
-
-**Catatan:** B37-06E — Orientasi row dan column: contoh exact terikat pada B37-06E-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Orientasi row dan column pada Bab 6 (Lattice q-ary), menyebut batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Orientasi row dan column; • Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; • Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Orientasi row dan column. Dalam konteks bab, Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Tetapkan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A; definisikan Orientasi row dan column dengan notasi Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-06E-EX, lalu periksa miskonsepsi: Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-06E-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-06E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Orientasi row dan column: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Jangan menyimpulkan Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-06D; Pemakai: B37-07A; Orientasi: Pada B37-07A, bekal B37-06E tentang Orientasi row dan column menyiapkan langkah berikutnya; bawa hipotesis Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A tanpa memperluasnya. Catatan: Edge B37-06E→B37-07A dicatat sebagai urutan pedagogis lokal: Orientasi row dan column ditempatkan sebelum B37-07A dalam Bab Lattice q-ary; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 7: Definisi SIS</strong></summary>
-
-**Catatan:** SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas bab: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.
-
-<details>
-<summary><strong>A. Domain matriks A</strong></summary>
-
-**Catatan:** B37-07A — Domain matriks A: contoh exact terikat pada B37-07A-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Domain matriks A pada Bab 7 (Definisi SIS), menyebut batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Domain matriks A; • A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; • Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Domain matriks A. Dalam konteks bab, SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Tetapkan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness; definisikan Domain matriks A dengan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-07A-EX, lalu periksa miskonsepsi: Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (S1 [R07-S08]; fixture lokal B37-07A-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-07A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Domain matriks A: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Jangan menyimpulkan Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-06E; Pemakai: B37-07B; Orientasi: Pada B37-07B, bekal B37-07A tentang Domain matriks A menyiapkan langkah berikutnya; bawa hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness tanpa memperluasnya. Catatan: Edge B37-07A→B37-07B dicatat sebagai urutan pedagogis lokal: Domain matriks A ditempatkan sebelum B37-07B dalam Bab Definisi SIS; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-- **Kesalahan umum:** Menguji Ax≡0 (mod q) tanpa menyatakan ukuran matriks dan vektor, serta domain x; definisi formal yang dipakai untuk SIS tetap [PERLU VERIFIKASI] (S1 [R07-S08]).
-
-</details>
-
-<details>
-<summary><strong>B. Kongruensi Ax=0</strong></summary>
-
-**Catatan:** B37-07B — Kongruensi Ax=0: contoh exact terikat pada B37-07B-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Kongruensi Ax=0 pada Bab 7 (Definisi SIS), menyebut batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Kongruensi Ax=0; • A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; • Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kongruensi Ax=0. Dalam konteks bab, SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Tetapkan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness; definisikan Kongruensi Ax=0 dengan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-07B-EX, lalu periksa miskonsepsi: Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (S1 [R07-S08]; fixture lokal B37-07B-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-07B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kongruensi Ax=0: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Jangan menyimpulkan Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-07A; Pemakai: B37-07C; Orientasi: Pada B37-07C, bekal B37-07B tentang Kongruensi Ax=0 menyiapkan langkah berikutnya; bawa hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness tanpa memperluasnya. Catatan: Edge B37-07B→B37-07C dicatat sebagai urutan pedagogis lokal: Kongruensi Ax=0 ditempatkan sebelum B37-07C dalam Bab Definisi SIS; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Nonzero x</strong></summary>
-
-**Catatan:** B37-07C — Nonzero x: contoh exact terikat pada B37-07C-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Nonzero x pada Bab 7 (Definisi SIS), menyebut batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Nonzero x; • A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; • Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Nonzero x. Dalam konteks bab, SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Tetapkan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness; definisikan Nonzero x dengan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-07C-EX, lalu periksa miskonsepsi: Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (S1 [R07-S08]; fixture lokal B37-07C-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-07C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Nonzero x: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Jangan menyimpulkan Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-07B; Pemakai: B37-07D; Orientasi: Pada B37-07D, bekal B37-07C tentang Nonzero x menyiapkan langkah berikutnya; bawa hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness tanpa memperluasnya. Catatan: Edge B37-07C→B37-07D dicatat sebagai urutan pedagogis lokal: Nonzero x ditempatkan sebelum B37-07D dalam Bab Definisi SIS; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Norm bound β</strong></summary>
-
-**Catatan:** B37-07D — Norm bound β: contoh exact terikat pada B37-07D-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Norm bound β pada Bab 7 (Definisi SIS), menyebut batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Norm bound β; • A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; • Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Norm bound β. Dalam konteks bab, SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Tetapkan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness; definisikan Norm bound β dengan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-07D-EX, lalu periksa miskonsepsi: Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (S1 [R07-S08]; fixture lokal B37-07D-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-07D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Norm bound β: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Jangan menyimpulkan Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-07C; Pemakai: B37-07E; Orientasi: Pada B37-07E, bekal B37-07D tentang Norm bound β menyiapkan langkah berikutnya; bawa hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness tanpa memperluasnya. Catatan: Edge B37-07D→B37-07E dicatat sebagai urutan pedagogis lokal: Norm bound β ditempatkan sebelum B37-07E dalam Bab Definisi SIS; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Parameter problem SIS</strong></summary>
-
-**Catatan:** B37-07E — Parameter problem SIS: contoh exact terikat pada B37-07E-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Parameter problem SIS pada Bab 7 (Definisi SIS), menyebut batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Parameter problem SIS; • A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; • Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Parameter problem SIS. Dalam konteks bab, SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Tetapkan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness; definisikan Parameter problem SIS dengan notasi A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-07E-EX, lalu periksa miskonsepsi: Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek (S1 [R07-S08]; fixture lokal B37-07E-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-07E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Parameter problem SIS: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Jangan menyimpulkan Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-07D; Pemakai: B37-08A; Orientasi: Pada B37-08A, bekal B37-07E tentang Parameter problem SIS menyiapkan langkah berikutnya; bawa hipotesis Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness tanpa memperluasnya. Catatan: Edge B37-07E→B37-08A dicatat sebagai urutan pedagogis lokal: Parameter problem SIS ditempatkan sebelum B37-08A dalam Bab Definisi SIS; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-- **Kesalahan umum:** Menganggap q saja menentukan syarat saksi SIS yang “pendek”; relasi Ax≡0 (mod q), syarat x≠0, dan batas norma β perlu dinyatakan terpisah, sedangkan definisi formal yang dijadikan acuan masih [PERLU VERIFIKASI] (S1 [R07-S08]).
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 8: Witness SIS dan sertifikat exact</strong></summary>
-
-**Catatan:** Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas bab: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.
-
-<details>
-<summary><strong>A. Evaluasi residual modulo q</strong></summary>
-
-**Catatan:** B37-08A — Evaluasi residual modulo q: contoh exact terikat pada B37-08A-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Evaluasi residual modulo q pada Bab 8 (Witness SIS dan sertifikat exact), menyebut batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Evaluasi residual modulo q; • Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; • Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Evaluasi residual modulo q. Dalam konteks bab, Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Tetapkan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan; definisikan Evaluasi residual modulo q dengan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-08A-EX, lalu periksa miskonsepsi: Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (S1 [R07-S08]; fixture lokal B37-08A-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-08A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Evaluasi residual modulo q: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Jangan menyimpulkan Memeriksa Ax=0 saja melewatkan batas norm dan nonzero. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-07E; Pemakai: B37-08B; Orientasi: Pada B37-08B, bekal B37-08A tentang Evaluasi residual modulo q menyiapkan langkah berikutnya; bawa hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan tanpa memperluasnya. Catatan: Edge B37-08A→B37-08B dicatat sebagai urutan pedagogis lokal: Evaluasi residual modulo q ditempatkan sebelum B37-08B dalam Bab Witness SIS dan sertifikat exact; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Norm squared exact</strong></summary>
-
-**Catatan:** B37-08B — Norm squared exact: contoh exact terikat pada B37-08B-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Norm squared exact pada Bab 8 (Witness SIS dan sertifikat exact), menyebut batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Norm squared exact; • Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; • Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Norm squared exact. Dalam konteks bab, Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Tetapkan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan; definisikan Norm squared exact dengan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-08B-EX, lalu periksa miskonsepsi: Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (S1 [R07-S08]; fixture lokal B37-08B-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-08B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Norm squared exact: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Jangan menyimpulkan Memeriksa Ax=0 saja melewatkan batas norm dan nonzero. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-08A; Pemakai: B37-08C; Orientasi: Pada B37-08C, bekal B37-08B tentang Norm squared exact menyiapkan langkah berikutnya; bawa hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan tanpa memperluasnya. Catatan: Edge B37-08B→B37-08C dicatat sebagai urutan pedagogis lokal: Norm squared exact ditempatkan sebelum B37-08C dalam Bab Witness SIS dan sertifikat exact; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Kriteria nonzero</strong></summary>
-
-**Catatan:** B37-08C — Kriteria nonzero: contoh exact terikat pada B37-08C-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Kriteria nonzero pada Bab 8 (Witness SIS dan sertifikat exact), menyebut batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Kriteria nonzero; • Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; • Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kriteria nonzero. Dalam konteks bab, Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Tetapkan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan; definisikan Kriteria nonzero dengan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-08C-EX, lalu periksa miskonsepsi: Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (S1 [R07-S08]; fixture lokal B37-08C-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-08C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kriteria nonzero: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Jangan menyimpulkan Memeriksa Ax=0 saja melewatkan batas norm dan nonzero. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-08B; Pemakai: B37-08D; Orientasi: Pada B37-08D, bekal B37-08C tentang Kriteria nonzero menyiapkan langkah berikutnya; bawa hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan tanpa memperluasnya. Catatan: Edge B37-08C→B37-08D dicatat sebagai urutan pedagogis lokal: Kriteria nonzero ditempatkan sebelum B37-08D dalam Bab Witness SIS dan sertifikat exact; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Bound inclusivity</strong></summary>
-
-**Catatan:** B37-08D — Bound inclusivity: contoh exact terikat pada B37-08D-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Bound inclusivity pada Bab 8 (Witness SIS dan sertifikat exact), menyebut batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Bound inclusivity; • Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; • Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Bound inclusivity. Dalam konteks bab, Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Tetapkan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan; definisikan Bound inclusivity dengan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-08D-EX, lalu periksa miskonsepsi: Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (S1 [R07-S08]; fixture lokal B37-08D-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-08D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Bound inclusivity: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Jangan menyimpulkan Memeriksa Ax=0 saja melewatkan batas norm dan nonzero. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-08C; Pemakai: B37-08E; Orientasi: Pada B37-08E, bekal B37-08D tentang Bound inclusivity menyiapkan langkah berikutnya; bawa hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan tanpa memperluasnya. Catatan: Edge B37-08D→B37-08E dicatat sebagai urutan pedagogis lokal: Bound inclusivity ditempatkan sebelum B37-08E dalam Bab Witness SIS dan sertifikat exact; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Sertifikat witness</strong></summary>
-
-**Catatan:** B37-08E — Sertifikat witness: contoh exact terikat pada B37-08E-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Sertifikat witness pada Bab 8 (Witness SIS dan sertifikat exact), menyebut batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Sertifikat witness; • Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; • Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Sertifikat witness. Dalam konteks bab, Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Tetapkan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan; definisikan Sertifikat witness dengan notasi Check_1:Ax≡0 mod q; Check_2:0&lt;||x||≤β; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-08E-EX, lalu periksa miskonsepsi: Memeriksa Ax=0 saja melewatkan batas norm dan nonzero (S1 [R07-S08]; fixture lokal B37-08E-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-08E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Sertifikat witness: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Jangan menyimpulkan Memeriksa Ax=0 saja melewatkan batas norm dan nonzero. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-08D; Pemakai: B37-09A; Orientasi: Pada B37-09A, bekal B37-08E tentang Sertifikat witness menyiapkan langkah berikutnya; bawa hipotesis Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan tanpa memperluasnya. Catatan: Edge B37-08E→B37-09A dicatat sebagai urutan pedagogis lokal: Sertifikat witness ditempatkan sebelum B37-09A dalam Bab Witness SIS dan sertifikat exact; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 9: Solusi trivial q-vector dan bound</strong></summary>
-
-**Catatan:** q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas bab: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.
-
-<details>
-<summary><strong>A. Vektor basis e_i</strong></summary>
-
-**Catatan:** B37-09A — Vektor basis e_i: contoh exact terikat pada B37-09A-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Vektor basis e_i pada Bab 9 (Solusi trivial q-vector dan bound), menyebut batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Vektor basis e_i; • A(qe_i)≡0 mod q; ||qe_i||_2=q; • Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Vektor basis e_i. Dalam konteks bab, q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Tetapkan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β; definisikan Vektor basis e_i dengan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-09A-EX, lalu periksa miskonsepsi: Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (S1 [R07-S08]; fixture lokal B37-09A-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-09A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Vektor basis e_i: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Jangan menyimpulkan Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-08E; Pemakai: B37-09B; Orientasi: Pada B37-09B, bekal B37-09A tentang Vektor basis e_i menyiapkan langkah berikutnya; bawa hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β tanpa memperluasnya. Catatan: Edge B37-09A→B37-09B dicatat sebagai urutan pedagogis lokal: Vektor basis e_i ditempatkan sebelum B37-09B dalam Bab Solusi trivial q-vector dan bound; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Kongruensi q e_i</strong></summary>
-
-**Catatan:** B37-09B — Kongruensi q e_i: contoh exact terikat pada B37-09B-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Kongruensi q e_i pada Bab 9 (Solusi trivial q-vector dan bound), menyebut batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Kongruensi q e_i; • A(qe_i)≡0 mod q; ||qe_i||_2=q; • Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kongruensi q e_i. Dalam konteks bab, q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Tetapkan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β; definisikan Kongruensi q e_i dengan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-09B-EX, lalu periksa miskonsepsi: Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (S1 [R07-S08]; fixture lokal B37-09B-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-09B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kongruensi q e_i: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Jangan menyimpulkan Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-09A; Pemakai: B37-09C; Orientasi: Pada B37-09C, bekal B37-09B tentang Kongruensi q e_i menyiapkan langkah berikutnya; bawa hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β tanpa memperluasnya. Catatan: Edge B37-09B→B37-09C dicatat sebagai urutan pedagogis lokal: Kongruensi q e_i ditempatkan sebelum B37-09C dalam Bab Solusi trivial q-vector dan bound; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Norm q-vector</strong></summary>
-
-**Catatan:** B37-09C — Norm q-vector: contoh exact terikat pada B37-09C-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Norm q-vector pada Bab 9 (Solusi trivial q-vector dan bound), menyebut batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Norm q-vector; • A(qe_i)≡0 mod q; ||qe_i||_2=q; • Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Norm q-vector. Dalam konteks bab, q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Tetapkan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β; definisikan Norm q-vector dengan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-09C-EX, lalu periksa miskonsepsi: Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (S1 [R07-S08]; fixture lokal B37-09C-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-09C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Norm q-vector: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Jangan menyimpulkan Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-09B; Pemakai: B37-09D; Orientasi: Pada B37-09D, bekal B37-09C tentang Norm q-vector menyiapkan langkah berikutnya; bawa hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β tanpa memperluasnya. Catatan: Edge B37-09C→B37-09D dicatat sebagai urutan pedagogis lokal: Norm q-vector ditempatkan sebelum B37-09D dalam Bab Solusi trivial q-vector dan bound; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Kasus β≥q</strong></summary>
-
-**Catatan:** B37-09D — Kasus β≥q: contoh exact terikat pada B37-09D-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Kasus β≥q pada Bab 9 (Solusi trivial q-vector dan bound), menyebut batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Kasus β≥q; • A(qe_i)≡0 mod q; ||qe_i||_2=q; • Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kasus β≥q. Dalam konteks bab, q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Tetapkan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β; definisikan Kasus β≥q dengan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-09D-EX, lalu periksa miskonsepsi: Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (S1 [R07-S08]; fixture lokal B37-09D-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-09D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kasus β≥q: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Jangan menyimpulkan Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-09C; Pemakai: B37-09E; Orientasi: Pada B37-09E, bekal B37-09D tentang Kasus β≥q menyiapkan langkah berikutnya; bawa hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β tanpa memperluasnya. Catatan: Edge B37-09D→B37-09E dicatat sebagai urutan pedagogis lokal: Kasus β≥q ditempatkan sebelum B37-09E dalam Bab Solusi trivial q-vector dan bound; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Arti bound yang ketat</strong></summary>
-
-**Catatan:** B37-09E — Arti bound yang ketat: contoh exact terikat pada B37-09E-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Arti bound yang ketat pada Bab 9 (Solusi trivial q-vector dan bound), menyebut batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Arti bound yang ketat; • A(qe_i)≡0 mod q; ||qe_i||_2=q; • Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Arti bound yang ketat. Dalam konteks bab, q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Tetapkan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β; definisikan Arti bound yang ketat dengan notasi A(qe_i)≡0 mod q; ||qe_i||_2=q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-09E-EX, lalu periksa miskonsepsi: Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q (S1 [R07-S08]; fixture lokal B37-09E-EX).
-- **Contoh &amp; latihan:** Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. Hasil yang diharapkan: {"A_dot_x_mod_q": 0, "x_nonzero": true, "norm_squared": 3, "q_e1_norm": 7, "q_e1_norm_squared": 49}. [Bukti lokal terikat teks: B37-09E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Arti bound yang ketat: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Jangan menyimpulkan Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-09D; Pemakai: B37-10A; Orientasi: Pada B37-10A, bekal B37-09E tentang Arti bound yang ketat menyiapkan langkah berikutnya; bawa hipotesis Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β tanpa memperluasnya. Catatan: Edge B37-09E→B37-10A dicatat sebagai urutan pedagogis lokal: Arti bound yang ketat ditempatkan sebelum B37-10A dalam Bab Solusi trivial q-vector dan bound; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 10: Model Learning With Errors</strong></summary>
-
-**Catatan:** Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas bab: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.
-
-<details>
-<summary><strong>A. Public sample a_i</strong></summary>
-
-**Catatan:** B37-10A — Public sample a_i: contoh exact terikat pada B37-10A-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Public sample a_i pada Bab 10 (Model Learning With Errors), menyebut batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Public sample a_i; • b=A s+e mod q; • LWE bukan sistem linear exact karena error adalah bagian model (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Public sample a_i. Dalam konteks bab, Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Tetapkan notasi b=A s+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman; definisikan Public sample a_i dengan notasi b=A s+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur LWE sample vector b=As+e mod q, with the matrix orientation and error vector stated pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-10A-EX, lalu periksa miskonsepsi: LWE bukan sistem linear exact karena error adalah bagian model (S1 [R07-S07]; fixture lokal B37-10A-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector product, error addition and coordinatewise modular reduction; fixed toy input, not a sampler. Hasil yang diharapkan: {"q": 17, "A_rows": [[1, 2], [4, 1], [2, 3]], "secret": [3, 5], "error": [1, -1, 0], "b_mod_q": [14, 16, 4], "equation": "b=As+e mod q"}. [Bukti lokal terikat teks: B37-10A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Public sample a_i: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Jangan menyimpulkan LWE bukan sistem linear exact karena error adalah bagian model. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-09E; Pemakai: B37-10B; Orientasi: Pada B37-10B, bekal B37-10A tentang Public sample a_i menyiapkan langkah berikutnya; bawa hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman tanpa memperluasnya. Catatan: Edge B37-10A→B37-10B dicatat sebagai urutan pedagogis lokal: Public sample a_i ditempatkan sebelum B37-10B dalam Bab Model Learning With Errors; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Secret vector s</strong></summary>
-
-**Catatan:** B37-10B — Secret vector s: contoh exact terikat pada B37-10B-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Secret vector s pada Bab 10 (Model Learning With Errors), menyebut batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Secret vector s; • b=A s+e mod q; • LWE bukan sistem linear exact karena error adalah bagian model (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Secret vector s. Dalam konteks bab, Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Tetapkan notasi b=A s+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman; definisikan Secret vector s dengan notasi b=A s+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur LWE sample vector b=As+e mod q, with the matrix orientation and error vector stated pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-10B-EX, lalu periksa miskonsepsi: LWE bukan sistem linear exact karena error adalah bagian model (S1 [R07-S07]; fixture lokal B37-10B-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector product, error addition and coordinatewise modular reduction; fixed toy input, not a sampler. Hasil yang diharapkan: {"q": 17, "A_rows": [[1, 2], [4, 1], [2, 3]], "secret": [3, 5], "error": [1, -1, 0], "b_mod_q": [14, 16, 4], "equation": "b=As+e mod q"}. [Bukti lokal terikat teks: B37-10B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Secret vector s: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Jangan menyimpulkan LWE bukan sistem linear exact karena error adalah bagian model. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-10A; Pemakai: B37-10C; Orientasi: Pada B37-10C, bekal B37-10B tentang Secret vector s menyiapkan langkah berikutnya; bawa hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman tanpa memperluasnya. Catatan: Edge B37-10B→B37-10C dicatat sebagai urutan pedagogis lokal: Secret vector s ditempatkan sebelum B37-10C dalam Bab Model Learning With Errors; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Error e_i</strong></summary>
-
-**Catatan:** B37-10C — Error e_i: contoh exact terikat pada B37-10C-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Error e_i pada Bab 10 (Model Learning With Errors), menyebut batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Error e_i; • b=A s+e mod q; • LWE bukan sistem linear exact karena error adalah bagian model (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Error e_i. Dalam konteks bab, Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Tetapkan notasi b=A s+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman; definisikan Error e_i dengan notasi b=A s+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur LWE sample vector b=As+e mod q, with the matrix orientation and error vector stated pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-10C-EX, lalu periksa miskonsepsi: LWE bukan sistem linear exact karena error adalah bagian model (S1 [R07-S07]; fixture lokal B37-10C-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector product, error addition and coordinatewise modular reduction; fixed toy input, not a sampler. Hasil yang diharapkan: {"q": 17, "A_rows": [[1, 2], [4, 1], [2, 3]], "secret": [3, 5], "error": [1, -1, 0], "b_mod_q": [14, 16, 4], "equation": "b=As+e mod q"}. [Bukti lokal terikat teks: B37-10C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Error e_i: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Jangan menyimpulkan LWE bukan sistem linear exact karena error adalah bagian model. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-10B; Pemakai: B37-10D; Orientasi: Pada B37-10D, bekal B37-10C tentang Error e_i menyiapkan langkah berikutnya; bawa hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman tanpa memperluasnya. Catatan: Edge B37-10C→B37-10D dicatat sebagai urutan pedagogis lokal: Error e_i ditempatkan sebelum B37-10D dalam Bab Model Learning With Errors; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Modulus q</strong></summary>
-
-**Catatan:** B37-10D — Modulus q: contoh exact terikat pada B37-10D-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Modulus q pada Bab 10 (Model Learning With Errors), menyebut batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Modulus q; • b=A s+e mod q; • LWE bukan sistem linear exact karena error adalah bagian model (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Modulus q. Dalam konteks bab, Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Tetapkan notasi b=A s+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman; definisikan Modulus q dengan notasi b=A s+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur LWE sample vector b=As+e mod q, with the matrix orientation and error vector stated pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-10D-EX, lalu periksa miskonsepsi: LWE bukan sistem linear exact karena error adalah bagian model (S1 [R07-S07]; fixture lokal B37-10D-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector product, error addition and coordinatewise modular reduction; fixed toy input, not a sampler. Hasil yang diharapkan: {"q": 17, "A_rows": [[1, 2], [4, 1], [2, 3]], "secret": [3, 5], "error": [1, -1, 0], "b_mod_q": [14, 16, 4], "equation": "b=As+e mod q"}. [Bukti lokal terikat teks: B37-10D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Modulus q: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Jangan menyimpulkan LWE bukan sistem linear exact karena error adalah bagian model. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-10C; Pemakai: B37-10E; Orientasi: Pada B37-10E, bekal B37-10D tentang Modulus q menyiapkan langkah berikutnya; bawa hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman tanpa memperluasnya. Catatan: Edge B37-10D→B37-10E dicatat sebagai urutan pedagogis lokal: Modulus q ditempatkan sebelum B37-10E dalam Bab Model Learning With Errors; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Persamaan b=As+e</strong></summary>
-
-**Catatan:** B37-10E — Persamaan b=As+e: contoh exact terikat pada B37-10E-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Persamaan b=As+e pada Bab 10 (Model Learning With Errors), menyebut batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Persamaan b=As+e; • b=A s+e mod q; • LWE bukan sistem linear exact karena error adalah bagian model (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Persamaan b=As+e. Dalam konteks bab, Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Tetapkan notasi b=A s+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman; definisikan Persamaan b=As+e dengan notasi b=A s+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur LWE sample vector b=As+e mod q, with the matrix orientation and error vector stated pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-10E-EX, lalu periksa miskonsepsi: LWE bukan sistem linear exact karena error adalah bagian model (S1 [R07-S07]; fixture lokal B37-10E-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector product, error addition and coordinatewise modular reduction; fixed toy input, not a sampler. Hasil yang diharapkan: {"q": 17, "A_rows": [[1, 2], [4, 1], [2, 3]], "secret": [3, 5], "error": [1, -1, 0], "b_mod_q": [14, 16, 4], "equation": "b=As+e mod q"}. [Bukti lokal terikat teks: B37-10E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Persamaan b=As+e: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Jangan menyimpulkan LWE bukan sistem linear exact karena error adalah bagian model. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-10D; Pemakai: B37-11A; Orientasi: Pada B37-11A, bekal B37-10E tentang Persamaan b=As+e menyiapkan langkah berikutnya; bawa hipotesis Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman tanpa memperluasnya. Catatan: Edge B37-10E→B37-11A dicatat sebagai urutan pedagogis lokal: Persamaan b=As+e ditempatkan sebelum B37-11A dalam Bab Model Learning With Errors; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 11: Error centered modulo q</strong></summary>
-
-**Catatan:** Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas bab: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.
-
-<details>
-<summary><strong>A. Kelas residu b_i</strong></summary>
-
-**Catatan:** B37-11A — Kelas residu b_i: contoh exact terikat pada B37-11A-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Kelas residu b_i pada Bab 11 (Error centered modulo q), menyebut batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Kelas residu b_i; • center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); • Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kelas residu b_i. Dalam konteks bab, Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Tetapkan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q; definisikan Kelas residu b_i dengan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur For odd q, choose a centered representative in [−(q−1)/2,(q−1)/2] pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-11A-EX, lalu periksa miskonsepsi: Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (S1 [R07-S07]; fixture lokal B37-11A-EX).
-- **Contoh &amp; latihan:** Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak: Exact representative selection under the stated odd-modulus convention. Hasil yang diharapkan: {"q": 17, "residue": 16, "centered_representative": -1, "round_trip_mod_q": 16}. [Bukti lokal terikat teks: B37-11A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kelas residu b_i: Centered convention mesti disebut dan interval boundary bergantung paritas q. Jangan menyimpulkan Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-10E; Pemakai: B37-11B; Orientasi: Pada B37-11B, bekal B37-11A tentang Kelas residu b_i menyiapkan langkah berikutnya; bawa hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q tanpa memperluasnya. Catatan: Edge B37-11A→B37-11B dicatat sebagai urutan pedagogis lokal: Kelas residu b_i ditempatkan sebelum B37-11B dalam Bab Error centered modulo q; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Centered representative</strong></summary>
-
-**Catatan:** B37-11B — Centered representative: contoh exact terikat pada B37-11B-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Centered representative pada Bab 11 (Error centered modulo q), menyebut batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Centered representative; • center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); • Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Centered representative. Dalam konteks bab, Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Tetapkan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q; definisikan Centered representative dengan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur For odd q, choose a centered representative in [−(q−1)/2,(q−1)/2] pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-11B-EX, lalu periksa miskonsepsi: Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (S1 [R07-S07]; fixture lokal B37-11B-EX).
-- **Contoh &amp; latihan:** Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak: Exact representative selection under the stated odd-modulus convention. Hasil yang diharapkan: {"q": 17, "residue": 16, "centered_representative": -1, "round_trip_mod_q": 16}. [Bukti lokal terikat teks: B37-11B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Centered representative: Centered convention mesti disebut dan interval boundary bergantung paritas q. Jangan menyimpulkan Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-11A; Pemakai: B37-11C; Orientasi: Pada B37-11C, bekal B37-11B tentang Centered representative menyiapkan langkah berikutnya; bawa hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q tanpa memperluasnya. Catatan: Edge B37-11B→B37-11C dicatat sebagai urutan pedagogis lokal: Centered representative ditempatkan sebelum B37-11C dalam Bab Error centered modulo q; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Error negatif</strong></summary>
-
-**Catatan:** B37-11C — Error negatif: contoh exact terikat pada B37-11C-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Error negatif pada Bab 11 (Error centered modulo q), menyebut batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Error negatif; • center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); • Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Error negatif. Dalam konteks bab, Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Tetapkan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q; definisikan Error negatif dengan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur For odd q, choose a centered representative in [−(q−1)/2,(q−1)/2] pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-11C-EX, lalu periksa miskonsepsi: Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (S1 [R07-S07]; fixture lokal B37-11C-EX).
-- **Contoh &amp; latihan:** Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak: Exact representative selection under the stated odd-modulus convention. Hasil yang diharapkan: {"q": 17, "residue": 16, "centered_representative": -1, "round_trip_mod_q": 16}. [Bukti lokal terikat teks: B37-11C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Error negatif: Centered convention mesti disebut dan interval boundary bergantung paritas q. Jangan menyimpulkan Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-11B; Pemakai: B37-11D; Orientasi: Pada B37-11D, bekal B37-11C tentang Error negatif menyiapkan langkah berikutnya; bawa hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q tanpa memperluasnya. Catatan: Edge B37-11C→B37-11D dicatat sebagai urutan pedagogis lokal: Error negatif ditempatkan sebelum B37-11D dalam Bab Error centered modulo q; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Pemetaan kembali modulo q</strong></summary>
-
-**Catatan:** B37-11D — Pemetaan kembali modulo q: contoh exact terikat pada B37-11D-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Pemetaan kembali modulo q pada Bab 11 (Error centered modulo q), menyebut batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Pemetaan kembali modulo q; • center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); • Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Pemetaan kembali modulo q. Dalam konteks bab, Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Tetapkan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q; definisikan Pemetaan kembali modulo q dengan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur For odd q, choose a centered representative in [−(q−1)/2,(q−1)/2] pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-11D-EX, lalu periksa miskonsepsi: Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (S1 [R07-S07]; fixture lokal B37-11D-EX).
-- **Contoh &amp; latihan:** Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak: Exact representative selection under the stated odd-modulus convention. Hasil yang diharapkan: {"q": 17, "residue": 16, "centered_representative": -1, "round_trip_mod_q": 16}. [Bukti lokal terikat teks: B37-11D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Pemetaan kembali modulo q: Centered convention mesti disebut dan interval boundary bergantung paritas q. Jangan menyimpulkan Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-11C; Pemakai: B37-11E; Orientasi: Pada B37-11E, bekal B37-11D tentang Pemetaan kembali modulo q menyiapkan langkah berikutnya; bawa hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q tanpa memperluasnya. Catatan: Edge B37-11D→B37-11E dicatat sebagai urutan pedagogis lokal: Pemetaan kembali modulo q ditempatkan sebelum B37-11E dalam Bab Error centered modulo q; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas konvensi representasi</strong></summary>
-
-**Catatan:** B37-11E — Batas konvensi representasi: contoh exact terikat pada B37-11E-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas konvensi representasi pada Bab 11 (Error centered modulo q), menyebut batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Batas konvensi representasi; • center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); • Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas konvensi representasi. Dalam konteks bab, Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Tetapkan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q; definisikan Batas konvensi representasi dengan notasi center_q(r)∈[−⌊q/2⌋,⌈q/2⌉); catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur For odd q, choose a centered representative in [−(q−1)/2,(q−1)/2] pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-11E-EX, lalu periksa miskonsepsi: Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering (S1 [R07-S07]; fixture lokal B37-11E-EX).
-- **Contoh &amp; latihan:** Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak: Exact representative selection under the stated odd-modulus convention. Hasil yang diharapkan: {"q": 17, "residue": 16, "centered_representative": -1, "round_trip_mod_q": 16}. [Bukti lokal terikat teks: B37-11E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas konvensi representasi: Centered convention mesti disebut dan interval boundary bergantung paritas q. Jangan menyimpulkan Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-11D; Pemakai: B37-12A; Orientasi: Pada B37-12A, bekal B37-11E tentang Batas konvensi representasi menyiapkan langkah berikutnya; bawa hipotesis Centered convention mesti disebut dan interval boundary bergantung paritas q tanpa memperluasnya. Catatan: Edge B37-11E→B37-12A dicatat sebagai urutan pedagogis lokal: Batas konvensi representasi ditempatkan sebelum B37-12A dalam Bab Error centered modulo q; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 12: Sistem exact versus noisy samples</strong></summary>
-
-**Catatan:** Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas bab: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.
-
-<details>
-<summary><strong>A. Kasus e=0</strong></summary>
-
-**Catatan:** B37-12A — Kasus e=0: contoh exact terikat pada B37-12A-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Kasus e=0 pada Bab 12 (Sistem exact versus noisy samples), menyebut batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Kasus e=0; • b=As+e mod q; exact case e=0; • Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Kasus e=0. Dalam konteks bab, Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Tetapkan notasi b=As+e mod q; exact case e=0; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness; definisikan Kasus e=0 dengan notasi b=As+e mod q; exact case e=0; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Solve exact rows separately, then inspect the residual on an additional noisy row pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-12A-EX, lalu periksa miskonsepsi: Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (S1 [R07-S07]; fixture lokal B37-12A-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4. Pemeriksaan eksak: Exact modular matrix arithmetic; one finite instance only. Hasil yang diharapkan: {"b_mod_q": [14, 16, 4], "exact_fit_first_two": [5, 13], "third_row_fit": 15, "third_observed": 4, "third_row_matches": false}. [Bukti lokal terikat teks: B37-12A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Kasus e=0: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Jangan menyimpulkan Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-11E; Pemakai: B37-12B; Orientasi: Pada B37-12B, bekal B37-12A tentang Kasus e=0 menyiapkan langkah berikutnya; bawa hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness tanpa memperluasnya. Catatan: Edge B37-12A→B37-12B dicatat sebagai urutan pedagogis lokal: Kasus e=0 ditempatkan sebelum B37-12B dalam Bab Sistem exact versus noisy samples; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Baris untuk solve</strong></summary>
-
-**Catatan:** B37-12B — Baris untuk solve: contoh exact terikat pada B37-12B-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Baris untuk solve pada Bab 12 (Sistem exact versus noisy samples), menyebut batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Baris untuk solve; • b=As+e mod q; exact case e=0; • Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Baris untuk solve. Dalam konteks bab, Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Tetapkan notasi b=As+e mod q; exact case e=0; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness; definisikan Baris untuk solve dengan notasi b=As+e mod q; exact case e=0; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Solve exact rows separately, then inspect the residual on an additional noisy row pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-12B-EX, lalu periksa miskonsepsi: Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (S1 [R07-S07]; fixture lokal B37-12B-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4. Pemeriksaan eksak: Exact modular matrix arithmetic; one finite instance only. Hasil yang diharapkan: {"b_mod_q": [14, 16, 4], "exact_fit_first_two": [5, 13], "third_row_fit": 15, "third_observed": 4, "third_row_matches": false}. [Bukti lokal terikat teks: B37-12B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Baris untuk solve: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Jangan menyimpulkan Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-12A; Pemakai: B37-12C; Orientasi: Pada B37-12C, bekal B37-12B tentang Baris untuk solve menyiapkan langkah berikutnya; bawa hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness tanpa memperluasnya. Catatan: Edge B37-12B→B37-12C dicatat sebagai urutan pedagogis lokal: Baris untuk solve ditempatkan sebelum B37-12C dalam Bab Sistem exact versus noisy samples; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Residual baris tambahan</strong></summary>
-
-**Catatan:** B37-12C — Residual baris tambahan: contoh exact terikat pada B37-12C-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Residual baris tambahan pada Bab 12 (Sistem exact versus noisy samples), menyebut batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Residual baris tambahan; • b=As+e mod q; exact case e=0; • Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Residual baris tambahan. Dalam konteks bab, Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Tetapkan notasi b=As+e mod q; exact case e=0; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness; definisikan Residual baris tambahan dengan notasi b=As+e mod q; exact case e=0; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Solve exact rows separately, then inspect the residual on an additional noisy row pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-12C-EX, lalu periksa miskonsepsi: Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (S1 [R07-S07]; fixture lokal B37-12C-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4. Pemeriksaan eksak: Exact modular matrix arithmetic; one finite instance only. Hasil yang diharapkan: {"b_mod_q": [14, 16, 4], "exact_fit_first_two": [5, 13], "third_row_fit": 15, "third_observed": 4, "third_row_matches": false}. [Bukti lokal terikat teks: B37-12C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Residual baris tambahan: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Jangan menyimpulkan Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-12B; Pemakai: B37-12D; Orientasi: Pada B37-12D, bekal B37-12C tentang Residual baris tambahan menyiapkan langkah berikutnya; bawa hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness tanpa memperluasnya. Catatan: Edge B37-12C→B37-12D dicatat sebagai urutan pedagogis lokal: Residual baris tambahan ditempatkan sebelum B37-12D dalam Bab Sistem exact versus noisy samples; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Peran noise</strong></summary>
-
-**Catatan:** B37-12D — Peran noise: contoh exact terikat pada B37-12D-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Peran noise pada Bab 12 (Sistem exact versus noisy samples), menyebut batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Peran noise; • b=As+e mod q; exact case e=0; • Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Peran noise. Dalam konteks bab, Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Tetapkan notasi b=As+e mod q; exact case e=0; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness; definisikan Peran noise dengan notasi b=As+e mod q; exact case e=0; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Solve exact rows separately, then inspect the residual on an additional noisy row pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-12D-EX, lalu periksa miskonsepsi: Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (S1 [R07-S07]; fixture lokal B37-12D-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4. Pemeriksaan eksak: Exact modular matrix arithmetic; one finite instance only. Hasil yang diharapkan: {"b_mod_q": [14, 16, 4], "exact_fit_first_two": [5, 13], "third_row_fit": 15, "third_observed": 4, "third_row_matches": false}. [Bukti lokal terikat teks: B37-12D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Peran noise: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Jangan menyimpulkan Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-12C; Pemakai: B37-12E; Orientasi: Pada B37-12E, bekal B37-12D tentang Peran noise menyiapkan langkah berikutnya; bawa hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness tanpa memperluasnya. Catatan: Edge B37-12D→B37-12E dicatat sebagai urutan pedagogis lokal: Peran noise ditempatkan sebelum B37-12E dalam Bab Sistem exact versus noisy samples; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas contoh berdimensi kecil</strong></summary>
-
-**Catatan:** B37-12E — Batas contoh berdimensi kecil: contoh exact terikat pada B37-12E-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas contoh berdimensi kecil pada Bab 12 (Sistem exact versus noisy samples), menyebut batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Batas contoh berdimensi kecil; • b=As+e mod q; exact case e=0; • Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas contoh berdimensi kecil. Dalam konteks bab, Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Tetapkan notasi b=As+e mod q; exact case e=0; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness; definisikan Batas contoh berdimensi kecil dengan notasi b=As+e mod q; exact case e=0; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Solve exact rows separately, then inspect the residual on an additional noisy row pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-12E-EX, lalu periksa miskonsepsi: Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE (S1 [R07-S07]; fixture lokal B37-12E-EX).
-- **Contoh &amp; latihan:** Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4. Pemeriksaan eksak: Exact modular matrix arithmetic; one finite instance only. Hasil yang diharapkan: {"b_mod_q": [14, 16, 4], "exact_fit_first_two": [5, 13], "third_row_fit": 15, "third_observed": 4, "third_row_matches": false}. [Bukti lokal terikat teks: B37-12E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas contoh berdimensi kecil: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Jangan menyimpulkan Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-12D; Pemakai: B37-13A; Orientasi: Pada B37-13A, bekal B37-12E tentang Batas contoh berdimensi kecil menyiapkan langkah berikutnya; bawa hipotesis Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness tanpa memperluasnya. Catatan: Edge B37-12E→B37-13A dicatat sebagai urutan pedagogis lokal: Batas contoh berdimensi kecil ditempatkan sebelum B37-13A dalam Bab Sistem exact versus noisy samples; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 13: Search-LWE dan Decision-LWE</strong></summary>
-
-**Catatan:** Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas bab: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.
-
-<details>
-<summary><strong>A. Tujuan recovery secret</strong></summary>
-
-**Catatan:** B37-13A — Tujuan recovery secret: contoh exact terikat pada B37-13A-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Tujuan recovery secret pada Bab 13 (Search-LWE dan Decision-LWE), menyebut batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Tujuan recovery secret; • Search: recover s; Decision: distinguish (A,As+e) from uniform; • Kemiripan nama tidak membuat kedua game identik tanpa reduksi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Tujuan recovery secret. Dalam konteks bab, Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Tetapkan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]; definisikan Tujuan recovery secret dengan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Search and decision formulations have different outputs; reductions between them require exact hypotheses pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-13A-EX, lalu periksa miskonsepsi: Kemiripan nama tidak membuat kedua game identik tanpa reduksi (S1 [R07-S07]; fixture lokal B37-13A-EX).
-- **Contoh &amp; latihan:** Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is inferred here. Pemeriksaan eksak: Definition-level contrast; the relation between variants remains [PERLU VERIFIKASI]. Hasil yang diharapkan: {"search_LWE_goal": "recover a secret consistent with samples", "decision_LWE_goal": "distinguish the sample distribution from a stated comparison distribution", "reduction_claim": "[PERLU VERIFIKASI]"}. [Bukti lokal terikat teks: B37-13A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Tujuan recovery secret: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Jangan menyimpulkan Kemiripan nama tidak membuat kedua game identik tanpa reduksi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-12E; Pemakai: B37-13B; Orientasi: Pada B37-13B, bekal B37-13A tentang Tujuan recovery secret menyiapkan langkah berikutnya; bawa hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-13A→B37-13B dicatat sebagai urutan pedagogis lokal: Tujuan recovery secret ditempatkan sebelum B37-13B dalam Bab Search-LWE dan Decision-LWE; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Tujuan distinguish</strong></summary>
-
-**Catatan:** B37-13B — Tujuan distinguish: contoh exact terikat pada B37-13B-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Tujuan distinguish pada Bab 13 (Search-LWE dan Decision-LWE), menyebut batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Tujuan distinguish; • Search: recover s; Decision: distinguish (A,As+e) from uniform; • Kemiripan nama tidak membuat kedua game identik tanpa reduksi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Tujuan distinguish. Dalam konteks bab, Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Tetapkan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]; definisikan Tujuan distinguish dengan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Search and decision formulations have different outputs; reductions between them require exact hypotheses pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-13B-EX, lalu periksa miskonsepsi: Kemiripan nama tidak membuat kedua game identik tanpa reduksi (S1 [R07-S07]; fixture lokal B37-13B-EX).
-- **Contoh &amp; latihan:** Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is inferred here. Pemeriksaan eksak: Definition-level contrast; the relation between variants remains [PERLU VERIFIKASI]. Hasil yang diharapkan: {"search_LWE_goal": "recover a secret consistent with samples", "decision_LWE_goal": "distinguish the sample distribution from a stated comparison distribution", "reduction_claim": "[PERLU VERIFIKASI]"}. [Bukti lokal terikat teks: B37-13B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Tujuan distinguish: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Jangan menyimpulkan Kemiripan nama tidak membuat kedua game identik tanpa reduksi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-13A; Pemakai: B37-13C; Orientasi: Pada B37-13C, bekal B37-13B tentang Tujuan distinguish menyiapkan langkah berikutnya; bawa hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-13B→B37-13C dicatat sebagai urutan pedagogis lokal: Tujuan distinguish ditempatkan sebelum B37-13C dalam Bab Search-LWE dan Decision-LWE; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Distribusi pembanding uniform</strong></summary>
-
-**Catatan:** B37-13C — Distribusi pembanding uniform: contoh exact terikat pada B37-13C-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Distribusi pembanding uniform pada Bab 13 (Search-LWE dan Decision-LWE), menyebut batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Distribusi pembanding uniform; • Search: recover s; Decision: distinguish (A,As+e) from uniform; • Kemiripan nama tidak membuat kedua game identik tanpa reduksi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Distribusi pembanding uniform. Dalam konteks bab, Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Tetapkan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]; definisikan Distribusi pembanding uniform dengan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Search and decision formulations have different outputs; reductions between them require exact hypotheses pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-13C-EX, lalu periksa miskonsepsi: Kemiripan nama tidak membuat kedua game identik tanpa reduksi (S1 [R07-S07]; fixture lokal B37-13C-EX).
-- **Contoh &amp; latihan:** Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is inferred here. Pemeriksaan eksak: Definition-level contrast; the relation between variants remains [PERLU VERIFIKASI]. Hasil yang diharapkan: {"search_LWE_goal": "recover a secret consistent with samples", "decision_LWE_goal": "distinguish the sample distribution from a stated comparison distribution", "reduction_claim": "[PERLU VERIFIKASI]"}. [Bukti lokal terikat teks: B37-13C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Distribusi pembanding uniform: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Jangan menyimpulkan Kemiripan nama tidak membuat kedua game identik tanpa reduksi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-13B; Pemakai: B37-13D; Orientasi: Pada B37-13D, bekal B37-13C tentang Distribusi pembanding uniform menyiapkan langkah berikutnya; bawa hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-13C→B37-13D dicatat sebagai urutan pedagogis lokal: Distribusi pembanding uniform ditempatkan sebelum B37-13D dalam Bab Search-LWE dan Decision-LWE; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Parameter game</strong></summary>
-
-**Catatan:** B37-13D — Parameter game: contoh exact terikat pada B37-13D-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Parameter game pada Bab 13 (Search-LWE dan Decision-LWE), menyebut batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Parameter game; • Search: recover s; Decision: distinguish (A,As+e) from uniform; • Kemiripan nama tidak membuat kedua game identik tanpa reduksi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Parameter game. Dalam konteks bab, Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Tetapkan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]; definisikan Parameter game dengan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Search and decision formulations have different outputs; reductions between them require exact hypotheses pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-13D-EX, lalu periksa miskonsepsi: Kemiripan nama tidak membuat kedua game identik tanpa reduksi (S1 [R07-S07]; fixture lokal B37-13D-EX).
-- **Contoh &amp; latihan:** Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is inferred here. Pemeriksaan eksak: Definition-level contrast; the relation between variants remains [PERLU VERIFIKASI]. Hasil yang diharapkan: {"search_LWE_goal": "recover a secret consistent with samples", "decision_LWE_goal": "distinguish the sample distribution from a stated comparison distribution", "reduction_claim": "[PERLU VERIFIKASI]"}. [Bukti lokal terikat teks: B37-13D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Parameter game: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Jangan menyimpulkan Kemiripan nama tidak membuat kedua game identik tanpa reduksi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-13C; Pemakai: B37-13E; Orientasi: Pada B37-13E, bekal B37-13D tentang Parameter game menyiapkan langkah berikutnya; bawa hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-13D→B37-13E dicatat sebagai urutan pedagogis lokal: Parameter game ditempatkan sebelum B37-13E dalam Bab Search-LWE dan Decision-LWE; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas reduksi</strong></summary>
-
-**Catatan:** B37-13E — Batas reduksi: contoh exact terikat pada B37-13E-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas reduksi pada Bab 13 (Search-LWE dan Decision-LWE), menyebut batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Batas reduksi; • Search: recover s; Decision: distinguish (A,As+e) from uniform; • Kemiripan nama tidak membuat kedua game identik tanpa reduksi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas reduksi. Dalam konteks bab, Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Tetapkan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]; definisikan Batas reduksi dengan notasi Search: recover s; Decision: distinguish (A,As+e) from uniform; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Search and decision formulations have different outputs; reductions between them require exact hypotheses pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-13E-EX, lalu periksa miskonsepsi: Kemiripan nama tidak membuat kedua game identik tanpa reduksi (S1 [R07-S07]; fixture lokal B37-13E-EX).
-- **Contoh &amp; latihan:** Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is inferred here. Pemeriksaan eksak: Definition-level contrast; the relation between variants remains [PERLU VERIFIKASI]. Hasil yang diharapkan: {"search_LWE_goal": "recover a secret consistent with samples", "decision_LWE_goal": "distinguish the sample distribution from a stated comparison distribution", "reduction_claim": "[PERLU VERIFIKASI]"}. [Bukti lokal terikat teks: B37-13E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas reduksi: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Jangan menyimpulkan Kemiripan nama tidak membuat kedua game identik tanpa reduksi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-13D; Pemakai: B37-14A; Orientasi: Pada B37-14A, bekal B37-13E tentang Batas reduksi menyiapkan langkah berikutnya; bawa hipotesis Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-13E→B37-14A dicatat sebagai urutan pedagogis lokal: Batas reduksi ditempatkan sebelum B37-14A dalam Bab Search-LWE dan Decision-LWE; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 14: Distribusi secret dan noise</strong></summary>
-
-**Catatan:** LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas bab: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.
-
-<details>
-<summary><strong>A. Distribusi secret</strong></summary>
-
-**Catatan:** B37-14A — Distribusi secret: contoh exact terikat pada B37-14A-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Distribusi secret pada Bab 14 (Distribusi secret dan noise), menyebut batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Distribusi secret; • s←χ_s^n; e←χ_e^m; b=As+e mod q; • Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Distribusi secret. Dalam konteks bab, LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Tetapkan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan; definisikan Distribusi secret dengan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur A distributional LWE statement must specify the secret/error law and sample model pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-14A-EX, lalu periksa miskonsepsi: Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-14A-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no distribution or sampler is chosen here. Pemeriksaan eksak: Methodological boundary consistent with S1 [R07-S07]; no parameter or hardness claim is added. Hasil yang diharapkan: {"secret_distribution": "must be declared", "error_distribution": "must be declared", "sample_independence": "only when required by the stated model", "sampler_executed": false, "fixed_toy_vector_is_distribution": false}. [Bukti lokal terikat teks: B37-14A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Distribusi secret: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Jangan menyimpulkan Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-13E; Pemakai: B37-14B; Orientasi: Pada B37-14B, bekal B37-14A tentang Distribusi secret menyiapkan langkah berikutnya; bawa hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan tanpa memperluasnya. Catatan: Edge B37-14A→B37-14B dicatat sebagai urutan pedagogis lokal: Distribusi secret ditempatkan sebelum B37-14B dalam Bab Distribusi secret dan noise; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Distribusi error</strong></summary>
-
-**Catatan:** B37-14B — Distribusi error: contoh exact terikat pada B37-14B-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Distribusi error pada Bab 14 (Distribusi secret dan noise), menyebut batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Distribusi error; • s←χ_s^n; e←χ_e^m; b=As+e mod q; • Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Distribusi error. Dalam konteks bab, LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Tetapkan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan; definisikan Distribusi error dengan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur A distributional LWE statement must specify the secret/error law and sample model pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-14B-EX, lalu periksa miskonsepsi: Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-14B-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no distribution or sampler is chosen here. Pemeriksaan eksak: Methodological boundary consistent with S1 [R07-S07]; no parameter or hardness claim is added. Hasil yang diharapkan: {"secret_distribution": "must be declared", "error_distribution": "must be declared", "sample_independence": "only when required by the stated model", "sampler_executed": false, "fixed_toy_vector_is_distribution": false}. [Bukti lokal terikat teks: B37-14B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Distribusi error: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Jangan menyimpulkan Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-14A; Pemakai: B37-14C; Orientasi: Pada B37-14C, bekal B37-14B tentang Distribusi error menyiapkan langkah berikutnya; bawa hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan tanpa memperluasnya. Catatan: Edge B37-14B→B37-14C dicatat sebagai urutan pedagogis lokal: Distribusi error ditempatkan sebelum B37-14C dalam Bab Distribusi secret dan noise; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Independensi sample bila disyaratkan</strong></summary>
-
-**Catatan:** B37-14C — Independensi sample bila disyaratkan: contoh exact terikat pada B37-14C-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Independensi sample bila disyaratkan pada Bab 14 (Distribusi secret dan noise), menyebut batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Independensi sample bila disyaratkan; • s←χ_s^n; e←χ_e^m; b=As+e mod q; • Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Independensi sample bila disyaratkan. Dalam konteks bab, LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Tetapkan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan; definisikan Independensi sample bila disyaratkan dengan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur A distributional LWE statement must specify the secret/error law and sample model pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-14C-EX, lalu periksa miskonsepsi: Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-14C-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no distribution or sampler is chosen here. Pemeriksaan eksak: Methodological boundary consistent with S1 [R07-S07]; no parameter or hardness claim is added. Hasil yang diharapkan: {"secret_distribution": "must be declared", "error_distribution": "must be declared", "sample_independence": "only when required by the stated model", "sampler_executed": false, "fixed_toy_vector_is_distribution": false}. [Bukti lokal terikat teks: B37-14C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Independensi sample bila disyaratkan: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Jangan menyimpulkan Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-14B; Pemakai: B37-14D; Orientasi: Pada B37-14D, bekal B37-14C tentang Independensi sample bila disyaratkan menyiapkan langkah berikutnya; bawa hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan tanpa memperluasnya. Catatan: Edge B37-14C→B37-14D dicatat sebagai urutan pedagogis lokal: Independensi sample bila disyaratkan ditempatkan sebelum B37-14D dalam Bab Distribusi secret dan noise; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Support distribution</strong></summary>
-
-**Catatan:** B37-14D — Support distribution: contoh exact terikat pada B37-14D-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Support distribution pada Bab 14 (Distribusi secret dan noise), menyebut batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Support distribution; • s←χ_s^n; e←χ_e^m; b=As+e mod q; • Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Support distribution. Dalam konteks bab, LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Tetapkan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan; definisikan Support distribution dengan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur A distributional LWE statement must specify the secret/error law and sample model pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-14D-EX, lalu periksa miskonsepsi: Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-14D-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no distribution or sampler is chosen here. Pemeriksaan eksak: Methodological boundary consistent with S1 [R07-S07]; no parameter or hardness claim is added. Hasil yang diharapkan: {"secret_distribution": "must be declared", "error_distribution": "must be declared", "sample_independence": "only when required by the stated model", "sampler_executed": false, "fixed_toy_vector_is_distribution": false}. [Bukti lokal terikat teks: B37-14D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Support distribution: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Jangan menyimpulkan Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-14C; Pemakai: B37-14E; Orientasi: Pada B37-14E, bekal B37-14D tentang Support distribution menyiapkan langkah berikutnya; bawa hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan tanpa memperluasnya. Catatan: Edge B37-14D→B37-14E dicatat sebagai urutan pedagogis lokal: Support distribution ditempatkan sebelum B37-14E dalam Bab Distribusi secret dan noise; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas definisi yang dipakai</strong></summary>
-
-**Catatan:** B37-14E — Batas definisi yang dipakai: contoh exact terikat pada B37-14E-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas definisi yang dipakai pada Bab 14 (Distribusi secret dan noise), menyebut batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S08]).
-- **Poin bahasan:** • Batas definisi yang dipakai; • s←χ_s^n; e←χ_e^m; b=As+e mod q; • Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (Rujukan: S1 [R07-S07], S2 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas definisi yang dipakai. Dalam konteks bab, LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Tetapkan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan; definisikan Batas definisi yang dipakai dengan notasi s←χ_s^n; e←χ_e^m; b=As+e mod q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S08]). 2) Gunakan relasi/prosedur A distributional LWE statement must specify the secret/error law and sample model pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-14E-EX, lalu periksa miskonsepsi: Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan (S1 [R07-S07], S2 [R07-S08]; fixture lokal B37-14E-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no distribution or sampler is chosen here. Pemeriksaan eksak: Methodological boundary consistent with S1 [R07-S07]; no parameter or hardness claim is added. Hasil yang diharapkan: {"secret_distribution": "must be declared", "error_distribution": "must be declared", "sample_independence": "only when required by the stated model", "sampler_executed": false, "fixed_toy_vector_is_distribution": false}. [Bukti lokal terikat teks: B37-14E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas definisi yang dipakai: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Jangan menyimpulkan Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-14D; Pemakai: B37-15A; Orientasi: Pada B37-15A, bekal B37-14E tentang Batas definisi yang dipakai menyiapkan langkah berikutnya; bawa hipotesis Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan tanpa memperluasnya. Catatan: Edge B37-14E→B37-15A dicatat sebagai urutan pedagogis lokal: Batas definisi yang dipakai ditempatkan sebelum B37-15A dalam Bab Distribusi secret dan noise; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S08]). Rujukan konteks: S1 [R07-S07], S2 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 15: Worst-case dan average-case reductions</strong></summary>
-
-**Catatan:** Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas bab: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.
-
-<details>
-<summary><strong>A. Worst-case source problem</strong></summary>
-
-**Catatan:** B37-15A — Worst-case source problem: contoh exact terikat pada B37-15A-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Worst-case source problem pada Bab 15 (Worst-case dan average-case reductions), menyebut batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Worst-case source problem; • Worst-case problem ⇒ average-case problem, with stated loss/conditions; • Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Worst-case source problem. Dalam konteks bab, Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Tetapkan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction; definisikan Worst-case source problem dengan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-15A-EX, lalu periksa miskonsepsi: Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (S1 [R07-S08]; fixture lokal B37-15A-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], R07-S10); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-15A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Worst-case source problem: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Jangan menyimpulkan Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-14E; Pemakai: B37-15B; Orientasi: Pada B37-15B, bekal B37-15A tentang Worst-case source problem menyiapkan langkah berikutnya; bawa hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction tanpa memperluasnya. Catatan: Edge B37-15A→B37-15B dicatat sebagai urutan pedagogis lokal: Worst-case source problem ditempatkan sebelum B37-15B dalam Bab Worst-case dan average-case reductions; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Average-case target distribution</strong></summary>
-
-**Catatan:** B37-15B — Average-case target distribution: contoh exact terikat pada B37-15B-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Average-case target distribution pada Bab 15 (Worst-case dan average-case reductions), menyebut batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Average-case target distribution; • Worst-case problem ⇒ average-case problem, with stated loss/conditions; • Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Average-case target distribution. Dalam konteks bab, Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Tetapkan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction; definisikan Average-case target distribution dengan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-15B-EX, lalu periksa miskonsepsi: Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (S1 [R07-S08]; fixture lokal B37-15B-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], R07-S10); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-15B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Average-case target distribution: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Jangan menyimpulkan Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-15A; Pemakai: B37-15C; Orientasi: Pada B37-15C, bekal B37-15B tentang Average-case target distribution menyiapkan langkah berikutnya; bawa hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction tanpa memperluasnya. Catatan: Edge B37-15B→B37-15C dicatat sebagai urutan pedagogis lokal: Average-case target distribution ditempatkan sebelum B37-15C dalam Bab Worst-case dan average-case reductions; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Arah transformasi</strong></summary>
-
-**Catatan:** B37-15C — Arah transformasi: contoh exact terikat pada B37-15C-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Arah transformasi pada Bab 15 (Worst-case dan average-case reductions), menyebut batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Arah transformasi; • Worst-case problem ⇒ average-case problem, with stated loss/conditions; • Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Arah transformasi. Dalam konteks bab, Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Tetapkan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction; definisikan Arah transformasi dengan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-15C-EX, lalu periksa miskonsepsi: Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (S1 [R07-S08]; fixture lokal B37-15C-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], R07-S10); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-15C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Arah transformasi: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Jangan menyimpulkan Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-15B; Pemakai: B37-15D; Orientasi: Pada B37-15D, bekal B37-15C tentang Arah transformasi menyiapkan langkah berikutnya; bawa hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction tanpa memperluasnya. Catatan: Edge B37-15C→B37-15D dicatat sebagai urutan pedagogis lokal: Arah transformasi ditempatkan sebelum B37-15D dalam Bab Worst-case dan average-case reductions; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Classical versus quantum model</strong></summary>
-
-**Catatan:** B37-15D — Classical versus quantum model: contoh exact terikat pada B37-15D-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Classical versus quantum model pada Bab 15 (Worst-case dan average-case reductions), menyebut batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Classical versus quantum model; • Worst-case problem ⇒ average-case problem, with stated loss/conditions; • Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Classical versus quantum model. Dalam konteks bab, Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Tetapkan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction; definisikan Classical versus quantum model dengan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-15D-EX, lalu periksa miskonsepsi: Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (S1 [R07-S08]; fixture lokal B37-15D-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], R07-S10); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-15D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Classical versus quantum model: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Jangan menyimpulkan Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-15C; Pemakai: B37-15E; Orientasi: Pada B37-15E, bekal B37-15D tentang Classical versus quantum model menyiapkan langkah berikutnya; bawa hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction tanpa memperluasnya. Catatan: Edge B37-15D→B37-15E dicatat sebagai urutan pedagogis lokal: Classical versus quantum model ditempatkan sebelum B37-15E dalam Bab Worst-case dan average-case reductions; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Informasi theorem yang belum diverifikasi</strong></summary>
-
-**Catatan:** B37-15E — Informasi theorem yang belum diverifikasi: contoh exact terikat pada B37-15E-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Informasi theorem yang belum diverifikasi pada Bab 15 (Worst-case dan average-case reductions), menyebut batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Informasi theorem yang belum diverifikasi; • Worst-case problem ⇒ average-case problem, with stated loss/conditions; • Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Informasi theorem yang belum diverifikasi. Dalam konteks bab, Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Tetapkan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction; definisikan Informasi theorem yang belum diverifikasi dengan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-15E-EX, lalu periksa miskonsepsi: Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (S1 [R07-S08]; fixture lokal B37-15E-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], R07-S10); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-15E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Informasi theorem yang belum diverifikasi: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Jangan menyimpulkan Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-15D; Pemakai: B37-15F; Orientasi: Pada B37-15F, bekal B37-15E tentang Informasi theorem yang belum diverifikasi menyiapkan langkah berikutnya; bawa hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction tanpa memperluasnya. Catatan: Edge B37-15E→B37-15F dicatat sebagai urutan pedagogis lokal: Informasi theorem yang belum diverifikasi ditempatkan sebelum B37-15F dalam Bab Worst-case dan average-case reductions; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>F. Checklist hipotesis sebelum menerima klaim reduksi</strong></summary>
-
-**Catatan:** B37-15F — Checklist hipotesis sebelum menerima klaim reduksi: contoh exact terikat pada B37-15F-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menguji kondisi tepi dan tandingan untuk Checklist hipotesis sebelum menerima klaim reduksi pada Bab 15 (Worst-case dan average-case reductions), menyebut batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08]).
-- **Poin bahasan:** • Checklist hipotesis sebelum menerima klaim reduksi; • Worst-case problem ⇒ average-case problem, with stated loss/conditions; • Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (Rujukan: S1 [R07-S08]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Checklist hipotesis sebelum menerima klaim reduksi. Dalam konteks bab, Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Tetapkan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction; definisikan Checklist hipotesis sebelum menerima klaim reduksi dengan notasi Worst-case problem ⇒ average-case problem, with stated loss/conditions; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08]). 2) Gunakan relasi/prosedur A reduction claim is checked against its exact source problem, target distribution, parameters and computational model pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-15F-EX, lalu periksa miskonsepsi: Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih (S1 [R07-S08]; fixture lokal B37-15F-EX).
-- **Contoh &amp; latihan:** Contoh: Checklist only: no general SIS/LWE or quantum reduction is asserted; the cited estimator page is not a proof of a reduction. Pemeriksaan eksak: Scope audit of the available source notes (S1 [R07-S08]); theorem statement and hypotheses remain [PERLU VERIFIKASI]. Hasil yang diharapkan: {"reduction_source_problem": "must be named", "target_distribution": "must be specified", "parameter_mapping": "must be stated", "classical_or_quantum_model": "must be stated", "theorem_verified": "[PERLU VERIFIKASI]", "estimator_is_proof": false}. [Bukti lokal terikat teks: B37-15F-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Checklist hipotesis sebelum menerima klaim reduksi: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Jangan menyimpulkan Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-15E; Pemakai: B37-16A; Orientasi: Pada B37-16A, bekal B37-15F tentang Checklist hipotesis sebelum menerima klaim reduksi menyiapkan langkah berikutnya; bawa hipotesis Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction tanpa memperluasnya. Catatan: Edge B37-15F→B37-16A dicatat sebagai urutan pedagogis lokal: Checklist hipotesis sebelum menerima klaim reduksi ditempatkan sebelum B37-16A dalam Bab Worst-case dan average-case reductions; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08]). Rujukan konteks: S1 [R07-S08]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 16: Ring-LWE dan struktur polynomial</strong></summary>
-
-**Catatan:** Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas bab: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.
-
-<details>
-<summary><strong>A. Quotient polynomial ring</strong></summary>
-
-**Catatan:** B37-16A — Quotient polynomial ring: contoh exact terikat pada B37-16A-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Quotient polynomial ring pada Bab 16 (Ring-LWE dan struktur polynomial), menyebut batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Quotient polynomial ring; • R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; • Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Quotient polynomial ring. Dalam konteks bab, Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Tetapkan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen; definisikan Quotient polynomial ring dengan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Multiply in F_q[x], then reduce modulo the chosen polynomial to obtain an element of R_q pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-16A-EX, lalu periksa miskonsepsi: Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (S1 [R07-S07]; fixture lokal B37-16A-EX).
-- **Contoh &amp; latihan:** Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan eksak: Exact polynomial convolution and reduction modulo 17 and x^2+1; no Ring-LWE hardness statement. Hasil yang diharapkan: {"q": 17, "quotient_relation": "x^2≡−1 mod (x^2+1)", "f_coeffs": [1, 2], "g_coeffs": [3, 4], "product_before_reduction": [3, 10, 8], "product_in_quotient_ring": [12, 10]}. [Bukti lokal terikat teks: B37-16A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Quotient polynomial ring: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Jangan menyimpulkan Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-15F; Pemakai: B37-16B; Orientasi: Pada B37-16B, bekal B37-16A tentang Quotient polynomial ring menyiapkan langkah berikutnya; bawa hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen tanpa memperluasnya. Catatan: Edge B37-16A→B37-16B dicatat sebagai urutan pedagogis lokal: Quotient polynomial ring ditempatkan sebelum B37-16B dalam Bab Ring-LWE dan struktur polynomial; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Perkalian di R_q</strong></summary>
-
-**Catatan:** B37-16B — Perkalian di R_q: contoh exact terikat pada B37-16B-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Perkalian di R_q pada Bab 16 (Ring-LWE dan struktur polynomial), menyebut batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Perkalian di R_q; • R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; • Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Perkalian di R_q. Dalam konteks bab, Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Tetapkan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen; definisikan Perkalian di R_q dengan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Multiply in F_q[x], then reduce modulo the chosen polynomial to obtain an element of R_q pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-16B-EX, lalu periksa miskonsepsi: Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (S1 [R07-S07]; fixture lokal B37-16B-EX).
-- **Contoh &amp; latihan:** Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan eksak: Exact polynomial convolution and reduction modulo 17 and x^2+1; no Ring-LWE hardness statement. Hasil yang diharapkan: {"q": 17, "quotient_relation": "x^2≡−1 mod (x^2+1)", "f_coeffs": [1, 2], "g_coeffs": [3, 4], "product_before_reduction": [3, 10, 8], "product_in_quotient_ring": [12, 10]}. [Bukti lokal terikat teks: B37-16B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Perkalian di R_q: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Jangan menyimpulkan Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-16A; Pemakai: B37-16C; Orientasi: Pada B37-16C, bekal B37-16B tentang Perkalian di R_q menyiapkan langkah berikutnya; bawa hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen tanpa memperluasnya. Catatan: Edge B37-16B→B37-16C dicatat sebagai urutan pedagogis lokal: Perkalian di R_q ditempatkan sebelum B37-16C dalam Bab Ring-LWE dan struktur polynomial; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Secret dan error polynomial</strong></summary>
-
-**Catatan:** B37-16C — Secret dan error polynomial: contoh exact terikat pada B37-16C-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Secret dan error polynomial pada Bab 16 (Ring-LWE dan struktur polynomial), menyebut batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Secret dan error polynomial; • R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; • Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Secret dan error polynomial. Dalam konteks bab, Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Tetapkan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen; definisikan Secret dan error polynomial dengan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Multiply in F_q[x], then reduce modulo the chosen polynomial to obtain an element of R_q pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-16C-EX, lalu periksa miskonsepsi: Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (S1 [R07-S07]; fixture lokal B37-16C-EX).
-- **Contoh &amp; latihan:** Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan eksak: Exact polynomial convolution and reduction modulo 17 and x^2+1; no Ring-LWE hardness statement. Hasil yang diharapkan: {"q": 17, "quotient_relation": "x^2≡−1 mod (x^2+1)", "f_coeffs": [1, 2], "g_coeffs": [3, 4], "product_before_reduction": [3, 10, 8], "product_in_quotient_ring": [12, 10]}. [Bukti lokal terikat teks: B37-16C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Secret dan error polynomial: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Jangan menyimpulkan Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-16B; Pemakai: B37-16D; Orientasi: Pada B37-16D, bekal B37-16C tentang Secret dan error polynomial menyiapkan langkah berikutnya; bawa hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen tanpa memperluasnya. Catatan: Edge B37-16C→B37-16D dicatat sebagai urutan pedagogis lokal: Secret dan error polynomial ditempatkan sebelum B37-16D dalam Bab Ring-LWE dan struktur polynomial; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Bentuk sample ring</strong></summary>
-
-**Catatan:** B37-16D — Bentuk sample ring: contoh exact terikat pada B37-16D-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Bentuk sample ring pada Bab 16 (Ring-LWE dan struktur polynomial), menyebut batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Bentuk sample ring; • R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; • Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Bentuk sample ring. Dalam konteks bab, Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Tetapkan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen; definisikan Bentuk sample ring dengan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Multiply in F_q[x], then reduce modulo the chosen polynomial to obtain an element of R_q pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-16D-EX, lalu periksa miskonsepsi: Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (S1 [R07-S07]; fixture lokal B37-16D-EX).
-- **Contoh &amp; latihan:** Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan eksak: Exact polynomial convolution and reduction modulo 17 and x^2+1; no Ring-LWE hardness statement. Hasil yang diharapkan: {"q": 17, "quotient_relation": "x^2≡−1 mod (x^2+1)", "f_coeffs": [1, 2], "g_coeffs": [3, 4], "product_before_reduction": [3, 10, 8], "product_in_quotient_ring": [12, 10]}. [Bukti lokal terikat teks: B37-16D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Bentuk sample ring: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Jangan menyimpulkan Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-16C; Pemakai: B37-16E; Orientasi: Pada B37-16E, bekal B37-16D tentang Bentuk sample ring menyiapkan langkah berikutnya; bawa hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen tanpa memperluasnya. Catatan: Edge B37-16D→B37-16E dicatat sebagai urutan pedagogis lokal: Bentuk sample ring ditempatkan sebelum B37-16E dalam Bab Ring-LWE dan struktur polynomial; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas transfer theorem</strong></summary>
-
-**Catatan:** B37-16E — Batas transfer theorem: contoh exact terikat pada B37-16E-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas transfer theorem pada Bab 16 (Ring-LWE dan struktur polynomial), menyebut batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07]).
-- **Poin bahasan:** • Batas transfer theorem; • R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; • Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (Rujukan: S1 [R07-S07]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas transfer theorem. Dalam konteks bab, Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Tetapkan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen; definisikan Batas transfer theorem dengan notasi R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07]). 2) Gunakan relasi/prosedur Multiply in F_q[x], then reduce modulo the chosen polynomial to obtain an element of R_q pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-16E-EX, lalu periksa miskonsepsi: Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi (S1 [R07-S07]; fixture lokal B37-16E-EX).
-- **Contoh &amp; latihan:** Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan eksak: Exact polynomial convolution and reduction modulo 17 and x^2+1; no Ring-LWE hardness statement. Hasil yang diharapkan: {"q": 17, "quotient_relation": "x^2≡−1 mod (x^2+1)", "f_coeffs": [1, 2], "g_coeffs": [3, 4], "product_before_reduction": [3, 10, 8], "product_in_quotient_ring": [12, 10]}. [Bukti lokal terikat teks: B37-16E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas transfer theorem: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Jangan menyimpulkan Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-16D; Pemakai: B37-17A; Orientasi: Pada B37-17A, bekal B37-16E tentang Batas transfer theorem menyiapkan langkah berikutnya; bawa hipotesis Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen tanpa memperluasnya. Catatan: Edge B37-16E→B37-17A dicatat sebagai urutan pedagogis lokal: Batas transfer theorem ditempatkan sebelum B37-17A dalam Bab Ring-LWE dan struktur polynomial; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07]). Rujukan konteks: S1 [R07-S07]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 17: Module-LWE sebagai struktur antara</strong></summary>
-
-**Catatan:** Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas bab: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.
-
-<details>
-<summary><strong>A. Module coordinate</strong></summary>
-
-**Catatan:** B37-17A — Module coordinate: contoh exact terikat pada B37-17A-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Module coordinate pada Bab 17 (Module-LWE sebagai struktur antara), menyebut batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Module coordinate; • R_q^k; b=A s+e over module coordinates; • Module rank bukan label security level atau bukti keamanan sendiri (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Module coordinate. Dalam konteks bab, Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Tetapkan notasi R_q^k; b=A s+e over module coordinates; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]; definisikan Module coordinate dengan notasi R_q^k; b=A s+e over module coordinates; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur A rank-k module R_q^k is a k-tuple of ring elements; coordinates depend on the chosen polynomial basis pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-17A-EX, lalu periksa miskonsepsi: Module rank bukan label security level atau bukti keamanan sendiri (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-17A-EX).
-- **Contoh &amp; latihan:** Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen four-coordinate F_17 representation; no reduction or security claim is made. Pemeriksaan eksak: Explicit coordinate flattening for the stated degree-two quotient-ring basis. Hasil yang diharapkan: {"ring": "F_17[x]/(x^2+1)", "module_rank": 2, "ring_degree": 2, "coefficient_vector": [1, 2, 3, 4], "ambient_F17_dimension": 4, "hardness_claimed": false}. [Bukti lokal terikat teks: B37-17A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Module coordinate: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Jangan menyimpulkan Module rank bukan label security level atau bukti keamanan sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-16E; Pemakai: B37-17B; Orientasi: Pada B37-17B, bekal B37-17A tentang Module coordinate menyiapkan langkah berikutnya; bawa hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-17A→B37-17B dicatat sebagai urutan pedagogis lokal: Module coordinate ditempatkan sebelum B37-17B dalam Bab Module-LWE sebagai struktur antara; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Ring action</strong></summary>
-
-**Catatan:** B37-17B — Ring action: contoh exact terikat pada B37-17B-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Ring action pada Bab 17 (Module-LWE sebagai struktur antara), menyebut batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Ring action; • R_q^k; b=A s+e over module coordinates; • Module rank bukan label security level atau bukti keamanan sendiri (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Ring action. Dalam konteks bab, Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Tetapkan notasi R_q^k; b=A s+e over module coordinates; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]; definisikan Ring action dengan notasi R_q^k; b=A s+e over module coordinates; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur A rank-k module R_q^k is a k-tuple of ring elements; coordinates depend on the chosen polynomial basis pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-17B-EX, lalu periksa miskonsepsi: Module rank bukan label security level atau bukti keamanan sendiri (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-17B-EX).
-- **Contoh &amp; latihan:** Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen four-coordinate F_17 representation; no reduction or security claim is made. Pemeriksaan eksak: Explicit coordinate flattening for the stated degree-two quotient-ring basis. Hasil yang diharapkan: {"ring": "F_17[x]/(x^2+1)", "module_rank": 2, "ring_degree": 2, "coefficient_vector": [1, 2, 3, 4], "ambient_F17_dimension": 4, "hardness_claimed": false}. [Bukti lokal terikat teks: B37-17B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Ring action: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Jangan menyimpulkan Module rank bukan label security level atau bukti keamanan sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-17A; Pemakai: B37-17C; Orientasi: Pada B37-17C, bekal B37-17B tentang Ring action menyiapkan langkah berikutnya; bawa hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-17B→B37-17C dicatat sebagai urutan pedagogis lokal: Ring action ditempatkan sebelum B37-17C dalam Bab Module-LWE sebagai struktur antara; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Rank k</strong></summary>
-
-**Catatan:** B37-17C — Rank k: contoh exact terikat pada B37-17C-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Rank k pada Bab 17 (Module-LWE sebagai struktur antara), menyebut batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Rank k; • R_q^k; b=A s+e over module coordinates; • Module rank bukan label security level atau bukti keamanan sendiri (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Rank k. Dalam konteks bab, Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Tetapkan notasi R_q^k; b=A s+e over module coordinates; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]; definisikan Rank k dengan notasi R_q^k; b=A s+e over module coordinates; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur A rank-k module R_q^k is a k-tuple of ring elements; coordinates depend on the chosen polynomial basis pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-17C-EX, lalu periksa miskonsepsi: Module rank bukan label security level atau bukti keamanan sendiri (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-17C-EX).
-- **Contoh &amp; latihan:** Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen four-coordinate F_17 representation; no reduction or security claim is made. Pemeriksaan eksak: Explicit coordinate flattening for the stated degree-two quotient-ring basis. Hasil yang diharapkan: {"ring": "F_17[x]/(x^2+1)", "module_rank": 2, "ring_degree": 2, "coefficient_vector": [1, 2, 3, 4], "ambient_F17_dimension": 4, "hardness_claimed": false}. [Bukti lokal terikat teks: B37-17C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Rank k: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Jangan menyimpulkan Module rank bukan label security level atau bukti keamanan sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-17B; Pemakai: B37-17D; Orientasi: Pada B37-17D, bekal B37-17C tentang Rank k menyiapkan langkah berikutnya; bawa hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-17C→B37-17D dicatat sebagai urutan pedagogis lokal: Rank k ditempatkan sebelum B37-17D dalam Bab Module-LWE sebagai struktur antara; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Perbedaan ring dan module</strong></summary>
-
-**Catatan:** B37-17D — Perbedaan ring dan module: contoh exact terikat pada B37-17D-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Perbedaan ring dan module pada Bab 17 (Module-LWE sebagai struktur antara), menyebut batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Perbedaan ring dan module; • R_q^k; b=A s+e over module coordinates; • Module rank bukan label security level atau bukti keamanan sendiri (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Perbedaan ring dan module. Dalam konteks bab, Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Tetapkan notasi R_q^k; b=A s+e over module coordinates; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]; definisikan Perbedaan ring dan module dengan notasi R_q^k; b=A s+e over module coordinates; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur A rank-k module R_q^k is a k-tuple of ring elements; coordinates depend on the chosen polynomial basis pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-17D-EX, lalu periksa miskonsepsi: Module rank bukan label security level atau bukti keamanan sendiri (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-17D-EX).
-- **Contoh &amp; latihan:** Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen four-coordinate F_17 representation; no reduction or security claim is made. Pemeriksaan eksak: Explicit coordinate flattening for the stated degree-two quotient-ring basis. Hasil yang diharapkan: {"ring": "F_17[x]/(x^2+1)", "module_rank": 2, "ring_degree": 2, "coefficient_vector": [1, 2, 3, 4], "ambient_F17_dimension": 4, "hardness_claimed": false}. [Bukti lokal terikat teks: B37-17D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Perbedaan ring dan module: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Jangan menyimpulkan Module rank bukan label security level atau bukti keamanan sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-17C; Pemakai: B37-17E; Orientasi: Pada B37-17E, bekal B37-17D tentang Perbedaan ring dan module menyiapkan langkah berikutnya; bawa hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-17D→B37-17E dicatat sebagai urutan pedagogis lokal: Perbedaan ring dan module ditempatkan sebelum B37-17E dalam Bab Module-LWE sebagai struktur antara; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas klaim keamanan</strong></summary>
-
-**Catatan:** B37-17E — Batas klaim keamanan: contoh exact terikat pada B37-17E-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas klaim keamanan pada Bab 17 (Module-LWE sebagai struktur antara), menyebut batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Batas klaim keamanan; • R_q^k; b=A s+e over module coordinates; • Module rank bukan label security level atau bukti keamanan sendiri (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas klaim keamanan. Dalam konteks bab, Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Tetapkan notasi R_q^k; b=A s+e over module coordinates; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]; definisikan Batas klaim keamanan dengan notasi R_q^k; b=A s+e over module coordinates; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur A rank-k module R_q^k is a k-tuple of ring elements; coordinates depend on the chosen polynomial basis pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-17E-EX, lalu periksa miskonsepsi: Module rank bukan label security level atau bukti keamanan sendiri (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-17E-EX).
-- **Contoh &amp; latihan:** Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen four-coordinate F_17 representation; no reduction or security claim is made. Pemeriksaan eksak: Explicit coordinate flattening for the stated degree-two quotient-ring basis. Hasil yang diharapkan: {"ring": "F_17[x]/(x^2+1)", "module_rank": 2, "ring_degree": 2, "coefficient_vector": [1, 2, 3, 4], "ambient_F17_dimension": 4, "hardness_claimed": false}. [Bukti lokal terikat teks: B37-17E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas klaim keamanan: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Jangan menyimpulkan Module rank bukan label security level atau bukti keamanan sendiri. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-17D; Pemakai: B37-18A; Orientasi: Pada B37-18A, bekal B37-17E tentang Batas klaim keamanan menyiapkan langkah berikutnya; bawa hipotesis Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI] tanpa memperluasnya. Catatan: Edge B37-17E→B37-18A dicatat sebagai urutan pedagogis lokal: Batas klaim keamanan ditempatkan sebelum B37-18A dalam Bab Module-LWE sebagai struktur antara; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 18: KEM sebagai antarmuka kriptografi</strong></summary>
-
-**Catatan:** Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas bab: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.
-
-<details>
-<summary><strong>A. Pasangan pk dan sk</strong></summary>
-
-**Catatan:** B37-18A — Pasangan pk dan sk: contoh exact terikat pada B37-18A-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Pasangan pk dan sk pada Bab 18 (KEM sebagai antarmuka kriptografi), menyebut batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S11]).
-- **Poin bahasan:** • Pasangan pk dan sk; • KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; • Menyamakan shared secret dengan ciphertext atau message payload (Rujukan: S1 [R07-S09], S2 [R07-S11]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Pasangan pk dan sk. Dalam konteks bab, Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Tetapkan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S11]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar; definisikan Pasangan pk dan sk dengan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S11]). 2) Gunakan relasi/prosedur KEM interface roles; the flow diagram is not an execution or a correctness proof pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-18A-EX, lalu periksa miskonsepsi: Menyamakan shared secret dengan ciphertext atau message payload (S1 [R07-S09], S2 [R07-S11]; fixture lokal B37-18A-EX).
-- **Contoh &amp; latihan:** Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code or KAT is run. Pemeriksaan eksak: Static source-code example scope (S2 [R07-S11]); not an implementation test. Hasil yang diharapkan: {"flow": ["KeyGen → (pk,sk)", "Encaps(pk) → (ct,ss)", "Decaps(sk,ct) → ss′"], "cryptographic_execution": false}. [Bukti lokal terikat teks: B37-18A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S11]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Pasangan pk dan sk: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Jangan menyimpulkan Menyamakan shared secret dengan ciphertext atau message payload. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S11]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-17E; Pemakai: B37-18B; Orientasi: Pada B37-18B, bekal B37-18A tentang Pasangan pk dan sk menyiapkan langkah berikutnya; bawa hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar tanpa memperluasnya. Catatan: Edge B37-18A→B37-18B dicatat sebagai urutan pedagogis lokal: Pasangan pk dan sk ditempatkan sebelum B37-18B dalam Bab KEM sebagai antarmuka kriptografi; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S11]). Rujukan konteks: S1 [R07-S09], S2 [R07-S11]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Encapsulation output ct</strong></summary>
-
-**Catatan:** B37-18B — Encapsulation output ct: contoh exact terikat pada B37-18B-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Encapsulation output ct pada Bab 18 (KEM sebagai antarmuka kriptografi), menyebut batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S11]).
-- **Poin bahasan:** • Encapsulation output ct; • KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; • Menyamakan shared secret dengan ciphertext atau message payload (Rujukan: S1 [R07-S09], S2 [R07-S11]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Encapsulation output ct. Dalam konteks bab, Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Tetapkan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S11]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar; definisikan Encapsulation output ct dengan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S11]). 2) Gunakan relasi/prosedur KEM interface roles; the flow diagram is not an execution or a correctness proof pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-18B-EX, lalu periksa miskonsepsi: Menyamakan shared secret dengan ciphertext atau message payload (S1 [R07-S09], S2 [R07-S11]; fixture lokal B37-18B-EX).
-- **Contoh &amp; latihan:** Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code or KAT is run. Pemeriksaan eksak: Static source-code example scope (S2 [R07-S11]); not an implementation test. Hasil yang diharapkan: {"flow": ["KeyGen → (pk,sk)", "Encaps(pk) → (ct,ss)", "Decaps(sk,ct) → ss′"], "cryptographic_execution": false}. [Bukti lokal terikat teks: B37-18B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S11]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Encapsulation output ct: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Jangan menyimpulkan Menyamakan shared secret dengan ciphertext atau message payload. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S11]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-18A; Pemakai: B37-18C; Orientasi: Pada B37-18C, bekal B37-18B tentang Encapsulation output ct menyiapkan langkah berikutnya; bawa hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar tanpa memperluasnya. Catatan: Edge B37-18B→B37-18C dicatat sebagai urutan pedagogis lokal: Encapsulation output ct ditempatkan sebelum B37-18C dalam Bab KEM sebagai antarmuka kriptografi; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S11]). Rujukan konteks: S1 [R07-S09], S2 [R07-S11]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Shared secret ss</strong></summary>
-
-**Catatan:** B37-18C — Shared secret ss: contoh exact terikat pada B37-18C-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Shared secret ss pada Bab 18 (KEM sebagai antarmuka kriptografi), menyebut batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S11]).
-- **Poin bahasan:** • Shared secret ss; • KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; • Menyamakan shared secret dengan ciphertext atau message payload (Rujukan: S1 [R07-S09], S2 [R07-S11]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Shared secret ss. Dalam konteks bab, Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Tetapkan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S11]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar; definisikan Shared secret ss dengan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S11]). 2) Gunakan relasi/prosedur KEM interface roles; the flow diagram is not an execution or a correctness proof pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-18C-EX, lalu periksa miskonsepsi: Menyamakan shared secret dengan ciphertext atau message payload (S1 [R07-S09], S2 [R07-S11]; fixture lokal B37-18C-EX).
-- **Contoh &amp; latihan:** Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code or KAT is run. Pemeriksaan eksak: Static source-code example scope (S2 [R07-S11]); not an implementation test. Hasil yang diharapkan: {"flow": ["KeyGen → (pk,sk)", "Encaps(pk) → (ct,ss)", "Decaps(sk,ct) → ss′"], "cryptographic_execution": false}. [Bukti lokal terikat teks: B37-18C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S11]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Shared secret ss: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Jangan menyimpulkan Menyamakan shared secret dengan ciphertext atau message payload. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S11]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-18B; Pemakai: B37-18D; Orientasi: Pada B37-18D, bekal B37-18C tentang Shared secret ss menyiapkan langkah berikutnya; bawa hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar tanpa memperluasnya. Catatan: Edge B37-18C→B37-18D dicatat sebagai urutan pedagogis lokal: Shared secret ss ditempatkan sebelum B37-18D dalam Bab KEM sebagai antarmuka kriptografi; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S11]). Rujukan konteks: S1 [R07-S09], S2 [R07-S11]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Decapsulation check</strong></summary>
-
-**Catatan:** B37-18D — Decapsulation check: contoh exact terikat pada B37-18D-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Decapsulation check pada Bab 18 (KEM sebagai antarmuka kriptografi), menyebut batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S11]).
-- **Poin bahasan:** • Decapsulation check; • KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; • Menyamakan shared secret dengan ciphertext atau message payload (Rujukan: S1 [R07-S09], S2 [R07-S11]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Decapsulation check. Dalam konteks bab, Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Tetapkan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S11]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar; definisikan Decapsulation check dengan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S11]). 2) Gunakan relasi/prosedur KEM interface roles; the flow diagram is not an execution or a correctness proof pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-18D-EX, lalu periksa miskonsepsi: Menyamakan shared secret dengan ciphertext atau message payload (S1 [R07-S09], S2 [R07-S11]; fixture lokal B37-18D-EX).
-- **Contoh &amp; latihan:** Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code or KAT is run. Pemeriksaan eksak: Static source-code example scope (S2 [R07-S11]); not an implementation test. Hasil yang diharapkan: {"flow": ["KeyGen → (pk,sk)", "Encaps(pk) → (ct,ss)", "Decaps(sk,ct) → ss′"], "cryptographic_execution": false}. [Bukti lokal terikat teks: B37-18D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S11]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Decapsulation check: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Jangan menyimpulkan Menyamakan shared secret dengan ciphertext atau message payload. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S11]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-18C; Pemakai: B37-18E; Orientasi: Pada B37-18E, bekal B37-18D tentang Decapsulation check menyiapkan langkah berikutnya; bawa hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar tanpa memperluasnya. Catatan: Edge B37-18D→B37-18E dicatat sebagai urutan pedagogis lokal: Decapsulation check ditempatkan sebelum B37-18E dalam Bab KEM sebagai antarmuka kriptografi; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S11]). Rujukan konteks: S1 [R07-S09], S2 [R07-S11]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Beda KEM dan signature</strong></summary>
-
-**Catatan:** B37-18E — Beda KEM dan signature: contoh exact terikat pada B37-18E-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Beda KEM dan signature pada Bab 18 (KEM sebagai antarmuka kriptografi), menyebut batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S11]).
-- **Poin bahasan:** • Beda KEM dan signature; • KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; • Menyamakan shared secret dengan ciphertext atau message payload (Rujukan: S1 [R07-S09], S2 [R07-S11]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Beda KEM dan signature. Dalam konteks bab, Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Tetapkan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S11]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar; definisikan Beda KEM dan signature dengan notasi KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S11]). 2) Gunakan relasi/prosedur KEM interface roles; the flow diagram is not an execution or a correctness proof pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-18E-EX, lalu periksa miskonsepsi: Menyamakan shared secret dengan ciphertext atau message payload (S1 [R07-S09], S2 [R07-S11]; fixture lokal B37-18E-EX).
-- **Contoh &amp; latihan:** Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code or KAT is run. Pemeriksaan eksak: Static source-code example scope (S2 [R07-S11]); not an implementation test. Hasil yang diharapkan: {"flow": ["KeyGen → (pk,sk)", "Encaps(pk) → (ct,ss)", "Decaps(sk,ct) → ss′"], "cryptographic_execution": false}. [Bukti lokal terikat teks: B37-18E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S11]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Beda KEM dan signature: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Jangan menyimpulkan Menyamakan shared secret dengan ciphertext atau message payload. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S11]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-18D; Pemakai: B37-19A; Orientasi: Pada B37-19A, bekal B37-18E tentang Beda KEM dan signature menyiapkan langkah berikutnya; bawa hipotesis KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar tanpa memperluasnya. Catatan: Edge B37-18E→B37-19A dicatat sebagai urutan pedagogis lokal: Beda KEM dan signature ditempatkan sebelum B37-19A dalam Bab KEM sebagai antarmuka kriptografi; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S11]). Rujukan konteks: S1 [R07-S09], S2 [R07-S11]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 19: ML-KEM dan identitas FIPS 203</strong></summary>
-
-**Catatan:** Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas bab: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.
-
-<details>
-<summary><strong>A. Nama ML-KEM</strong></summary>
-
-**Catatan:** B37-19A — Nama ML-KEM: contoh exact terikat pada B37-19A-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Nama ML-KEM pada Bab 19 (ML-KEM dan identitas FIPS 203), menyebut batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S10]).
-- **Poin bahasan:** • Nama ML-KEM; • ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; • Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (Rujukan: S1 [R07-S09], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Nama ML-KEM. Dalam konteks bab, Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Tetapkan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap; definisikan Nama ML-KEM dengan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S10]). 2) Gunakan relasi/prosedur Record the identifier and metadata labels; metadata alone is not a proof or full standard review pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-19A-EX, lalu periksa miskonsepsi: Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (S1 [R07-S09], S2 [R07-S10]; fixture lokal B37-19A-EX).
-- **Contoh &amp; latihan:** Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is not reproduced here. Pemeriksaan eksak: Metadata cross-check (S2 [R07-S10]) and source limits (S1 [R07-S09]); no validation vector is executed. Hasil yang diharapkan: {"standard_identifier": "FIPS 203", "algorithm_label": "ML-KEM", "parameter_set_labels": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "standard_pdf_read": false, "security_proof_claimed": false}. [Bukti lokal terikat teks: B37-19A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Nama ML-KEM: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Jangan menyimpulkan Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-18E; Pemakai: B37-19B; Orientasi: Pada B37-19B, bekal B37-19A tentang Nama ML-KEM menyiapkan langkah berikutnya; bawa hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap tanpa memperluasnya. Catatan: Edge B37-19A→B37-19B dicatat sebagai urutan pedagogis lokal: Nama ML-KEM ditempatkan sebelum B37-19B dalam Bab ML-KEM dan identitas FIPS 203; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S10]). Rujukan konteks: S1 [R07-S09], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. FIPS203 identifier</strong></summary>
-
-**Catatan:** B37-19B — FIPS203 identifier: contoh exact terikat pada B37-19B-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak FIPS203 identifier pada Bab 19 (ML-KEM dan identitas FIPS 203), menyebut batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S10]).
-- **Poin bahasan:** • FIPS203 identifier; • ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; • Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (Rujukan: S1 [R07-S09], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: FIPS203 identifier. Dalam konteks bab, Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Tetapkan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap; definisikan FIPS203 identifier dengan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S10]). 2) Gunakan relasi/prosedur Record the identifier and metadata labels; metadata alone is not a proof or full standard review pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-19B-EX, lalu periksa miskonsepsi: Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (S1 [R07-S09], S2 [R07-S10]; fixture lokal B37-19B-EX).
-- **Contoh &amp; latihan:** Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is not reproduced here. Pemeriksaan eksak: Metadata cross-check (S2 [R07-S10]) and source limits (S1 [R07-S09]); no validation vector is executed. Hasil yang diharapkan: {"standard_identifier": "FIPS 203", "algorithm_label": "ML-KEM", "parameter_set_labels": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "standard_pdf_read": false, "security_proof_claimed": false}. [Bukti lokal terikat teks: B37-19B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk FIPS203 identifier: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Jangan menyimpulkan Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-19A; Pemakai: B37-19C; Orientasi: Pada B37-19C, bekal B37-19B tentang FIPS203 identifier menyiapkan langkah berikutnya; bawa hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap tanpa memperluasnya. Catatan: Edge B37-19B→B37-19C dicatat sebagai urutan pedagogis lokal: FIPS203 identifier ditempatkan sebelum B37-19C dalam Bab ML-KEM dan identitas FIPS 203; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S10]). Rujukan konteks: S1 [R07-S09], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Parameter-set labels</strong></summary>
-
-**Catatan:** B37-19C — Parameter-set labels: contoh exact terikat pada B37-19C-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Parameter-set labels pada Bab 19 (ML-KEM dan identitas FIPS 203), menyebut batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S10]).
-- **Poin bahasan:** • Parameter-set labels; • ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; • Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (Rujukan: S1 [R07-S09], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Parameter-set labels. Dalam konteks bab, Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Tetapkan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap; definisikan Parameter-set labels dengan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S10]). 2) Gunakan relasi/prosedur Record the identifier and metadata labels; metadata alone is not a proof or full standard review pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-19C-EX, lalu periksa miskonsepsi: Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (S1 [R07-S09], S2 [R07-S10]; fixture lokal B37-19C-EX).
-- **Contoh &amp; latihan:** Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is not reproduced here. Pemeriksaan eksak: Metadata cross-check (S2 [R07-S10]) and source limits (S1 [R07-S09]); no validation vector is executed. Hasil yang diharapkan: {"standard_identifier": "FIPS 203", "algorithm_label": "ML-KEM", "parameter_set_labels": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "standard_pdf_read": false, "security_proof_claimed": false}. [Bukti lokal terikat teks: B37-19C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Parameter-set labels: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Jangan menyimpulkan Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-19B; Pemakai: B37-19D; Orientasi: Pada B37-19D, bekal B37-19C tentang Parameter-set labels menyiapkan langkah berikutnya; bawa hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap tanpa memperluasnya. Catatan: Edge B37-19C→B37-19D dicatat sebagai urutan pedagogis lokal: Parameter-set labels ditempatkan sebelum B37-19D dalam Bab ML-KEM dan identitas FIPS 203; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S10]). Rujukan konteks: S1 [R07-S09], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Metadata versus standard text</strong></summary>
-
-**Catatan:** B37-19D — Metadata versus standard text: contoh exact terikat pada B37-19D-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Metadata versus standard text pada Bab 19 (ML-KEM dan identitas FIPS 203), menyebut batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S10]).
-- **Poin bahasan:** • Metadata versus standard text; • ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; • Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (Rujukan: S1 [R07-S09], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Metadata versus standard text. Dalam konteks bab, Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Tetapkan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap; definisikan Metadata versus standard text dengan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S10]). 2) Gunakan relasi/prosedur Record the identifier and metadata labels; metadata alone is not a proof or full standard review pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-19D-EX, lalu periksa miskonsepsi: Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (S1 [R07-S09], S2 [R07-S10]; fixture lokal B37-19D-EX).
-- **Contoh &amp; latihan:** Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is not reproduced here. Pemeriksaan eksak: Metadata cross-check (S2 [R07-S10]) and source limits (S1 [R07-S09]); no validation vector is executed. Hasil yang diharapkan: {"standard_identifier": "FIPS 203", "algorithm_label": "ML-KEM", "parameter_set_labels": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "standard_pdf_read": false, "security_proof_claimed": false}. [Bukti lokal terikat teks: B37-19D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Metadata versus standard text: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Jangan menyimpulkan Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-19C; Pemakai: B37-19E; Orientasi: Pada B37-19E, bekal B37-19D tentang Metadata versus standard text menyiapkan langkah berikutnya; bawa hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap tanpa memperluasnya. Catatan: Edge B37-19D→B37-19E dicatat sebagai urutan pedagogis lokal: Metadata versus standard text ditempatkan sebelum B37-19E dalam Bab ML-KEM dan identitas FIPS 203; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S10]). Rujukan konteks: S1 [R07-S09], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Batas klaim status</strong></summary>
-
-**Catatan:** B37-19E — Batas klaim status: contoh exact terikat pada B37-19E-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Batas klaim status pada Bab 19 (ML-KEM dan identitas FIPS 203), menyebut batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap dan membatasi simpulan pada konteks yang diuji (S1 [R07-S09], S2 [R07-S10]).
-- **Poin bahasan:** • Batas klaim status; • ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; • Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (Rujukan: S1 [R07-S09], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas klaim status. Dalam konteks bab, Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Tetapkan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S09], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap; definisikan Batas klaim status dengan notasi ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S09], S2 [R07-S10]). 2) Gunakan relasi/prosedur Record the identifier and metadata labels; metadata alone is not a proof or full standard review pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-19E-EX, lalu periksa miskonsepsi: Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya (S1 [R07-S09], S2 [R07-S10]; fixture lokal B37-19E-EX).
-- **Contoh &amp; latihan:** Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is not reproduced here. Pemeriksaan eksak: Metadata cross-check (S2 [R07-S10]) and source limits (S1 [R07-S09]); no validation vector is executed. Hasil yang diharapkan: {"standard_identifier": "FIPS 203", "algorithm_label": "ML-KEM", "parameter_set_labels": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "standard_pdf_read": false, "security_proof_claimed": false}. [Bukti lokal terikat teks: B37-19E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S09], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas klaim status: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Jangan menyimpulkan Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S09], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-19D; Pemakai: B37-20A; Orientasi: Pada B37-20A, bekal B37-19E tentang Batas klaim status menyiapkan langkah berikutnya; bawa hipotesis PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap tanpa memperluasnya. Catatan: Edge B37-19E→B37-20A dicatat sebagai urutan pedagogis lokal: Batas klaim status ditempatkan sebelum B37-20A dalam Bab ML-KEM dan identitas FIPS 203; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S09], S2 [R07-S10]). Rujukan konteks: S1 [R07-S09], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 20: Kebenaran Dekripsi dan Batas Derau</strong></summary>
-
-**Catatan:** Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas bab: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.
-
-<details>
-<summary><strong>A. Error term dalam ciphertext</strong></summary>
-
-**Catatan:** B37-20A — Error term dalam ciphertext: contoh exact terikat pada B37-20A-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Error term dalam ciphertext pada Bab 20 (Kebenaran Dekripsi dan Batas Derau), menyebut batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Error term dalam ciphertext; • Correctness condition depends on construction and bounded-noise inequality; • Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Error term dalam ciphertext. Dalam konteks bab, Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Tetapkan notasi Correctness condition depends on construction and bounded-noise inequality; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE; definisikan Error term dalam ciphertext dengan notasi Correctness condition depends on construction and bounded-noise inequality; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur In a toy nearest-center model, unique decoding requires the perturbation to stay strictly within half the center separation pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-20A-EX, lalu periksa miskonsepsi: Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-20A-EX).
-- **Contoh &amp; latihan:** Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties at [4,4]. This is not ML-KEM decryption. Pemeriksaan eksak: Exact cyclic-distance comparison on two residues; ML-KEM correctness details remain [PERLU VERIFIKASI]. Hasil yang diharapkan: {"q": 17, "toy_centers": [0, 8], "noise_3_received": 3, "distances_noise_3": [3, 5], "noise_3_unique_nearest": true, "noise_4_received": 4, "distances_noise_4": [4, 4], "noise_4_tie": true, "actual_ML_KEM": false}. [Bukti lokal terikat teks: B37-20A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Error term dalam ciphertext: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Jangan menyimpulkan Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-19E; Pemakai: B37-20B; Orientasi: Pada B37-20B, bekal B37-20A tentang Error term dalam ciphertext menyiapkan langkah berikutnya; bawa hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE tanpa memperluasnya. Catatan: Edge B37-20A→B37-20B dicatat sebagai urutan pedagogis lokal: Error term dalam ciphertext ditempatkan sebelum B37-20B dalam Bab Kebenaran Dekripsi dan Batas Derau; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Batas noise yang dibutuhkan</strong></summary>
-
-**Catatan:** B37-20B — Batas noise yang dibutuhkan: contoh exact terikat pada B37-20B-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Batas noise yang dibutuhkan pada Bab 20 (Kebenaran Dekripsi dan Batas Derau), menyebut batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Batas noise yang dibutuhkan; • Correctness condition depends on construction and bounded-noise inequality; • Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Batas noise yang dibutuhkan. Dalam konteks bab, Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Tetapkan notasi Correctness condition depends on construction and bounded-noise inequality; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE; definisikan Batas noise yang dibutuhkan dengan notasi Correctness condition depends on construction and bounded-noise inequality; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur In a toy nearest-center model, unique decoding requires the perturbation to stay strictly within half the center separation pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-20B-EX, lalu periksa miskonsepsi: Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-20B-EX).
-- **Contoh &amp; latihan:** Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties at [4,4]. This is not ML-KEM decryption. Pemeriksaan eksak: Exact cyclic-distance comparison on two residues; ML-KEM correctness details remain [PERLU VERIFIKASI]. Hasil yang diharapkan: {"q": 17, "toy_centers": [0, 8], "noise_3_received": 3, "distances_noise_3": [3, 5], "noise_3_unique_nearest": true, "noise_4_received": 4, "distances_noise_4": [4, 4], "noise_4_tie": true, "actual_ML_KEM": false}. [Bukti lokal terikat teks: B37-20B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Batas noise yang dibutuhkan: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Jangan menyimpulkan Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-20A; Pemakai: B37-20C; Orientasi: Pada B37-20C, bekal B37-20B tentang Batas noise yang dibutuhkan menyiapkan langkah berikutnya; bawa hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE tanpa memperluasnya. Catatan: Edge B37-20B→B37-20C dicatat sebagai urutan pedagogis lokal: Batas noise yang dibutuhkan ditempatkan sebelum B37-20C dalam Bab Kebenaran Dekripsi dan Batas Derau; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Correctness inequality</strong></summary>
-
-**Catatan:** B37-20C — Correctness inequality: contoh exact terikat pada B37-20C-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Correctness inequality pada Bab 20 (Kebenaran Dekripsi dan Batas Derau), menyebut batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Correctness inequality; • Correctness condition depends on construction and bounded-noise inequality; • Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Correctness inequality. Dalam konteks bab, Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Tetapkan notasi Correctness condition depends on construction and bounded-noise inequality; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE; definisikan Correctness inequality dengan notasi Correctness condition depends on construction and bounded-noise inequality; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur In a toy nearest-center model, unique decoding requires the perturbation to stay strictly within half the center separation pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-20C-EX, lalu periksa miskonsepsi: Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-20C-EX).
-- **Contoh &amp; latihan:** Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties at [4,4]. This is not ML-KEM decryption. Pemeriksaan eksak: Exact cyclic-distance comparison on two residues; ML-KEM correctness details remain [PERLU VERIFIKASI]. Hasil yang diharapkan: {"q": 17, "toy_centers": [0, 8], "noise_3_received": 3, "distances_noise_3": [3, 5], "noise_3_unique_nearest": true, "noise_4_received": 4, "distances_noise_4": [4, 4], "noise_4_tie": true, "actual_ML_KEM": false}. [Bukti lokal terikat teks: B37-20C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Correctness inequality: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Jangan menyimpulkan Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-20B; Pemakai: B37-20D; Orientasi: Pada B37-20D, bekal B37-20C tentang Correctness inequality menyiapkan langkah berikutnya; bawa hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE tanpa memperluasnya. Catatan: Edge B37-20C→B37-20D dicatat sebagai urutan pedagogis lokal: Correctness inequality ditempatkan sebelum B37-20D dalam Bab Kebenaran Dekripsi dan Batas Derau; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Pemisahan toy dan ML-KEM</strong></summary>
-
-**Catatan:** B37-20D — Pemisahan toy dan ML-KEM: contoh exact terikat pada B37-20D-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Pemisahan toy dan ML-KEM pada Bab 20 (Kebenaran Dekripsi dan Batas Derau), menyebut batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Pemisahan toy dan ML-KEM; • Correctness condition depends on construction and bounded-noise inequality; • Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Pemisahan toy dan ML-KEM. Dalam konteks bab, Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Tetapkan notasi Correctness condition depends on construction and bounded-noise inequality; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE; definisikan Pemisahan toy dan ML-KEM dengan notasi Correctness condition depends on construction and bounded-noise inequality; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur In a toy nearest-center model, unique decoding requires the perturbation to stay strictly within half the center separation pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-20D-EX, lalu periksa miskonsepsi: Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-20D-EX).
-- **Contoh &amp; latihan:** Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties at [4,4]. This is not ML-KEM decryption. Pemeriksaan eksak: Exact cyclic-distance comparison on two residues; ML-KEM correctness details remain [PERLU VERIFIKASI]. Hasil yang diharapkan: {"q": 17, "toy_centers": [0, 8], "noise_3_received": 3, "distances_noise_3": [3, 5], "noise_3_unique_nearest": true, "noise_4_received": 4, "distances_noise_4": [4, 4], "noise_4_tie": true, "actual_ML_KEM": false}. [Bukti lokal terikat teks: B37-20D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Pemisahan toy dan ML-KEM: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Jangan menyimpulkan Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-20C; Pemakai: B37-20E; Orientasi: Pada B37-20E, bekal B37-20D tentang Pemisahan toy dan ML-KEM menyiapkan langkah berikutnya; bawa hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE tanpa memperluasnya. Catatan: Edge B37-20D→B37-20E dicatat sebagai urutan pedagogis lokal: Pemisahan toy dan ML-KEM ditempatkan sebelum B37-20E dalam Bab Kebenaran Dekripsi dan Batas Derau; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Perlunya verifikasi standar</strong></summary>
-
-**Catatan:** B37-20E — Perlunya verifikasi standar: contoh exact terikat pada B37-20E-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Perlunya verifikasi standar pada Bab 20 (Kebenaran Dekripsi dan Batas Derau), menyebut batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE dan membatasi simpulan pada konteks yang diuji (S1 [R07-S07], S2 [R07-S09]).
-- **Poin bahasan:** • Perlunya verifikasi standar; • Correctness condition depends on construction and bounded-noise inequality; • Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (Rujukan: S1 [R07-S07], S2 [R07-S09]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Perlunya verifikasi standar. Dalam konteks bab, Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Tetapkan notasi Correctness condition depends on construction and bounded-noise inequality; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S07], S2 [R07-S09]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE; definisikan Perlunya verifikasi standar dengan notasi Correctness condition depends on construction and bounded-noise inequality; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S07], S2 [R07-S09]). 2) Gunakan relasi/prosedur In a toy nearest-center model, unique decoding requires the perturbation to stay strictly within half the center separation pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-20E-EX, lalu periksa miskonsepsi: Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar (S1 [R07-S07], S2 [R07-S09]; fixture lokal B37-20E-EX).
-- **Contoh &amp; latihan:** Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties at [4,4]. This is not ML-KEM decryption. Pemeriksaan eksak: Exact cyclic-distance comparison on two residues; ML-KEM correctness details remain [PERLU VERIFIKASI]. Hasil yang diharapkan: {"q": 17, "toy_centers": [0, 8], "noise_3_received": 3, "distances_noise_3": [3, 5], "noise_3_unique_nearest": true, "noise_4_received": 4, "distances_noise_4": [4, 4], "noise_4_tie": true, "actual_ML_KEM": false}. [Bukti lokal terikat teks: B37-20E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S07], S2 [R07-S09]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Perlunya verifikasi standar: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Jangan menyimpulkan Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S07], S2 [R07-S09]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-20D; Pemakai: B37-21A; Orientasi: Pada B37-21A, bekal B37-20E tentang Perlunya verifikasi standar menyiapkan langkah berikutnya; bawa hipotesis Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE tanpa memperluasnya. Catatan: Edge B37-20E→B37-21A dicatat sebagai urutan pedagogis lokal: Perlunya verifikasi standar ditempatkan sebelum B37-21A dalam Bab Kebenaran Dekripsi dan Batas Derau; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S07], S2 [R07-S09]). Rujukan konteks: S1 [R07-S07], S2 [R07-S09]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Bab 21: Batas keamanan dan parameter</strong></summary>
-
-**Catatan:** Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas bab: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.
-
-<details>
-<summary><strong>A. Input estimator</strong></summary>
-
-**Catatan:** B37-21A — Input estimator: contoh exact terikat pada B37-21A-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengidentifikasi dan menuliskan notasi untuk Input estimator pada Bab 21 (Batas keamanan dan parameter), menyebut batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S10]).
-- **Poin bahasan:** • Input estimator; • Estimated cost depends on q,n,m,β,norm and attack model; • Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (Rujukan: S1 [R07-S08], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Input estimator. Dalam konteks bab, Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Tetapkan notasi Estimated cost depends on q,n,m,β,norm and attack model; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi; definisikan Input estimator dengan notasi Estimated cost depends on q,n,m,β,norm and attack model; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S10]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-21A-EX, lalu periksa miskonsepsi: Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (S1 [R07-S08], S2 [R07-S10]; fixture lokal B37-21A-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], S2 [R07-S10]); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-21A-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Input estimator: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Jangan menyimpulkan Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-20E; Pemakai: B37-21B; Orientasi: Pada B37-21B, bekal B37-21A tentang Input estimator menyiapkan langkah berikutnya; bawa hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi tanpa memperluasnya. Catatan: Edge B37-21A→B37-21B dicatat sebagai urutan pedagogis lokal: Input estimator ditempatkan sebelum B37-21B dalam Bab Batas keamanan dan parameter; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S10]). Rujukan konteks: S1 [R07-S08], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>B. Model attack</strong></summary>
-
-**Catatan:** B37-21B — Model attack: contoh exact terikat pada B37-21B-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung secara eksak Model attack pada Bab 21 (Batas keamanan dan parameter), menyebut batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S10]).
-- **Poin bahasan:** • Model attack; • Estimated cost depends on q,n,m,β,norm and attack model; • Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (Rujukan: S1 [R07-S08], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Model attack. Dalam konteks bab, Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Tetapkan notasi Estimated cost depends on q,n,m,β,norm and attack model; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi; definisikan Model attack dengan notasi Estimated cost depends on q,n,m,β,norm and attack model; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S10]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-21B-EX, lalu periksa miskonsepsi: Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (S1 [R07-S08], S2 [R07-S10]; fixture lokal B37-21B-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], S2 [R07-S10]); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-21B-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Model attack: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Jangan menyimpulkan Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-21A; Pemakai: B37-21C; Orientasi: Pada B37-21C, bekal B37-21B tentang Model attack menyiapkan langkah berikutnya; bawa hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi tanpa memperluasnya. Catatan: Edge B37-21B→B37-21C dicatat sebagai urutan pedagogis lokal: Model attack ditempatkan sebelum B37-21C dalam Bab Batas keamanan dan parameter; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S10]). Rujukan konteks: S1 [R07-S08], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>C. Heuristic versus proof</strong></summary>
-
-**Catatan:** B37-21C — Heuristic versus proof: contoh exact terikat pada B37-21C-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi sertifikat untuk Heuristic versus proof pada Bab 21 (Batas keamanan dan parameter), menyebut batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S10]).
-- **Poin bahasan:** • Heuristic versus proof; • Estimated cost depends on q,n,m,β,norm and attack model; • Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (Rujukan: S1 [R07-S08], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Heuristic versus proof. Dalam konteks bab, Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Tetapkan notasi Estimated cost depends on q,n,m,β,norm and attack model; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi; definisikan Heuristic versus proof dengan notasi Estimated cost depends on q,n,m,β,norm and attack model; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S10]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-21C-EX, lalu periksa miskonsepsi: Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (S1 [R07-S08], S2 [R07-S10]; fixture lokal B37-21C-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], S2 [R07-S10]); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-21C-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Heuristic versus proof: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Jangan menyimpulkan Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-21B; Pemakai: B37-21D; Orientasi: Pada B37-21D, bekal B37-21C tentang Heuristic versus proof menyiapkan langkah berikutnya; bawa hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi tanpa memperluasnya. Catatan: Edge B37-21C→B37-21D dicatat sebagai urutan pedagogis lokal: Heuristic versus proof ditempatkan sebelum B37-21D dalam Bab Batas keamanan dan parameter; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S10]). Rujukan konteks: S1 [R07-S08], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>D. Metadata parameter set</strong></summary>
-
-**Catatan:** B37-21D — Metadata parameter set: contoh exact terikat pada B37-21D-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan batas berlaku pada Metadata parameter set pada Bab 21 (Batas keamanan dan parameter), menyebut batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S10]).
-- **Poin bahasan:** • Metadata parameter set; • Estimated cost depends on q,n,m,β,norm and attack model; • Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (Rujukan: S1 [R07-S08], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Metadata parameter set. Dalam konteks bab, Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Tetapkan notasi Estimated cost depends on q,n,m,β,norm and attack model; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi; definisikan Metadata parameter set dengan notasi Estimated cost depends on q,n,m,β,norm and attack model; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S10]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-21D-EX, lalu periksa miskonsepsi: Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (S1 [R07-S08], S2 [R07-S10]; fixture lokal B37-21D-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], S2 [R07-S10]); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-21D-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Metadata parameter set: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Jangan menyimpulkan Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-21C; Pemakai: B37-21E; Orientasi: Pada B37-21E, bekal B37-21D tentang Metadata parameter set menyiapkan langkah berikutnya; bawa hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi tanpa memperluasnya. Catatan: Edge B37-21D→B37-21E dicatat sebagai urutan pedagogis lokal: Metadata parameter set ditempatkan sebelum B37-21E dalam Bab Batas keamanan dan parameter; prasyarat logis dan kelengkapan dependensi tidak diklaim (S1 [R07-S08], S2 [R07-S10]). Rujukan konteks: S1 [R07-S08], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
-</details>
-
-<details>
-<summary><strong>E. Klaim produksi yang dihindari</strong></summary>
-
-**Catatan:** B37-21E — Klaim produksi yang dihindari: contoh exact terikat pada B37-21E-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengintegrasikan langkah sebelumnya ke dalam Klaim produksi yang dihindari pada Bab 21 (Batas keamanan dan parameter), menyebut batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi dan membatasi simpulan pada konteks yang diuji (S1 [R07-S08], S2 [R07-S10]).
-- **Poin bahasan:** • Klaim produksi yang dihindari; • Estimated cost depends on q,n,m,β,norm and attack model; • Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (Rujukan: S1 [R07-S08], S2 [R07-S10]).
-- **Definisi &amp; notasi:** Fokus definisi subbab: Klaim produksi yang dihindari. Dalam konteks bab, Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Tetapkan notasi Estimated cost depends on q,n,m,β,norm and attack model; gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya (S1 [R07-S08], S2 [R07-S10]).
-- **Rumus &amp; prosedur:** 1) Tetapkan domain serta batas/hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi; definisikan Klaim produksi yang dihindari dengan notasi Estimated cost depends on q,n,m,β,norm and attack model; catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber (S1 [R07-S08], S2 [R07-S10]). 2) Gunakan relasi/prosedur Parameter labels and heuristic estimator inputs do not by themselves establish a security level pada data contoh; hitung atau verifikasi hasil, bandingkan dengan bukti lokal B37-21E-EX, lalu periksa miskonsepsi: Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin (S1 [R07-S08], S2 [R07-S10]; fixture lokal B37-21E-EX).
-- **Contoh &amp; latihan:** Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security level is supplied. Pemeriksaan eksak: Source-scope separation (S1 [R07-S08], S2 [R07-S10]); no estimator is run and no security claim is made. Hasil yang diharapkan: {"parameter_set_metadata_available": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"], "estimator_executed": false, "security_bits_reported": false, "heuristic_model_is_a_proof": false, "production_parameter_recommended": false}. [Bukti lokal terikat teks: B37-21E-EX]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, dan nyatakan apakah hipotesis bab tetap terpenuhi (S1 [R07-S08], S2 [R07-S10]).
-- **Batas &amp; asumsi:** Batas &amp; asumsi untuk Klaim produksi yang dihindari: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Jangan menyimpulkan Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin. Dukungan sumber terbatas pada bagian yang dibaca (S1 [R07-S08], S2 [R07-S10]); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].
-- **Keterkaitan:** Alat: B37-21D; Pemakai: —; Orientasi: Pada akhir jalur Buku 37, bekal B37-21E tentang Klaim produksi yang dihindari menyiapkan langkah berikutnya; bawa hipotesis Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi tanpa memperluasnya. Catatan: Tidak ada edge keluar dari B37-21E: ini unit terakhir pada jalur Buku 37; tidak menambahkan pemakai hipotetis. Rujukan konteks: S1 [R07-S08], S2 [R07-S10]. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.
-
+<h1>Kriptografi Pasca-Kuantum Berbasis Kisi: SIS, LWE, dan Kandidat Modern</h1>
+
+<h2>Daftar Bab Buku 37</h2>
+
+<details>
+<summary><h2>Bab 1: Lattice Euclidean sebagai integer span</h2></summary>
+<p><strong>Catatan:</strong> Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas bab: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.</p>
+<details>
+<summary><h3>A. Integer coefficients</h3></summary>
+<p><strong>Catatan:</strong> B37-01A — Integer coefficients: contoh exact terikat pada B37-01A-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Integer coefficients.</p>
+<h4>Poin bahasan</h4>
+  <p>• Integer coefficients; • besaran yang diperiksa pada data bab: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Integer coefficients adalah subbab yang memeriksa integer coefficients dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Integer coefficients; besaran keluaran yang diamati ialah det_B.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: B=[[2,1],[0,1]], z=[1, 1]: Bz=[3, 1], |det B|=2, ||Bz||_2^2=10. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean norm. [Bukti lokal terikat teks: B37-01A-EX]. Latihan terhitung: untuk B yang sama pada contoh, ambil z=(2,1); hitung Bz dan norma kuadratnya. Kunci: Bz=(5,1), ||Bz||²=26. Latihan terhitung: untuk B yang sama pada contoh, ambil z=(2,1); hitung Bz dan norma kuadratnya. Kunci: Bz=(5,1), ||Bz||²=26. Besaran kedua yang diperiksa pada bab ini ialah Bz, bernilai [3, 1] pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci [3, 1].</p>
+<h4>Batas Cakupan</h4>
+  <p>Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Jangan menganggap kombinasi berkoefisien real sama dengan integer span; koefisien real menghasilkan span real.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: —; Pemakai: B37-01B; bekal khas: Integer coefficients.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Basis matrix B</h3></summary>
+<p><strong>Catatan:</strong> B37-01B — Basis matrix B: contoh exact terikat pada B37-01B-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Basis matrix B.</p>
+<h4>Poin bahasan</h4>
+  <p>• Basis matrix B; • keluaran data bab yang ditanyakan: Bz.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji basis matrix B memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Basis matrix B, relasi bab menghasilkan besaran Bz yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, Bz bernilai [3, 1]. Sebagai latihan, hitunglah Bz dari data itu; kunci [3, 1]. Fokusnya ialah Basis matrix B. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[1, 1]: Bz=[3, 1], |det B|=2, ||Bz||_2^2=10. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Terakhir, hitung pula norm_squared dari data bab; hasilnya 10 dan berfungsi sebagai kunci pembeda subbab ini.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Basis matrix B; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-01A; Pemakai: B37-01C; bekal: Basis matrix B. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Titik lattice</h3></summary>
+<p><strong>Catatan:</strong> B37-01C — Titik lattice: contoh exact terikat pada B37-01C-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Titik lattice.</p>
+<h4>Poin bahasan</h4>
+  <p>• Titik lattice; • besaran terhitung yang diamati: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah titik lattice; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Titik lattice; besaran keluaran yang diamati ialah det_B.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran det_B pada data bab adalah 2. Hitung sebagai latihan dan cocokkan dengan kunci 2; subbab ini membacanya dari sudut Titik lattice. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[1, 1]: Bz=[3, 1], |det B|=2, ||Bz||_2^2=10. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Titik lattice; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-01B; Pemakai: B37-01D; bekal: Titik lattice. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Pembedaan span real</h3></summary>
+<p><strong>Catatan:</strong> B37-01D — Pembedaan span real: contoh exact terikat pada B37-01D-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Pembedaan span real.</p>
+<h4>Poin bahasan</h4>
+  <p>• Pembedaan span real; • besaran yang diperiksa pada data bab: norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji pembedaan span real memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Pembedaan span real; besaran keluaran yang diamati ialah norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan norm_squared pada data contoh bab. Kunci: 10. Penekanannya terletak pada Pembedaan span real, bukan pada penggantian data. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[1, 1]: Bz=[3, 1], |det B|=2, ||Bz||_2^2=10. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Pembedaan span real.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-01C; Pemakai: B37-01E; bekal: Pembedaan span real. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Contoh Z^2</h3></summary>
+<p><strong>Catatan:</strong> B37-01E — Contoh Z^2: contoh exact terikat pada B37-01E-EX; fokusnya Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear. Batas kasus: Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Contoh Z^2.</p>
+<h4>Poin bahasan</h4>
+  <p>• Contoh Z^2; • besaran yang diperiksa pada data bab: z.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji contoh Z^2 memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Contoh Z^2, relasi bab diamati keluarannya melalui z.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: z. Pada contoh bab nilainya [1, 1] — hitunglah sebagai latihan, kunci [1, 1]. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[1, 1]: Bz=[3, 1], |det B|=2, ||Bz||_2^2=10. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Pertanyaan khas penutup subbab ini menyangkut det_B, terhitung 2 pada data bab — kunci: 2.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Contoh Z^2; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-01D; Pemakai: B37-02A; bekal: Contoh Z^2. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Basis dan representasi lattice</h2></summary>
+<p><strong>Catatan:</strong> Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas bab: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.</p>
+<details>
+<summary><h3>A. Kolom basis</h3></summary>
+<p><strong>Catatan:</strong> B37-02A — Kolom basis: contoh exact terikat pada B37-02A-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Kolom basis.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kolom basis; • besaran yang diperiksa pada data bab: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Kolom basis adalah subbab yang memeriksa kolom basis dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Kolom basis; besaran keluaran yang diamati ialah det_B.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Soal pembuka bab "Basis dan representasi lattice": pada data terhitung bab ini diketahui z=[2, 1]. Tentukan norm_squared. Jawaban: 26. Soal ini menjadi pintu masuk Kolom basis dan data lengkapnya dikerjakan pada subbab-subbab berikutnya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Jangan menyimpulkan Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice. (S1 , S2 , S3 )</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-01E; Pemakai: B37-02B; bekal khas: Kolom basis.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Koordinat integer</h3></summary>
+<p><strong>Catatan:</strong> B37-02B — Koordinat integer: contoh exact terikat pada B37-02B-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Koordinat integer.</p>
+<h4>Poin bahasan</h4>
+  <p>• Koordinat integer; • pada data bab, yang diperiksa ialah Bz.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Koordinat integer adalah subbab yang memeriksa koordinat integer dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Koordinat integer; besaran keluaran yang diamati ialah Bz.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui Bz, yang bernilai [5, 1]; latihan meminta pembaca memverifikasi angka itu dari data, kunci [5, 1]. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[2, 1]: Bz=[5, 1], |det B|=2, ||Bz||_2^2=26. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Satu hal lagi yang hanya ditanyakan di sini: nilai det_B pada data bab, yaitu 2 (kunci).</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Koordinat integer: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-02A; Pemakai: B37-02C; bekal: Koordinat integer. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Transformasi unimodular</h3></summary>
+<p><strong>Catatan:</strong> B37-02C — Transformasi unimodular: contoh exact terikat pada B37-02C-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Transformasi unimodular.</p>
+<h4>Poin bahasan</h4>
+  <p>• Transformasi unimodular; • besaran yang diperiksa pada data bab: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: transformasi unimodular, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: det_B, dalam rangka Transformasi unimodular.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, det_B bernilai 2. Sebagai latihan, hitunglah det_B dari data itu; kunci 2. Fokusnya ialah Transformasi unimodular. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[2, 1]: Bz=[5, 1], |det B|=2, ||Bz||_2^2=26. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Transformasi unimodular.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-02B; Pemakai: B37-02D; bekal: Transformasi unimodular. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Determinant ±1</h3></summary>
+<p><strong>Catatan:</strong> B37-02D — Determinant ±1: contoh exact terikat pada B37-02D-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Determinant ±1.</p>
+<h4>Poin bahasan</h4>
+  <p>• Determinant ±1; • pada data bab, yang diperiksa ialah norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah determinant ±1; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Determinant ±1, relasi bab diamati keluarannya melalui norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran norm_squared pada data bab adalah 26. Hitung sebagai latihan dan cocokkan dengan kunci 26; subbab ini membacanya dari sudut Determinant ±1. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[2, 1]: Bz=[5, 1], |det B|=2, ||Bz||_2^2=26. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Determinant ±1 dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-02C; Pemakai: B37-02E; bekal: Determinant ±1. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Basis buruk dan baik</h3></summary>
+<p><strong>Catatan:</strong> B37-02E — Basis buruk dan baik: contoh exact terikat pada B37-02E-EX; fokusnya Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer. Batas kasus: Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real. Rujukan: R07-S08, R07-S14, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Basis buruk dan baik.</p>
+<h4>Poin bahasan</h4>
+  <p>• Basis buruk dan baik; • pada data bab, yang diperiksa ialah z.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: basis buruk dan baik, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Basis buruk dan baik, relasi bab diamati keluarannya melalui z.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan z pada data contoh bab. Kunci: [2, 1]. Penekanannya terletak pada Basis buruk dan baik, bukan pada penggantian data. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[2, 1]: Bz=[5, 1], |det B|=2, ||Bz||_2^2=26. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Pembaca juga diminta memeriksa norm_squared; pada data bab hasilnya 26, dan angka itu menjadi kunci kedua subbab ini.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Basis buruk dan baik: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-02D; Pemakai: B37-03A; bekal: Basis buruk dan baik. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Rank, determinant, dan covolume</h2></summary>
+<p><strong>Catatan:</strong> Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas bab: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.</p>
+<details>
+<summary><h3>A. Rank basis</h3></summary>
+<p><strong>Catatan:</strong> B37-03A — Rank basis: contoh exact terikat pada B37-03A-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Rank basis.</p>
+<h4>Poin bahasan</h4>
+  <p>• Rank basis; • besaran yang diperiksa pada data bab: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Rank basis adalah subbab yang memeriksa rank basis dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Rank basis; besaran keluaran yang diamati ialah det_B.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Soal pembuka bab "Rank, determinant, dan covolume": pada data terhitung bab ini diketahui z=[3, 1]. Tentukan norm_squared. Jawaban: 50. Soal ini menjadi pintu masuk Rank basis dan data lengkapnya dikerjakan pada subbab-subbab berikutnya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Jangan menyimpulkan Volume satu cell tidak menyatakan panjang shortest vector secara sendiri.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-02E; Pemakai: B37-03B; bekal khas: Rank basis.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Fundamental parallelepiped</h3></summary>
+<p><strong>Catatan:</strong> B37-03B — Fundamental parallelepiped: contoh exact terikat pada B37-03B-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Fundamental parallelepiped.</p>
+<h4>Poin bahasan</h4>
+  <p>• Fundamental parallelepiped; • pada data bab, yang diperiksa ialah Bz.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: fundamental parallelepiped, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: Bz, dalam rangka Fundamental parallelepiped.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui Bz=[7, 1]. Latihan: peroleh kembali Bz dari data. Kunci: [7, 1]. Yang dibedakan di sini adalah Fundamental parallelepiped. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[3, 1]: Bz=[7, 1], |det B|=2, ||Bz||_2^2=50. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Fundamental parallelepiped: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-03A; Pemakai: B37-03C; bekal: Fundamental parallelepiped. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Nilai determinant</h3></summary>
+<p><strong>Catatan:</strong> B37-03C — Nilai determinant: contoh exact terikat pada B37-03C-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Nilai determinant.</p>
+<h4>Poin bahasan</h4>
+  <p>• Nilai determinant; • keluaran data bab yang ditanyakan: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini nilai determinant diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Nilai determinant dan mengamati det_B.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui det_B, yang bernilai 2; latihan meminta pembaca memverifikasi angka itu dari data, kunci 2. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[3, 1]: Bz=[7, 1], |det B|=2, ||Bz||_2^2=50. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Sebagai pembeda dari subbab pasangannya, subbab ini menanyakan norm_squared yang bernilai 50 pada data bab (kunci: 50). Satu hal lagi yang hanya ditanyakan di sini: kuadrat dari det_B pada data bab, yaitu 2²=4 (kunci).</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Nilai determinant.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-03B; Pemakai: B37-03D; bekal: Nilai determinant. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Invariansi basis</h3></summary>
+<p><strong>Catatan:</strong> B37-03D — Invariansi basis: contoh exact terikat pada B37-03D-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Invariansi basis.</p>
+<h4>Poin bahasan</h4>
+  <p>• Invariansi basis; • keluaran data bab yang ditanyakan: norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini invariansi basis diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Invariansi basis, relasi bab diamati keluarannya melalui norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, norm_squared bernilai 50. Sebagai latihan, hitunglah norm_squared dari data itu; kunci 50. Fokusnya ialah Invariansi basis. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[3, 1]: Bz=[7, 1], |det B|=2, ||Bz||_2^2=50. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Ciri latihan subbab ini terletak pada det_B: data bab memberi 2; kunci yang dicocokkan ialah 2. Pembeda latihan subbab ini: dua kali norm_squared pada data bab, terhitung 2×50=100 (kunci).</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Invariansi basis.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-03C; Pemakai: B37-03E; bekal: Invariansi basis. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Beda volume dan shortest vector</h3></summary>
+<p><strong>Catatan:</strong> B37-03E — Beda volume dan shortest vector: contoh exact terikat pada B37-03E-EX; fokusnya Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice. Batas kasus: Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Beda volume dan shortest vector.</p>
+<h4>Poin bahasan</h4>
+  <p>• Beda volume dan shortest vector; • besaran terhitung yang diamati: z.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji beda volume dan shortest vector memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Beda volume dan shortest vector, relasi bab diamati keluarannya melalui z.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran z pada data bab adalah [3, 1]. Hitung sebagai latihan dan cocokkan dengan kunci [3, 1]; subbab ini membacanya dari sudut Beda volume dan shortest vector. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[3, 1]: Bz=[7, 1], |det B|=2, ||Bz||_2^2=50. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Beda volume dan shortest vector dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-03D; Pemakai: B37-04A; bekal: Beda volume dan shortest vector. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Norm dan vektor pendek</h2></summary>
+<p><strong>Catatan:</strong> Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas bab: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.</p>
+<details>
+<summary><h3>A. Norm Euclidean</h3></summary>
+<p><strong>Catatan:</strong> B37-04A — Norm Euclidean: contoh exact terikat pada B37-04A-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Norm Euclidean.</p>
+<h4>Poin bahasan</h4>
+  <p>• Norm Euclidean; • besaran yang diperiksa pada data bab: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Norm Euclidean adalah subbab yang memeriksa norm Euclidean dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Norm Euclidean; besaran keluaran yang diamati ialah det_B.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Soal pembuka bab "Norm dan vektor pendek": pada data terhitung bab ini diketahui z=[4, 1]. Tentukan norm_squared. Jawaban: 82. Soal ini menjadi pintu masuk Norm Euclidean dan data lengkapnya dikerjakan pada subbab-subbab berikutnya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Jangan menyimpulkan Menghilangkan syarat nonzero atau bound β mengubah problem SIS.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-03E; Pemakai: B37-04B; bekal khas: Norm Euclidean.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Norm infinity</h3></summary>
+<p><strong>Catatan:</strong> B37-04B — Norm infinity: contoh exact terikat pada B37-04B-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Norm infinity.</p>
+<h4>Poin bahasan</h4>
+  <p>• Norm infinity; • besaran yang diperiksa pada data bab: Bz.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini norm infinity diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Norm infinity dan mengamati Bz.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: Bz=[9, 1], diperoleh dari contoh bersama bab. Pembaca diminta menurunkan Bz sendiri, dengan perhatian khusus pada Norm infinity. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[4, 1]: Bz=[9, 1], |det B|=2, ||Bz||_2^2=82. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Tidak ditanyakan di tempat lain dalam pasangan ini: det_B pada data bab, yang nilainya 2 (kunci 2).</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Norm infinity; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-04A; Pemakai: B37-04C; bekal: Norm infinity. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Bound β</h3></summary>
+<p><strong>Catatan:</strong> B37-04C — Bound β: contoh exact terikat pada B37-04C-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Bound β.</p>
+<h4>Poin bahasan</h4>
+  <p>• Bound β; • keluaran data bab yang ditanyakan: det_B.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Bound β adalah subbab yang memeriksa bound β dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: det_B, dalam rangka Bound β.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui det_B=2. Latihan: peroleh kembali det_B dari data. Kunci: 2. Yang dibedakan di sini adalah Bound β. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[4, 1]: Bz=[9, 1], |det B|=2, ||Bz||_2^2=82. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Bound β; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-04B; Pemakai: B37-04D; bekal: Bound β. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Nonzero witness</h3></summary>
+<p><strong>Catatan:</strong> B37-04D — Nonzero witness: contoh exact terikat pada B37-04D-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Nonzero witness.</p>
+<h4>Poin bahasan</h4>
+  <p>• Nonzero witness; • besaran yang diperiksa pada data bab: norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini nonzero witness diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: norm_squared, dalam rangka Nonzero witness.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui norm_squared, yang bernilai 82; latihan meminta pembaca memverifikasi angka itu dari data, kunci 82. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[4, 1]: Bz=[9, 1], |det B|=2, ||Bz||_2^2=82. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean. Terakhir, hitung pula det_B dari data bab; hasilnya 2 dan berfungsi sebagai kunci pembeda subbab ini.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Nonzero witness: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-04C; Pemakai: B37-04E; bekal: Nonzero witness. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Perbandingan norm pada contoh</h3></summary>
+<p><strong>Catatan:</strong> B37-04E — Perbandingan norm pada contoh: contoh exact terikat pada B37-04E-EX; fokusnya Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna. Batas kasus: Syarat β, nonzero dan pilihan norm adalah bagian definisi problem. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Perbandingan norm pada contoh.</p>
+<h4>Poin bahasan</h4>
+  <p>• Perbandingan norm pada contoh; • besaran terhitung yang diamati: z.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan norm pada contoh adalah subbab yang memeriksa perbandingan norm pada contoh dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Perbandingan norm pada contoh; besaran keluaran yang diamati ialah z.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, z bernilai [4, 1]. Sebagai latihan, hitunglah z dari data itu; kunci [4, 1]. Fokusnya ialah Perbandingan norm pada contoh. Data bab yang dirujuk: Contoh: B=[[2,1],[0,1]], z=[4, 1]: Bz=[9, 1], |det B|=2, ||Bz||_2^2=82. Pemeriksaan eksak: Integer matrix multiplication, determinant and squared Euclidean.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Perbandingan norm pada contoh dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-04D; Pemakai: B37-05A; bekal: Perbandingan norm pada contoh. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 5: SVP dan CVP sebagai problem geometri</h2></summary>
+<p><strong>Catatan:</strong> SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas bab: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.</p>
+<details>
+<summary><h3>A. Short vector nonzero</h3></summary>
+<p><strong>Catatan:</strong> B37-05A — Short vector nonzero: contoh exact terikat pada B37-05A-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Short vector nonzero.</p>
+<h4>Poin bahasan</h4>
+  <p>• Short vector nonzero; • besaran yang diperiksa pada data bab: svp_min_norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Short vector nonzero adalah subbab yang memeriksa short vector nonzero dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Short vector nonzero; besaran keluaran yang diamati ialah svp_min_norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP distance²=1 with nearest points [[0, 0], [1, -1], [1, 1], [2, 0]]. Pemeriksaan eksak: Enumerate integer coordinates in the displayed finite search box; this is a toy search, not a general SVP/CVP algorithm. [Bukti lokal terikat teks: B37-05A-EX]. Latihan: pada data contoh di atas, tentukan nilai svp_min_norm_squared. Kunci: 2. Besaran kedua yang diperiksa pada bab ini ialah svp_min_norm_squared, bernilai 2 pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci 2.</p>
+<h4>Batas Cakupan</h4>
+  <p>Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Jangan menyimpulkan Mencari titik terdekat ke target tidak identik dengan mencari shortest vector.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-04E; Pemakai: B37-05B; bekal khas: Short vector nonzero.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Target CVP</h3></summary>
+<p><strong>Catatan:</strong> B37-05B — Target CVP: contoh exact terikat pada B37-05B-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Target CVP.</p>
+<h4>Poin bahasan</h4>
+  <p>• Target CVP; • besaran terhitung yang diamati: svp_min_norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji target CVP memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Target CVP, relasi bab menghasilkan besaran svp_min_norm_squared yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, svp_min_norm_squared terhitung 2. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Target CVP. Data bab yang dirujuk: Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Target CVP dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-05A; Pemakai: B37-05C; bekal: Target CVP. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Objective SVP</h3></summary>
+<p><strong>Catatan:</strong> B37-05C — Objective SVP: contoh exact terikat pada B37-05C-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Objective SVP.</p>
+<h4>Poin bahasan</h4>
+  <p>• Objective SVP; • keluaran data bab yang ditanyakan: cvp_target.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Objective SVP adalah subbab yang memeriksa objective SVP dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Objective SVP, relasi bab diamati keluarannya melalui cvp_target.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: cvp_target=[1, 0], diperoleh dari contoh bersama bab. Pembaca diminta menurunkan cvp_target sendiri, dengan perhatian khusus pada Objective SVP. Data bab yang dirujuk: Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Objective SVP; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-05B; Pemakai: B37-05D; bekal: Objective SVP. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Objective CVP</h3></summary>
+<p><strong>Catatan:</strong> B37-05D — Objective CVP: contoh exact terikat pada B37-05D-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Objective CVP.</p>
+<h4>Poin bahasan</h4>
+  <p>• Objective CVP; • besaran yang diperiksa pada data bab: cvp_min_distance_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: objective CVP, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Objective CVP dan mengamati cvp_min_distance_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui cvp_min_distance_squared=1. Latihan: peroleh kembali cvp_min_distance_squared dari data. Kunci: 1. Yang dibedakan di sini adalah Objective CVP. Data bab yang dirujuk: Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Objective CVP.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-05C; Pemakai: B37-05E; bekal: Objective CVP. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Batas contoh dimensi kecil</h3></summary>
+<p><strong>Catatan:</strong> B37-05E — Batas contoh dimensi kecil: contoh exact terikat pada B37-05E-EX; fokusnya SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan. Batas kasus: Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter. Rujukan: R07-S08, R07-S17.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas contoh dimensi kecil.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas contoh dimensi kecil; • besaran yang diperiksa pada data bab: search_box_z.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah batas contoh dimensi kecil; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Batas contoh dimensi kecil dan mengamati search_box_z.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui search_box_z, yang bernilai [-4, 4]; latihan meminta pembaca memverifikasi angka itu dari data, kunci [-4, 4]. Data bab yang dirujuk: Contoh: For L=&lt; (2,0),(1,1) &gt; and target [1, 0], the bounded exact search finds shortest norm²=2 and CVP.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Batas contoh dimensi kecil; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-05D; Pemakai: B37-06A; bekal: Batas contoh dimensi kecil. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Lattice q-ary</h2></summary>
+<p><strong>Catatan:</strong> Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas bab: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.</p>
+<details>
+<summary><h3>A. Matriks A modulo q</h3></summary>
+<p><strong>Catatan:</strong> B37-06A — Matriks A modulo q: contoh exact terikat pada B37-06A-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Matriks A modulo q.</p>
+<h4>Poin bahasan</h4>
+  <p>• Matriks A modulo q; • besaran yang diperiksa pada data bab: A_dot_x_mod_q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Matriks A modulo q adalah subbab yang memeriksa matriks A modulo q dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Matriks A modulo q; besaran keluaran yang diamati ialah A_dot_x_mod_q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan eksak: Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim. [Bukti lokal terikat teks: B37-06A-EX]. Latihan: pada data contoh di atas, tentukan nilai A_dot_x_mod_q. Kunci: 0. Besaran kedua yang diperiksa pada bab ini ialah x_nonzero, bernilai ya pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci ya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Jangan menyimpulkan Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-05E; Pemakai: B37-06B; bekal khas: Matriks A modulo q.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Kernel kongruensi</h3></summary>
+<p><strong>Catatan:</strong> B37-06B — Kernel kongruensi: contoh exact terikat pada B37-06B-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Kernel kongruensi.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kernel kongruensi; • besaran terhitung yang diamati: x_nonzero.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah kernel kongruensi; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Kernel kongruensi dan mengamati x_nonzero.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai x_nonzero yang sah pada contoh bab: ya. Pembaca menghitungnya sebagai latihan (kunci ya) sambil menelaah Kernel kongruensi. Data bab yang dirujuk: Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Kernel kongruensi; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-06A; Pemakai: B37-06C; bekal: Kernel kongruensi. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Integer lift x</h3></summary>
+<p><strong>Catatan:</strong> B37-06C — Integer lift x: contoh exact terikat pada B37-06C-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Integer lift x.</p>
+<h4>Poin bahasan</h4>
+  <p>• Integer lift x; • pada data bab, yang diperiksa ialah norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah integer lift x; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: norm_squared, dalam rangka Integer lift x.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, norm_squared terhitung 3. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Integer lift x. Data bab yang dirujuk: Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Integer lift x dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-06B; Pemakai: B37-06D; bekal: Integer lift x. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Vektor q e_i</h3></summary>
+<p><strong>Catatan:</strong> B37-06D — Vektor q e_i: contoh exact terikat pada B37-06D-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Vektor q e_i.</p>
+<h4>Poin bahasan</h4>
+  <p>• Vektor q e_i; • besaran terhitung yang diamati: q_e1_norm.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah vektor q e_i; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Vektor q e_i, relasi bab menghasilkan besaran q_e1_norm yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: q_e1_norm=7, diperoleh dari contoh bersama bab. Pembaca diminta menurunkan q_e1_norm sendiri, dengan perhatian khusus pada Vektor q e_i. Data bab yang dirujuk: Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Vektor q e_i: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-06C; Pemakai: B37-06E; bekal: Vektor q e_i. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Orientasi row dan column</h3></summary>
+<p><strong>Catatan:</strong> B37-06E — Orientasi row dan column: contoh exact terikat pada B37-06E-EX; fokusnya Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu. Batas kasus: Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Orientasi row dan column.</p>
+<h4>Poin bahasan</h4>
+  <p>• Orientasi row dan column; • besaran terhitung yang diamati: q_e1_norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini orientasi row dan column diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: q_e1_norm_squared, dalam rangka Orientasi row dan column.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui q_e1_norm_squared=49. Latihan: peroleh kembali q_e1_norm_squared dari data. Kunci: 49. Yang dibedakan di sini adalah Orientasi row dan column. Data bab yang dirujuk: Contoh: q=7, A=[1, 2, 3], x=[1, 1, -1]: Ax mod q=0, ||x||_2^2=3; q e_1 has ||q e_1||_2=7. Pemeriksaan.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Orientasi row dan column; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-06D; Pemakai: B37-07A; bekal: Orientasi row dan column. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Definisi SIS</h2></summary>
+<p><strong>Catatan:</strong> SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas bab: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.</p>
+<details>
+<summary><h3>A. Domain matriks A</h3></summary>
+<p><strong>Catatan:</strong> B37-07A — Domain matriks A: contoh exact terikat pada B37-07A-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Domain matriks A.</p>
+<h4>Poin bahasan</h4>
+  <p>• Domain matriks A; • besaran yang diperiksa pada data bab: A_dot_x_mod_q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Domain matriks A adalah subbab yang memeriksa domain matriks A dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Domain matriks A; besaran keluaran yang diamati ialah A_dot_x_mod_q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Data contoh tidak diganti dari Bab 6; yang baru ialah pertanyaan atas A_dot_x_mod_q. Latihan terhitung: tentukan A_dot_x_mod_q. Kunci: 0. Pembahasan diarahkan ke Domain matriks A. Besaran kedua yang diperiksa pada bab ini ialah x_nonzero, bernilai ya pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci ya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Hardness reductions untuk SIS; definisi dan toy witness bukan bukti hardness. Jangan menyimpulkan Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-06E; Pemakai: B37-07B; bekal khas: Domain matriks A.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Kongruensi Ax=0</h3></summary>
+<p><strong>Catatan:</strong> B37-07B — Kongruensi Ax=0: contoh exact terikat pada B37-07B-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Kongruensi Ax=0.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kongruensi Ax=0; • keluaran data bab yang ditanyakan: x_nonzero.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini kongruensi Ax=0 diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: x_nonzero, dalam rangka Kongruensi Ax=0.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan x_nonzero senilai ya; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Kongruensi Ax=0. Data bab yang dirujuk: Data contoh tidak diganti dari Bab 6; yang baru ialah pertanyaan atas A_dot_x_mod_q. Latihan terhitung: tentukan A_dot_x_mod_q. Kunci:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Kongruensi Ax=0; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-07A; Pemakai: B37-07C; bekal: Kongruensi Ax=0. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Nonzero x</h3></summary>
+<p><strong>Catatan:</strong> B37-07C — Nonzero x: contoh exact terikat pada B37-07C-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Nonzero x.</p>
+<h4>Poin bahasan</h4>
+  <p>• Nonzero x; • besaran terhitung yang diamati: norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini nonzero x diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Nonzero x, relasi bab menghasilkan besaran norm_squared yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai norm_squared yang sah pada contoh bab: 3. Pembaca menghitungnya sebagai latihan (kunci 3) sambil menelaah Nonzero x. Data bab yang dirujuk: Data contoh tidak diganti dari Bab 6; yang baru ialah pertanyaan atas A_dot_x_mod_q. Latihan terhitung: tentukan A_dot_x_mod_q. Kunci:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Nonzero x.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-07B; Pemakai: B37-07D; bekal: Nonzero x. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Norm bound β</h3></summary>
+<p><strong>Catatan:</strong> B37-07D — Norm bound β: contoh exact terikat pada B37-07D-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Norm bound β.</p>
+<h4>Poin bahasan</h4>
+  <p>• Norm bound β; • pada data bab, yang diperiksa ialah q_e1_norm.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Norm bound β adalah subbab yang memeriksa norm bound β dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: q_e1_norm, dalam rangka Norm bound β.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, q_e1_norm terhitung 7. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Norm bound β. Data bab yang dirujuk: Data contoh tidak diganti dari Bab 6; yang baru ialah pertanyaan atas A_dot_x_mod_q. Latihan terhitung: tentukan A_dot_x_mod_q. Kunci:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Norm bound β: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-07C; Pemakai: B37-07E; bekal: Norm bound β. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Parameter problem SIS</h3></summary>
+<p><strong>Catatan:</strong> B37-07E — Parameter problem SIS: contoh exact terikat pada B37-07E-EX; fokusnya SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan. Batas kasus: Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Parameter problem SIS.</p>
+<h4>Poin bahasan</h4>
+  <p>• Parameter problem SIS; • pada data bab, yang diperiksa ialah q_e1_norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji parameter problem SIS memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Parameter problem SIS, relasi bab diamati keluarannya melalui q_e1_norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: q_e1_norm_squared=49, diperoleh dari contoh bersama bab. Pembaca diminta menurunkan q_e1_norm_squared sendiri, dengan perhatian khusus pada Parameter problem SIS. Data bab yang dirujuk: Data contoh tidak diganti dari Bab 6; yang baru ialah pertanyaan atas A_dot_x_mod_q. Latihan terhitung: tentukan A_dot_x_mod_q. Kunci:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Parameter problem SIS; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-07D; Pemakai: B37-08A; bekal: Parameter problem SIS. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Witness SIS dan sertifikat exact</h2></summary>
+<p><strong>Catatan:</strong> Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas bab: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.</p>
+<details>
+<summary><h3>A. Evaluasi residual modulo q</h3></summary>
+<p><strong>Catatan:</strong> B37-08A — Evaluasi residual modulo q: contoh exact terikat pada B37-08A-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Evaluasi residual modulo q.</p>
+<h4>Poin bahasan</h4>
+  <p>• Evaluasi residual modulo q; • besaran yang diperiksa pada data bab: A_dot_x_mod_q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi residual modulo q adalah subbab yang memeriksa evaluasi residual modulo q dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Evaluasi residual modulo q; besaran keluaran yang diamati ialah A_dot_x_mod_q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Merujuk contoh Bab 6, subbab pertama bab ini menanyakan A_dot_x_mod_q pada data yang sama. Nilai benarnya 0; latihan meminta pembaca menurunkannya, kunci 0, dalam kerangka Evaluasi residual modulo q. Besaran kedua yang diperiksa pada bab ini ialah x_nonzero, bernilai ya pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci ya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Jangan menyimpulkan Memeriksa Ax=0 saja melewatkan batas norm dan nonzero.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-07E; Pemakai: B37-08B; bekal khas: Evaluasi residual modulo q.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Norm squared exact</h3></summary>
+<p><strong>Catatan:</strong> B37-08B — Norm squared exact: contoh exact terikat pada B37-08B-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Norm squared exact.</p>
+<h4>Poin bahasan</h4>
+  <p>• Norm squared exact; • pada data bab, yang diperiksa ialah x_nonzero.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Norm squared exact adalah subbab yang memeriksa norm squared exact dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: x_nonzero, dalam rangka Norm squared exact.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: x_nonzero. Pada contoh bab nilainya ya — hitunglah sebagai latihan, kunci ya. Data bab yang dirujuk: Merujuk contoh Bab 6, subbab pertama bab ini menanyakan A_dot_x_mod_q pada data yang sama. Nilai benarnya 0; latihan.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Norm squared exact: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-08A; Pemakai: B37-08C; bekal: Norm squared exact. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Kriteria nonzero</h3></summary>
+<p><strong>Catatan:</strong> B37-08C — Kriteria nonzero: contoh exact terikat pada B37-08C-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Kriteria nonzero.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kriteria nonzero; • keluaran data bab yang ditanyakan: norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah kriteria nonzero; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Kriteria nonzero dan mengamati norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan norm_squared senilai 3; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Kriteria nonzero. Data bab yang dirujuk: Merujuk contoh Bab 6, subbab pertama bab ini menanyakan A_dot_x_mod_q pada data yang sama. Nilai benarnya 0; latihan. Pertanyaan khas penutup subbab ini menyangkut q_e1_norm, terhitung 7 pada data bab — kunci: 7.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Kriteria nonzero; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-08B; Pemakai: B37-08D; bekal: Kriteria nonzero. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Bound inclusivity</h3></summary>
+<p><strong>Catatan:</strong> B37-08D — Bound inclusivity: contoh exact terikat pada B37-08D-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Bound inclusivity.</p>
+<h4>Poin bahasan</h4>
+  <p>• Bound inclusivity; • besaran yang diperiksa pada data bab: q_e1_norm.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah bound inclusivity; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Bound inclusivity dan mengamati q_e1_norm.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai q_e1_norm yang sah pada contoh bab: 7. Pembaca menghitungnya sebagai latihan (kunci 7) sambil menelaah Bound inclusivity. Data bab yang dirujuk: Merujuk contoh Bab 6, subbab pertama bab ini menanyakan A_dot_x_mod_q pada data yang sama. Nilai benarnya 0; latihan. Yang membuat latihan subbab ini berbeda ialah kehadiran q_e1_norm_squared bernilai 49 pada data bab (kunci 49).</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Bound inclusivity: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-08C; Pemakai: B37-08E; bekal: Bound inclusivity. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Sertifikat witness</h3></summary>
+<p><strong>Catatan:</strong> B37-08E — Sertifikat witness: contoh exact terikat pada B37-08E-EX; fokusnya Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound. Batas kasus: Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Sertifikat witness.</p>
+<h4>Poin bahasan</h4>
+  <p>• Sertifikat witness; • pada data bab, yang diperiksa ialah q_e1_norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji sertifikat witness memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Sertifikat witness dan mengamati q_e1_norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, q_e1_norm_squared terhitung 49. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Sertifikat witness. Data bab yang dirujuk: Merujuk contoh Bab 6, subbab pertama bab ini menanyakan A_dot_x_mod_q pada data yang sama. Nilai benarnya 0; latihan.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Sertifikat witness.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-08D; Pemakai: B37-09A; bekal: Sertifikat witness. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Solusi trivial q-vector dan bound</h2></summary>
+<p><strong>Catatan:</strong> q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas bab: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.</p>
+<details>
+<summary><h3>A. Vektor basis e_i</h3></summary>
+<p><strong>Catatan:</strong> B37-09A — Vektor basis e_i: contoh exact terikat pada B37-09A-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Vektor basis e_i.</p>
+<h4>Poin bahasan</h4>
+  <p>• Vektor basis e_i; • besaran yang diperiksa pada data bab: A_dot_x_mod_q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Vektor basis e_i adalah subbab yang memeriksa vektor basis e_i dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Vektor basis e_i; besaran keluaran yang diamati ialah A_dot_x_mod_q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh terhitung bab ini sama dengan yang telah dikerjakan pada Bab 6 subbab pertama; di sini A_dot_x_mod_q adalah besaran yang ditanyakan, bernilai 0. Latihan: turunkan A_dot_x_mod_q dari data itu. Kunci: 0. Fokus bab ini: Vektor basis e_i. Besaran kedua yang diperiksa pada bab ini ialah x_nonzero, bernilai ya pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci ya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Jangan menyimpulkan Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-08E; Pemakai: B37-09B; bekal khas: Vektor basis e_i.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Kongruensi q e_i</h3></summary>
+<p><strong>Catatan:</strong> B37-09B — Kongruensi q e_i: contoh exact terikat pada B37-09B-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Kongruensi q e_i.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kongruensi q e_i; • pada data bab, yang diperiksa ialah x_nonzero.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini kongruensi q e_i diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Kongruensi q e_i, relasi bab diamati keluarannya melalui x_nonzero.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan x_nonzero pada data contoh bab. Kunci: ya. Penekanannya terletak pada Kongruensi q e_i, bukan pada penggantian data. Data bab yang dirujuk: Contoh terhitung bab ini sama dengan yang telah dikerjakan pada Bab 6 subbab pertama; di sini A_dot_x_mod_q adalah.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Kongruensi q e_i dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-09A; Pemakai: B37-09C; bekal: Kongruensi q e_i. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Norm q-vector</h3></summary>
+<p><strong>Catatan:</strong> B37-09C — Norm q-vector: contoh exact terikat pada B37-09C-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Norm q-vector.</p>
+<h4>Poin bahasan</h4>
+  <p>• Norm q-vector; • besaran yang diperiksa pada data bab: norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini norm q-vector diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Norm q-vector, relasi bab diamati keluarannya melalui norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: norm_squared. Pada contoh bab nilainya 3 — hitunglah sebagai latihan, kunci 3. Data bab yang dirujuk: Contoh terhitung bab ini sama dengan yang telah dikerjakan pada Bab 6 subbab pertama; di sini A_dot_x_mod_q adalah.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Norm q-vector; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-09B; Pemakai: B37-09D; bekal: Norm q-vector. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Kasus β≥q</h3></summary>
+<p><strong>Catatan:</strong> B37-09D — Kasus β≥q: contoh exact terikat pada B37-09D-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Kasus β≥q.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kasus β≥q; • besaran terhitung yang diamati: q_e1_norm.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: kasus β≥q, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Kasus β≥q; besaran keluaran yang diamati ialah q_e1_norm.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan q_e1_norm senilai 7; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Kasus β≥q. Data bab yang dirujuk: Contoh terhitung bab ini sama dengan yang telah dikerjakan pada Bab 6 subbab pertama; di sini A_dot_x_mod_q adalah.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Kasus β≥q; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-09C; Pemakai: B37-09E; bekal: Kasus β≥q. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Arti bound yang ketat</h3></summary>
+<p><strong>Catatan:</strong> B37-09E — Arti bound yang ketat: contoh exact terikat pada B37-09E-EX; fokusnya q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial. Batas kasus: Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Arti bound yang ketat.</p>
+<h4>Poin bahasan</h4>
+  <p>• Arti bound yang ketat; • besaran terhitung yang diamati: q_e1_norm_squared.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji arti bound yang ketat memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Arti bound yang ketat; besaran keluaran yang diamati ialah q_e1_norm_squared.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai q_e1_norm_squared yang sah pada contoh bab: 49. Pembaca menghitungnya sebagai latihan (kunci 49) sambil menelaah Arti bound yang ketat. Data bab yang dirujuk: Contoh terhitung bab ini sama dengan yang telah dikerjakan pada Bab 6 subbab pertama; di sini A_dot_x_mod_q adalah.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Arti bound yang ketat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-09D; Pemakai: B37-10A; bekal: Arti bound yang ketat. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Model Learning With Errors</h2></summary>
+<p><strong>Catatan:</strong> Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas bab: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.</p>
+<details>
+<summary><h3>A. Public sample a_i</h3></summary>
+<p><strong>Catatan:</strong> B37-10A — Public sample a_i: contoh exact terikat pada B37-10A-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Public sample a_i.</p>
+<h4>Poin bahasan</h4>
+  <p>• Public sample a_i; • besaran yang diperiksa pada data bab: q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Public sample a_i adalah subbab yang memeriksa public sample a_i dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Public sample a_i; besaran keluaran yang diamati ialah q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector product, error addition and coordinatewise modular reduction; fixed toy input, not a sampler. [Bukti lokal terikat teks: B37-10A-EX]. Latihan: pada data contoh di atas, tentukan nilai q. Kunci: 17. Besaran kedua yang diperiksa pada bab ini ialah secret, bernilai [3, 5] pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci [3, 5].</p>
+<h4>Batas Cakupan</h4>
+  <p>Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Jangan menyamakan LWE dengan sistem tanpa error.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-09E; Pemakai: B37-10B; bekal khas: Public sample a_i.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Secret vector s</h3></summary>
+<p><strong>Catatan:</strong> B37-10B — Secret vector s: contoh exact terikat pada B37-10B-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Secret vector s.</p>
+<h4>Poin bahasan</h4>
+  <p>• Secret vector s; • besaran yang diperiksa pada data bab: secret.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: secret vector s, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Secret vector s dan mengamati secret.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran secret pada data bab adalah [3, 5]. Hitung sebagai latihan dan cocokkan dengan kunci [3, 5]; subbab ini membacanya dari sudut Secret vector s. Data bab yang dirujuk: Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Secret vector s: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-10A; Pemakai: B37-10C; bekal: Secret vector s. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Error e_i</h3></summary>
+<p><strong>Catatan:</strong> B37-10C — Error e_i: contoh exact terikat pada B37-10C-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Error e_i.</p>
+<h4>Poin bahasan</h4>
+  <p>• Error e_i; • pada data bab, yang diperiksa ialah error.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: error e_i, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Error e_i, relasi bab diamati keluarannya melalui error.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan error pada data contoh bab. Kunci: [1, -1, 0]. Penekanannya terletak pada Error e_i, bukan pada penggantian data. Data bab yang dirujuk: Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector. Yang membuat latihan subbab ini berbeda ialah kehadiran b_mod_q bernilai [14, 16, 4] pada data bab (kunci [14, 16, 4]).</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Error e_i dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-10B; Pemakai: B37-10D; bekal: Error e_i. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Modulus q</h3></summary>
+<p><strong>Catatan:</strong> B37-10D — Modulus q: contoh exact terikat pada B37-10D-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Modulus q.</p>
+<h4>Poin bahasan</h4>
+  <p>• Modulus q; • besaran yang diperiksa pada data bab: b_mod_q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji modulus q memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Modulus q, relasi bab diamati keluarannya melalui b_mod_q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: b_mod_q. Pada contoh bab nilainya [14, 16, 4] — hitunglah sebagai latihan, kunci [14, 16, 4]. Data bab yang dirujuk: Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Modulus q; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-10C; Pemakai: B37-10E; bekal: Modulus q. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Persamaan b=As+e</h3></summary>
+<p><strong>Catatan:</strong> B37-10E — Persamaan b=As+e: contoh exact terikat pada B37-10E-EX; fokusnya Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan. Batas kasus: Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Persamaan b=As+e.</p>
+<h4>Poin bahasan</h4>
+  <p>• Persamaan b=As+e; • besaran terhitung yang diamati: equation.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini persamaan b=As+e diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Persamaan b=As+e, relasi bab diamati keluarannya melalui equation.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan equation senilai b=As+e mod q; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Persamaan b=As+e. Data bab yang dirujuk: Contoh: q=17, A=[[1,2],[4,1],[2,3]], s=[3, 5], e=[1, -1, 0]: b=As+e mod q=[14, 16, 4]. Pemeriksaan eksak: Exact integer matrix-vector. Satu hal lagi yang hanya ditanyakan di sini: nilai b_mod_q pada data bab, yaitu [14, 16, 4] (kunci).</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Persamaan b=As+e dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-10D; Pemakai: B37-11A; bekal: Persamaan b=As+e. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Error centered modulo q</h2></summary>
+<p><strong>Catatan:</strong> Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas bab: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.</p>
+<details>
+<summary><h3>A. Kelas residu b_i</h3></summary>
+<p><strong>Catatan:</strong> B37-11A — Kelas residu b_i: contoh exact terikat pada B37-11A-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Kelas residu b_i.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kelas residu b_i; • besaran yang diperiksa pada data bab: q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Kelas residu b_i adalah subbab yang memeriksa kelas residu b_i dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Kelas residu b_i; besaran keluaran yang diamati ialah q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak: Exact representative selection under the stated odd-modulus convention. [Bukti lokal terikat teks: B37-11A-EX]. Latihan: pada data contoh di atas, tentukan nilai q. Kunci: 17. Besaran kedua yang diperiksa pada bab ini ialah residue, bernilai 16 pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci 16.</p>
+<h4>Batas Cakupan</h4>
+  <p>Centered convention mesti disebut dan interval boundary bergantung paritas q. Jangan menyimpulkan Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-10E; Pemakai: B37-11B; bekal khas: Kelas residu b_i.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Centered representative</h3></summary>
+<p><strong>Catatan:</strong> B37-11B — Centered representative: contoh exact terikat pada B37-11B-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Centered representative.</p>
+<h4>Poin bahasan</h4>
+  <p>• Centered representative; • besaran yang diperiksa pada data bab: residue.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah centered representative; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: residue, dalam rangka Centered representative.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, residue bernilai 16. Sebagai latihan, hitunglah residue dari data itu; kunci 16. Fokusnya ialah Centered representative. Data bab yang dirujuk: Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Centered representative; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-11A; Pemakai: B37-11C; bekal: Centered representative. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Error negatif</h3></summary>
+<p><strong>Catatan:</strong> B37-11C — Error negatif: contoh exact terikat pada B37-11C-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Error negatif.</p>
+<h4>Poin bahasan</h4>
+  <p>• Error negatif; • pada data bab, yang diperiksa ialah centered_representative.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: error negatif, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Error negatif, relasi bab diamati keluarannya melalui centered_representative.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran centered_representative pada data bab adalah -1. Hitung sebagai latihan dan cocokkan dengan kunci -1; subbab ini membacanya dari sudut Error negatif. Data bab yang dirujuk: Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Error negatif; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-11B; Pemakai: B37-11D; bekal: Error negatif. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Pemetaan kembali modulo q</h3></summary>
+<p><strong>Catatan:</strong> B37-11D — Pemetaan kembali modulo q: contoh exact terikat pada B37-11D-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Pemetaan kembali modulo q.</p>
+<h4>Poin bahasan</h4>
+  <p>• Pemetaan kembali modulo q; • pada data bab, yang diperiksa ialah round_trip_mod_q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini pemetaan kembali modulo q diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Pemetaan kembali modulo q, relasi bab menghasilkan besaran round_trip_mod_q yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan round_trip_mod_q pada data contoh bab. Kunci: 16. Penekanannya terletak pada Pemetaan kembali modulo q, bukan pada penggantian data. Data bab yang dirujuk: Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Pemetaan kembali modulo q dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-11C; Pemakai: B37-11E; bekal: Pemetaan kembali modulo q. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Batas konvensi representasi</h3></summary>
+<p><strong>Catatan:</strong> B37-11E — Batas konvensi representasi: contoh exact terikat pada B37-11E-EX; fokusnya Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar. Batas kasus: Centered convention mesti disebut dan interval boundary bergantung paritas q. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas konvensi representasi.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas konvensi representasi; • keluaran data bab yang ditanyakan: q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji batas konvensi representasi memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: q, dalam rangka Batas konvensi representasi.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: q. Pada contoh bab nilainya 17 — hitunglah sebagai latihan, kunci 17. Data bab yang dirujuk: Contoh: For q=17, residue 16 has centered representative -1, which maps back to 16 modulo q. Pemeriksaan eksak:.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Batas konvensi representasi dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-11D; Pemakai: B37-12A; bekal: Batas konvensi representasi. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Sistem exact versus noisy samples</h2></summary>
+<p><strong>Catatan:</strong> Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas bab: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.</p>
+<details>
+<summary><h3>A. Kasus e=0</h3></summary>
+<p><strong>Catatan:</strong> B37-12A — Kasus e=0: contoh exact terikat pada B37-12A-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Kasus e=0.</p>
+<h4>Poin bahasan</h4>
+  <p>• Kasus e=0; • besaran yang diperiksa pada data bab: third_row_fit.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Kasus e=0 adalah subbab yang memeriksa kasus e=0 dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Kasus e=0; besaran keluaran yang diamati ialah third_row_fit.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4. Pemeriksaan eksak: Exact modular matrix arithmetic; one finite instance only. [Bukti lokal terikat teks: B37-12A-EX]. Latihan: pada data contoh di atas, tentukan nilai third_row_fit. Kunci: 15. Besaran kedua yang diperiksa pada bab ini ialah exact_fit_first_two, bernilai [5, 13] pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci [5, 13].</p>
+<h4>Batas Cakupan</h4>
+  <p>Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Jangan menyimpulkan Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-11E; Pemakai: B37-12B; bekal khas: Kasus e=0.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Baris untuk solve</h3></summary>
+<p><strong>Catatan:</strong> B37-12B — Baris untuk solve: contoh exact terikat pada B37-12B-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Baris untuk solve.</p>
+<h4>Poin bahasan</h4>
+  <p>• Baris untuk solve; • pada data bab, yang diperiksa ialah exact_fit_first_two.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: baris untuk solve, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: exact_fit_first_two, dalam rangka Baris untuk solve.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui exact_fit_first_two, yang bernilai [5, 13]; latihan meminta pembaca memverifikasi angka itu dari data, kunci [5, 13]. Data bab yang dirujuk: Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4..</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Baris untuk solve; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-12A; Pemakai: B37-12C; bekal: Baris untuk solve. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Residual baris tambahan</h3></summary>
+<p><strong>Catatan:</strong> B37-12C — Residual baris tambahan: contoh exact terikat pada B37-12C-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Residual baris tambahan.</p>
+<h4>Poin bahasan</h4>
+  <p>• Residual baris tambahan; • keluaran data bab yang ditanyakan: third_row_fit.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: residual baris tambahan, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Residual baris tambahan dan mengamati third_row_fit.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, third_row_fit bernilai 15. Sebagai latihan, hitunglah third_row_fit dari data itu; kunci 15. Fokusnya ialah Residual baris tambahan. Data bab yang dirujuk: Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4..</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Residual baris tambahan: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-12B; Pemakai: B37-12D; bekal: Residual baris tambahan. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Peran noise</h3></summary>
+<p><strong>Catatan:</strong> B37-12D — Peran noise: contoh exact terikat pada B37-12D-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Peran noise.</p>
+<h4>Poin bahasan</h4>
+  <p>• Peran noise; • pada data bab, yang diperiksa ialah third_observed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Peran noise adalah subbab yang memeriksa peran noise dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Peran noise dan mengamati third_observed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran third_observed pada data bab adalah 4. Hitung sebagai latihan dan cocokkan dengan kunci 4; subbab ini membacanya dari sudut Peran noise. Data bab yang dirujuk: Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4..</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Peran noise; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-12C; Pemakai: B37-12E; bekal: Peran noise. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Batas contoh berdimensi kecil</h3></summary>
+<p><strong>Catatan:</strong> B37-12E — Batas contoh berdimensi kecil: contoh exact terikat pada B37-12E-EX; fokusnya Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal. Batas kasus: Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas contoh berdimensi kecil.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas contoh berdimensi kecil; • besaran yang diperiksa pada data bab: third_row_matches.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji batas contoh berdimensi kecil memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Batas contoh berdimensi kecil; besaran keluaran yang diamati ialah third_row_matches.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan third_row_matches pada data contoh bab. Kunci: tidak. Penekanannya terletak pada Batas contoh berdimensi kecil, bukan pada penggantian data. Data bab yang dirujuk: Contoh: q=17, s=[3, 5], errors=[1, -1, 0], b=[14, 16, 4]; first-two-row exact fit=[5, 13], predicted third row=15≠observed 4..</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Batas contoh berdimensi kecil.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-12D; Pemakai: B37-13A; bekal: Batas contoh berdimensi kecil. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Search-LWE dan Decision-LWE</h2></summary>
+<p><strong>Catatan:</strong> Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas bab: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.</p>
+<details>
+<summary><h3>A. Tujuan recovery secret</h3></summary>
+<p><strong>Catatan:</strong> B37-13A — Tujuan recovery secret: contoh exact terikat pada B37-13A-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Tujuan recovery secret.</p>
+<h4>Poin bahasan</h4>
+  <p>• Tujuan recovery secret; • besaran yang diperiksa pada data bab: hasil pemeriksaan contoh.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Tujuan recovery secret adalah subbab yang memeriksa tujuan recovery secret dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Tujuan recovery secret; besaran keluaran yang diamati ialah hasil pemeriksaan contoh.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is inferred here. Pemeriksaan eksak: Definition-level contrast; the relation between variants remains [PERLU VERIFIKASI]. [Bukti lokal terikat teks: B37-13A-EX]. Latihan: nyatakan kembali hasil pemeriksaan contoh dengan kata-kata sendiri dan sebutkan satu syarat yang membuatnya sah. Kunci: hasil harus sama dengan contoh, dengan syarat domain yang dinyatakan pada Definisi subbab ini.</p>
+<h4>Batas Cakupan</h4>
+  <p>Reduksi antarvarian bergantung parameter dan theorem yang tepat. Jangan menyimpulkan Kemiripan nama tidak membuat kedua game identik tanpa reduksi.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-12E; Pemakai: B37-13B; bekal khas: Tujuan recovery secret.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Tujuan distinguish</h3></summary>
+<p><strong>Catatan:</strong> B37-13B — Tujuan distinguish: contoh exact terikat pada B37-13B-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Tujuan distinguish.</p>
+<h4>Poin bahasan</h4>
+  <p>• Tujuan distinguish; • besaran yang diperiksa pada data bab: hasil contoh.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini tujuan distinguish diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Tujuan distinguish, relasi bab diamati keluarannya melalui hasil contoh.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui hasil pemeriksaan contoh=sesuai contoh bab. Latihan: peroleh kembali hasil pemeriksaan contoh dari data. Kunci: sesuai contoh bab. Yang dibedakan di sini adalah Tujuan distinguish. Data bab yang dirujuk: Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Tujuan distinguish.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-13A; Pemakai: B37-13C; bekal: Tujuan distinguish. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Distribusi pembanding uniform</h3></summary>
+<p><strong>Catatan:</strong> B37-13C — Distribusi pembanding uniform: contoh exact terikat pada B37-13C-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Distribusi pembanding uniform.</p>
+<h4>Poin bahasan</h4>
+  <p>• Distribusi pembanding uniform; • pada data bab, yang diperiksa ialah hasil contoh.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji distribusi pembanding uniform memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Distribusi pembanding uniform, relasi bab diamati keluarannya melalui hasil contoh.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui hasil pemeriksaan contoh, yang bernilai sesuai contoh bab; latihan meminta pembaca memverifikasi angka itu dari data, kunci sesuai contoh bab. Data bab yang dirujuk: Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Distribusi pembanding uniform: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-13B; Pemakai: B37-13D; bekal: Distribusi pembanding uniform. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Parameter game</h3></summary>
+<p><strong>Catatan:</strong> B37-13D — Parameter game: contoh exact terikat pada B37-13D-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Parameter game.</p>
+<h4>Poin bahasan</h4>
+  <p>• Parameter game; • besaran terhitung yang diamati: hasil contoh.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini parameter game diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Parameter game; besaran keluaran yang diamati ialah hasil contoh.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, hasil pemeriksaan contoh bernilai sesuai contoh bab. Sebagai latihan, hitunglah hasil pemeriksaan contoh dari data itu; kunci sesuai contoh bab. Fokusnya ialah Parameter game. Data bab yang dirujuk: Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Parameter game; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-13C; Pemakai: B37-13E; bekal: Parameter game. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Batas reduksi</h3></summary>
+<p><strong>Catatan:</strong> B37-13E — Batas reduksi: contoh exact terikat pada B37-13E-EX; fokusnya Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan. Batas kasus: Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI]. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas reduksi.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas reduksi; • besaran terhitung yang diamati: hasil contoh.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: batas reduksi, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Batas reduksi, relasi bab menghasilkan besaran hasil contoh yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran hasil pemeriksaan contoh pada data bab adalah sesuai contoh bab. Hitung sebagai latihan dan cocokkan dengan kunci sesuai contoh bab; subbab ini membacanya dari sudut Batas reduksi. Data bab yang dirujuk: Contoh: Problem-format example: search returns a candidate secret; decision returns a distinguishing decision. No reduction between variants is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Batas reduksi; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-13D; Pemakai: B37-14A; bekal: Batas reduksi. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Distribusi secret dan noise</h2></summary>
+<p><strong>Catatan:</strong> LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas bab: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.</p>
+<details>
+<summary><h3>A. Distribusi secret</h3></summary>
+<p><strong>Catatan:</strong> B37-14A — Distribusi secret: contoh exact terikat pada B37-14A-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Distribusi secret.</p>
+<h4>Poin bahasan</h4>
+  <p>• Distribusi secret; • besaran yang diperiksa pada data bab: sampler_executed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Distribusi secret adalah subbab yang memeriksa distribusi secret dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Distribusi secret; besaran keluaran yang diamati ialah sampler_executed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no distribution or sampler is chosen here. Pemeriksaan eksak: Methodological boundary consistent with S1 ; no parameter or hardness claim is added. [Bukti lokal terikat teks: B37-14A-EX]. Latihan terhitung: untuk P(0)=1/2, P(1)=1/2, kunci E[s]=1/2 dan E[s²]=1/2. Besaran kedua yang diperiksa pada bab ini ialah fixed_toy_vector_is_distribution, bernilai tidak pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci tidak.</p>
+<h4>Batas Cakupan</h4>
+  <p>Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Jangan menyimpulkan Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-13E; Pemakai: B37-14B; bekal khas: Distribusi secret.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Distribusi error</h3></summary>
+<p><strong>Catatan:</strong> B37-14B — Distribusi error: contoh exact terikat pada B37-14B-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Distribusi error.</p>
+<h4>Poin bahasan</h4>
+  <p>• Distribusi error; • besaran yang diperiksa pada data bab: fixed_toy_vector_is_distribution.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji distribusi error memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Distribusi error dan mengamati fixed_toy_vector_is_distribution.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: fixed_toy_vector_is_distribution=tidak, diperoleh dari contoh bersama bab. Pembaca diminta menurunkan fixed_toy_vector_is_distribution sendiri, dengan perhatian khusus pada Distribusi error. Data bab yang dirujuk: Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Distribusi error: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-14A; Pemakai: B37-14C; bekal: Distribusi error. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Independensi sample bila disyaratkan</h3></summary>
+<p><strong>Catatan:</strong> B37-14C — Independensi sample bila disyaratkan: contoh exact terikat pada B37-14C-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Independensi sample bila disyaratkan.</p>
+<h4>Poin bahasan</h4>
+  <p>• Independensi sample bila disyaratkan; • pada data bab, yang diperiksa ialah sampler_executed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: independensi sample bila disyaratkan, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Independensi sample bila disyaratkan, relasi bab diamati keluarannya melalui sampler_executed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui sampler_executed=tidak. Latihan: peroleh kembali sampler_executed dari data. Kunci: tidak. Yang dibedakan di sini adalah Independensi sample bila disyaratkan. Data bab yang dirujuk: Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Independensi sample bila disyaratkan; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-14B; Pemakai: B37-14D; bekal: Independensi sample bila disyaratkan. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Support distribution</h3></summary>
+<p><strong>Catatan:</strong> B37-14D — Support distribution: contoh exact terikat pada B37-14D-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Support distribution.</p>
+<h4>Poin bahasan</h4>
+  <p>• Support distribution; • keluaran data bab yang ditanyakan: fixed_toy_vector_is_distribution.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah support distribution; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Support distribution dan mengamati fixed_toy_vector_is_distribution.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui fixed_toy_vector_is_distribution, yang bernilai tidak; latihan meminta pembaca memverifikasi angka itu dari data, kunci tidak. Data bab yang dirujuk: Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Support distribution dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-14C; Pemakai: B37-14E; bekal: Support distribution. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Batas definisi yang dipakai</h3></summary>
+<p><strong>Catatan:</strong> B37-14E — Batas definisi yang dipakai: contoh exact terikat pada B37-14E-EX; fokusnya LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem. Batas kasus: Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan. Rujukan: R07-S07, R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas definisi yang dipakai.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas definisi yang dipakai; • keluaran data bab yang ditanyakan: sampler_executed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini batas definisi yang dipakai diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Batas definisi yang dipakai dan mengamati sampler_executed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, sampler_executed bernilai tidak. Sebagai latihan, hitunglah sampler_executed dari data itu; kunci tidak. Fokusnya ialah Batas definisi yang dipakai. Data bab yang dirujuk: Contoh: Boundary example: a fixed vector used in a hand calculation is not a sampled secret/error distribution; no.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Batas definisi yang dipakai; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-14D; Pemakai: B37-15A; bekal: Batas definisi yang dipakai. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Worst-case dan average-case reductions</h2></summary>
+<p><strong>Catatan:</strong> Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas bab: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.</p>
+<details>
+<summary><h3>A. Worst-case source problem</h3></summary>
+<p><strong>Catatan:</strong> B37-15A — Worst-case source problem: contoh exact terikat pada B37-15A-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Worst-case source problem.</p>
+<h4>Poin bahasan</h4>
+  <p>• Worst-case source problem; • besaran yang diperiksa pada data bab: estimator_executed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Worst-case source problem adalah subbab yang memeriksa worst-case source problem dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Worst-case source problem; besaran keluaran yang diamati ialah estimator_executed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Soal pembuka bab "Worst-case dan average-case reductions": pada data terhitung bab ini diketahui estimator_executed=tidak. Tentukan production_parameter_recommended. Jawaban: tidak. Soal ini menjadi pintu masuk Worst-case source problem dan data lengkapnya dikerjakan pada subbab-subbab berikutnya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Pernyataan reduksi SIS/LWE umum dan quantum; estimator heuristic bukan proof reduction. Jangan menyimpulkan Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-14E; Pemakai: B37-15B; bekal khas: Worst-case source problem.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Average-case target distribution</h3></summary>
+<p><strong>Catatan:</strong> B37-15B — Average-case target distribution: contoh exact terikat pada B37-15B-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Average-case target distribution.</p>
+<h4>Poin bahasan</h4>
+  <p>• Average-case target distribution; • besaran terhitung yang diamati: security_bits_reported.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: average-case target distribution, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Average-case target distribution, relasi bab diamati keluarannya melalui security_bits_reported.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, security_bits_reported terhitung tidak. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Average-case target distribution. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Average-case target distribution: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-15A; Pemakai: B37-15C; bekal: Average-case target distribution. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Arah transformasi</h3></summary>
+<p><strong>Catatan:</strong> B37-15C — Arah transformasi: contoh exact terikat pada B37-15C-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Arah transformasi.</p>
+<h4>Poin bahasan</h4>
+  <p>• Arah transformasi; • keluaran data bab yang ditanyakan: heuristic_model_is_a_proof.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: arah transformasi, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Arah transformasi, relasi bab diamati keluarannya melalui heuristic_model_is_a_proof.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: heuristic_model_is_a_proof=tidak, diperoleh dari contoh bersama bab. Pembaca diminta menurunkan heuristic_model_is_a_proof sendiri, dengan perhatian khusus pada Arah transformasi. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Arah transformasi; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-15B; Pemakai: B37-15D; bekal: Arah transformasi. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Classical versus quantum model</h3></summary>
+<p><strong>Catatan:</strong> B37-15D — Classical versus quantum model: contoh exact terikat pada B37-15D-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Classical versus quantum model.</p>
+<h4>Poin bahasan</h4>
+  <p>• Classical versus quantum model; • besaran yang diperiksa pada data bab: production_parameter_recommended.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini classical versus quantum model diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Classical versus quantum model, relasi bab menghasilkan besaran production_parameter_recommended yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui production_parameter_recommended=tidak. Latihan: peroleh kembali production_parameter_recommended dari data. Kunci: tidak. Yang dibedakan di sini adalah Classical versus quantum model. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Classical versus quantum model.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-15C; Pemakai: B37-15E; bekal: Classical versus quantum model. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Informasi theorem yang belum diverifikasi</h3></summary>
+<p><strong>Catatan:</strong> B37-15E — Informasi theorem yang belum diverifikasi: contoh exact terikat pada B37-15E-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Informasi theorem yang belum diverifikasi.</p>
+<h4>Poin bahasan</h4>
+  <p>• Informasi theorem yang belum diverifikasi; • besaran yang diperiksa pada data bab: estimator_executed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: informasi theorem yang belum diverifikasi, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Informasi theorem yang belum diverifikasi; besaran keluaran yang diamati ialah estimator_executed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Subbab ini membaca contoh bab melalui estimator_executed, yang bernilai tidak; latihan meminta pembaca memverifikasi angka itu dari data, kunci tidak. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Informasi theorem yang belum diverifikasi dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-15D; Pemakai: B37-15F; bekal: Informasi theorem yang belum diverifikasi. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>F. Checklist hipotesis sebelum menerima klaim reduksi</h3></summary>
+<p><strong>Catatan:</strong> B37-15F — Checklist hipotesis sebelum menerima klaim reduksi: contoh exact terikat pada B37-15F-EX; fokusnya Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi. Batas kasus: Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction. Rujukan: R07-S08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menguji kondisi tepi dan tandingan untuk dalam lingkup Checklist hipotesis sebelum menerima klaim reduksi.</p>
+<h4>Poin bahasan</h4>
+  <p>• Checklist hipotesis sebelum menerima klaim reduksi; • pada data bab, yang diperiksa ialah security_bits_reported.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji checklist hipotesis sebelum menerima klaim reduksi memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Checklist hipotesis sebelum menerima klaim reduksi, relasi bab diamati keluarannya melalui security_bits_reported.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, security_bits_reported bernilai tidak. Sebagai latihan, hitunglah security_bits_reported dari data itu; kunci tidak. Fokusnya ialah Checklist hipotesis sebelum menerima klaim reduksi. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Checklist hipotesis sebelum menerima klaim reduksi; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-15E; Pemakai: B37-16A; bekal: Checklist hipotesis sebelum menerima klaim reduksi. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Ring-LWE dan struktur polynomial</h2></summary>
+<p><strong>Catatan:</strong> Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas bab: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.</p>
+<details>
+<summary><h3>A. Quotient polynomial ring</h3></summary>
+<p><strong>Catatan:</strong> B37-16A — Quotient polynomial ring: contoh exact terikat pada B37-16A-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Quotient polynomial ring.</p>
+<h4>Poin bahasan</h4>
+  <p>• Quotient polynomial ring; • besaran yang diperiksa pada data bab: q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Quotient polynomial ring adalah subbab yang memeriksa quotient polynomial ring dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Quotient polynomial ring; besaran keluaran yang diamati ialah q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan eksak: Exact polynomial convolution and reduction modulo 17 and x^2+1; no Ring-LWE hardness statement. [Bukti lokal terikat teks: B37-16A-EX]. Latihan: pada data contoh di atas, tentukan nilai q. Kunci: 17. Besaran kedua yang diperiksa pada bab ini ialah f_coeffs, bernilai [1, 2] pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci [1, 2].</p>
+<h4>Batas Cakupan</h4>
+  <p>Reduction/security properties untuk Ring-LWE; tidak semua ring polynomial valid atau ekuivalen. Jangan menyimpulkan Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-15F; Pemakai: B37-16B; bekal khas: Quotient polynomial ring.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Perkalian di R_q</h3></summary>
+<p><strong>Catatan:</strong> B37-16B — Perkalian di R_q: contoh exact terikat pada B37-16B-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Perkalian di R_q.</p>
+<h4>Poin bahasan</h4>
+  <p>• Perkalian di R_q; • keluaran data bab yang ditanyakan: f_coeffs.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah perkalian di R_q; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Perkalian di R_q, relasi bab diamati keluarannya melalui f_coeffs.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai f_coeffs yang sah pada contoh bab: [1, 2]. Pembaca menghitungnya sebagai latihan (kunci [1, 2]) sambil menelaah Perkalian di R_q. Data bab yang dirujuk: Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Perkalian di R_q; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-16A; Pemakai: B37-16C; bekal: Perkalian di R_q. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Secret dan error polynomial</h3></summary>
+<p><strong>Catatan:</strong> B37-16C — Secret dan error polynomial: contoh exact terikat pada B37-16C-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Secret dan error polynomial.</p>
+<h4>Poin bahasan</h4>
+  <p>• Secret dan error polynomial; • besaran terhitung yang diamati: g_coeffs.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini secret dan error polynomial diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: g_coeffs, dalam rangka Secret dan error polynomial.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, g_coeffs terhitung [3, 4]. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Secret dan error polynomial. Data bab yang dirujuk: Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan. Sebagai pembeda dari subbab pasangannya, subbab ini menanyakan product_before_reduction yang bernilai [3, 10, 8] pada data bab (kunci: [3, 10, 8]).</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Secret dan error polynomial: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-16B; Pemakai: B37-16D; bekal: Secret dan error polynomial. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Bentuk sample ring</h3></summary>
+<p><strong>Catatan:</strong> B37-16D — Bentuk sample ring: contoh exact terikat pada B37-16D-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Bentuk sample ring.</p>
+<h4>Poin bahasan</h4>
+  <p>• Bentuk sample ring; • besaran yang diperiksa pada data bab: product_before_reduction.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini bentuk sample ring diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: product_before_reduction, dalam rangka Bentuk sample ring.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: product_before_reduction=[3, 10, 8], diperoleh dari contoh bersama bab. Pembaca diminta menurunkan product_before_reduction sendiri, dengan perhatian khusus pada Bentuk sample ring. Data bab yang dirujuk: Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan. Ciri latihan subbab ini terletak pada product_in_quotient_ring: data bab memberi [12, 10]; kunci yang dicocokkan ialah [12, 10].</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Bentuk sample ring.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-16C; Pemakai: B37-16E; bekal: Bentuk sample ring. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Batas transfer theorem</h3></summary>
+<p><strong>Catatan:</strong> B37-16E — Batas transfer theorem: contoh exact terikat pada B37-16E-EX; fokusnya Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model. Batas kasus: Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen. Rujukan: R07-S07.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas transfer theorem.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas transfer theorem; • besaran yang diperiksa pada data bab: product_in_quotient_ring.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji batas transfer theorem memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Batas transfer theorem, relasi bab diamati keluarannya melalui product_in_quotient_ring.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Dari pemeriksaan contoh bab diketahui product_in_quotient_ring=[12, 10]. Latihan: peroleh kembali product_in_quotient_ring dari data. Kunci: [12, 10]. Yang dibedakan di sini adalah Batas transfer theorem. Data bab yang dirujuk: Contoh: In F_17[x]/(x^2+1), (1+2x)(3+4x) has coefficients [3, 10, 8] before reduction and [12, 10] after using x^2=−1. Pemeriksaan. Tidak ditanyakan di tempat lain dalam pasangan ini: f_coeffs pada data bab, yang nilainya [1, 2] (kunci [1, 2]).</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Batas transfer theorem.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-16D; Pemakai: B37-17A; bekal: Batas transfer theorem. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Module-LWE sebagai struktur antara</h2></summary>
+<p><strong>Catatan:</strong> Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas bab: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.</p>
+<details>
+<summary><h3>A. Module coordinate</h3></summary>
+<p><strong>Catatan:</strong> B37-17A — Module coordinate: contoh exact terikat pada B37-17A-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Module coordinate.</p>
+<h4>Poin bahasan</h4>
+  <p>• Module coordinate; • besaran yang diperiksa pada data bab: module_rank.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Module coordinate adalah subbab yang memeriksa module coordinate dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Module coordinate; besaran keluaran yang diamati ialah module_rank.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen four-coordinate F_17 representation; no reduction or security claim is made. Pemeriksaan eksak: Explicit coordinate flattening for the stated degree-two quotient-ring basis. [Bukti lokal terikat teks: B37-17A-EX]. Latihan: pada data contoh di atas, tentukan nilai module_rank. Kunci: 2. Besaran kedua yang diperiksa pada bab ini ialah ring_degree, bernilai 2 pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci 2.</p>
+<h4>Batas Cakupan</h4>
+  <p>Parameter module dan reduction full-text tidak dibaca. Jangan menyimpulkan Module rank bukan label security level atau bukti keamanan sendiri.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-16E; Pemakai: B37-17B; bekal khas: Module coordinate.. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>B. Ring action</h3></summary>
+<p><strong>Catatan:</strong> B37-17B — Ring action: contoh exact terikat pada B37-17B-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Ring action.</p>
+<h4>Poin bahasan</h4>
+  <p>• Ring action; • besaran yang diperiksa pada data bab: ring_degree.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Ring action adalah subbab yang memeriksa ring action dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Ring action, relasi bab menghasilkan besaran ring_degree yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan ring_degree senilai 2; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Ring action. Data bab yang dirujuk: Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Ring action; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-17A; Pemakai: B37-17C; bekal: Ring action. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>C. Rank k</h3></summary>
+<p><strong>Catatan:</strong> B37-17C — Rank k: contoh exact terikat pada B37-17C-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Rank k.</p>
+<h4>Poin bahasan</h4>
+  <p>• Rank k; • besaran yang diperiksa pada data bab: coefficient_vector.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Rank k adalah subbab yang memeriksa rank k dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Rank k dan mengamati coefficient_vector.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai coefficient_vector yang sah pada contoh bab: [1, 2, 3, 4]. Pembaca menghitungnya sebagai latihan (kunci [1, 2, 3, 4]) sambil menelaah Rank k. Data bab yang dirujuk: Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Rank k.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-17B; Pemakai: B37-17D; bekal: Rank k. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>D. Perbedaan ring dan module</h3></summary>
+<p><strong>Catatan:</strong> B37-17D — Perbedaan ring dan module: contoh exact terikat pada B37-17D-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Perbedaan ring dan module.</p>
+<h4>Poin bahasan</h4>
+  <p>• Perbedaan ring dan module; • keluaran data bab yang ditanyakan: ambient_F17_dimension.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji perbedaan ring dan module memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Perbedaan ring dan module, relasi bab menghasilkan besaran ambient_F17_dimension yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, ambient_F17_dimension terhitung 4. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Perbedaan ring dan module. Data bab yang dirujuk: Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Perbedaan ring dan module; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-17C; Pemakai: B37-17E; bekal: Perbedaan ring dan module. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+<details>
+<summary><h3>E. Batas klaim keamanan</h3></summary>
+<p><strong>Catatan:</strong> B37-17E — Batas klaim keamanan: contoh exact terikat pada B37-17E-EX; fokusnya Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu. Batas kasus: Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI]. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas klaim keamanan.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas klaim keamanan; • keluaran data bab yang ditanyakan: hardness_claimed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Batas klaim keamanan adalah subbab yang memeriksa batas klaim keamanan dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: hardness_claimed, dalam rangka Batas klaim keamanan.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Kunci latihan subbab ini: hardness_claimed=tidak, diperoleh dari contoh bersama bab. Pembaca diminta menurunkan hardness_claimed sendiri, dengan perhatian khusus pada Batas klaim keamanan. Data bab yang dirujuk: Contoh: Toy vector [(1, 2), (3, 4)] in R_q^2 flattens to [1, 2, 3, 4] in a chosen.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Batas klaim keamanan.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-17D; Pemakai: B37-18A; bekal: Batas klaim keamanan. Sumber: Micciancio &amp; Regev (2009), bagian masalah kisi, SIS, dan LWE.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 18: KEM sebagai antarmuka kriptografi</h2></summary>
+<p><strong>Catatan:</strong> Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas bab: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.</p>
+<details>
+<summary><h3>A. Pasangan pk dan sk</h3></summary>
+<p><strong>Catatan:</strong> B37-18A — Pasangan pk dan sk: contoh exact terikat pada B37-18A-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Pasangan pk dan sk.</p>
+<h4>Poin bahasan</h4>
+  <p>• Pasangan pk dan sk; • besaran yang diperiksa pada data bab: cryptographic_execution.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Pasangan pk dan sk adalah subbab yang memeriksa pasangan pk dan sk dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Pasangan pk dan sk; besaran keluaran yang diamati ialah cryptographic_execution.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code or KAT is run. Pemeriksaan eksak: Static source-code example scope (S2 ); not an implementation test. [Bukti lokal terikat teks: B37-18A-EX]. Latihan: pada data contoh di atas, apakah cryptographic_execution bernilai benar? Kunci: tidak.</p>
+<h4>Batas Cakupan</h4>
+  <p>KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Jangan menyimpulkan Menyamakan shared secret dengan ciphertext atau message payload.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-17E; Pemakai: B37-18B; bekal khas: Pasangan pk dan sk.. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>B. Encapsulation output ct</h3></summary>
+<p><strong>Catatan:</strong> B37-18B — Encapsulation output ct: contoh exact terikat pada B37-18B-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Encapsulation output ct.</p>
+<h4>Poin bahasan</h4>
+  <p>• Encapsulation output ct; • pada data bab, yang diperiksa ialah cryptographic_execution.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini encapsulation output ct diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Encapsulation output ct, relasi bab diamati keluarannya melalui cryptographic_execution.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: cryptographic_execution. Pada contoh bab nilainya tidak — hitunglah sebagai latihan, kunci tidak. Data bab yang dirujuk: Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Encapsulation output ct; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-18A; Pemakai: B37-18C; bekal: Encapsulation output ct. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>C. Shared secret ss</h3></summary>
+<p><strong>Catatan:</strong> B37-18C — Shared secret ss: contoh exact terikat pada B37-18C-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Shared secret ss.</p>
+<h4>Poin bahasan</h4>
+  <p>• Shared secret ss; • besaran terhitung yang diamati: cryptographic_execution.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah shared secret ss; notasinya mengikuti penetapan bab pada subbab pertama. Shared secret adalah keluaran bersama yang disepakati kedua pihak lewat enkapsulasi dan dekapsulasi, sebelum diteruskan ke fungsi penyaluran kunci.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: cryptographic_execution, dalam rangka Shared secret ss.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan cryptographic_execution senilai tidak; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Shared secret ss. Data bab yang dirujuk: Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Shared secret ss; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-18B; Pemakai: B37-18D; bekal: Shared secret ss. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>D. Decapsulation check</h3></summary>
+<p><strong>Catatan:</strong> B37-18D — Decapsulation check: contoh exact terikat pada B37-18D-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Decapsulation check.</p>
+<h4>Poin bahasan</h4>
+  <p>• Decapsulation check; • besaran terhitung yang diamati: cryptographic_execution.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji decapsulation check memakai notasi bab dari subbab pertama. Pemeriksaan dekapsulasi membandingkan hasil yang diperoleh dengan nilai yang diharapkan dari ciphertext; hasil yang tidak cocok tidak boleh dipakai sebagai rahasia yang sah.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: cryptographic_execution, dalam rangka Decapsulation check.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai cryptographic_execution yang sah pada contoh bab: tidak. Pembaca menghitungnya sebagai latihan (kunci tidak) sambil menelaah Decapsulation check. Data bab yang dirujuk: Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Decapsulation check; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-18C; Pemakai: B37-18E; bekal: Decapsulation check. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>E. Beda KEM dan signature</h3></summary>
+<p><strong>Catatan:</strong> B37-18E — Beda KEM dan signature: contoh exact terikat pada B37-18E-EX; fokusnya Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok. Batas kasus: KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar. Rujukan: R07-S09, R07-S11.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Beda KEM dan signature.</p>
+<h4>Poin bahasan</h4>
+  <p>• Beda KEM dan signature; • besaran yang diperiksa pada data bab: cryptographic_execution.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini beda KEM dan signature diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Beda KEM dan signature; besaran keluaran yang diamati ialah cryptographic_execution.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Untuk data bab, cryptographic_execution terhitung tidak. Angka inilah kunci latihan subbab ini, dengan fokus bacaan Beda KEM dan signature. Data bab yang dirujuk: Contoh: Interface trace: KeyGen returns (pk,sk), encapsulation returns (ct,ss), and decapsulation returns a candidate ss′; no KEM code.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Beda KEM dan signature; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-18D; Pemakai: B37-19A; bekal: Beda KEM dan signature. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 19: ML-KEM dan identitas FIPS 203</h2></summary>
+<p><strong>Catatan:</strong> Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas bab: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.</p>
+<details>
+<summary><h3>A. Nama ML-KEM</h3></summary>
+<p><strong>Catatan:</strong> B37-19A — Nama ML-KEM: contoh exact terikat pada B37-19A-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Nama ML-KEM.</p>
+<h4>Poin bahasan</h4>
+  <p>• Nama ML-KEM; • besaran yang diperiksa pada data bab: standard_identifier.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Nama ML-KEM adalah subbab yang memeriksa nama ML-KEM dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Nama ML-KEM; besaran keluaran yang diamati ialah standard_identifier.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is not reproduced here. Pemeriksaan eksak: Metadata cross-check (S2 ) and source limits ; no validation vector is executed. [Bukti lokal terikat teks: B37-19A-EX]. Latihan: pada data contoh di atas, apakah standard_pdf_read bernilai benar? Kunci: tidak. Besaran kedua yang diperiksa pada bab ini ialah algorithm_label, bernilai ML-KEM pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci ML-KEM.</p>
+<h4>Batas Cakupan</h4>
+  <p>PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Jangan menyimpulkan Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-18E; Pemakai: B37-19B; bekal khas: Nama ML-KEM.. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>B. FIPS203 identifier</h3></summary>
+<p><strong>Catatan:</strong> B37-19B — FIPS203 identifier: contoh exact terikat pada B37-19B-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup FIPS203 identifier.</p>
+<h4>Poin bahasan</h4>
+  <p>• FIPS203 identifier; • keluaran data bab yang ditanyakan: algorithm_label.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah fIPS203 identifier; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada FIPS203 identifier, relasi bab diamati keluarannya melalui algorithm_label.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan algorithm_label pada data contoh bab. Kunci: ML-KEM. Penekanannya terletak pada FIPS203 identifier, bukan pada penggantian data. Data bab yang dirujuk: Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada FIPS203 identifier.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-19A; Pemakai: B37-19C; bekal: FIPS203 identifier. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>C. Parameter-set labels</h3></summary>
+<p><strong>Catatan:</strong> B37-19C — Parameter-set labels: contoh exact terikat pada B37-19C-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Parameter-set labels.</p>
+<h4>Poin bahasan</h4>
+  <p>• Parameter-set labels; • besaran yang diperiksa pada data bab: standard_pdf_read.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Parameter-set labels adalah subbab yang memeriksa parameter-set labels dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Parameter-set labels dan mengamati standard_pdf_read.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: standard_pdf_read. Pada contoh bab nilainya tidak — hitunglah sebagai latihan, kunci tidak. Data bab yang dirujuk: Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Parameter-set labels dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-19B; Pemakai: B37-19D; bekal: Parameter-set labels. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>D. Metadata versus standard text</h3></summary>
+<p><strong>Catatan:</strong> B37-19D — Metadata versus standard text: contoh exact terikat pada B37-19D-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Metadata versus standard text.</p>
+<h4>Poin bahasan</h4>
+  <p>• Metadata versus standard text; • keluaran data bab yang ditanyakan: security_proof_claimed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: metadata versus standard text, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Metadata versus standard text, relasi bab menghasilkan besaran security_proof_claimed yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan security_proof_claimed senilai tidak; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Metadata versus standard text. Data bab yang dirujuk: Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Metadata versus standard text; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-19C; Pemakai: B37-19E; bekal: Metadata versus standard text. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>E. Batas klaim status</h3></summary>
+<p><strong>Catatan:</strong> B37-19E — Batas klaim status: contoh exact terikat pada B37-19E-EX; fokusnya Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024. Batas kasus: PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap. Rujukan: R07-S09, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Batas klaim status.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas klaim status; • besaran yang diperiksa pada data bab: standard_identifier.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji batas klaim status memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Batas klaim status, relasi bab diamati keluarannya melalui standard_identifier.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Nilai standard_identifier yang sah pada contoh bab: FIPS 203. Pembaca menghitungnya sebagai latihan (kunci FIPS 203) sambil menelaah Batas klaim status. Data bab yang dirujuk: Contoh: The selected ACVP metadata names ML-KEM under FIPS 203 with parameter-set labels ML-KEM-512/768/1024; the full standard is.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Batas klaim status; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-19D; Pemakai: B37-20A; bekal: Batas klaim status. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Kebenaran Dekripsi dan Batas Derau</h2></summary>
+<p><strong>Catatan:</strong> Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas bab: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.</p>
+<details>
+<summary><h3>A. Error term dalam ciphertext</h3></summary>
+<p><strong>Catatan:</strong> B37-20A — Error term dalam ciphertext: contoh exact terikat pada B37-20A-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Error term dalam ciphertext.</p>
+<h4>Poin bahasan</h4>
+  <p>• Error term dalam ciphertext; • besaran yang diperiksa pada data bab: q.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Error term dalam ciphertext adalah subbab yang memeriksa error term dalam ciphertext dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Error term dalam ciphertext; besaran keluaran yang diamati ialah q.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties at [4,4]. This is not ML-KEM decryption. Pemeriksaan eksak: Exact cyclic-distance comparison on two residues; ML-KEM correctness details remain [PERLU VERIFIKASI]. [Bukti lokal terikat teks: B37-20A-EX]. Latihan: pada data contoh di atas, tentukan nilai q. Kunci: 17. Besaran kedua yang diperiksa pada bab ini ialah toy_centers, bernilai [0, 8] pada data contoh; pembaca memverifikasinya sebagai latihan pendamping, kunci [0, 8].</p>
+<h4>Batas Cakupan</h4>
+  <p>Detail correctness ML-KEM/FIPS203; tidak direkonstruksi dari toy LWE. Jangan menyimpulkan Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-19E; Pemakai: B37-20B; bekal khas: Error term dalam ciphertext.. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>B. Batas noise yang dibutuhkan</h3></summary>
+<p><strong>Catatan:</strong> B37-20B — Batas noise yang dibutuhkan: contoh exact terikat pada B37-20B-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Batas noise yang dibutuhkan.</p>
+<h4>Poin bahasan</h4>
+  <p>• Batas noise yang dibutuhkan; • keluaran data bab yang ditanyakan: toy_centers.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah batas noise yang dibutuhkan; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Diterapkan pada Batas noise yang dibutuhkan, relasi bab diamati keluarannya melalui toy_centers.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran toy_centers pada data bab adalah [0, 8]. Hitung sebagai latihan dan cocokkan dengan kunci [0, 8]; subbab ini membacanya dari sudut Batas noise yang dibutuhkan. Data bab yang dirujuk: Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Batas noise yang dibutuhkan; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-20A; Pemakai: B37-20C; bekal: Batas noise yang dibutuhkan. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>C. Correctness inequality</h3></summary>
+<p><strong>Catatan:</strong> B37-20C — Correctness inequality: contoh exact terikat pada B37-20C-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Correctness inequality.</p>
+<h4>Poin bahasan</h4>
+  <p>• Correctness inequality; • keluaran data bab yang ditanyakan: noise_3_received.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Correctness inequality adalah subbab yang memeriksa correctness inequality dengan notasi bab yang ditetapkan pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab diterapkan untuk Correctness inequality; besaran keluaran yang diamati ialah noise_3_received.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan noise_3_received pada data contoh bab. Kunci: 3. Penekanannya terletak pada Correctness inequality, bukan pada penggantian data. Data bab yang dirujuk: Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak ada perluasan simpulan melampaui Correctness inequality; batas bab pada subbab pertama mengikat.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-20B; Pemakai: B37-20D; bekal: Correctness inequality. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>D. Pemisahan toy dan ML-KEM</h3></summary>
+<p><strong>Catatan:</strong> B37-20D — Pemisahan toy dan ML-KEM: contoh exact terikat pada B37-20D-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Pemisahan toy dan ML-KEM.</p>
+<h4>Poin bahasan</h4>
+  <p>• Pemisahan toy dan ML-KEM; • keluaran data bab yang ditanyakan: distances_noise_3.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah pemisahan toy dan ML-KEM; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: distances_noise_3, dalam rangka Pemisahan toy dan ML-KEM.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: distances_noise_3. Pada contoh bab nilainya [3, 5] — hitunglah sebagai latihan, kunci [3, 5]. Data bab yang dirujuk: Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Pemisahan toy dan ML-KEM; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-20C; Pemakai: B37-20E; bekal: Pemisahan toy dan ML-KEM. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>E. Perlunya verifikasi standar</h3></summary>
+<p><strong>Catatan:</strong> B37-20E — Perlunya verifikasi standar: contoh exact terikat pada B37-20E-EX; fokusnya Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini. Batas kasus: Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE. Rujukan: R07-S07, R07-S09.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Perlunya verifikasi standar.</p>
+<h4>Poin bahasan</h4>
+  <p>• Perlunya verifikasi standar; • pada data bab, yang diperiksa ialah noise_3_unique_nearest.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Fokus kajian subbab: perlunya verifikasi standar, dibaca dengan notasi bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Untuk Perlunya verifikasi standar, relasi bab menghasilkan besaran noise_3_unique_nearest yang diamati di sini.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Contoh bab memberikan noise_3_unique_nearest senilai ya; latihan menuntut nilai yang sama diturunkan dari data mentahnya. Aspek yang ditekankan: Perlunya verifikasi standar. Data bab yang dirujuk: Contoh: Toy Z_17 example only: centers 0 and 8; noise 3 gives distances [3,5], while noise 4 ties.</p>
+<h4>Batas Cakupan</h4>
+  <p>Simpulan dibatasi pada Perlunya verifikasi standar; batas bab pada subbab pertama tetap berlaku.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-20D; Pemakai: B37-21A; bekal: Perlunya verifikasi standar. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 21: Batas keamanan dan parameter</h2></summary>
+<p><strong>Catatan:</strong> Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas bab: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.</p>
+<details>
+<summary><h3>A. Input estimator</h3></summary>
+<p><strong>Catatan:</strong> B37-21A — Input estimator: contoh exact terikat pada B37-21A-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengidentifikasi dan menuliskan notasi untuk dalam lingkup Input estimator.</p>
+<h4>Poin bahasan</h4>
+  <p>• Input estimator; • besaran yang diperiksa pada data bab: estimator_executed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Input estimator adalah subbab yang memeriksa input estimator dengan notasi bab yang ditetapkan di sini.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Relasi bab ditetapkan untuk Input estimator; besaran keluaran yang diamati ialah estimator_executed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Soal pembuka bab "Batas keamanan dan parameter": pada data terhitung bab ini diketahui estimator_executed=tidak. Tentukan production_parameter_recommended. Jawaban: tidak. Soal ini menjadi pintu masuk Input estimator dan data lengkapnya dikerjakan pada subbab-subbab berikutnya.</p>
+<h4>Batas Cakupan</h4>
+  <p>Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Jangan menyimpulkan Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-20E; Pemakai: B37-21B; bekal khas: Input estimator.. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>B. Model attack</h3></summary>
+<p><strong>Catatan:</strong> B37-21B — Model attack: contoh exact terikat pada B37-21B-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Menghitung secara eksak dalam lingkup Model attack.</p>
+<h4>Poin bahasan</h4>
+  <p>• Model attack; • besaran yang diperiksa pada data bab: security_bits_reported.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini model attack diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Besaran keluaran relasi bab pada subbab ini: security_bits_reported, dalam rangka Model attack.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Pada data contoh bab, security_bits_reported bernilai tidak. Sebagai latihan, hitunglah security_bits_reported dari data itu; kunci tidak. Fokusnya ialah Model attack. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Khusus Model attack: simpulan tidak keluar dari batas bab pada subbab pertama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-21A; Pemakai: B37-21C; bekal: Model attack. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>C. Heuristic versus proof</h3></summary>
+<p><strong>Catatan:</strong> B37-21C — Heuristic versus proof: contoh exact terikat pada B37-21C-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Memverifikasi sertifikat untuk dalam lingkup Heuristic versus proof.</p>
+<h4>Poin bahasan</h4>
+  <p>• Heuristic versus proof; • besaran terhitung yang diamati: heuristic_model_is_a_proof.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Di sini heuristic versus proof diperiksa sebagai satu subbab tersendiri, dengan notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Heuristic versus proof dan mengamati heuristic_model_is_a_proof.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Besaran heuristic_model_is_a_proof pada data bab adalah tidak. Hitung sebagai latihan dan cocokkan dengan kunci tidak; subbab ini membacanya dari sudut Heuristic versus proof. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Batas bab tetap berlaku; di sini penekanannya hanya pada Heuristic versus proof.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-21B; Pemakai: B37-21D; bekal: Heuristic versus proof. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>D. Metadata parameter set</h3></summary>
+<p><strong>Catatan:</strong> B37-21D — Metadata parameter set: contoh exact terikat pada B37-21D-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Membedakan batas berlaku pada dalam lingkup Metadata parameter set.</p>
+<h4>Poin bahasan</h4>
+  <p>• Metadata parameter set; • pada data bab, yang diperiksa ialah production_parameter_recommended.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Subbab ini mengkaji metadata parameter set memakai notasi bab dari subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Metadata parameter set dan mengamati production_parameter_recommended.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Latihan terhitung: tentukan production_parameter_recommended pada data contoh bab. Kunci: tidak. Penekanannya terletak pada Metadata parameter set, bukan pada penggantian data. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Metadata parameter set dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-21C; Pemakai: B37-21E; bekal: Metadata parameter set. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
+</details>
+<details>
+<summary><h3>E. Klaim produksi yang dihindari</h3></summary>
+<p><strong>Catatan:</strong> B37-21E — Klaim produksi yang dihindari: contoh exact terikat pada B37-21E-EX; fokusnya Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal. Batas kasus: Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi. Rujukan: R07-S08, R07-S10.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+  <p>Mengintegrasikan langkah sebelumnya ke dalam dalam lingkup Klaim produksi yang dihindari.</p>
+<h4>Poin bahasan</h4>
+  <p>• Klaim produksi yang dihindari; • keluaran data bab yang ditanyakan: estimator_executed.</p>
+<h4>Definisi &amp; notasi</h4>
+  <p>Yang diperiksa pada subbab ini ialah klaim produksi yang dihindari; notasinya mengikuti penetapan bab pada subbab pertama.</p>
+<h4>Rumus &amp; prosedur</h4>
+  <p>Subbab ini menerapkan relasi bab pada Klaim produksi yang dihindari dan mengamati estimator_executed.</p>
+<h4>Contoh &amp; latihan</h4>
+  <p>Perhatian subbab ini: estimator_executed. Pada contoh bab nilainya tidak — hitunglah sebagai latihan, kunci tidak. Data bab yang dirujuk: Contoh: Boundary: selected metadata names parameter sets, but no lattice estimator, attack model, cost output or production security.</p>
+<h4>Batas Cakupan</h4>
+  <p>Untuk subbab ini, simpulan dibatasi pada Klaim produksi yang dihindari dalam batas bab yang sama.</p>
+<h4>Keterkaitan</h4>
+  <p>Alat: B37-21D; Pemakai: —; bekal: Klaim produksi yang dihindari. Sumber: FIPS 203 (2024), bagian ML-KEM.</p>
 </details>
-
 </details>
