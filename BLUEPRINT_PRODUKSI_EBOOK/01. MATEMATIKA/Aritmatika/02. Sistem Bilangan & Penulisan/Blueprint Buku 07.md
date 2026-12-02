@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Nilai tempat sampai ribuan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui satuan sampai ribuan; Menguraikan bilangan; Peran angka nol; Menyusun bilangan dari uraian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat sampai ribuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui satuan sampai ribuan; Menguraikan bilangan; Peran angka nol; Menyusun bilangan dari uraian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat sampai ribuan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Satuan sampai ribuan</h3></summary>
@@ -15,40 +15,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan sampai ribuan secara tepat dalam rangkaian nilai tempat sampai ribuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil satuan sampai ribuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup satuan sampai ribuan sebagai bekal menguasai nilai tempat sampai ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok satuan sampai ribuan dalam nilai tempat sampai ribuan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti nilai tempat sampai ribuan yang menjadi perhatian di sini ialah satuan sampai ribuan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 757868" sampai memperoleh kunci kelompok ribuannya 757 dan sisa satuannya 868</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah satuan sampai ribuan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (satuan sampai ribuan) diurai lebih dulu, sebab kekeliruan pada nilai tempat sampai ribuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Dalam subbab ini pengertian tersebut difokuskan pada satuan sampai ribuan: Ilustrasinya, 535605 dibaca "lima ratus tiga puluh lima ribu enam ratus lima" dengan kelompok ribu 535.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks satuan sampai ribuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada satuan sampai ribuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk satuan sampai ribuan, langkah yang dilatih ialah: kelompok ribuan bernilai 756 ribu = 756000, sisanya 867 diuraikan menjadi 800 + 60 + 7; dilanjutkan angka 6 pada tempat ribuan bernilai 6000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai tempat sampai ribuan yang memuat satuan sampai ribuan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada satuan sampai ribuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada satuan sampai ribuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada satuan sampai ribuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 3425 = 3×1000 + 4×100 + 2×10 + 5; digit 4 bernilai 400. Latihan: Uraikan 6209 menurut nilai tempat. Kunci: 6000 + 200 + 0 + 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat sampai ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menguraikan bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya satuan sampai ribuan. Materi "Menguraikan bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, satuan sampai ribuan meletakkan bekal bagi seluruh rangkaian nilai tempat sampai ribuan. Ke depan, hasilnya diteruskan ke "Menguraikan bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menguraikan bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -58,40 +42,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguraikan bilangan secara tepat dalam rangkaian nilai tempat sampai ribuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguraikan bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menguraikan bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguraikan bilangan dalam nilai tempat sampai ribuan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti nilai tempat sampai ribuan yang menjadi perhatian di sini ialah menguraikan bilangan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 270083" sampai memperoleh kunci kelompok ribuannya 270 dan sisa satuannya 83</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguraikan bilangan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menguraikan bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai tempat sampai ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menguraikan bilangan, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 835705 dibaca "delapan ratus tiga puluh lima ribu tujuh ratus lima" dengan kelompok ribu 835.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguraikan bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguraikan bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menguraikan bilangan dapat dibaca dari contoh: pertama kelompok ribuan bernilai 269 ribu = 269000, sisanya 82 diuraikan menjadi 0 + 80 + 2; berikutnya angka 9 pada tempat ribuan bernilai 9000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai tempat sampai ribuan yang memuat menguraikan bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menguraikan bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguraikan bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguraikan bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 269082 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 269 ribu = 269000, sisanya 82 diuraikan menjadi 0 + 80 + 2; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 270083. Kunci: kelompok ribuannya 270 dan sisa satuannya 83. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai tempat sampai ribuan. Ruang subbab sebelumnya ("Satuan sampai ribuan") dan subbab berikutnya ("Peran angka nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menguraikan bilangan; pokok "Peran angka nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan sampai ribuan" sebagai bekal masuk; tanpa bekal itu, menguraikan bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran angka nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Satuan sampai ribuan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Peran angka nol". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -101,40 +69,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran angka nol secara tepat dalam rangkaian nilai tempat sampai ribuan. Pada akhir subbab, pembaca sanggup membedakan peran angka nol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai tempat sampai ribuan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil peran angka nol tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok peran angka nol dalam nilai tempat sampai ribuan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama nilai tempat sampai ribuan dibedah dari sisi peran angka nol</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 745448" sampai memperoleh kunci kelompok ribuannya 745 dan sisa satuannya 448</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran angka nol, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — peran angka nol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai tempat sampai ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada peran angka nol: Ilustrasinya, 265505 dibaca "dua ratus enam puluh lima ribu lima ratus lima" dengan kelompok ribu 265.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran angka nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran angka nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk peran angka nol, langkah yang dilatih ialah: kelompok ribuan bernilai 744 ribu = 744000, sisanya 447 diuraikan menjadi 400 + 40 + 7; dilanjutkan angka 4 pada tempat ribuan bernilai 4000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai tempat sampai ribuan yang memuat peran angka nol: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada peran angka nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran angka nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran angka nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 744447 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 744 ribu = 744000, sisanya 447 diuraikan menjadi 400 + 40 + 7; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 745448. Kunci: kelompok ribuannya 745 dan sisa satuannya 448. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat sampai ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menguraikan bilangan") dan subbab berikutnya ("Menyusun bilangan dari uraian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada peran angka nol; pokok "Menyusun bilangan dari uraian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguraikan bilangan" sebagai bekal masuk; tanpa bekal itu, peran angka nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun bilangan dari uraian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menguraikan bilangan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun bilangan dari uraian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -144,43 +96,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun bilangan dari uraian secara tepat dalam rangkaian nilai tempat sampai ribuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun bilangan dari uraian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun bilangan dari uraian sebagai bekal menguasai nilai tempat sampai ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun bilangan dari uraian dalam nilai tempat sampai ribuan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama nilai tempat sampai ribuan dibedah dari sisi menyusun bilangan dari uraian</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 839989" sampai memperoleh kunci kelompok ribuannya 839 dan sisa satuannya 989</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun bilangan dari uraian dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menyusun bilangan dari uraian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai tempat sampai ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menyusun bilangan dari uraian, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 766606 dibaca "tujuh ratus enam puluh enam ribu enam ratus enam" dengan kelompok ribu 766.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun bilangan dari uraian bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun bilangan dari uraian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menyusun bilangan dari uraian berjalan runtut: diawali kelompok ribuan bernilai 838 ribu = 838000, sisanya 988 diuraikan menjadi 900 + 80 + 8; diteruskan angka 8 pada tempat ribuan bernilai 8000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai tempat sampai ribuan diambil kasus yang memuat menyusun bilangan dari uraian, lalu menyusun bilangan dari uraian dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun bilangan dari uraian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun bilangan dari uraian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 838988 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 838 ribu = 838000, sisanya 988 diuraikan menjadi 900 + 80 + 8; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 839989. Kunci: kelompok ribuannya 839 dan sisa satuannya 989. Latihan memakai bilangan lain, antara lain 8 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai tempat sampai ribuan. Ruang subbab sebelumnya ("Peran angka nol") dan subbab berikutnya ("Membaca bilangan ribuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun bilangan dari uraian; pokok "Membaca bilangan ribuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran angka nol" sebagai bekal masuk; tanpa bekal itu, menyusun bilangan dari uraian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca bilangan ribuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan nilai tempat sampai ribuan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Peran angka nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca bilangan ribuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun bilangan dari uraian, kekeliruan khas pembaca adalah tertukar antara menyusun bilangan dari uraian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menyusun bilangan dari uraian karena membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Pada pengerjaan 900 + 80 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -190,40 +125,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca bilangan ribuan secara tepat dalam rangkaian nilai tempat sampai ribuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca bilangan ribuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca bilangan ribuan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca bilangan ribuan dalam nilai tempat sampai ribuan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti nilai tempat sampai ribuan yang menjadi perhatian di sini ialah membaca bilangan ribuan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 225002042" sampai memperoleh kunci "dua ratus dua puluh lima juta dua ribu empat puluh dua"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca bilangan ribuan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — membaca bilangan ribuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai tempat sampai ribuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami membaca bilangan ribuan, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 357407 dibaca "tiga ratus lima puluh tujuh ribu empat ratus tujuh" dengan kelompok ribu 357.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca bilangan ribuan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca bilangan ribuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan membaca bilangan ribuan berjalan runtut: diawali pecah menjadi kelompok 224 juta, 902 ribu, dan 42 satuan; diteruskan bacanya "dua ratus dua puluh empat juta sembilan ratus dua ribu empat puluh dua"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai tempat sampai ribuan diambil kasus yang memuat membaca bilangan ribuan, lalu membaca bilangan ribuan dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca bilangan ribuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca bilangan ribuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 224902042. Pengerjaan: pecah menjadi kelompok 224 juta, 902 ribu, dan 42 satuan; bacanya "dua ratus dua puluh empat juta sembilan ratus dua ribu empat puluh dua". Latihan: bacalah 225002042. Kunci: "dua ratus dua puluh lima juta dua ribu empat puluh dua". Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat sampai ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun bilangan dari uraian") dan subbab berikutnya ("penerapan Satuan sampai ribuan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membaca bilangan ribuan. Materi "penerapan Satuan sampai ribuan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun bilangan dari uraian" sebagai bekal masuk; tanpa bekal itu, membaca bilangan ribuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Satuan sampai ribuan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan nilai tempat sampai ribuan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menyusun bilangan dari uraian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Satuan sampai ribuan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -233,43 +152,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Satuan sampai ribuan pada soal sehari-hari secara tepat dalam rangkaian nilai tempat sampai ribuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Satuan sampai ribuan pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Satuan sampai ribuan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan nilai tempat sampai ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Satuan sampai ribuan pada soal sehari-hari dalam nilai tempat sampai ribuan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama nilai tempat sampai ribuan dibedah dari sisi penerapan Satuan sampai ribuan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 656857" sampai memperoleh kunci kelompok ribuannya 656 dan sisa satuannya 857</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Satuan sampai ribuan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Satuan sampai ribuan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai tempat sampai ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Satuan sampai ribuan pada soal sehari-hari, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 554804 dibaca "lima ratus lima puluh empat ribu delapan ratus empat" dengan kelompok ribu 554.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Satuan sampai ribuan pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Satuan sampai ribuan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Satuan sampai ribuan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 655 ribu = 655000, sisanya 856 diuraikan menjadi 800 + 50 + 6; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Satuan sampai ribuan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada penerapan Satuan sampai ribuan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Satuan sampai ribuan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Satuan sampai ribuan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 655856 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 655 ribu = 655000, sisanya 856 diuraikan menjadi 800 + 50 + 6; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 656857. Kunci: kelompok ribuannya 656 dan sisa satuannya 857. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai tempat sampai ribuan. Ruang subbab sebelumnya ("Membaca bilangan ribuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Satuan sampai ribuan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Puluh ribuan dan ratus ribuan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca bilangan ribuan" sebagai bekal masuk; tanpa bekal itu, penerapan Satuan sampai ribuan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai tempat sampai ribuan untuk dipakai pada bab berikutnya, "Puluh ribuan dan ratus ribuan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Satuan sampai ribuan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Membaca bilangan ribuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Puluh ribuan dan ratus ribuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Satuan sampai ribuan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai tempat sampai ribuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Satuan sampai ribuan pada soal sehari-hari adalah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 800 + 50 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -278,7 +180,7 @@
 <details>
 <summary><h2>Bab 2: Puluh ribuan dan ratus ribuan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kelompok ribuan; Membaca bilangan; Menulis bilangan; Nol di tengah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan puluh ribuan dan ratus ribuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kelompok ribuan; Membaca bilangan; Menulis bilangan; Nol di tengah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan puluh ribuan dan ratus ribuan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kelompok ribuan</h3></summary>
@@ -286,43 +188,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelompok ribuan secara tepat dalam rangkaian puluh ribuan dan ratus ribuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kelompok ribuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup kelompok ribuan sebagai bekal menguasai puluh ribuan dan ratus ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kelompok ribuan dalam puluh ribuan dan ratus ribuan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti puluh ribuan dan ratus ribuan yang menjadi perhatian di sini ialah kelompok ribuan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 437565" sampai memperoleh kunci kelompok ribuannya 437 dan sisa satuannya 565</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kelompok ribuan sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — kelompok ribuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di puluh ribuan dan ratus ribuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami kelompok ribuan, pengertian pokok puluh ribuan dan ratus ribuan perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 546606 dibaca "lima ratus empat puluh enam ribu enam ratus enam" dengan kelompok ribu 546.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kelompok ribuan diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kelompok ribuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan kelompok ribuan berjalan runtut: diawali kelompok ribuan bernilai 436 ribu = 436000, sisanya 564 diuraikan menjadi 500 + 60 + 4; diteruskan angka 6 pada tempat ribuan bernilai 6000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kelompok ribuan dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada kelompok ribuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kelompok ribuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kelompok ribuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 436564 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 436 ribu = 436000, sisanya 564 diuraikan menjadi 500 + 60 + 4; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 437565. Kunci: kelompok ribuannya 437 dan sisa satuannya 565. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini puluh ribuan dan ratus ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Membaca bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kelompok ribuan; pokok "Membaca bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kelompok ribuan meletakkan bekal bagi seluruh rangkaian puluh ribuan dan ratus ribuan. Ke depan, hasilnya diteruskan ke "Membaca bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kelompok ribuan sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kelompok ribuan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam puluh ribuan dan ratus ribuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat kelompok ribuan ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Karena itu hasil pengerjaan 500 + 60 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -332,40 +217,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca bilangan secara tepat dalam rangkaian puluh ribuan dan ratus ribuan. Pada akhir subbab, pembaca sanggup membedakan membaca bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam puluh ribuan dan ratus ribuan.</p>
-
+  <p>Di akhir subbab, pembaca mampu membaca bilangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca bilangan dalam puluh ribuan dan ratus ribuan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti puluh ribuan dan ratus ribuan yang menjadi perhatian di sini ialah membaca bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 269602096" sampai memperoleh kunci "dua ratus enam puluh sembilan juta enam ratus dua ribu sembilan puluh enam"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (membaca bilangan) diurai lebih dulu, sebab kekeliruan pada puluh ribuan dan ratus ribuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada membaca bilangan: Ilustrasinya, 655405 dibaca "enam ratus lima puluh lima ribu empat ratus lima" dengan kelompok ribu 655.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca bilangan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membaca bilangan, langkah yang dilatih ialah: pecah menjadi kelompok 269 juta, 502 ribu, dan 96 satuan; dilanjutkan bacanya "dua ratus enam puluh sembilan juta lima ratus dua ribu sembilan puluh enam"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi puluh ribuan dan ratus ribuan diambil kasus yang memuat membaca bilangan, lalu membaca bilangan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 269502096. Pengerjaan: pecah menjadi kelompok 269 juta, 502 ribu, dan 96 satuan; bacanya "dua ratus enam puluh sembilan juta lima ratus dua ribu sembilan puluh enam". Latihan: bacalah 269602096. Kunci: "dua ratus enam puluh sembilan juta enam ratus dua ribu sembilan puluh enam". Angka 9 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam puluh ribuan dan ratus ribuan. Ruang subbab sebelumnya ("Kelompok ribuan") dan subbab berikutnya ("Menulis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca bilangan; kelanjutannya pada "Menulis bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelompok ribuan" sebagai bekal masuk; tanpa bekal itu, membaca bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan puluh ribuan dan ratus ribuan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Kelompok ribuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -375,40 +244,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bilangan secara tepat dalam rangkaian puluh ribuan dan ratus ribuan. Pada akhir subbab, pembaca sanggup membedakan menulis bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam puluh ribuan dan ratus ribuan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bilangan sebagai bekal menguasai puluh ribuan dan ratus ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bilangan dalam puluh ribuan dan ratus ribuan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama puluh ribuan dan ratus ribuan dibedah dari sisi menulis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "empat puluh lima juta tiga ratus dua belas ribu tiga puluh lima" sebagai lambang" sampai memperoleh kunci 45312035</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam puluh ribuan dan ratus ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menulis bilangan, pengertian pokok puluh ribuan dan ratus ribuan perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 546706 dibaca "lima ratus empat puluh enam ribu tujuh ratus enam" dengan kelompok ribu 546.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menulis bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 45, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 035; sesudah itu hasilnya 45310035; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang puluh ribuan dan ratus ribuan yang memuat menulis bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menulis bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "empat puluh lima juta tiga ratus sepuluh ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 45, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 035; hasilnya 45310035. Latihan: tuliskan "empat puluh lima juta tiga ratus dua belas ribu tiga puluh lima" sebagai lambang. Kunci: 45312035. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam puluh ribuan dan ratus ribuan. Ruang subbab sebelumnya ("Membaca bilangan") dan subbab berikutnya ("Nol di tengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis bilangan. Materi "Nol di tengah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca bilangan" sebagai bekal masuk; tanpa bekal itu, menulis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nol di tengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Membaca bilangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Nol di tengah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -418,40 +271,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol di tengah secara tepat dalam rangkaian puluh ribuan dan ratus ribuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nol di tengah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup nol di tengah sebagai bekal menguasai puluh ribuan dan ratus ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol di tengah dalam puluh ribuan dan ratus ribuan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok puluh ribuan dan ratus ribuan ditinjau khusus lewat nol di tengah</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 571096" sampai memperoleh kunci kelompok ribuannya 571 dan sisa satuannya 96</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nol di tengah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (nol di tengah) diurai lebih dulu, sebab kekeliruan pada puluh ribuan dan ratus ribuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Dalam subbab ini pengertian tersebut difokuskan pada nol di tengah: Ilustrasinya, 865004 dibaca "delapan ratus enam puluh lima ribu empat" dengan kelompok ribu 865.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nol di tengah bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nol di tengah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan nol di tengah berjalan runtut: diawali kelompok ribuan bernilai 570 ribu = 570000, sisanya 95 diuraikan menjadi 0 + 90 + 5; diteruskan angka 0 pada tempat ribuan bernilai 0; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi puluh ribuan dan ratus ribuan diambil kasus yang memuat nol di tengah, lalu nol di tengah dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nol di tengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nol di tengah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 570095 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 570 ribu = 570000, sisanya 95 diuraikan menjadi 0 + 90 + 5; angka 0 pada tempat ribuan bernilai 0. Latihan: uraikan 571096. Kunci: kelompok ribuannya 571 dan sisa satuannya 96. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam puluh ribuan dan ratus ribuan. Ruang subbab sebelumnya ("Menulis bilangan") dan subbab berikutnya ("Membandingkan dua bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya nol di tengah. Materi "Membandingkan dua bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bilangan" sebagai bekal masuk; tanpa bekal itu, nol di tengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan puluh ribuan dan ratus ribuan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menulis bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membandingkan dua bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -461,43 +298,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua bilangan secara tepat dalam rangkaian puluh ribuan dan ratus ribuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan dua bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua bilangan dalam puluh ribuan dan ratus ribuan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama puluh ribuan dan ratus ribuan dibedah dari sisi membandingkan dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 511705 dan 506816" sampai memperoleh kunci 511705 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dua bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (membandingkan dua bilangan) diurai lebih dulu, sebab kekeliruan pada puluh ribuan dan ratus ribuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan dua bilangan: Ilustrasinya, 230109 dibaca "dua ratus tiga puluh ribu seratus sembilan" dengan kelompok ribu 230.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan dua bilangan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan dua bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur membandingkan dua bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 816 lebih besar daripada 705, jadi 506816 lebih besar dari 506705; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi puluh ribuan dan ratus ribuan diambil kasus yang memuat membandingkan dua bilangan, lalu membandingkan dua bilangan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dua bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan dua bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 506705 dan 506816. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 816 lebih besar daripada 705, jadi 506816 lebih besar dari 506705. Latihan: bandingkan 511705 dan 506816. Kunci: 511705 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini puluh ribuan dan ratus ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nol di tengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Jutaan dan miliaran".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol di tengah" sebagai bekal masuk; tanpa bekal itu, membandingkan dua bilangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal puluh ribuan dan ratus ribuan untuk dipakai pada bab berikutnya, "Jutaan dan miliaran". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan puluh ribuan dan ratus ribuan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Nol di tengah" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Jutaan dan miliaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan dua bilangan, kekeliruan khas pembaca adalah tertukar antara membandingkan dua bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua bilangan ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -506,7 +326,7 @@
 <details>
 <summary><h2>Bab 3: Jutaan dan miliaran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kelompok tiga angka; Membaca bilangan juta; Menulis bilangan miliar; Nol berderet. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jutaan dan miliaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kelompok tiga angka; Membaca bilangan juta; Menulis bilangan miliar; Nol berderet. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jutaan dan miliaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kelompok tiga angka</h3></summary>
@@ -514,40 +334,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelompok tiga angka secara tepat dalam rangkaian jutaan dan miliaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kelompok tiga angka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu kelompok tiga angka sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kelompok tiga angka dalam jutaan dan miliaran</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama jutaan dan miliaran dibedah dari sisi kelompok tiga angka</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 360494" sampai memperoleh kunci kelompok ribuannya 360 dan sisa satuannya 494</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kelompok tiga angka dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — kelompok tiga angka — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jutaan dan miliaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada kelompok tiga angka: Ilustrasinya, 848207 dibaca "delapan ratus empat puluh delapan ribu dua ratus tujuh" dengan kelompok ribu 848.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kelompok tiga angka bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kelompok tiga angka dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada kelompok tiga angka dapat dibaca dari contoh: pertama kelompok ribuan bernilai 359 ribu = 359000, sisanya 493 diuraikan menjadi 400 + 90 + 3; berikutnya angka 9 pada tempat ribuan bernilai 9000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jutaan dan miliaran diambil kasus yang memuat kelompok tiga angka, lalu kelompok tiga angka dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kelompok tiga angka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kelompok tiga angka harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 359493 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 359 ribu = 359000, sisanya 493 diuraikan menjadi 400 + 90 + 3; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 360494. Kunci: kelompok ribuannya 360 dan sisa satuannya 494. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jutaan dan miliaran. Ruang subbab berikutnya ("Membaca bilangan juta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kelompok tiga angka; pokok "Membaca bilangan juta" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kelompok tiga angka meletakkan bekal bagi seluruh rangkaian jutaan dan miliaran. Ke depan, hasilnya diteruskan ke "Membaca bilangan juta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jutaan dan miliaran dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membaca bilangan juta". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -557,40 +361,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca bilangan juta secara tepat dalam rangkaian jutaan dan miliaran. Pada akhir subbab, pembaca sanggup membedakan membaca bilangan juta dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jutaan dan miliaran.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca bilangan juta tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca bilangan juta dalam jutaan dan miliaran</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama jutaan dan miliaran dibedah dari sisi membaca bilangan juta</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 736907063" sampai memperoleh kunci "tujuh ratus tiga puluh enam juta sembilan ratus tujuh ribu enam puluh tiga"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca bilangan juta dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membaca bilangan juta — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jutaan dan miliaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada membaca bilangan juta: Ilustrasinya, 434003 dibaca "empat ratus tiga puluh empat ribu tiga" dengan kelompok ribu 434.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca bilangan juta bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca bilangan juta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membaca bilangan juta dapat dibaca dari contoh: pertama pecah menjadi kelompok 736 juta, 807 ribu, dan 63 satuan; berikutnya bacanya "tujuh ratus tiga puluh enam juta delapan ratus tujuh ribu enam puluh tiga"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jutaan dan miliaran diambil kasus yang memuat membaca bilangan juta, lalu membaca bilangan juta dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca bilangan juta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca bilangan juta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 736807063. Pengerjaan: pecah menjadi kelompok 736 juta, 807 ribu, dan 63 satuan; bacanya "tujuh ratus tiga puluh enam juta delapan ratus tujuh ribu enam puluh tiga". Latihan: bacalah 736907063. Kunci: "tujuh ratus tiga puluh enam juta sembilan ratus tujuh ribu enam puluh tiga". Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jutaan dan miliaran. Ruang subbab sebelumnya ("Kelompok tiga angka") dan subbab berikutnya ("Menulis bilangan miliar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca bilangan juta; kelanjutannya pada "Menulis bilangan miliar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelompok tiga angka" sebagai bekal masuk; tanpa bekal itu, membaca bilangan juta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bilangan miliar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jutaan dan miliaran dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Kelompok tiga angka", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis bilangan miliar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -600,43 +388,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bilangan miliar secara tepat dalam rangkaian jutaan dan miliaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis bilangan miliar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis bilangan miliar dengan tepat, sebagai bagian dari penguasaan jutaan dan miliaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bilangan miliar dalam jutaan dan miliaran</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama jutaan dan miliaran dibedah dari sisi menulis bilangan miliar</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh lima juta tiga ratus enam ribu tiga puluh lima" sebagai lambang" sampai memperoleh kunci 35306035</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis bilangan miliar, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis bilangan miliar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jutaan dan miliaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menulis bilangan miliar, pengertian pokok jutaan dan miliaran perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 648908 dibaca "enam ratus empat puluh delapan ribu sembilan ratus delapan" dengan kelompok ribu 648.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis bilangan miliar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis bilangan miliar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menulis bilangan miliar berjalan runtut: diawali kelompok juta berisi 35, kelompok ribu berisi 304 yang ditulis 304 agar tiga angka, kelompok satuan 035; diteruskan hasilnya 35304035; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jutaan dan miliaran yang memuat menulis bilangan miliar: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menulis bilangan miliar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis bilangan miliar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis bilangan miliar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "tiga puluh lima juta tiga ratus empat ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 304 yang ditulis 304 agar tiga angka, kelompok satuan 035; hasilnya 35304035. Latihan: tuliskan "tiga puluh lima juta tiga ratus enam ribu tiga puluh lima" sebagai lambang. Kunci: 35306035. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jutaan dan miliaran. Ruang subbab sebelumnya ("Membaca bilangan juta") dan subbab berikutnya ("Nol berderet") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis bilangan miliar. Materi "Nol berderet" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca bilangan juta" sebagai bekal masuk; tanpa bekal itu, menulis bilangan miliar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nol berderet", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membaca bilangan juta" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Nol berderet". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis bilangan miliar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menulis bilangan miliar karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -646,43 +417,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol berderet secara tepat dalam rangkaian jutaan dan miliaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nol berderet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil nol berderet tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol berderet dalam jutaan dan miliaran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah nol berderet</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 834939" sampai memperoleh kunci kelompok ribuannya 834 dan sisa satuannya 939</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nol berderet dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (nol berderet) diurai lebih dulu, sebab kekeliruan pada jutaan dan miliaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami nol berderet, pengertian pokok jutaan dan miliaran perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 449509 dibaca "empat ratus empat puluh sembilan ribu lima ratus sembilan" dengan kelompok ribu 449.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nol berderet bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nol berderet dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur nol berderet mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 833 ribu = 833000, sisanya 938 diuraikan menjadi 900 + 30 + 8; sesudah itu angka 3 pada tempat ribuan bernilai 3000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jutaan dan miliaran diambil kasus yang memuat nol berderet, lalu nol berderet dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nol berderet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nol berderet harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 833938 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 833 ribu = 833000, sisanya 938 diuraikan menjadi 900 + 30 + 8; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 834939. Kunci: kelompok ribuannya 834 dan sisa satuannya 939. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jutaan dan miliaran. Ruang subbab sebelumnya ("Menulis bilangan miliar") dan subbab berikutnya ("Contoh jumlah penduduk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas nol berderet; kelanjutannya pada "Contoh jumlah penduduk" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bilangan miliar" sebagai bekal masuk; tanpa bekal itu, nol berderet kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh jumlah penduduk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jutaan dan miliaran dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menulis bilangan miliar", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Contoh jumlah penduduk". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada nol berderet, kekeliruan khas pembaca adalah tertukar antara nol berderet dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada nol berderet ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 900 + 30 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -692,40 +446,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jumlah penduduk secara tepat dalam rangkaian jutaan dan miliaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh jumlah penduduk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh jumlah penduduk secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh jumlah penduduk dalam jutaan dan miliaran</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah contoh jumlah penduduk</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 328874" sampai memperoleh kunci kelompok ribuannya 328 dan sisa satuannya 874</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh jumlah penduduk, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (contoh jumlah penduduk) diurai lebih dulu, sebab kekeliruan pada jutaan dan miliaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada contoh jumlah penduduk: Ilustrasinya, 239208 dibaca "dua ratus tiga puluh sembilan ribu dua ratus delapan" dengan kelompok ribu 239.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh jumlah penduduk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh jumlah penduduk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur contoh jumlah penduduk mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 327 ribu = 327000, sisanya 873 diuraikan menjadi 800 + 70 + 3; sesudah itu angka 7 pada tempat ribuan bernilai 7000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jutaan dan miliaran yang memuat contoh jumlah penduduk: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada contoh jumlah penduduk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh jumlah penduduk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh jumlah penduduk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 327873 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 327 ribu = 327000, sisanya 873 diuraikan menjadi 800 + 70 + 3; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 328874. Kunci: kelompok ribuannya 328 dan sisa satuannya 874. Angka 7 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jutaan dan miliaran. Ruang subbab sebelumnya ("Nol berderet") dan subbab berikutnya ("penerapan Kelompok tiga angka pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh jumlah penduduk; pokok "penerapan Kelompok tiga angka pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol berderet" sebagai bekal masuk; tanpa bekal itu, contoh jumlah penduduk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Kelompok tiga angka pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Nol berderet" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Kelompok tiga angka pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -735,43 +473,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Kelompok tiga angka pada soal sehari-hari secara tepat dalam rangkaian jutaan dan miliaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Kelompok tiga angka pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Kelompok tiga angka pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Kelompok tiga angka pada soal sehari-hari dalam jutaan dan miliaran</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah penerapan Kelompok tiga angka pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 664437" sampai memperoleh kunci kelompok ribuannya 664 dan sisa satuannya 437</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Kelompok tiga angka pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — penerapan Kelompok tiga angka pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jutaan dan miliaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada penerapan Kelompok tiga angka pada soal sehari-hari: Ilustrasinya, 739108 dibaca "tujuh ratus tiga puluh sembilan ribu seratus delapan" dengan kelompok ribu 739. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 635405 dibaca "enam ratus tiga puluh lima ribu empat ratus lima" dengan kelompok ribu 635, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Kelompok tiga angka pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Kelompok tiga angka pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Kelompok tiga angka pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 663 ribu = 663000, sisanya 436 diuraikan menjadi 400 + 30 + 6; sesudah itu angka 3 pada tempat ribuan bernilai 3000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jutaan dan miliaran yang memuat penerapan Kelompok tiga angka pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada penerapan Kelompok tiga angka pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Kelompok tiga angka pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Kelompok tiga angka pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 663436 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 663 ribu = 663000, sisanya 436 diuraikan menjadi 400 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 664437. Kunci: kelompok ribuannya 664 dan sisa satuannya 437. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jutaan dan miliaran. Ruang subbab sebelumnya ("Contoh jumlah penduduk") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Kelompok tiga angka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Kelompok tiga angka pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jumlah penduduk" sebagai bekal masuk; tanpa bekal itu, penerapan Kelompok tiga angka pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Contoh jumlah penduduk" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Kelompok tiga angka pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Kelompok tiga angka pada soal sehari-hari ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 400 + 30 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -781,40 +502,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Kelompok tiga angka secara tepat dalam rangkaian jutaan dan miliaran. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Kelompok tiga angka dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jutaan dan miliaran.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Kelompok tiga angka sebagai bekal menguasai jutaan dan miliaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Kelompok tiga angka dalam jutaan dan miliaran</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Kelompok tiga angka</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 647867" sampai memperoleh kunci kelompok ribuannya 647 dan sisa satuannya 867</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Kelompok tiga angka, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Kelompok tiga angka — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jutaan dan miliaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Kelompok tiga angka, pengertian pokok jutaan dan miliaran perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 333603 dibaca "tiga ratus tiga puluh tiga ribu enam ratus tiga" dengan kelompok ribu 333.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Kelompok tiga angka.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Kelompok tiga angka berjalan runtut: diawali kelompok ribuan bernilai 646 ribu = 646000, sisanya 866 diuraikan menjadi 800 + 60 + 6; diteruskan angka 6 pada tempat ribuan bernilai 6000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jutaan dan miliaran yang memuat pemeriksaan hasil pekerjaan tentang Kelompok tiga angka: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 646866 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 646 ribu = 646000, sisanya 866 diuraikan menjadi 800 + 60 + 6; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 647867. Kunci: kelompok ribuannya 647 dan sisa satuannya 867. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jutaan dan miliaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Kelompok tiga angka pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka; sambungan materinya diteruskan pada bab berikutnya, "Membaca bilangan berpanjang banyak".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Kelompok tiga angka pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Kelompok tiga angka kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jutaan dan miliaran untuk dipakai pada bab berikutnya, "Membaca bilangan berpanjang banyak". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "penerapan Kelompok tiga angka pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca bilangan berpanjang banyak". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -823,7 +528,7 @@
 <details>
 <summary><h2>Bab 4: Membaca bilangan berpanjang banyak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memecah menjadi kelompok; Kata ribu, juta, miliar; Latihan membaca; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca bilangan berpanjang banyak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memecah menjadi kelompok; Kata ribu, juta, miliar; Latihan membaca; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca bilangan berpanjang banyak sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memecah menjadi kelompok</h3></summary>
@@ -831,40 +536,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memecah menjadi kelompok secara tepat dalam rangkaian membaca bilangan berpanjang banyak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memecah menjadi kelompok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memecah menjadi kelompok sebagai bekal menguasai membaca bilangan berpanjang banyak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memecah menjadi kelompok dalam membaca bilangan berpanjang banyak</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama membaca bilangan berpanjang banyak dibedah dari sisi memecah menjadi kelompok</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 758907085" sampai memperoleh kunci "tujuh ratus lima puluh delapan juta sembilan ratus tujuh ribu delapan puluh lima"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memecah menjadi kelompok, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memecah menjadi kelompok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca bilangan berpanjang banyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada memecah menjadi kelompok: Ilustrasinya, 259709 dibaca "dua ratus lima puluh sembilan ribu tujuh ratus sembilan" dengan kelompok ribu 259.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memecah menjadi kelompok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memecah menjadi kelompok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memecah menjadi kelompok berjalan runtut: diawali pecah menjadi kelompok 758 juta, 807 ribu, dan 85 satuan; diteruskan bacanya "tujuh ratus lima puluh delapan juta delapan ratus tujuh ribu delapan puluh lima"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca bilangan berpanjang banyak yang memuat memecah menjadi kelompok: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada memecah menjadi kelompok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memecah menjadi kelompok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memecah menjadi kelompok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 758807085. Pengerjaan: pecah menjadi kelompok 758 juta, 807 ribu, dan 85 satuan; bacanya "tujuh ratus lima puluh delapan juta delapan ratus tujuh ribu delapan puluh lima". Latihan: bacalah 758907085. Kunci: "tujuh ratus lima puluh delapan juta sembilan ratus tujuh ribu delapan puluh lima". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca bilangan berpanjang banyak dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kata ribu, juta, miliar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memecah menjadi kelompok; kelanjutannya pada "Kata ribu, juta, miliar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memecah menjadi kelompok meletakkan bekal bagi seluruh rangkaian membaca bilangan berpanjang banyak. Ke depan, hasilnya diteruskan ke "Kata ribu, juta, miliar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Kata ribu, juta, miliar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -874,45 +563,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kata ribu, juta, miliar secara tepat dalam rangkaian membaca bilangan berpanjang banyak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kata ribu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu kata ribu, juta, miliar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kata ribu dalam membaca bilangan berpanjang banyak</li>
-    <li>Pokok juta pada subbab ini</li>
-    <li>Pokok miliar pada subbab ini</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti membaca bilangan berpanjang banyak yang menjadi perhatian di sini ialah kata ribu, juta, miliar</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 635106043" sampai memperoleh kunci "enam ratus tiga puluh lima juta seratus enam ribu empat puluh tiga"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kata ribu, juta, miliar, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (kata ribu; juta; miliar) diurai lebih dulu, sebab kekeliruan pada membaca bilangan berpanjang banyak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami kata ribu, juta, miliar, pengertian pokok membaca bilangan berpanjang banyak perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 537106 dibaca "lima ratus tiga puluh tujuh ribu seratus enam" dengan kelompok ribu 537.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kata ribu, juta, miliar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kata ribu, juta, miliar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan kata ribu, juta, miliar berjalan runtut: diawali pecah menjadi kelompok 635 juta, 6 ribu, dan 43 satuan; diteruskan bacanya "enam ratus tiga puluh lima juta enam ribu empat puluh tiga"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca bilangan berpanjang banyak yang memuat kata ribu: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada kata ribu, juta, miliar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kata ribu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kata ribu, juta, miliar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 635006043. Pengerjaan: pecah menjadi kelompok 635 juta, 6 ribu, dan 43 satuan; bacanya "enam ratus tiga puluh lima juta enam ribu empat puluh tiga". Latihan: bacalah 635106043. Kunci: "enam ratus tiga puluh lima juta seratus enam ribu empat puluh tiga". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca bilangan berpanjang banyak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memecah menjadi kelompok") dan subbab berikutnya ("Latihan membaca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kata ribu, juta, miliar. Materi "Latihan membaca" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memecah menjadi kelompok" sebagai bekal masuk; tanpa bekal itu, kata ribu, juta, miliar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan membaca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Memecah menjadi kelompok" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan membaca". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kata ribu, juta, miliar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat kata ribu, juta, miliar karena melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -922,40 +592,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan membaca secara tepat dalam rangkaian membaca bilangan berpanjang banyak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan membaca — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup latihan membaca sebagai bekal menguasai membaca bilangan berpanjang banyak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan membaca dalam membaca bilangan berpanjang banyak</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama membaca bilangan berpanjang banyak dibedah dari sisi latihan membaca</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 749207084" sampai memperoleh kunci "tujuh ratus empat puluh sembilan juta dua ratus tujuh ribu delapan puluh empat"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan membaca, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (latihan membaca) diurai lebih dulu, sebab kekeliruan pada membaca bilangan berpanjang banyak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada latihan membaca: Ilustrasinya, 864504 dibaca "delapan ratus enam puluh empat ribu lima ratus empat" dengan kelompok ribu 864.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan membaca.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan membaca, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk latihan membaca, langkah yang dilatih ialah: pecah menjadi kelompok 749 juta, 107 ribu, dan 84 satuan; dilanjutkan bacanya "tujuh ratus empat puluh sembilan juta seratus tujuh ribu delapan puluh empat"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca bilangan berpanjang banyak yang memuat latihan membaca: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada latihan membaca baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan membaca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan membaca, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 749107084. Pengerjaan: pecah menjadi kelompok 749 juta, 107 ribu, dan 84 satuan; bacanya "tujuh ratus empat puluh sembilan juta seratus tujuh ribu delapan puluh empat". Latihan: bacalah 749207084. Kunci: "tujuh ratus empat puluh sembilan juta dua ratus tujuh ribu delapan puluh empat". Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca bilangan berpanjang banyak. Ruang subbab sebelumnya ("Kata ribu, juta, miliar") dan subbab berikutnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya latihan membaca. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kata ribu, juta, miliar" sebagai bekal masuk; tanpa bekal itu, latihan membaca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan lazim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Kata ribu, juta, miliar", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -965,40 +619,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan lazim secara tepat dalam rangkaian membaca bilangan berpanjang banyak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan lazim tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat kesalahan lazim secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan lazim dalam membaca bilangan berpanjang banyak</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok membaca bilangan berpanjang banyak ditinjau khusus lewat kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 233902033" sampai memperoleh kunci "dua ratus tiga puluh tiga juta sembilan ratus dua ribu tiga puluh tiga"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan lazim, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (kesalahan lazim) diurai lebih dulu, sebab kekeliruan pada membaca bilangan berpanjang banyak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Tekanan subbab ini ada pada kesalahan lazim: Ilustrasinya, 529909 dibaca "lima ratus dua puluh sembilan ribu sembilan ratus sembilan" dengan kelompok ribu 529.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan lazim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan lazim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan kesalahan lazim berjalan runtut: diawali pecah menjadi kelompok 233 juta, 802 ribu, dan 33 satuan; diteruskan bacanya "dua ratus tiga puluh tiga juta delapan ratus dua ribu tiga puluh tiga"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca bilangan berpanjang banyak yang memuat kesalahan lazim: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada kesalahan lazim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan lazim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan lazim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 233802033. Pengerjaan: pecah menjadi kelompok 233 juta, 802 ribu, dan 33 satuan; bacanya "dua ratus tiga puluh tiga juta delapan ratus dua ribu tiga puluh tiga". Latihan: bacalah 233902033. Kunci: "dua ratus tiga puluh tiga juta sembilan ratus dua ribu tiga puluh tiga". Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca bilangan berpanjang banyak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan membaca") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan membaca" sebagai bekal masuk; tanpa bekal itu, kesalahan lazim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Latihan membaca" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1008,40 +646,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membaca bilangan berpanjang banyak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam membaca bilangan berpanjang banyak</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok membaca bilangan berpanjang banyak ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 548305074" sampai memperoleh kunci "lima ratus empat puluh delapan juta tiga ratus lima ribu tujuh puluh empat"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca bilangan berpanjang banyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 246806 dibaca "dua ratus empat puluh enam ribu delapan ratus enam" dengan kelompok ribu 246.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama pecah menjadi kelompok 548 juta, 205 ribu, dan 74 satuan; berikutnya bacanya "lima ratus empat puluh delapan juta dua ratus lima ribu tujuh puluh empat"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca bilangan berpanjang banyak yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 548205074. Pengerjaan: pecah menjadi kelompok 548 juta, 205 ribu, dan 74 satuan; bacanya "lima ratus empat puluh delapan juta dua ratus lima ribu tujuh puluh empat". Latihan: bacalah 548305074. Kunci: "lima ratus empat puluh delapan juta tiga ratus lima ribu tujuh puluh empat". Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca bilangan berpanjang banyak. Ruang subbab sebelumnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Menulis bilangan dari ucapan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan lazim" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca bilangan berpanjang banyak untuk dipakai pada bab berikutnya, "Menulis bilangan dari ucapan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Kesalahan lazim", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menulis bilangan dari ucapan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1050,7 +672,7 @@
 <details>
 <summary><h2>Bab 5: Menulis bilangan dari ucapan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui mendengar lalu menulis; Menandai kelompok; Menempatkan nol; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis bilangan dari ucapan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui mendengar lalu menulis; Menandai kelompok; Menempatkan nol; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis bilangan dari ucapan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mendengar lalu menulis</h3></summary>
@@ -1058,40 +680,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mendengar lalu menulis secara tepat dalam rangkaian menulis bilangan dari ucapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mendengar lalu menulis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu mendengar lalu menulis sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mendengar lalu menulis dalam menulis bilangan dari ucapan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat mendengar lalu menulis</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh enam juta lima ratus tujuh ribu lima puluh enam" sebagai lambang" sampai memperoleh kunci 56507056</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mendengar lalu menulis sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mendengar lalu menulis) diurai lebih dulu, sebab kekeliruan pada menulis bilangan dari ucapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami mendengar lalu menulis, pengertian pokok menulis bilangan dari ucapan perlu ditegaskan lebih dulu. Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Ilustrasinya, 234203 dibaca "dua ratus tiga puluh empat ribu dua ratus tiga" dengan kelompok ribu 234.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mendengar lalu menulis diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mendengar lalu menulis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mendengar lalu menulis dapat dibaca dari contoh: pertama kelompok juta berisi 56, kelompok ribu berisi 505 yang ditulis 505 agar tiga angka, kelompok satuan 056; berikutnya hasilnya 56505056; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mendengar lalu menulis dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada mendengar lalu menulis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mendengar lalu menulis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mendengar lalu menulis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "lima puluh enam juta lima ratus lima ribu lima puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 56, kelompok ribu berisi 505 yang ditulis 505 agar tiga angka, kelompok satuan 056; hasilnya 56505056. Latihan: tuliskan "lima puluh enam juta lima ratus tujuh ribu lima puluh enam" sebagai lambang. Kunci: 56507056. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menulis bilangan dari ucapan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menandai kelompok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mendengar lalu menulis; kelanjutannya pada "Menandai kelompok" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mendengar lalu menulis meletakkan bekal bagi seluruh rangkaian menulis bilangan dari ucapan. Ke depan, hasilnya diteruskan ke "Menandai kelompok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mendengar lalu menulis sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menandai kelompok". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1101,40 +707,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai kelompok secara tepat dalam rangkaian menulis bilangan dari ucapan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai kelompok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menandai kelompok tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menandai kelompok dalam menulis bilangan dari ucapan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat menandai kelompok</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh tiga juta tujuh ratus sebelas ribu tujuh puluh tiga" sebagai lambang" sampai memperoleh kunci 33711073</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai kelompok dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menandai kelompok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menulis bilangan dari ucapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Tekanan subbab ini ada pada menandai kelompok: Ilustrasinya, 854103 dibaca "delapan ratus lima puluh empat ribu seratus tiga" dengan kelompok ribu 854.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai kelompok bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai kelompok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menandai kelompok dapat dibaca dari contoh: pertama kelompok juta berisi 33, kelompok ribu berisi 709 yang ditulis 709 agar tiga angka, kelompok satuan 073; berikutnya hasilnya 33709073; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis bilangan dari ucapan diambil kasus yang memuat menandai kelompok, lalu menandai kelompok dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai kelompok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai kelompok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "tiga puluh tiga juta tujuh ratus sembilan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 33, kelompok ribu berisi 709 yang ditulis 709 agar tiga angka, kelompok satuan 073; hasilnya 33709073. Latihan: tuliskan "tiga puluh tiga juta tujuh ratus sebelas ribu tujuh puluh tiga" sebagai lambang. Kunci: 33711073. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menulis bilangan dari ucapan. Ruang subbab sebelumnya ("Mendengar lalu menulis") dan subbab berikutnya ("Menempatkan nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menandai kelompok; kelanjutannya pada "Menempatkan nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mendengar lalu menulis" sebagai bekal masuk; tanpa bekal itu, menandai kelompok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menempatkan nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis bilangan dari ucapan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Mendengar lalu menulis" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menempatkan nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1144,43 +734,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menempatkan nol secara tepat dalam rangkaian menulis bilangan dari ucapan. Pada akhir subbab, pembaca sanggup membedakan menempatkan nol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menulis bilangan dari ucapan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menempatkan nol tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menempatkan nol dalam menulis bilangan dari ucapan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama menulis bilangan dari ucapan dibedah dari sisi menempatkan nol</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh sembilan juta enam ratus empat belas ribu enam puluh sembilan" sebagai lambang" sampai memperoleh kunci 69614069</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menempatkan nol, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menempatkan nol) diurai lebih dulu, sebab kekeliruan pada menulis bilangan dari ucapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Dalam subbab ini pengertian tersebut difokuskan pada menempatkan nol: Ilustrasinya, 769709 dibaca "tujuh ratus enam puluh sembilan ribu tujuh ratus sembilan" dengan kelompok ribu 769.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menempatkan nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menempatkan nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menempatkan nol berjalan runtut: diawali kelompok juta berisi 69, kelompok ribu berisi 612 yang ditulis 612 agar tiga angka, kelompok satuan 069; diteruskan hasilnya 69612069; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menulis bilangan dari ucapan yang memuat menempatkan nol: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menempatkan nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menempatkan nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menempatkan nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "enam puluh sembilan juta enam ratus dua belas ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 612 yang ditulis 612 agar tiga angka, kelompok satuan 069; hasilnya 69612069. Latihan: tuliskan "enam puluh sembilan juta enam ratus empat belas ribu enam puluh sembilan" sebagai lambang. Kunci: 69614069. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menulis bilangan dari ucapan. Ruang subbab sebelumnya ("Menandai kelompok") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menempatkan nol. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai kelompok" sebagai bekal masuk; tanpa bekal itu, menempatkan nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menandai kelompok" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menempatkan nol ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menempatkan nol ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1190,40 +763,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menulis bilangan dari ucapan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menulis bilangan dari ucapan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menulis bilangan dari ucapan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh lima juta enam ratus sebelas ribu enam puluh lima" sebagai lambang" sampai memperoleh kunci 35611065</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menulis bilangan dari ucapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 825405 dibaca "delapan ratus dua puluh lima ribu empat ratus lima" dengan kelompok ribu 825.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama kelompok juta berisi 35, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 065; berikutnya hasilnya 35609065; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis bilangan dari ucapan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "tiga puluh lima juta enam ratus sembilan ribu enam puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 065; hasilnya 35609065. Latihan: tuliskan "tiga puluh lima juta enam ratus sebelas ribu enam puluh lima" sebagai lambang. Kunci: 35611065. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menulis bilangan dari ucapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menempatkan nol") dan subbab berikutnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menempatkan nol" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis bilangan dari ucapan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menempatkan nol", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1233,40 +790,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan bertingkat secara tepat dalam rangkaian menulis bilangan dari ucapan. Pada akhir subbab, pembaca sanggup membedakan latihan bertingkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menulis bilangan dari ucapan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup latihan bertingkat sebagai bekal menguasai menulis bilangan dari ucapan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan bertingkat dalam menulis bilangan dari ucapan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat latihan bertingkat</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh tiga juta delapan ratus sebelas ribu delapan puluh tiga" sebagai lambang" sampai memperoleh kunci 53811083</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan bertingkat, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — latihan bertingkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menulis bilangan dari ucapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, 859909 dibaca "delapan ratus lima puluh sembilan ribu sembilan ratus sembilan" dengan kelompok ribu 859.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan bertingkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan bertingkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan latihan bertingkat berjalan runtut: diawali kelompok juta berisi 53, kelompok ribu berisi 809 yang ditulis 809 agar tiga angka, kelompok satuan 083; diteruskan hasilnya 53809083; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menulis bilangan dari ucapan yang memuat latihan bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada latihan bertingkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan bertingkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "lima puluh tiga juta delapan ratus sembilan ribu delapan puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 809 yang ditulis 809 agar tiga angka, kelompok satuan 083; hasilnya 53809083. Latihan: tuliskan "lima puluh tiga juta delapan ratus sebelas ribu delapan puluh tiga" sebagai lambang. Kunci: 53811083. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menulis bilangan dari ucapan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Mendengar lalu menulis pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya latihan bertingkat. Materi "penerapan Mendengar lalu menulis pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan bertingkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Mendengar lalu menulis pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Mendengar lalu menulis pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1276,43 +817,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Mendengar lalu menulis pada soal sehari-hari secara tepat dalam rangkaian menulis bilangan dari ucapan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Mendengar lalu menulis pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Mendengar lalu menulis pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan menulis bilangan dari ucapan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Mendengar lalu menulis pada soal sehari-hari dalam menulis bilangan dari ucapan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti menulis bilangan dari ucapan yang menjadi perhatian di sini ialah penerapan Mendengar lalu menulis pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh delapan juta lima ratus sebelas ribu lima puluh delapan" sebagai lambang" sampai memperoleh kunci 68511058</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Mendengar lalu menulis pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Mendengar lalu menulis pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menulis bilangan dari ucapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Mendengar lalu menulis pada soal sehari-hari, pengertian pokok menulis bilangan dari ucapan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 735004 dibaca "tujuh ratus tiga puluh lima ribu empat" dengan kelompok ribu 735.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Mendengar lalu menulis pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Mendengar lalu menulis pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Mendengar lalu menulis pada soal sehari-hari berjalan runtut: diawali kelompok juta berisi 68, kelompok ribu berisi 509 yang ditulis 509 agar tiga angka, kelompok satuan 058; diteruskan hasilnya 68509058; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menulis bilangan dari ucapan yang memuat penerapan Mendengar lalu menulis pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada penerapan Mendengar lalu menulis pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Mendengar lalu menulis pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Mendengar lalu menulis pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "enam puluh delapan juta lima ratus sembilan ribu lima puluh delapan" sebagai lambang. Pengerjaan: kelompok juta berisi 68, kelompok ribu berisi 509 yang ditulis 509 agar tiga angka, kelompok satuan 058; hasilnya 68509058. Latihan: tuliskan "enam puluh delapan juta lima ratus sebelas ribu lima puluh delapan" sebagai lambang. Kunci: 68511058. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menulis bilangan dari ucapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Mendengar lalu menulis pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan bilangan besar".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan bertingkat" sebagai bekal masuk; tanpa bekal itu, penerapan Mendengar lalu menulis pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menulis bilangan dari ucapan untuk dipakai pada bab berikutnya, "Membandingkan bilangan besar". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Latihan bertingkat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan bilangan besar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Mendengar lalu menulis pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Mendengar lalu menulis pada soal sehari-hari karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1321,7 +845,7 @@
 <details>
 <summary><h2>Bab 6: Membandingkan bilangan besar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menghitung banyak angka dulu; Membandingkan angka paling kiri; Memakai tanda; Mengurutkan tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan bilangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menghitung banyak angka dulu; Membandingkan angka paling kiri; Memakai tanda; Mengurutkan tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan bilangan besar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menghitung banyak angka dulu</h3></summary>
@@ -1329,43 +853,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung banyak angka dulu secara tepat dalam rangkaian membandingkan bilangan besar. Pada akhir subbab, pembaca sanggup membedakan menghitung banyak angka dulu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan bilangan besar.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung banyak angka dulu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung banyak angka dulu dalam membandingkan bilangan besar</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi menghitung banyak angka dulu</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 608502 dan 603613" sampai memperoleh kunci 608502 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung banyak angka dulu sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menghitung banyak angka dulu) diurai lebih dulu, sebab kekeliruan pada membandingkan bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Tekanan subbab ini ada pada menghitung banyak angka dulu: Ilustrasinya, 26500 lebih besar daripada 26100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung banyak angka dulu diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung banyak angka dulu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menghitung banyak angka dulu mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 613 lebih besar daripada 502, jadi 603613 lebih besar dari 603502; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung banyak angka dulu dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menghitung banyak angka dulu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung banyak angka dulu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung banyak angka dulu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 603502 dan 603613. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 613 lebih besar daripada 502, jadi 603613 lebih besar dari 603502. Latihan: bandingkan 608502 dan 603613. Kunci: 608502 lebih besar. Latihan memakai bilangan lain, antara lain 3 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan bilangan besar. Ruang subbab berikutnya ("Membandingkan angka paling kiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung banyak angka dulu. Materi "Membandingkan angka paling kiri" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung banyak angka dulu meletakkan bekal bagi seluruh rangkaian membandingkan bilangan besar. Ke depan, hasilnya diteruskan ke "Membandingkan angka paling kiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung banyak angka dulu sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membandingkan angka paling kiri". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung banyak angka dulu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan bilangan besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab menghitung banyak angka dulu adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1375,43 +882,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan angka paling kiri secara tepat dalam rangkaian membandingkan bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan angka paling kiri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu membandingkan angka paling kiri sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan angka paling kiri dalam membandingkan bilangan besar</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi membandingkan angka paling kiri</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 613006 dan 608117" sampai memperoleh kunci 613006 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan angka paling kiri dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — membandingkan angka paling kiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Pada subbab ini tekanan diberikan pada membandingkan angka paling kiri: Ilustrasinya, 34500 lebih besar daripada 34100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan angka paling kiri bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan angka paling kiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur membandingkan angka paling kiri mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 117 lebih besar daripada 6, jadi 608117 lebih besar dari 608006; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan bilangan besar diambil kasus yang memuat membandingkan angka paling kiri, lalu membandingkan angka paling kiri dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan angka paling kiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan angka paling kiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 608006 dan 608117. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 117 lebih besar daripada 6, jadi 608117 lebih besar dari 608006. Latihan: bandingkan 613006 dan 608117. Kunci: 613006 lebih besar. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung banyak angka dulu") dan subbab berikutnya ("Memakai tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membandingkan angka paling kiri; kelanjutannya pada "Memakai tanda" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung banyak angka dulu" sebagai bekal masuk; tanpa bekal itu, membandingkan angka paling kiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memakai tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan bilangan besar dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menghitung banyak angka dulu" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai tanda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan angka paling kiri, kekeliruan khas pembaca adalah tertukar antara membandingkan angka paling kiri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat membandingkan angka paling kiri karena membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1421,43 +911,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai tanda secara tepat dalam rangkaian membandingkan bilangan besar. Pada akhir subbab, pembaca sanggup membedakan memakai tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan bilangan besar.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memakai tanda sebagai bekal menguasai membandingkan bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai tanda dalam membandingkan bilangan besar</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi memakai tanda</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 613603 dan 608714" sampai memperoleh kunci 613603 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memakai tanda sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memakai tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dua bilangan besar dibandingkan mulai dari banyak angkanya, lalu dari angka paling kiri yang berbeda. Pada subbab ini tekanan diberikan pada memakai tanda: Ilustrasinya, 26500 lebih besar daripada 26100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memakai tanda diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memakai tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memakai tanda, langkah yang dilatih ialah: banyak angka keduanya sama, kelompok ribuan sama; dilanjutkan pada kelompok satuan 714 lebih besar daripada 603, jadi 608714 lebih besar dari 608603; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memakai tanda dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada memakai tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memakai tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memakai tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 608603 dan 608714. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 714 lebih besar daripada 603, jadi 608714 lebih besar dari 608603. Latihan: bandingkan 613603 dan 608714. Kunci: 613603 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan bilangan besar. Ruang subbab sebelumnya ("Membandingkan angka paling kiri") dan subbab berikutnya ("Mengurutkan tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memakai tanda. Materi "Mengurutkan tiga bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan angka paling kiri" sebagai bekal masuk; tanpa bekal itu, memakai tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memakai tanda sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Membandingkan angka paling kiri" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengurutkan tiga bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memakai tanda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan bilangan besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memakai tanda ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1467,43 +940,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan tiga bilangan secara tepat dalam rangkaian membandingkan bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengurutkan tiga bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mengurutkan tiga bilangan dengan tepat, sebagai bagian dari penguasaan membandingkan bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan tiga bilangan dalam membandingkan bilangan besar</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok membandingkan bilangan besar ditinjau khusus lewat mengurutkan tiga bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 708802 dan 703913" sampai memperoleh kunci 708802 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurutkan tiga bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mengurutkan tiga bilangan) diurai lebih dulu, sebab kekeliruan pada membandingkan bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Pada subbab ini tekanan diberikan pada mengurutkan tiga bilangan: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurutkan tiga bilangan bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurutkan tiga bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk mengurutkan tiga bilangan, langkah yang dilatih ialah: banyak angka keduanya sama, kelompok ribuan sama; dilanjutkan pada kelompok satuan 913 lebih besar daripada 802, jadi 703913 lebih besar dari 703802; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan bilangan besar diambil kasus yang memuat mengurutkan tiga bilangan, lalu mengurutkan tiga bilangan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurutkan tiga bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurutkan tiga bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 703802 dan 703913. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 913 lebih besar daripada 802, jadi 703913 lebih besar dari 703802. Latihan: bandingkan 708802 dan 703913. Kunci: 708802 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan bilangan besar. Ruang subbab sebelumnya ("Memakai tanda") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengurutkan tiga bilangan; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai tanda" sebagai bekal masuk; tanpa bekal itu, mengurutkan tiga bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan bilangan besar dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Memakai tanda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurutkan tiga bilangan, kekeliruan khas pembaca adalah tertukar antara mengurutkan tiga bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab mengurutkan tiga bilangan adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1513,40 +969,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membandingkan bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai membandingkan bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam membandingkan bilangan besar</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 613704 dan 608815" sampai memperoleh kunci 613704 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada membandingkan bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 58500 lebih besar daripada 58100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama banyak angka keduanya sama, kelompok ribuan sama; berikutnya pada kelompok satuan 815 lebih besar daripada 704, jadi 608815 lebih besar dari 608704; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan bilangan besar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 608704 dan 608815. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 815 lebih besar daripada 704, jadi 608815 lebih besar dari 608704. Latihan: bandingkan 613704 dan 608815. Kunci: 613704 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan bilangan besar. Ruang subbab sebelumnya ("Mengurutkan tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Mengurutkan bilangan besar".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan tiga bilangan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan bilangan besar untuk dipakai pada bab berikutnya, "Mengurutkan bilangan besar". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan bilangan besar dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Mengurutkan tiga bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengurutkan bilangan besar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1555,7 +995,7 @@
 <details>
 <summary><h2>Bab 7: Mengurutkan bilangan besar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan bilangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan bilangan besar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Urutan naik</h3></summary>
@@ -1563,40 +1003,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan naik secara tepat dalam rangkaian mengurutkan bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan naik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat urutan naik secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan naik dalam mengurutkan bilangan besar</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama mengurutkan bilangan besar dibedah dari sisi urutan naik</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 51207, 45057 dari terbesar" sampai memperoleh kunci 51207, 45057</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan naik, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (urutan naik) diurai lebih dulu, sebab kekeliruan pada mengurutkan bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Urutan bilangan besar ditentukan dari kelompok tertinggi yang nilainya berbeda. Pada subbab ini tekanan diberikan pada urutan naik: Ilustrasinya, 38500 lebih besar daripada 38100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan naik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan naik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan urutan naik berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 45050, 50100, 51200; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan bilangan besar yang memuat urutan naik: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada urutan naik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan naik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan naik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: urutkan 50100, 51200, 45050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 45050, 50100, 51200. Latihan: urutkan 51207, 45057 dari terbesar. Kunci: 51207, 45057. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengurutkan bilangan besar. Ruang subbab berikutnya ("Urutan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas urutan naik; kelanjutannya pada "Urutan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, urutan naik meletakkan bekal bagi seluruh rangkaian mengurutkan bilangan besar. Ke depan, hasilnya diteruskan ke "Urutan turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Urutan turun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1606,40 +1030,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan turun secara tepat dalam rangkaian mengurutkan bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan turun — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa urutan turun dengan tepat, sebagai bagian dari penguasaan mengurutkan bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan turun dalam mengurutkan bilangan besar</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti mengurutkan bilangan besar yang menjadi perhatian di sini ialah urutan turun</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 34807, 32057 dari terbesar" sampai memperoleh kunci 34807, 32057</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti urutan turun sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — urutan turun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengurutkan bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Dalam subbab ini pengertian tersebut difokuskan pada urutan turun: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 64500 lebih besar daripada 64100 karena kelompok satuannya lebih besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur urutan turun diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi urutan turun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk urutan turun, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 32050, 33700, 34800; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan turun dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada urutan turun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data urutan turun yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang urutan turun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: urutkan 33700, 34800, 32050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 32050, 33700, 34800. Latihan: urutkan 34807, 32057 dari terbesar. Kunci: 34807, 32057. Angka 3 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Urutan naik") dan subbab berikutnya ("Mengurutkan lima bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya urutan turun. Materi "Mengurutkan lima bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan naik" sebagai bekal masuk; tanpa bekal itu, urutan turun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan lima bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan turun sebagai bahan mentahnya.</p>
+  <p>Sesudah "Urutan naik", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Mengurutkan lima bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1649,43 +1057,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan lima bilangan secara tepat dalam rangkaian mengurutkan bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengurutkan lima bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengurutkan lima bilangan sebagai bekal menguasai mengurutkan bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan lima bilangan dalam mengurutkan bilangan besar</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti mengurutkan bilangan besar yang menjadi perhatian di sini ialah mengurutkan lima bilangan</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 36507, 34057 dari terbesar" sampai memperoleh kunci 36507, 34057</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurutkan lima bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — mengurutkan lima bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengurutkan bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Urutan bilangan besar ditentukan dari kelompok tertinggi yang nilainya berbeda. Pada subbab ini tekanan diberikan pada mengurutkan lima bilangan: Ilustrasinya, 37500 lebih besar daripada 37100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurutkan lima bilangan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurutkan lima bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mengurutkan lima bilangan dapat dibaca dari contoh: pertama membandingkan kelompok ribu lalu satuan memberi urutan 34050, 35400, 36500; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengurutkan bilangan besar diambil kasus yang memuat mengurutkan lima bilangan, lalu mengurutkan lima bilangan dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurutkan lima bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurutkan lima bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: urutkan 35400, 36500, 34050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 34050, 35400, 36500. Latihan: urutkan 36507, 34057 dari terbesar. Kunci: 36507, 34057. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Urutan turun") dan subbab berikutnya ("Bilangan di antara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengurutkan lima bilangan; pokok "Bilangan di antara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan turun" sebagai bekal masuk; tanpa bekal itu, mengurutkan lima bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan di antara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengurutkan bilangan besar dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Urutan turun" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Bilangan di antara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurutkan lima bilangan, kekeliruan khas pembaca adalah tertukar antara mengurutkan lima bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengurutkan lima bilangan ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1695,40 +1086,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan di antara secara tepat dalam rangkaian mengurutkan bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bilangan di antara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu bilangan di antara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bilangan di antara dalam mengurutkan bilangan besar</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok mengurutkan bilangan besar ditinjau khusus lewat bilangan di antara</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 48807, 47707 dari terbesar" sampai memperoleh kunci 48807, 47707</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan di antara sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — bilangan di antara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengurutkan bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Dalam subbab ini pengertian tersebut difokuskan pada bilangan di antara: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar. Catatan pembeda subbab ini: 56500 lebih besar daripada 56100 karena kelompok satuannya lebih besar; gambaran itu menegaskan sisi bilangan di antara yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan di antara diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan di antara pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk bilangan di antara, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan di antara dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada bilangan di antara, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan di antara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan di antara dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: urutkan 48050, 48800, 47700 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800. Latihan: urutkan 48807, 47707 dari terbesar. Kunci: 48807, 47707. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengurutkan bilangan besar. Ruang subbab sebelumnya ("Mengurutkan lima bilangan") dan subbab berikutnya ("Konteks data penduduk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas bilangan di antara; kelanjutannya pada "Konteks data penduduk" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan lima bilangan" sebagai bekal masuk; tanpa bekal itu, bilangan di antara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konteks data penduduk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan di antara sebagai bahan mentahnya.</p>
+  <p>Sesudah "Mengurutkan lima bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Konteks data penduduk". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1738,40 +1113,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konteks data penduduk secara tepat dalam rangkaian mengurutkan bilangan besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konteks data penduduk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup konteks data penduduk sebagai bekal menguasai mengurutkan bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok konteks data penduduk dalam mengurutkan bilangan besar</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama mengurutkan bilangan besar dibedah dari sisi konteks data penduduk</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 41107, 36057 dari terbesar" sampai memperoleh kunci 41107, 36057</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konteks data penduduk dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — konteks data penduduk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengurutkan bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami konteks data penduduk, pengertian pokok mengurutkan bilangan besar perlu ditegaskan lebih dulu. Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Ilustrasinya, 23500 lebih besar daripada 23100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konteks data penduduk bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konteks data penduduk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan konteks data penduduk berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 36050, 40000, 41100; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengurutkan bilangan besar diambil kasus yang memuat konteks data penduduk, lalu konteks data penduduk dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konteks data penduduk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konteks data penduduk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: urutkan 40000, 41100, 36050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 36050, 40000, 41100. Latihan: urutkan 41107, 36057 dari terbesar. Kunci: 41107, 36057. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengurutkan bilangan besar. Ruang subbab sebelumnya ("Bilangan di antara") dan subbab berikutnya ("penerapan Urutan naik pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya konteks data penduduk. Materi "penerapan Urutan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan di antara" sebagai bekal masuk; tanpa bekal itu, konteks data penduduk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Urutan naik pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengurutkan bilangan besar dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Bilangan di antara", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Urutan naik pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1781,43 +1140,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Urutan naik pada soal sehari-hari secara tepat dalam rangkaian mengurutkan bilangan besar. Pada akhir subbab, pembaca sanggup membedakan penerapan Urutan naik pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengurutkan bilangan besar.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Urutan naik pada soal sehari-hari sebagai bekal menguasai mengurutkan bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Urutan naik pada soal sehari-hari dalam mengurutkan bilangan besar</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti mengurutkan bilangan besar yang menjadi perhatian di sini ialah penerapan Urutan naik pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 58007, 56907 dari terbesar" sampai memperoleh kunci 58007, 56907</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Urutan naik pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — penerapan Urutan naik pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengurutkan bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Pada subbab ini tekanan diberikan pada penerapan Urutan naik pada soal sehari-hari: Ilustrasinya, 39500 lebih besar daripada 39100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Urutan naik pada soal sehari-hari diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Urutan naik pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penerapan Urutan naik pada soal sehari-hari, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 56900, 57050, 58000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Urutan naik pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada penerapan Urutan naik pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Urutan naik pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Urutan naik pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: urutkan 57050, 58000, 56900 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 56900, 57050, 58000. Latihan: urutkan 58007, 56907 dari terbesar. Kunci: 58007, 56907. Latihan memakai bilangan lain, antara lain 6 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Konteks data penduduk") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Urutan naik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Urutan naik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Urutan naik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konteks data penduduk" sebagai bekal masuk; tanpa bekal itu, penerapan Urutan naik pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Urutan naik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Urutan naik pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Konteks data penduduk", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Urutan naik". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Urutan naik pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mengurutkan bilangan besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Urutan naik pada soal sehari-hari ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1827,40 +1169,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Urutan naik secara tepat dalam rangkaian mengurutkan bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Urutan naik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Urutan naik sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Urutan naik dalam mengurutkan bilangan besar</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama mengurutkan bilangan besar dibedah dari sisi pemeriksaan hasil pekerjaan tentang Urutan naik</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 30507, 25057 dari terbesar" sampai memperoleh kunci 30507, 25057</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Urutan naik dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Urutan naik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengurutkan bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Urutan bilangan besar ditentukan dari kelompok tertinggi yang nilainya berbeda. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Urutan naik: Ilustrasinya, 65500 lebih besar daripada 65100 karena kelompok satuannya lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Urutan naik bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Urutan naik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Urutan naik berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 25050, 29400, 30500; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengurutkan bilangan besar diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Urutan naik, lalu pemeriksaan hasil pekerjaan tentang Urutan naik dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Urutan naik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Urutan naik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: urutkan 29400, 30500, 25050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 25050, 29400, 30500. Latihan: urutkan 30507, 25057 dari terbesar. Kunci: 30507, 25057. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengurutkan bilangan besar. Ruang subbab sebelumnya ("penerapan Urutan naik pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Urutan naik; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan ke ribuan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Urutan naik pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Urutan naik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengurutkan bilangan besar untuk dipakai pada bab berikutnya, "Pembulatan ke ribuan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengurutkan bilangan besar dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Urutan naik pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan ke ribuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -1869,7 +1195,7 @@
 <details>
 <summary><h2>Bab 8: Pembulatan ke ribuan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan pembulatan; Contoh pembulatan; Pengaruh pada jumlah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke ribuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan pembulatan; Contoh pembulatan; Pengaruh pada jumlah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke ribuan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan pembulatan</h3></summary>
@@ -1877,43 +1203,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan pembulatan secara tepat dalam rangkaian pembulatan ke ribuan. Pada akhir subbab, pembaca sanggup membedakan aturan pembulatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembulatan ke ribuan.</p>
-
+  <p>Di akhir subbab, pembaca mampu aturan pembulatan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan pembulatan dalam pembulatan ke ribuan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pembulatan ke ribuan ditinjau khusus lewat aturan pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 56093 ke ribuan terdekat" sampai memperoleh kunci 56000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aturan pembulatan dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — aturan pembulatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembulatan ke ribuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam rangkaian pembulatan ke ribuan, subbab aturan pembulatan bertumpu pada pengertian berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Wujudnya terlihat ketika 56600 dibulatkan ke ribuan menjadi 57000 sebab sisanya melewati 500; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aturan pembulatan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aturan pembulatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan aturan pembulatan berjalan runtut: diawali sisa sesudah ribuan ialah 493; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 53000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan ke ribuan diambil kasus yang memuat aturan pembulatan, lalu aturan pembulatan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aturan pembulatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aturan pembulatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Maya berada di perpustakaan kecil dan menjumpai persoalan bulatkan 29729 ke ribuan terdekat. Ia menanganinya selangkah demi selangkah: sisa sesudah ribuan ialah 729; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 30000. Sesudah berhasil, ia berlatih sendiri dengan soal bulatkan 32329 ke ribuan terdekat. Jawaban yang benar: 32000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan ke ribuan. Ruang subbab berikutnya ("Contoh pembulatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas aturan pembulatan; kelanjutannya pada "Contoh pembulatan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan pembulatan meletakkan bekal bagi seluruh rangkaian pembulatan ke ribuan. Ke depan, hasilnya diteruskan ke "Contoh pembulatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan ke ribuan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh pembulatan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aturan pembulatan, kekeliruan khas pembaca adalah tertukar antara aturan pembulatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1923,43 +1232,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembulatan secara tepat dalam rangkaian pembulatan ke ribuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembulatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh pembulatan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembulatan dalam pembulatan ke ribuan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti pembulatan ke ribuan yang menjadi perhatian di sini ialah contoh pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 67895 ke ribuan terdekat" sampai memperoleh kunci 68000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembulatan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (contoh pembulatan) diurai lebih dulu, sebab kekeliruan pada pembulatan ke ribuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Tekanan subbab ini ada pada contoh pembulatan: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembulatan diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembulatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur contoh pembulatan mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 295; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 65000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembulatan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada contoh pembulatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembulatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembulatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 65295 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 295; karena di bawah 500, ribuan dipertahankan, hasilnya 65000. Latihan: bulatkan 67895 ke ribuan terdekat. Kunci: 68000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembulatan ke ribuan. Ruang subbab sebelumnya ("Aturan pembulatan") dan subbab berikutnya ("Pengaruh pada jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh pembulatan; kelanjutannya pada "Pengaruh pada jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan pembulatan" sebagai bekal masuk; tanpa bekal itu, contoh pembulatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh pada jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembulatan sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Aturan pembulatan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pengaruh pada jumlah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pembulatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pembulatan ke ribuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada contoh pembulatan ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1969,40 +1261,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh pada jumlah secara tepat dalam rangkaian pembulatan ke ribuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh pada jumlah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu pengaruh pada jumlah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengaruh pada jumlah dalam pembulatan ke ribuan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pembulatan ke ribuan yang menjadi perhatian di sini ialah pengaruh pada jumlah</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 27224 ke ribuan terdekat" sampai memperoleh kunci 27000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh pada jumlah dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (pengaruh pada jumlah) diurai lebih dulu, sebab kekeliruan pada pembulatan ke ribuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami pengaruh pada jumlah, pengertian pokok pembulatan ke ribuan perlu ditegaskan lebih dulu. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Ilustrasinya, 57600 dibulatkan ke ribuan menjadi 58000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh pada jumlah bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh pada jumlah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pengaruh pada jumlah berjalan runtut: diawali sisa sesudah ribuan ialah 624; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 25000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan ke ribuan diambil kasus yang memuat pengaruh pada jumlah, lalu pengaruh pada jumlah dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh pada jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh pada jumlah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 24624 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 624; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 25000. Latihan: bulatkan 27224 ke ribuan terdekat. Kunci: 27000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembulatan ke ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembulatan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pengaruh pada jumlah. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembulatan" sebagai bekal masuk; tanpa bekal itu, pengaruh pada jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan ke ribuan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Contoh pembulatan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2012,40 +1288,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pembulatan ke ribuan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembulatan ke ribuan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pembulatan ke ribuan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama pembulatan ke ribuan dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 37905 ke ribuan terdekat" sampai memperoleh kunci 38000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembulatan ke ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 53600 dibulatkan ke ribuan menjadi 54000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali sisa sesudah ribuan ialah 305; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 35000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 35305 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 305; karena di bawah 500, ribuan dipertahankan, hasilnya 35000. Latihan: bulatkan 37905 ke ribuan terdekat. Kunci: 38000. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan ke ribuan. Ruang subbab sebelumnya ("Pengaruh pada jumlah") dan subbab berikutnya ("Konteks laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Konteks laporan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh pada jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konteks laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Sesudah "Pengaruh pada jumlah", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Konteks laporan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2055,40 +1315,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konteks laporan secara tepat dalam rangkaian pembulatan ke ribuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok konteks laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup konteks laporan sebagai bekal menguasai pembulatan ke ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok konteks laporan dalam pembulatan ke ribuan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pembulatan ke ribuan ditinjau khusus lewat konteks laporan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 31098 ke ribuan terdekat" sampai memperoleh kunci 31000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konteks laporan sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — konteks laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembulatan ke ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Tekanan subbab ini ada pada konteks laporan: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konteks laporan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konteks laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan konteks laporan berjalan runtut: diawali sisa sesudah ribuan ialah 498; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 28000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konteks laporan dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada konteks laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konteks laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konteks laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 28498 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 498; karena di bawah 500, ribuan dipertahankan, hasilnya 28000. Latihan: bulatkan 31098 ke ribuan terdekat. Kunci: 31000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembulatan ke ribuan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Aturan pembulatan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas konteks laporan; kelanjutannya pada "penerapan Aturan pembulatan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, konteks laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Aturan pembulatan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konteks laporan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Aturan pembulatan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2098,43 +1342,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Aturan pembulatan pada soal sehari-hari secara tepat dalam rangkaian pembulatan ke ribuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Aturan pembulatan pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Aturan pembulatan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pembulatan ke ribuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Aturan pembulatan pada soal sehari-hari dalam pembulatan ke ribuan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama pembulatan ke ribuan dibedah dari sisi penerapan Aturan pembulatan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 25953 ke ribuan terdekat" sampai memperoleh kunci 26000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Aturan pembulatan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — penerapan Aturan pembulatan pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembulatan ke ribuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Tekanan subbab ini ada pada penerapan Aturan pembulatan pada soal sehari-hari: Ilustrasinya, 24600 dibulatkan ke ribuan menjadi 25000 sebab sisanya melewati 500. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 25600 dibulatkan ke ribuan menjadi 26000 sebab sisanya melewati 500; keadaan tersebut menjadi ciri penerapan Aturan pembulatan pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Aturan pembulatan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Aturan pembulatan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Aturan pembulatan pada soal sehari-hari berjalan runtut: diawali sisa sesudah ribuan ialah 353; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 23000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembulatan ke ribuan yang memuat penerapan Aturan pembulatan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada penerapan Aturan pembulatan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Aturan pembulatan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Aturan pembulatan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 23353 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 353; karena di bawah 500, ribuan dipertahankan, hasilnya 23000. Latihan: bulatkan 25953 ke ribuan terdekat. Kunci: 26000. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan ke ribuan. Ruang subbab sebelumnya ("Konteks laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Aturan pembulatan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan ke jutaan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konteks laporan" sebagai bekal masuk; tanpa bekal itu, penerapan Aturan pembulatan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembulatan ke ribuan untuk dipakai pada bab berikutnya, "Pembulatan ke jutaan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Konteks laporan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan ke jutaan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Aturan pembulatan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Aturan pembulatan pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2143,7 +1370,7 @@
 <details>
 <summary><h2>Bab 9: Pembulatan ke jutaan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan pembulatan; Contoh; Pengaruh pada laporan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke jutaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan pembulatan; Contoh; Pengaruh pada laporan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke jutaan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan pembulatan</h3></summary>
@@ -2151,43 +1378,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan pembulatan secara tepat dalam rangkaian pembulatan ke jutaan. Pada akhir subbab, pembaca sanggup membedakan aturan pembulatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembulatan ke jutaan.</p>
-
+  <p>Pembaca diharapkan bisa aturan pembulatan dengan tepat, sebagai bagian dari penguasaan pembulatan ke jutaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan pembulatan dalam pembulatan ke jutaan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pembulatan ke jutaan dibedah dari sisi aturan pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 36143 ke ribuan terdekat" sampai memperoleh kunci 36000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aturan pembulatan dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — aturan pembulatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembulatan ke jutaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Pada subbab aturan pembulatan, pengertian bab pembulatan ke jutaan itu dipakai dalam keadaan khusus: 63600 dibulatkan ke ribuan menjadi 64000 sebab sisanya melewati 500. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aturan pembulatan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aturan pembulatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur aturan pembulatan mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 543; sesudah itu karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 34000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan ke jutaan diambil kasus yang memuat aturan pembulatan, lalu aturan pembulatan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aturan pembulatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aturan pembulatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Lala di dapur rumah menghadapi soal bulatkan 36366 ke ribuan terdekat. Penyelesaiannya berjalan sebagai berikut: sisa sesudah ribuan ialah 366; karena di bawah 500, ribuan dipertahankan, hasilnya 36000. Soal latihan yang sejajar dengannya ialah bulatkan 38966 ke ribuan terdekat. Kunci: 39000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan ke jutaan. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya aturan pembulatan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan pembulatan meletakkan bekal bagi seluruh rangkaian pembulatan ke jutaan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan ke jutaan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aturan pembulatan, kekeliruan khas pembaca adalah tertukar antara aturan pembulatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2197,40 +1407,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian pembulatan ke jutaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam pembulatan ke jutaan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pembulatan ke jutaan ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 37384 ke ribuan terdekat" sampai memperoleh kunci 37000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembulatan ke jutaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Tekanan subbab ini ada pada contoh: Ilustrasinya, 47600 dibulatkan ke ribuan menjadi 48000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali sisa sesudah ribuan ialah 784; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 35000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 34784 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 784; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 35000. Latihan: bulatkan 37384 ke ribuan terdekat. Kunci: 37000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembulatan ke jutaan. Ruang subbab sebelumnya ("Aturan pembulatan") dan subbab berikutnya ("Pengaruh pada laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Pengaruh pada laporan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan pembulatan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh pada laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Aturan pembulatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pengaruh pada laporan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2240,40 +1434,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh pada laporan secara tepat dalam rangkaian pembulatan ke jutaan. Pada akhir subbab, pembaca sanggup membedakan pengaruh pada laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembulatan ke jutaan.</p>
-
+  <p>Pembaca diharapkan bisa pengaruh pada laporan dengan tepat, sebagai bagian dari penguasaan pembulatan ke jutaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengaruh pada laporan dalam pembulatan ke jutaan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama pembulatan ke jutaan dibedah dari sisi pengaruh pada laporan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 67194 ke ribuan terdekat" sampai memperoleh kunci 67000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh pada laporan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (pengaruh pada laporan) diurai lebih dulu, sebab kekeliruan pada pembulatan ke jutaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada pengaruh pada laporan: Ilustrasinya, 59600 dibulatkan ke ribuan menjadi 60000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh pada laporan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh pada laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pengaruh pada laporan berjalan runtut: diawali sisa sesudah ribuan ialah 594; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 65000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan ke jutaan diambil kasus yang memuat pengaruh pada laporan, lalu pengaruh pada laporan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh pada laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh pada laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 64594 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 594; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 65000. Latihan: bulatkan 67194 ke ribuan terdekat. Kunci: 67000. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembulatan ke jutaan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pengaruh pada laporan; kelanjutannya pada "Memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, pengaruh pada laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan ke jutaan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2283,40 +1461,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian pembulatan ke jutaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam pembulatan ke jutaan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pembulatan ke jutaan yang menjadi perhatian di sini ialah memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 28886 ke ribuan terdekat" sampai memperoleh kunci 29000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada pembulatan ke jutaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa: Ilustrasinya, 54600 dibulatkan ke ribuan menjadi 55000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 286; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 26000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan ke jutaan diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 26286 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 286; karena di bawah 500, ribuan dipertahankan, hasilnya 26000. Latihan: bulatkan 28886 ke ribuan terdekat. Kunci: 29000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembulatan ke jutaan. Ruang subbab sebelumnya ("Pengaruh pada laporan") dan subbab berikutnya ("Konteks statistik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa; kelanjutannya pada "Konteks statistik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh pada laporan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konteks statistik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan ke jutaan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Pengaruh pada laporan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Konteks statistik". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2326,40 +1488,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konteks statistik secara tepat dalam rangkaian pembulatan ke jutaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil konteks statistik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa konteks statistik dengan tepat, sebagai bagian dari penguasaan pembulatan ke jutaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok konteks statistik dalam pembulatan ke jutaan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pembulatan ke jutaan yang menjadi perhatian di sini ialah konteks statistik</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 39907 ke ribuan terdekat" sampai memperoleh kunci 40000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konteks statistik, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — konteks statistik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembulatan ke jutaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada konteks statistik: Ilustrasinya, 55600 dibulatkan ke ribuan menjadi 56000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konteks statistik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konteks statistik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur konteks statistik mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 307; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 37000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembulatan ke jutaan yang memuat konteks statistik: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada konteks statistik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konteks statistik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konteks statistik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 37307 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 307; karena di bawah 500, ribuan dipertahankan, hasilnya 37000. Latihan: bulatkan 39907 ke ribuan terdekat. Kunci: 40000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan ke jutaan. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada konteks statistik; sambungan materinya diteruskan pada bab berikutnya, "Taksiran dengan pembulatan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, konteks statistik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembulatan ke jutaan untuk dipakai pada bab berikutnya, "Taksiran dengan pembulatan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memeriksa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran dengan pembulatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2368,7 +1514,7 @@
 <details>
 <summary><h2>Bab 10: Taksiran dengan pembulatan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menaksir jumlah; Menaksir selisih; Menilai kewajaran; Memilih taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran dengan pembulatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menaksir jumlah; Menaksir selisih; Menilai kewajaran; Memilih taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran dengan pembulatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menaksir jumlah</h3></summary>
@@ -2376,43 +1522,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir jumlah secara tepat dalam rangkaian taksiran dengan pembulatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir jumlah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menaksir jumlah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir jumlah dalam taksiran dengan pembulatan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok taksiran dengan pembulatan ditinjau khusus lewat menaksir jumlah</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 61959 ke ribuan terdekat" sampai memperoleh kunci 62000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir jumlah dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menaksir jumlah) diurai lebih dulu, sebab kekeliruan pada taksiran dengan pembulatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada menaksir jumlah: Ilustrasinya, 36600 dibulatkan ke ribuan menjadi 37000 sebab sisanya melewati 500. Catatan pembeda subbab ini: 53600 dibulatkan ke ribuan menjadi 54000 sebab sisanya melewati 500; gambaran itu menegaskan sisi menaksir jumlah yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir jumlah bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir jumlah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menaksir jumlah, langkah yang dilatih ialah: sisa sesudah ribuan ialah 359; dilanjutkan karena di bawah 500, ribuan dipertahankan, hasilnya 59000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran dengan pembulatan diambil kasus yang memuat menaksir jumlah, lalu menaksir jumlah dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir jumlah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 59359 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 359; karena di bawah 500, ribuan dipertahankan, hasilnya 59000. Latihan: bulatkan 61959 ke ribuan terdekat. Kunci: 62000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran dengan pembulatan. Ruang subbab berikutnya ("Menaksir selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menaksir jumlah; pokok "Menaksir selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menaksir jumlah meletakkan bekal bagi seluruh rangkaian taksiran dengan pembulatan. Ke depan, hasilnya diteruskan ke "Menaksir selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran dengan pembulatan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menaksir selisih". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir jumlah, kekeliruan khas pembaca adalah tertukar antara menaksir jumlah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2422,43 +1551,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir selisih secara tepat dalam rangkaian taksiran dengan pembulatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menaksir selisih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menaksir selisih sebagai bekal menguasai taksiran dengan pembulatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir selisih dalam taksiran dengan pembulatan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti taksiran dengan pembulatan yang menjadi perhatian di sini ialah menaksir selisih</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 69516 ke ribuan terdekat" sampai memperoleh kunci 70000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir selisih, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menaksir selisih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran dengan pembulatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Tekanan subbab ini ada pada menaksir selisih: Ilustrasinya, 48600 dibulatkan ke ribuan menjadi 49000 sebab sisanya melewati 500. Sisi khas menaksir selisih tampak ketika 47600 dibulatkan ke ribuan menjadi 48000 sebab sisanya melewati 500. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir selisih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir selisih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menaksir selisih, langkah yang dilatih ialah: sisa sesudah ribuan ialah 916; dilanjutkan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 67000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran dengan pembulatan yang memuat menaksir selisih: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menaksir selisih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir selisih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir selisih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 66916 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 916; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 67000. Latihan: bulatkan 69516 ke ribuan terdekat. Kunci: 70000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran dengan pembulatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menaksir jumlah") dan subbab berikutnya ("Menilai kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menaksir selisih; pokok "Menilai kewajaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir jumlah" sebagai bekal masuk; tanpa bekal itu, menaksir selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menaksir jumlah" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai kewajaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir selisih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menaksir selisih ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2468,40 +1580,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai kewajaran secara tepat dalam rangkaian taksiran dengan pembulatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai kewajaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menilai kewajaran sebagai bekal menguasai taksiran dengan pembulatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai kewajaran dalam taksiran dengan pembulatan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti taksiran dengan pembulatan yang menjadi perhatian di sini ialah menilai kewajaran</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 70377 ke ribuan terdekat" sampai memperoleh kunci 70000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai kewajaran, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menilai kewajaran) diurai lebih dulu, sebab kekeliruan pada taksiran dengan pembulatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Dalam subbab ini pengertian tersebut difokuskan pada menilai kewajaran: Ilustrasinya, 49600 dibulatkan ke ribuan menjadi 50000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai kewajaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menilai kewajaran dapat dibaca dari contoh: pertama sisa sesudah ribuan ialah 777; berikutnya karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 68000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran dengan pembulatan yang memuat menilai kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menilai kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 67777 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 777; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 68000. Latihan: bulatkan 70377 ke ribuan terdekat. Kunci: 70000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran dengan pembulatan. Ruang subbab sebelumnya ("Menaksir selisih") dan subbab berikutnya ("Memilih taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Memilih taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir selisih" sebagai bekal masuk; tanpa bekal itu, menilai kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menaksir selisih", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih taksiran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2511,43 +1607,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih taksiran secara tepat dalam rangkaian taksiran dengan pembulatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih taksiran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu memilih taksiran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih taksiran dalam taksiran dengan pembulatan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok taksiran dengan pembulatan ditinjau khusus lewat memilih taksiran</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 58445 ke ribuan terdekat" sampai memperoleh kunci 58000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih taksiran, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — memilih taksiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran dengan pembulatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada memilih taksiran: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Pembeda nyatanya terletak pada keadaan berikut: 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Keadaan itu dipakai untuk menunjukkan maksud memilih taksiran secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih taksiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih taksiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memilih taksiran, langkah yang dilatih ialah: sisa sesudah ribuan ialah 845; dilanjutkan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran dengan pembulatan yang memuat memilih taksiran: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada memilih taksiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih taksiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih taksiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 55845 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 845; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000. Latihan: bulatkan 58445 ke ribuan terdekat. Kunci: 58000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran dengan pembulatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai kewajaran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memilih taksiran. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai kewajaran" sebagai bekal masuk; tanpa bekal itu, memilih taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menilai kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih taksiran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada memilih taksiran ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2557,40 +1636,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian taksiran dengan pembulatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam taksiran dengan pembulatan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti taksiran dengan pembulatan yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 28065 ke ribuan terdekat" sampai memperoleh kunci 28000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran dengan pembulatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memeriksa hasil, pengertian pokok taksiran dengan pembulatan perlu ditegaskan lebih dulu. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Ilustrasinya, 58600 dibulatkan ke ribuan menjadi 59000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: sisa sesudah ribuan ialah 465; dilanjutkan karena di bawah 500, ribuan dipertahankan, hasilnya 25000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran dengan pembulatan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 25465 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 465; karena di bawah 500, ribuan dipertahankan, hasilnya 25000. Latihan: bulatkan 28065 ke ribuan terdekat. Kunci: 28000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran dengan pembulatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih taksiran") dan subbab berikutnya ("penerapan Menaksir jumlah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Menaksir jumlah pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih taksiran" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menaksir jumlah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memilih taksiran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Menaksir jumlah pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2600,43 +1663,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menaksir jumlah pada soal sehari-hari secara tepat dalam rangkaian taksiran dengan pembulatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menaksir jumlah pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menaksir jumlah pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menaksir jumlah pada soal sehari-hari dalam taksiran dengan pembulatan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok taksiran dengan pembulatan ditinjau khusus lewat penerapan Menaksir jumlah pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 50087 ke ribuan terdekat" sampai memperoleh kunci 50000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menaksir jumlah pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menaksir jumlah pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran dengan pembulatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menaksir jumlah pada soal sehari-hari: Ilustrasinya, 56600 dibulatkan ke ribuan menjadi 57000 sebab sisanya melewati 500. Pembeda nyatanya terletak pada keadaan berikut: 27600 dibulatkan ke ribuan menjadi 28000 sebab sisanya melewati 500. Keadaan itu dipakai untuk menunjukkan maksud penerapan Menaksir jumlah pada soal sehari-hari secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menaksir jumlah pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menaksir jumlah pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Menaksir jumlah pada soal sehari-hari berjalan runtut: diawali sisa sesudah ribuan ialah 487; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 47000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran dengan pembulatan yang memuat penerapan Menaksir jumlah pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada penerapan Menaksir jumlah pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menaksir jumlah pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menaksir jumlah pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 47487 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 487; karena di bawah 500, ribuan dipertahankan, hasilnya 47000. Latihan: bulatkan 50087 ke ribuan terdekat. Kunci: 50000. Angka 7 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran dengan pembulatan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menaksir jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menaksir jumlah pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menaksir jumlah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Menaksir jumlah pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menaksir jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menaksir jumlah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menaksir jumlah pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menaksir jumlah pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2646,43 +1692,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menaksir jumlah secara tepat dalam rangkaian taksiran dengan pembulatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Menaksir jumlah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Menaksir jumlah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menaksir jumlah dalam taksiran dengan pembulatan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama taksiran dengan pembulatan dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menaksir jumlah</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 39206 ke ribuan terdekat" sampai memperoleh kunci 39000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Menaksir jumlah dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Menaksir jumlah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran dengan pembulatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Menaksir jumlah, pengertian pokok taksiran dengan pembulatan perlu ditegaskan lebih dulu. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Ilustrasinya, 57600 dibulatkan ke ribuan menjadi 58000 sebab sisanya melewati 500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Menaksir jumlah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Menaksir jumlah berjalan runtut: diawali sisa sesudah ribuan ialah 606; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 37000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran dengan pembulatan diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Menaksir jumlah, lalu pemeriksaan hasil pekerjaan tentang Menaksir jumlah dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Menaksir jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Menaksir jumlah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 36606 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 606; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 37000. Latihan: bulatkan 39206 ke ribuan terdekat. Kunci: 39000. Angka 6 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran dengan pembulatan. Ruang subbab sebelumnya ("penerapan Menaksir jumlah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah; sambungan materinya diteruskan pada bab berikutnya, "Pengenalan notasi ilmiah".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menaksir jumlah pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menaksir jumlah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal taksiran dengan pembulatan untuk dipakai pada bab berikutnya, "Pengenalan notasi ilmiah". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran dengan pembulatan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "penerapan Menaksir jumlah pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengenalan notasi ilmiah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Menaksir jumlah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2691,7 +1720,7 @@
 <details>
 <summary><h2>Bab 11: Pengenalan notasi ilmiah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui pangkat sepuluh; Menulis bilangan besar; Menulis bilangan kecil; Mengubah ke bentuk biasa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan notasi ilmiah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui pangkat sepuluh; Menulis bilangan besar; Menulis bilangan kecil; Mengubah ke bentuk biasa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan notasi ilmiah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pangkat sepuluh</h3></summary>
@@ -2699,43 +1728,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pangkat sepuluh secara tepat dalam rangkaian pengenalan notasi ilmiah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pangkat sepuluh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pangkat sepuluh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pangkat sepuluh dalam pengenalan notasi ilmiah</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama pengenalan notasi ilmiah dibedah dari sisi pangkat sepuluh</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 35000000 dalam notasi ilmiah" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pangkat sepuluh sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — pangkat sepuluh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengenalan notasi ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Dalam subbab ini pengertian tersebut difokuskan pada pangkat sepuluh: Ilustrasinya, 5600000 ditulis 5.6×10 pangkat 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pangkat sepuluh diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pangkat sepuluh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pangkat sepuluh mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma sampai diperoleh 3.5 yang terletak antara 1 dan 10; sesudah itu koma bergeser 6 tempat, jadi 3500000 = 3.5×10 pangkat 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pangkat sepuluh dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada pangkat sepuluh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pangkat sepuluh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pangkat sepuluh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 3500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 3.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 3500000 = 3.5×10 pangkat 6. Latihan: tuliskan 35000000 dalam notasi ilmiah. Kunci: 3.5×10 pangkat 7. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengenalan notasi ilmiah. Ruang subbab berikutnya ("Menulis bilangan besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pangkat sepuluh. Materi "Menulis bilangan besar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pangkat sepuluh meletakkan bekal bagi seluruh rangkaian pengenalan notasi ilmiah. Ke depan, hasilnya diteruskan ke "Menulis bilangan besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pangkat sepuluh sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menulis bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pangkat sepuluh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengenalan notasi ilmiah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada pangkat sepuluh ialah menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Obatnya, pengerjaan 5×10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2745,40 +1757,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bilangan besar secara tepat dalam rangkaian pengenalan notasi ilmiah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis bilangan besar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis bilangan besar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bilangan besar dalam pengenalan notasi ilmiah</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pengenalan notasi ilmiah yang menjadi perhatian di sini ialah menulis bilangan besar</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 57000000 dalam notasi ilmiah" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bilangan besar sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis bilangan besar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengenalan notasi ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan sangat besar dan sangat kecil dipadatkan penulisannya memakai pangkat sepuluh. Pada subbab ini tekanan diberikan pada menulis bilangan besar: Ilustrasinya, 4900000 ditulis 4.9×10 pangkat 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bilangan besar diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bilangan besar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis bilangan besar dapat dibaca dari contoh: pertama geser koma sampai diperoleh 5.7 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 5700000 = 5.7×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bilangan besar dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis bilangan besar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bilangan besar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bilangan besar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 5700000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.7 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5700000 = 5.7×10 pangkat 6. Latihan: tuliskan 57000000 dalam notasi ilmiah. Kunci: 5.7×10 pangkat 7. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengenalan notasi ilmiah. Ruang subbab sebelumnya ("Pangkat sepuluh") dan subbab berikutnya ("Menulis bilangan kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis bilangan besar; pokok "Menulis bilangan kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pangkat sepuluh" sebagai bekal masuk; tanpa bekal itu, menulis bilangan besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bilangan kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bilangan besar sebagai bahan mentahnya.</p>
+  <p>Sesudah "Pangkat sepuluh", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis bilangan kecil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2788,43 +1784,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bilangan kecil secara tepat dalam rangkaian pengenalan notasi ilmiah. Pada akhir subbab, pembaca sanggup membedakan menulis bilangan kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengenalan notasi ilmiah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis bilangan kecil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bilangan kecil dalam pengenalan notasi ilmiah</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pengenalan notasi ilmiah ditinjau khusus lewat menulis bilangan kecil</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 55000000 dalam notasi ilmiah" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bilangan kecil sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis bilangan kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengenalan notasi ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menulis bilangan kecil, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Ilustrasinya, 2800000 ditulis 2.8×10 pangkat 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bilangan kecil diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bilangan kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis bilangan kecil mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; sesudah itu koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bilangan kecil dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis bilangan kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bilangan kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bilangan kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 5500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6. Latihan: tuliskan 55000000 dalam notasi ilmiah. Kunci: 5.5×10 pangkat 7. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengenalan notasi ilmiah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis bilangan besar") dan subbab berikutnya ("Mengubah ke bentuk biasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis bilangan kecil; pokok "Mengubah ke bentuk biasa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bilangan besar" sebagai bekal masuk; tanpa bekal itu, menulis bilangan kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah ke bentuk biasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bilangan kecil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Menulis bilangan besar" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengubah ke bentuk biasa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis bilangan kecil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengenalan notasi ilmiah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menulis bilangan kecil karena menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Pada pengerjaan 5×10 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2834,43 +1813,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah ke bentuk biasa secara tepat dalam rangkaian pengenalan notasi ilmiah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengubah ke bentuk biasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengubah ke bentuk biasa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah ke bentuk biasa dalam pengenalan notasi ilmiah</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama pengenalan notasi ilmiah dibedah dari sisi mengubah ke bentuk biasa</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 59000000 dalam notasi ilmiah" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengubah ke bentuk biasa, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — mengubah ke bentuk biasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengenalan notasi ilmiah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami mengubah ke bentuk biasa, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Bilangan sangat besar dan sangat kecil dipadatkan penulisannya memakai pangkat sepuluh. Ilustrasinya, 3400000 ditulis 3.4×10 pangkat 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengubah ke bentuk biasa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengubah ke bentuk biasa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mengubah ke bentuk biasa dapat dibaca dari contoh: pertama geser koma sampai diperoleh 5.9 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 5900000 = 5.9×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengenalan notasi ilmiah yang memuat mengubah ke bentuk biasa: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada mengubah ke bentuk biasa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengubah ke bentuk biasa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengubah ke bentuk biasa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 5900000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.9 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5900000 = 5.9×10 pangkat 6. Latihan: tuliskan 59000000 dalam notasi ilmiah. Kunci: 5.9×10 pangkat 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengenalan notasi ilmiah. Ruang subbab sebelumnya ("Menulis bilangan kecil") dan subbab berikutnya ("Membandingkan dua bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengubah ke bentuk biasa; kelanjutannya pada "Membandingkan dua bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bilangan kecil" sebagai bekal masuk; tanpa bekal itu, mengubah ke bentuk biasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menulis bilangan kecil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dua bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengubah ke bentuk biasa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab mengubah ke bentuk biasa adalah menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9×10 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2880,43 +1842,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua bilangan secara tepat dalam rangkaian pengenalan notasi ilmiah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan dua bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membandingkan dua bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua bilangan dalam pengenalan notasi ilmiah</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti pengenalan notasi ilmiah yang menjadi perhatian di sini ialah membandingkan dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 63000000 dalam notasi ilmiah" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dua bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membandingkan dua bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengenalan notasi ilmiah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami membandingkan dua bilangan, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Ilustrasinya, 5400000 ditulis 5.4×10 pangkat 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan dua bilangan bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan dua bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membandingkan dua bilangan dapat dibaca dari contoh: pertama geser koma sampai diperoleh 6.3 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 6300000 = 6.3×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengenalan notasi ilmiah diambil kasus yang memuat membandingkan dua bilangan, lalu membandingkan dua bilangan dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dua bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan dua bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 6300000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 6.3 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 6300000 = 6.3×10 pangkat 6. Latihan: tuliskan 63000000 dalam notasi ilmiah. Kunci: 6.3×10 pangkat 7. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengenalan notasi ilmiah. Ruang subbab sebelumnya ("Mengubah ke bentuk biasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada tabel dan laporan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah ke bentuk biasa" sebagai bekal masuk; tanpa bekal itu, membandingkan dua bilangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengenalan notasi ilmiah untuk dipakai pada bab berikutnya, "Bilangan pada tabel dan laporan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengenalan notasi ilmiah dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Mengubah ke bentuk biasa" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan pada tabel dan laporan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan dua bilangan, kekeliruan khas pembaca adalah tertukar antara membandingkan dua bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua bilangan ialah menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Karena itu hasil pengerjaan 3×10 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2925,7 +1870,7 @@
 <details>
 <summary><h2>Bab 12: Bilangan pada tabel dan laporan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui membaca tabel; Memperhatikan satuan; Angka nol pada tabel; Kesalahan membaca. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan pada tabel dan laporan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui membaca tabel; Memperhatikan satuan; Angka nol pada tabel; Kesalahan membaca. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan pada tabel dan laporan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca tabel</h3></summary>
@@ -2933,40 +1878,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca tabel secara tepat dalam rangkaian bilangan pada tabel dan laporan. Pada akhir subbab, pembaca sanggup membedakan membaca tabel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan pada tabel dan laporan.</p>
-
+  <p>Pembaca diharapkan bisa membaca tabel dengan tepat, sebagai bagian dari penguasaan bilangan pada tabel dan laporan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca tabel dalam bilangan pada tabel dan laporan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama bilangan pada tabel dan laporan dibedah dari sisi membaca tabel</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 827308062" sampai memperoleh kunci "delapan ratus dua puluh tujuh juta tiga ratus delapan ribu enam puluh dua"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca tabel sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membaca tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan pada tabel dan laporan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami membaca tabel, pengertian pokok bilangan pada tabel dan laporan perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 544203 dibaca "lima ratus empat puluh empat ribu dua ratus tiga" dengan kelompok ribu 544.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca tabel diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca tabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur membaca tabel mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 827 juta, 208 ribu, dan 62 satuan; sesudah itu bacanya "delapan ratus dua puluh tujuh juta dua ratus delapan ribu enam puluh dua"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca tabel dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada membaca tabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca tabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 827208062. Pengerjaan: pecah menjadi kelompok 827 juta, 208 ribu, dan 62 satuan; bacanya "delapan ratus dua puluh tujuh juta dua ratus delapan ribu enam puluh dua". Latihan: bacalah 827308062. Kunci: "delapan ratus dua puluh tujuh juta tiga ratus delapan ribu enam puluh dua". Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan pada tabel dan laporan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memperhatikan satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca tabel; pokok "Memperhatikan satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca tabel meletakkan bekal bagi seluruh rangkaian bilangan pada tabel dan laporan. Ke depan, hasilnya diteruskan ke "Memperhatikan satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca tabel sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memperhatikan satuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -2976,40 +1905,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memperhatikan satuan secara tepat dalam rangkaian bilangan pada tabel dan laporan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memperhatikan satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memperhatikan satuan dengan tepat, sebagai bagian dari penguasaan bilangan pada tabel dan laporan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memperhatikan satuan dalam bilangan pada tabel dan laporan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti bilangan pada tabel dan laporan yang menjadi perhatian di sini ialah memperhatikan satuan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 348203074" sampai memperoleh kunci "tiga ratus empat puluh delapan juta dua ratus tiga ribu tujuh puluh empat"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memperhatikan satuan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (memperhatikan satuan) diurai lebih dulu, sebab kekeliruan pada bilangan pada tabel dan laporan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Dalam subbab ini pengertian tersebut difokuskan pada memperhatikan satuan: Ilustrasinya, 527707 dibaca "lima ratus dua puluh tujuh ribu tujuh ratus tujuh" dengan kelompok ribu 527.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memperhatikan satuan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memperhatikan satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur memperhatikan satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 348 juta, 103 ribu, dan 74 satuan; sesudah itu bacanya "tiga ratus empat puluh delapan juta seratus tiga ribu tujuh puluh empat"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memperhatikan satuan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada memperhatikan satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memperhatikan satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memperhatikan satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 348103074. Pengerjaan: pecah menjadi kelompok 348 juta, 103 ribu, dan 74 satuan; bacanya "tiga ratus empat puluh delapan juta seratus tiga ribu tujuh puluh empat". Latihan: bacalah 348203074. Kunci: "tiga ratus empat puluh delapan juta dua ratus tiga ribu tujuh puluh empat". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan pada tabel dan laporan. Ruang subbab sebelumnya ("Membaca tabel") dan subbab berikutnya ("Angka nol pada tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memperhatikan satuan; pokok "Angka nol pada tabel" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca tabel" sebagai bekal masuk; tanpa bekal itu, memperhatikan satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Angka nol pada tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memperhatikan satuan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Membaca tabel" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Angka nol pada tabel". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3019,40 +1932,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka nol pada tabel secara tepat dalam rangkaian bilangan pada tabel dan laporan. Pada akhir subbab, pembaca sanggup membedakan angka nol pada tabel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan pada tabel dan laporan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup angka nol pada tabel sebagai bekal menguasai bilangan pada tabel dan laporan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok angka nol pada tabel dalam bilangan pada tabel dan laporan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok bilangan pada tabel dan laporan ditinjau khusus lewat angka nol pada tabel</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 853808035" sampai memperoleh kunci "delapan ratus lima puluh tiga juta delapan ratus delapan ribu tiga puluh lima"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah angka nol pada tabel, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — angka nol pada tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan pada tabel dan laporan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada angka nol pada tabel: Ilustrasinya, 348608 dibaca "tiga ratus empat puluh delapan ribu enam ratus delapan" dengan kelompok ribu 348.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks angka nol pada tabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada angka nol pada tabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada angka nol pada tabel dapat dibaca dari contoh: pertama pecah menjadi kelompok 853 juta, 708 ribu, dan 35 satuan; berikutnya bacanya "delapan ratus lima puluh tiga juta tujuh ratus delapan ribu tiga puluh lima"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan pada tabel dan laporan yang memuat angka nol pada tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada angka nol pada tabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada angka nol pada tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada angka nol pada tabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 853708035. Pengerjaan: pecah menjadi kelompok 853 juta, 708 ribu, dan 35 satuan; bacanya "delapan ratus lima puluh tiga juta tujuh ratus delapan ribu tiga puluh lima". Latihan: bacalah 853808035. Kunci: "delapan ratus lima puluh tiga juta delapan ratus delapan ribu tiga puluh lima". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan pada tabel dan laporan. Ruang subbab sebelumnya ("Memperhatikan satuan") dan subbab berikutnya ("Kesalahan membaca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya angka nol pada tabel. Materi "Kesalahan membaca" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memperhatikan satuan" sebagai bekal masuk; tanpa bekal itu, angka nol pada tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan membaca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memperhatikan satuan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kesalahan membaca". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3062,40 +1959,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan membaca secara tepat dalam rangkaian bilangan pada tabel dan laporan. Pada akhir subbab, pembaca sanggup membedakan kesalahan membaca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan pada tabel dan laporan.</p>
-
+  <p>Pembaca diharapkan bisa kesalahan membaca dengan tepat, sebagai bagian dari penguasaan bilangan pada tabel dan laporan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan membaca dalam bilangan pada tabel dan laporan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti bilangan pada tabel dan laporan yang menjadi perhatian di sini ialah kesalahan membaca</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 429904092" sampai memperoleh kunci "empat ratus dua puluh sembilan juta sembilan ratus empat ribu sembilan puluh dua"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan membaca, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (kesalahan membaca) diurai lebih dulu, sebab kekeliruan pada bilangan pada tabel dan laporan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami kesalahan membaca, pengertian pokok bilangan pada tabel dan laporan perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 845605 dibaca "delapan ratus empat puluh lima ribu enam ratus lima" dengan kelompok ribu 845.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan membaca.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan membaca, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur kesalahan membaca mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 429 juta, 804 ribu, dan 92 satuan; sesudah itu bacanya "empat ratus dua puluh sembilan juta delapan ratus empat ribu sembilan puluh dua"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan pada tabel dan laporan yang memuat kesalahan membaca: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada kesalahan membaca baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan membaca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan membaca, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 429804092. Pengerjaan: pecah menjadi kelompok 429 juta, 804 ribu, dan 92 satuan; bacanya "empat ratus dua puluh sembilan juta delapan ratus empat ribu sembilan puluh dua". Latihan: bacalah 429904092. Kunci: "empat ratus dua puluh sembilan juta sembilan ratus empat ribu sembilan puluh dua". Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan pada tabel dan laporan. Ruang subbab sebelumnya ("Angka nol pada tabel") dan subbab berikutnya ("Menulis ringkas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kesalahan membaca. Materi "Menulis ringkas" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Angka nol pada tabel" sebagai bekal masuk; tanpa bekal itu, kesalahan membaca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis ringkas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Angka nol pada tabel", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis ringkas". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3105,40 +1986,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis ringkas secara tepat dalam rangkaian bilangan pada tabel dan laporan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis ringkas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis ringkas secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis ringkas dalam bilangan pada tabel dan laporan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama bilangan pada tabel dan laporan dibedah dari sisi menulis ringkas</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh enam juta empat ratus sebelas ribu empat puluh enam" sebagai lambang" sampai memperoleh kunci 36411046</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis ringkas dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis ringkas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan pada tabel dan laporan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Pada subbab ini tekanan diberikan pada menulis ringkas: Ilustrasinya, 728608 dibaca "tujuh ratus dua puluh delapan ribu enam ratus delapan" dengan kelompok ribu 728.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis ringkas bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis ringkas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menulis ringkas, langkah yang dilatih ialah: kelompok juta berisi 36, kelompok ribu berisi 409 yang ditulis 409 agar tiga angka, kelompok satuan 046; dilanjutkan hasilnya 36409046; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan pada tabel dan laporan diambil kasus yang memuat menulis ringkas, lalu menulis ringkas dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis ringkas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis ringkas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "tiga puluh enam juta empat ratus sembilan ribu empat puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 36, kelompok ribu berisi 409 yang ditulis 409 agar tiga angka, kelompok satuan 046; hasilnya 36409046. Latihan: tuliskan "tiga puluh enam juta empat ratus sebelas ribu empat puluh enam" sebagai lambang. Kunci: 36411046. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan pada tabel dan laporan. Ruang subbab sebelumnya ("Kesalahan membaca") dan subbab berikutnya ("penerapan Membaca tabel pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis ringkas; pokok "penerapan Membaca tabel pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan membaca" sebagai bekal masuk; tanpa bekal itu, menulis ringkas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca tabel pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bilangan pada tabel dan laporan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Kesalahan membaca" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Membaca tabel pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3148,43 +2013,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca tabel pada soal sehari-hari secara tepat dalam rangkaian bilangan pada tabel dan laporan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Membaca tabel pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Membaca tabel pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca tabel pada soal sehari-hari dalam bilangan pada tabel dan laporan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok bilangan pada tabel dan laporan ditinjau khusus lewat penerapan Membaca tabel pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 846608064" sampai memperoleh kunci "delapan ratus empat puluh enam juta enam ratus delapan ribu enam puluh empat"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Membaca tabel pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Membaca tabel pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada bilangan pada tabel dan laporan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Membaca tabel pada soal sehari-hari, pengertian pokok bilangan pada tabel dan laporan perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 566506 dibaca "lima ratus enam puluh enam ribu lima ratus enam" dengan kelompok ribu 566.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Membaca tabel pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Membaca tabel pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Membaca tabel pada soal sehari-hari berjalan runtut: diawali pecah menjadi kelompok 846 juta, 508 ribu, dan 64 satuan; diteruskan bacanya "delapan ratus empat puluh enam juta lima ratus delapan ribu enam puluh empat"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan pada tabel dan laporan diambil kasus yang memuat penerapan Membaca tabel pada soal sehari-hari, lalu penerapan Membaca tabel pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Membaca tabel pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Membaca tabel pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 846508064. Pengerjaan: pecah menjadi kelompok 846 juta, 508 ribu, dan 64 satuan; bacanya "delapan ratus empat puluh enam juta lima ratus delapan ribu enam puluh empat". Latihan: bacalah 846608064. Kunci: "delapan ratus empat puluh enam juta enam ratus delapan ribu enam puluh empat". Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan pada tabel dan laporan. Ruang subbab sebelumnya ("Menulis ringkas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Membaca tabel pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada dokumen resmi".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis ringkas" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca tabel pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bilangan pada tabel dan laporan untuk dipakai pada bab berikutnya, "Bilangan pada dokumen resmi". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bilangan pada tabel dan laporan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menulis ringkas", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan pada dokumen resmi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Membaca tabel pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Membaca tabel pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Membaca tabel pada soal sehari-hari ialah melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3193,7 +2041,7 @@
 <details>
 <summary><h2>Bab 13: Bilangan pada dokumen resmi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui nomor identitas; Kode pos; Nomor rekening; Membaca kelompok angka. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan pada dokumen resmi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui nomor identitas; Kode pos; Nomor rekening; Membaca kelompok angka. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan pada dokumen resmi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Nomor identitas</h3></summary>
@@ -3201,40 +2049,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nomor identitas secara tepat dalam rangkaian bilangan pada dokumen resmi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nomor identitas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu nomor identitas sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nomor identitas dalam bilangan pada dokumen resmi</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok bilangan pada dokumen resmi ditinjau khusus lewat nomor identitas</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 228702082" sampai memperoleh kunci "dua ratus dua puluh delapan juta tujuh ratus dua ribu delapan puluh dua"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nomor identitas sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — nomor identitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan pada dokumen resmi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada nomor identitas: Ilustrasinya, 746706 dibaca "tujuh ratus empat puluh enam ribu tujuh ratus enam" dengan kelompok ribu 746.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nomor identitas diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nomor identitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan nomor identitas berjalan runtut: diawali pecah menjadi kelompok 228 juta, 602 ribu, dan 82 satuan; diteruskan bacanya "dua ratus dua puluh delapan juta enam ratus dua ribu delapan puluh dua"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nomor identitas dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada nomor identitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nomor identitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nomor identitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 228602082. Pengerjaan: pecah menjadi kelompok 228 juta, 602 ribu, dan 82 satuan; bacanya "dua ratus dua puluh delapan juta enam ratus dua ribu delapan puluh dua". Latihan: bacalah 228702082. Kunci: "dua ratus dua puluh delapan juta tujuh ratus dua ribu delapan puluh dua". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan pada dokumen resmi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kode pos") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada nomor identitas; pokok "Kode pos" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nomor identitas meletakkan bekal bagi seluruh rangkaian bilangan pada dokumen resmi. Ke depan, hasilnya diteruskan ke "Kode pos", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nomor identitas sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Kode pos". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3244,40 +2076,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kode pos secara tepat dalam rangkaian bilangan pada dokumen resmi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kode pos dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa kode pos dengan tepat, sebagai bagian dari penguasaan bilangan pada dokumen resmi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kode pos dalam bilangan pada dokumen resmi</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti bilangan pada dokumen resmi yang menjadi perhatian di sini ialah kode pos</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 735507053" sampai memperoleh kunci "tujuh ratus tiga puluh lima juta lima ratus tujuh ribu lima puluh tiga"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kode pos sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — kode pos — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan pada dokumen resmi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Pada subbab ini tekanan diberikan pada kode pos: Ilustrasinya, 657106 dibaca "enam ratus lima puluh tujuh ribu seratus enam" dengan kelompok ribu 657.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kode pos diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kode pos pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur kode pos mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 735 juta, 407 ribu, dan 53 satuan; sesudah itu bacanya "tujuh ratus tiga puluh lima juta empat ratus tujuh ribu lima puluh tiga"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kode pos dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada kode pos, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kode pos yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kode pos dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 735407053. Pengerjaan: pecah menjadi kelompok 735 juta, 407 ribu, dan 53 satuan; bacanya "tujuh ratus tiga puluh lima juta empat ratus tujuh ribu lima puluh tiga". Latihan: bacalah 735507053. Kunci: "tujuh ratus tiga puluh lima juta lima ratus tujuh ribu lima puluh tiga". Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan pada dokumen resmi. Ruang subbab sebelumnya ("Nomor identitas") dan subbab berikutnya ("Nomor rekening") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kode pos; pokok "Nomor rekening" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nomor identitas" sebagai bekal masuk; tanpa bekal itu, kode pos kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nomor rekening", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kode pos sebagai bahan mentahnya.</p>
+  <p>Sesudah "Nomor identitas", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Nomor rekening". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3287,40 +2103,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nomor rekening secara tepat dalam rangkaian bilangan pada dokumen resmi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nomor rekening tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil nomor rekening tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nomor rekening dalam bilangan pada dokumen resmi</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok bilangan pada dokumen resmi ditinjau khusus lewat nomor rekening</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 455604055" sampai memperoleh kunci "empat ratus lima puluh lima juta enam ratus empat ribu lima puluh lima"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nomor rekening sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — nomor rekening — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan pada dokumen resmi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Tekanan subbab ini ada pada nomor rekening: Ilustrasinya, 848508 dibaca "delapan ratus empat puluh delapan ribu lima ratus delapan" dengan kelompok ribu 848.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nomor rekening diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nomor rekening pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur nomor rekening mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 455 juta, 504 ribu, dan 55 satuan; sesudah itu bacanya "empat ratus lima puluh lima juta lima ratus empat ribu lima puluh lima"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nomor rekening dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada nomor rekening, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nomor rekening yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nomor rekening dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 455504055. Pengerjaan: pecah menjadi kelompok 455 juta, 504 ribu, dan 55 satuan; bacanya "empat ratus lima puluh lima juta lima ratus empat ribu lima puluh lima". Latihan: bacalah 455604055. Kunci: "empat ratus lima puluh lima juta enam ratus empat ribu lima puluh lima". Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan pada dokumen resmi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kode pos") dan subbab berikutnya ("Membaca kelompok angka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas nomor rekening; kelanjutannya pada "Membaca kelompok angka" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kode pos" sebagai bekal masuk; tanpa bekal itu, nomor rekening kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca kelompok angka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nomor rekening sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Kode pos" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Membaca kelompok angka". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3330,40 +2130,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca kelompok angka secara tepat dalam rangkaian bilangan pada dokumen resmi. Pada akhir subbab, pembaca sanggup membedakan membaca kelompok angka dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan pada dokumen resmi.</p>
-
+  <p>Pembaca diharapkan bisa membaca kelompok angka dengan tepat, sebagai bagian dari penguasaan bilangan pada dokumen resmi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca kelompok angka dalam bilangan pada dokumen resmi</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti bilangan pada dokumen resmi yang menjadi perhatian di sini ialah membaca kelompok angka</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 329803092" sampai memperoleh kunci "tiga ratus dua puluh sembilan juta delapan ratus tiga ribu sembilan puluh dua"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca kelompok angka sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — membaca kelompok angka — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan pada dokumen resmi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Dalam subbab ini pengertian tersebut difokuskan pada membaca kelompok angka: Ilustrasinya, 448207 dibaca "empat ratus empat puluh delapan ribu dua ratus tujuh" dengan kelompok ribu 448.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca kelompok angka diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca kelompok angka pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membaca kelompok angka, langkah yang dilatih ialah: pecah menjadi kelompok 329 juta, 703 ribu, dan 92 satuan; dilanjutkan bacanya "tiga ratus dua puluh sembilan juta tujuh ratus tiga ribu sembilan puluh dua"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca kelompok angka dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada membaca kelompok angka, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca kelompok angka yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca kelompok angka dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 329703092. Pengerjaan: pecah menjadi kelompok 329 juta, 703 ribu, dan 92 satuan; bacanya "tiga ratus dua puluh sembilan juta tujuh ratus tiga ribu sembilan puluh dua". Latihan: bacalah 329803092. Kunci: "tiga ratus dua puluh sembilan juta delapan ratus tiga ribu sembilan puluh dua". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan pada dokumen resmi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nomor rekening") dan subbab berikutnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca kelompok angka; pokok "Kesalahan lazim" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nomor rekening" sebagai bekal masuk; tanpa bekal itu, membaca kelompok angka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan lazim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca kelompok angka sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Nomor rekening" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3373,40 +2157,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan lazim secara tepat dalam rangkaian bilangan pada dokumen resmi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan lazim — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa kesalahan lazim dengan tepat, sebagai bagian dari penguasaan bilangan pada dokumen resmi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan lazim dalam bilangan pada dokumen resmi</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti bilangan pada dokumen resmi yang menjadi perhatian di sini ialah kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "bacalah 537805073" sampai memperoleh kunci "lima ratus tiga puluh tujuh juta delapan ratus lima ribu tujuh puluh tiga"</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan lazim, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (kesalahan lazim) diurai lebih dulu, sebab kekeliruan pada bilangan pada dokumen resmi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Dalam subbab ini pengertian tersebut difokuskan pada kesalahan lazim: Ilustrasinya, 649509 dibaca "enam ratus empat puluh sembilan ribu lima ratus sembilan" dengan kelompok ribu 649.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan lazim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan lazim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada kesalahan lazim dapat dibaca dari contoh: pertama pecah menjadi kelompok 537 juta, 705 ribu, dan 73 satuan; berikutnya bacanya "lima ratus tiga puluh tujuh juta tujuh ratus lima ribu tujuh puluh tiga"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan pada dokumen resmi yang memuat kesalahan lazim: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada kesalahan lazim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan lazim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan lazim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah bilangan 537705073. Pengerjaan: pecah menjadi kelompok 537 juta, 705 ribu, dan 73 satuan; bacanya "lima ratus tiga puluh tujuh juta tujuh ratus lima ribu tujuh puluh tiga". Latihan: bacalah 537805073. Kunci: "lima ratus tiga puluh tujuh juta delapan ratus lima ribu tujuh puluh tiga". Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan pada dokumen resmi. Ruang subbab sebelumnya ("Membaca kelompok angka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kesalahan lazim; sambungan materinya diteruskan pada bab berikutnya, "Satuan kelompok angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca kelompok angka" sebagai bekal masuk; tanpa bekal itu, kesalahan lazim kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bilangan pada dokumen resmi untuk dipakai pada bab berikutnya, "Satuan kelompok angka". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Membaca kelompok angka" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Satuan kelompok angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3415,7 +2183,7 @@
 <details>
 <summary><h2>Bab 14: Satuan kelompok angka</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui ribu; Juta; Miliar dan triliun; Mengubah antar satuan kata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan kelompok angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui ribu; Juta; Miliar dan triliun; Mengubah antar satuan kata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan kelompok angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Ribu</h3></summary>
@@ -3423,40 +2191,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ribu secara tepat dalam rangkaian satuan kelompok angka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ribu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat ribu secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ribu dalam satuan kelompok angka</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah ribu</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 265033" sampai memperoleh kunci kelompok ribuannya 265 dan sisa satuannya 33</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ribu dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — ribu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di satuan kelompok angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada ribu: Ilustrasinya, 343703 dibaca "tiga ratus empat puluh tiga ribu tujuh ratus tiga" dengan kelompok ribu 343.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ribu bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ribu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada ribu dapat dibaca dari contoh: pertama kelompok ribuan bernilai 264 ribu = 264000, sisanya 32 diuraikan menjadi 0 + 30 + 2; berikutnya angka 4 pada tempat ribuan bernilai 4000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan kelompok angka diambil kasus yang memuat ribu, lalu ribu dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ribu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ribu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 264032 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 264 ribu = 264000, sisanya 32 diuraikan menjadi 0 + 30 + 2; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 265033. Kunci: kelompok ribuannya 265 dan sisa satuannya 33. Angka 3 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam satuan kelompok angka. Ruang subbab berikutnya ("Juta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas ribu; kelanjutannya pada "Juta" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ribu meletakkan bekal bagi seluruh rangkaian satuan kelompok angka. Ke depan, hasilnya diteruskan ke "Juta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan satuan kelompok angka dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Juta". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3466,40 +2218,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan juta secara tepat dalam rangkaian satuan kelompok angka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai juta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa juta dengan tepat, sebagai bagian dari penguasaan satuan kelompok angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok juta dalam satuan kelompok angka</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok satuan kelompok angka ditinjau khusus lewat juta</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 629887" sampai memperoleh kunci kelompok ribuannya 629 dan sisa satuannya 887</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: juta dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (juta) diurai lebih dulu, sebab kekeliruan pada satuan kelompok angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada juta: Ilustrasinya, 529208 dibaca "lima ratus dua puluh sembilan ribu dua ratus delapan" dengan kelompok ribu 529.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada juta bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal juta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur juta mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 628 ribu = 628000, sisanya 886 diuraikan menjadi 800 + 80 + 6; sesudah itu angka 8 pada tempat ribuan bernilai 8000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan kelompok angka diambil kasus yang memuat juta, lalu juta dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data juta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga juta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 628886 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 628 ribu = 628000, sisanya 886 diuraikan menjadi 800 + 80 + 6; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 629887. Kunci: kelompok ribuannya 629 dan sisa satuannya 887. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan kelompok angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ribu") dan subbab berikutnya ("Miliar dan triliun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya juta. Materi "Miliar dan triliun" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ribu" sebagai bekal masuk; tanpa bekal itu, juta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Miliar dan triliun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan satuan kelompok angka dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Ribu" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Miliar dan triliun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3509,41 +2245,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan miliar dan triliun secara tepat dalam rangkaian satuan kelompok angka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai miliar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup miliar dan triliun sebagai bekal menguasai satuan kelompok angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok miliar dalam satuan kelompok angka</li>
-    <li>Pokok triliun pada subbab ini</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama satuan kelompok angka dibedah dari sisi miliar dan triliun</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 654837" sampai memperoleh kunci kelompok ribuannya 654 dan sisa satuannya 837</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah miliar dan triliun, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (miliar; triliun) diurai lebih dulu, sebab kekeliruan pada satuan kelompok angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada miliar dan triliun: Ilustrasinya, 533703 dibaca "lima ratus tiga puluh tiga ribu tujuh ratus tiga" dengan kelompok ribu 533.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks miliar dan triliun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada miliar dan triliun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk miliar dan triliun, langkah yang dilatih ialah: kelompok ribuan bernilai 653 ribu = 653000, sisanya 836 diuraikan menjadi 800 + 30 + 6; dilanjutkan angka 3 pada tempat ribuan bernilai 3000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan kelompok angka yang memuat miliar: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada miliar dan triliun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada miliar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada miliar dan triliun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 653836 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 653 ribu = 653000, sisanya 836 diuraikan menjadi 800 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 654837. Kunci: kelompok ribuannya 654 dan sisa satuannya 837. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan kelompok angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Juta") dan subbab berikutnya ("Mengubah antar satuan kata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas miliar dan triliun; kelanjutannya pada "Mengubah antar satuan kata" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Juta" sebagai bekal masuk; tanpa bekal itu, miliar dan triliun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah antar satuan kata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Juta" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengubah antar satuan kata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3553,43 +2272,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah antar satuan kata secara tepat dalam rangkaian satuan kelompok angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengubah antar satuan kata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengubah antar satuan kata sebagai bekal menguasai satuan kelompok angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah antar satuan kata dalam satuan kelompok angka</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah mengubah antar satuan kata</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 26 juta dalam ribu" sampai memperoleh kunci 26000 ribu</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengubah antar satuan kata, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — mengubah antar satuan kata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan kelompok angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Tekanan subbab ini ada pada mengubah antar satuan kata: Ilustrasinya, 244404 dibaca "dua ratus empat puluh empat ribu empat ratus empat" dengan kelompok ribu 244.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengubah antar satuan kata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengubah antar satuan kata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan mengubah antar satuan kata berjalan runtut: diawali satu juta sama dengan seribu ribu, jadi 23 juta = 23×1000 ribu = 23000 ribu; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan kelompok angka yang memuat mengubah antar satuan kata: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada mengubah antar satuan kata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengubah antar satuan kata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengubah antar satuan kata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 23 juta dalam satuan ribu. Pengerjaan: satu juta sama dengan seribu ribu, jadi 23 juta = 23×1000 ribu = 23000 ribu. Latihan: nyatakan 26 juta dalam ribu. Kunci: 26000 ribu. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan kelompok angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Miliar dan triliun") dan subbab berikutnya ("Contoh pada berita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengubah antar satuan kata; pokok "Contoh pada berita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Miliar dan triliun" sebagai bekal masuk; tanpa bekal itu, mengubah antar satuan kata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pada berita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Miliar dan triliun" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Contoh pada berita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengubah antar satuan kata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab mengubah antar satuan kata adalah mengira satu miliar sama dengan seratus juta, kurang satu kelompok nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 23×1000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3599,40 +2301,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pada berita secara tepat dalam rangkaian satuan kelompok angka. Pada akhir subbab, pembaca sanggup membedakan contoh pada berita dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan kelompok angka.</p>
-
+  <p>Pembaca diharapkan bisa contoh pada berita dengan tepat, sebagai bagian dari penguasaan satuan kelompok angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pada berita dalam satuan kelompok angka</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah contoh pada berita</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 757058" sampai memperoleh kunci kelompok ribuannya 757 dan sisa satuannya 58</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pada berita sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — contoh pada berita — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan kelompok angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami contoh pada berita, pengertian pokok satuan kelompok angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 628107 dibaca "enam ratus dua puluh delapan ribu seratus tujuh" dengan kelompok ribu 628.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pada berita diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada berita pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh pada berita dapat dibaca dari contoh: pertama kelompok ribuan bernilai 756 ribu = 756000, sisanya 57 diuraikan menjadi 0 + 50 + 7; berikutnya angka 6 pada tempat ribuan bernilai 6000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pada berita dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada contoh pada berita, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pada berita yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pada berita dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 756057 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 756 ribu = 756000, sisanya 57 diuraikan menjadi 0 + 50 + 7; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 757058. Kunci: kelompok ribuannya 757 dan sisa satuannya 58. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan kelompok angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengubah antar satuan kata") dan subbab berikutnya ("penerapan Ribu pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh pada berita. Materi "penerapan Ribu pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah antar satuan kata" sebagai bekal masuk; tanpa bekal itu, contoh pada berita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Ribu pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pada berita sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Mengubah antar satuan kata" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Ribu pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3642,43 +2328,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Ribu pada soal sehari-hari secara tepat dalam rangkaian satuan kelompok angka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Ribu pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Ribu pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Ribu pada soal sehari-hari dalam satuan kelompok angka</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah penerapan Ribu pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 428165" sampai memperoleh kunci kelompok ribuannya 428 dan sisa satuannya 165</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Ribu pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — penerapan Ribu pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan kelompok angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Ribu pada soal sehari-hari, pengertian pokok satuan kelompok angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 738007 dibaca "tujuh ratus tiga puluh delapan ribu tujuh" dengan kelompok ribu 738. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 334804 dibaca "tiga ratus tiga puluh empat ribu delapan ratus empat" dengan kelompok ribu 334; keadaan tersebut menjadi ciri penerapan Ribu pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Ribu pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Ribu pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Ribu pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 427 ribu = 427000, sisanya 164 diuraikan menjadi 100 + 60 + 4; sesudah itu angka 7 pada tempat ribuan bernilai 7000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Ribu pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada penerapan Ribu pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Ribu pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Ribu pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 427164 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 427 ribu = 427000, sisanya 164 diuraikan menjadi 100 + 60 + 4; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 428165. Kunci: kelompok ribuannya 428 dan sisa satuannya 165. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam satuan kelompok angka. Ruang subbab sebelumnya ("Contoh pada berita") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Ribu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Ribu pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Ribu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pada berita" sebagai bekal masuk; tanpa bekal itu, penerapan Ribu pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Ribu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Ribu pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Contoh pada berita" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Ribu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Ribu pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam satuan kelompok angka. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Ribu pada soal sehari-hari ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Karena itu hasil pengerjaan 100 + 60 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3688,40 +2357,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Ribu secara tepat dalam rangkaian satuan kelompok angka. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Ribu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan kelompok angka.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Ribu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Ribu dalam satuan kelompok angka</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Ribu</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 239583" sampai memperoleh kunci kelompok ribuannya 239 dan sisa satuannya 583</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Ribu, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Ribu) diurai lebih dulu, sebab kekeliruan pada satuan kelompok angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Ribu, pengertian pokok satuan kelompok angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 429008 dibaca "empat ratus dua puluh sembilan ribu delapan" dengan kelompok ribu 429.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Ribu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Ribu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Ribu berjalan runtut: diawali kelompok ribuan bernilai 238 ribu = 238000, sisanya 582 diuraikan menjadi 500 + 80 + 2; diteruskan angka 8 pada tempat ribuan bernilai 8000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan kelompok angka yang memuat pemeriksaan hasil pekerjaan tentang Ribu: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada pemeriksaan hasil pekerjaan tentang Ribu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Ribu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Ribu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 238582 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 238 ribu = 238000, sisanya 582 diuraikan menjadi 500 + 80 + 2; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 239583. Kunci: kelompok ribuannya 239 dan sisa satuannya 583. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan kelompok angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Ribu pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Ribu; sambungan materinya diteruskan pada bab berikutnya, "Ketelitian angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Ribu pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Ribu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal satuan kelompok angka untuk dipakai pada bab berikutnya, "Ketelitian angka". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "penerapan Ribu pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Ketelitian angka". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3730,7 +2383,7 @@
 <details>
 <summary><h2>Bab 15: Ketelitian angka</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui angka penting sederhana; Membulatkan hasil; Menjumlah angka penting; Menilai kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketelitian angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui angka penting sederhana; Membulatkan hasil; Menjumlah angka penting; Menilai kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketelitian angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Angka penting sederhana</h3></summary>
@@ -3738,40 +2391,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka penting sederhana secara tepat dalam rangkaian ketelitian angka. Pada akhir subbab, pembaca sanggup membedakan angka penting sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketelitian angka.</p>
-
+  <p>Di akhir subbab, pembaca mampu angka penting sederhana sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok angka penting sederhana dalam ketelitian angka</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama ketelitian angka dibedah dari sisi angka penting sederhana</li>
+    <li>Keterampilan menyelesaikan soal "taksirlah 79900 + 33300" sampai memperoleh kunci sekitar 113000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti angka penting sederhana sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — angka penting sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketelitian angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada angka penting sederhana: Ilustrasinya, 329409 dibaca "tiga ratus dua puluh sembilan ribu empat ratus sembilan" dengan kelompok ribu 329.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur angka penting sederhana diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi angka penting sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada angka penting sederhana dapat dibaca dari contoh: pertama bulatkan keduanya ke ribuan, 79000 + 33000 = 112000; berikutnya hasil tepatnya 112000, jadi taksiran dekat; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus angka penting sederhana dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada angka penting sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data angka penting sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang angka penting sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 78700 + 33300. Pengerjaan: bulatkan keduanya ke ribuan, 79000 + 33000 = 112000; hasil tepatnya 112000, jadi taksiran dekat. Latihan: taksirlah 79900 + 33300. Kunci: sekitar 113000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketelitian angka. Ruang subbab berikutnya ("Membulatkan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada angka penting sederhana; pokok "Membulatkan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, angka penting sederhana meletakkan bekal bagi seluruh rangkaian ketelitian angka. Ke depan, hasilnya diteruskan ke "Membulatkan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil angka penting sederhana sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membulatkan hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3781,43 +2418,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membulatkan hasil secara tepat dalam rangkaian ketelitian angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membulatkan hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membulatkan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membulatkan hasil dalam ketelitian angka</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok ketelitian angka ditinjau khusus lewat membulatkan hasil</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 48966 ke ribuan terdekat" sampai memperoleh kunci 49000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membulatkan hasil dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — membulatkan hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketelitian angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Tekanan subbab ini ada pada membulatkan hasil: Ilustrasinya, 643803 dibaca "enam ratus empat puluh tiga ribu delapan ratus tiga" dengan kelompok ribu 643.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membulatkan hasil bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membulatkan hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan membulatkan hasil berjalan runtut: diawali sisa sesudah ribuan ialah 366; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 46000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketelitian angka diambil kasus yang memuat membulatkan hasil, lalu membulatkan hasil dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membulatkan hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membulatkan hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 46366 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 366; karena di bawah 500, ribuan dipertahankan, hasilnya 46000. Latihan: bulatkan 48966 ke ribuan terdekat. Kunci: 49000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketelitian angka. Ruang subbab sebelumnya ("Angka penting sederhana") dan subbab berikutnya ("Menjumlah angka penting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membulatkan hasil. Materi "Menjumlah angka penting" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Angka penting sederhana" sebagai bekal masuk; tanpa bekal itu, membulatkan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjumlah angka penting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ketelitian angka dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Angka penting sederhana" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjumlah angka penting". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membulatkan hasil, kekeliruan khas pembaca adalah tertukar antara membulatkan hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab membulatkan hasil adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3827,43 +2447,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah angka penting secara tepat dalam rangkaian ketelitian angka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menjumlah angka penting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menjumlah angka penting tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah angka penting dalam ketelitian angka</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok ketelitian angka ditinjau khusus lewat menjumlah angka penting</li>
+    <li>Keterampilan menyelesaikan soal "taksirlah 88900 + 55300" sampai memperoleh kunci sekitar 144000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah angka penting dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menjumlah angka penting) diurai lebih dulu, sebab kekeliruan pada ketelitian angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah angka penting: Ilustrasinya, 834604 dibaca "delapan ratus tiga puluh empat ribu enam ratus empat" dengan kelompok ribu 834.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah angka penting bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah angka penting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menjumlah angka penting berjalan runtut: diawali bulatkan keduanya ke ribuan, 88000 + 55000 = 143000; diteruskan hasil tepatnya 143000, jadi taksiran dekat; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketelitian angka diambil kasus yang memuat menjumlah angka penting, lalu menjumlah angka penting dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah angka penting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah angka penting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 87700 + 55300. Pengerjaan: bulatkan keduanya ke ribuan, 88000 + 55000 = 143000; hasil tepatnya 143000, jadi taksiran dekat. Latihan: taksirlah 88900 + 55300. Kunci: sekitar 144000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ketelitian angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membulatkan hasil") dan subbab berikutnya ("Menilai kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menjumlah angka penting. Materi "Menilai kewajaran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membulatkan hasil" sebagai bekal masuk; tanpa bekal itu, menjumlah angka penting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ketelitian angka dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Membulatkan hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menilai kewajaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah angka penting, kekeliruan khas pembaca adalah tertukar antara menjumlah angka penting dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab menjumlah angka penting adalah menaksir dengan bilangan tepat satu per satu sehingga taksiran sama lambatnya dengan hitungan tepat. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 87700 + 55300 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3873,43 +2476,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai kewajaran secara tepat dalam rangkaian ketelitian angka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menilai kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menilai kewajaran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai kewajaran dalam ketelitian angka</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama ketelitian angka dibedah dari sisi menilai kewajaran</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 850699" sampai memperoleh kunci kelompok ribuannya 850 dan sisa satuannya 699</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menilai kewajaran dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menilai kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketelitian angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada menilai kewajaran: Ilustrasinya, 648908 dibaca "enam ratus empat puluh delapan ribu sembilan ratus delapan" dengan kelompok ribu 648.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menilai kewajaran bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menilai kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menilai kewajaran mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 849 ribu = 849000, sisanya 698 diuraikan menjadi 600 + 90 + 8; sesudah itu angka 9 pada tempat ribuan bernilai 9000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketelitian angka diambil kasus yang memuat menilai kewajaran, lalu menilai kewajaran dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menilai kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menilai kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 849698 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 849 ribu = 849000, sisanya 698 diuraikan menjadi 600 + 90 + 8; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 850699. Kunci: kelompok ribuannya 850 dan sisa satuannya 699. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketelitian angka. Ruang subbab sebelumnya ("Menjumlah angka penting") dan subbab berikutnya ("Menulis hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Menulis hasil akhir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah angka penting" sebagai bekal masuk; tanpa bekal itu, menilai kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis hasil akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ketelitian angka dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menjumlah angka penting" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis hasil akhir". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menilai kewajaran, kekeliruan khas pembaca adalah tertukar antara menilai kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menilai kewajaran ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 600 + 90 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3919,40 +2505,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis hasil akhir secara tepat dalam rangkaian ketelitian angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis hasil akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis hasil akhir dengan tepat, sebagai bagian dari penguasaan ketelitian angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis hasil akhir dalam ketelitian angka</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama ketelitian angka dibedah dari sisi menulis hasil akhir</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh empat juta enam ratus tujuh ribu enam puluh empat" sebagai lambang" sampai memperoleh kunci 24607064</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis hasil akhir dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — menulis hasil akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketelitian angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada menulis hasil akhir: Ilustrasinya, 728107 dibaca "tujuh ratus dua puluh delapan ribu seratus tujuh" dengan kelompok ribu 728.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis hasil akhir bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis hasil akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menulis hasil akhir berjalan runtut: diawali kelompok juta berisi 24, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 064; diteruskan hasilnya 24605064; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketelitian angka diambil kasus yang memuat menulis hasil akhir, lalu menulis hasil akhir dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis hasil akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis hasil akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "dua puluh empat juta enam ratus lima ribu enam puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 24, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 064; hasilnya 24605064. Latihan: tuliskan "dua puluh empat juta enam ratus tujuh ribu enam puluh empat" sebagai lambang. Kunci: 24607064. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketelitian angka. Ruang subbab sebelumnya ("Menilai kewajaran") dan subbab berikutnya ("penerapan Angka penting sederhana pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis hasil akhir. Materi "penerapan Angka penting sederhana pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai kewajaran" sebagai bekal masuk; tanpa bekal itu, menulis hasil akhir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Angka penting sederhana pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ketelitian angka dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menilai kewajaran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Angka penting sederhana pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -3962,43 +2532,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Angka penting sederhana pada soal sehari-hari secara tepat dalam rangkaian ketelitian angka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Angka penting sederhana pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Angka penting sederhana pada soal sehari-hari sebagai bekal menguasai ketelitian angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Angka penting sederhana pada soal sehari-hari dalam ketelitian angka</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok ketelitian angka ditinjau khusus lewat penerapan Angka penting sederhana pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "taksirlah 118900 + 67300" sampai memperoleh kunci sekitar 186000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Angka penting sederhana pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (penerapan Angka penting sederhana pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada ketelitian angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Angka penting sederhana pada soal sehari-hari, pengertian pokok ketelitian angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 243903 dibaca "dua ratus empat puluh tiga ribu sembilan ratus tiga" dengan kelompok ribu 243.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Angka penting sederhana pada soal sehari-hari bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Angka penting sederhana pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur penerapan Angka penting sederhana pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula bulatkan keduanya ke ribuan, 118000 + 67000 = 185000; sesudah itu hasil tepatnya 185000, jadi taksiran dekat; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketelitian angka diambil kasus yang memuat penerapan Angka penting sederhana pada soal sehari-hari, lalu penerapan Angka penting sederhana pada soal sehari-hari dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Angka penting sederhana pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Angka penting sederhana pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 117700 + 67300. Pengerjaan: bulatkan keduanya ke ribuan, 118000 + 67000 = 185000; hasil tepatnya 185000, jadi taksiran dekat. Latihan: taksirlah 118900 + 67300. Kunci: sekitar 186000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ketelitian angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis hasil akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Angka penting sederhana pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim menulis bilangan besar".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis hasil akhir" sebagai bekal masuk; tanpa bekal itu, penerapan Angka penting sederhana pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketelitian angka untuk dipakai pada bab berikutnya, "Kesalahan lazim menulis bilangan besar". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ketelitian angka dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis hasil akhir" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim menulis bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Angka penting sederhana pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Angka penting sederhana pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Angka penting sederhana pada soal sehari-hari ialah menaksir dengan bilangan tepat satu per satu sehingga taksiran sama lambatnya dengan hitungan tepat. Obatnya, pengerjaan 117700 + 67300 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4007,7 +2560,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim menulis bilangan besar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kurang satu nol; Kelebihan nol; Salah memecah kelompok; Salah satuan kata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim menulis bilangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kurang satu nol; Kelebihan nol; Salah memecah kelompok; Salah satuan kata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim menulis bilangan besar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kurang satu nol</h3></summary>
@@ -4015,40 +2568,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurang satu nol secara tepat dalam rangkaian kesalahan lazim menulis bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kurang satu nol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat kurang satu nol secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kurang satu nol dalam kesalahan lazim menulis bilangan besar</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok kesalahan lazim menulis bilangan besar ditinjau khusus lewat kurang satu nol</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh sembilan juta enam ratus tujuh ribu enam puluh sembilan" sebagai lambang" sampai memperoleh kunci 29607069</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kurang satu nol, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — kurang satu nol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim menulis bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada kurang satu nol: Ilustrasinya, 536806 dibaca "lima ratus tiga puluh enam ribu delapan ratus enam" dengan kelompok ribu 536.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kurang satu nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kurang satu nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada kurang satu nol dapat dibaca dari contoh: pertama kelompok juta berisi 29, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 069; berikutnya hasilnya 29605069; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim menulis bilangan besar yang memuat kurang satu nol: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada kurang satu nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kurang satu nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kurang satu nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "dua puluh sembilan juta enam ratus lima ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 29, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 069; hasilnya 29605069. Latihan: tuliskan "dua puluh sembilan juta enam ratus tujuh ribu enam puluh sembilan" sebagai lambang. Kunci: 29607069. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim menulis bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kelebihan nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kurang satu nol; pokok "Kelebihan nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kurang satu nol meletakkan bekal bagi seluruh rangkaian kesalahan lazim menulis bilangan besar. Ke depan, hasilnya diteruskan ke "Kelebihan nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Kelebihan nol". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4058,40 +2595,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelebihan nol secara tepat dalam rangkaian kesalahan lazim menulis bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kelebihan nol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup kelebihan nol sebagai bekal menguasai kesalahan lazim menulis bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kelebihan nol dalam kesalahan lazim menulis bilangan besar</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok kesalahan lazim menulis bilangan besar ditinjau khusus lewat kelebihan nol</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh tiga juta tiga ratus empat belas ribu tiga puluh tiga" sebagai lambang" sampai memperoleh kunci 23314033</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kelebihan nol sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (kelebihan nol) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim menulis bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Dalam subbab ini pengertian tersebut difokuskan pada kelebihan nol: Ilustrasinya, 337407 dibaca "tiga ratus tiga puluh tujuh ribu empat ratus tujuh" dengan kelompok ribu 337.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kelebihan nol diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kelebihan nol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada kelebihan nol dapat dibaca dari contoh: pertama kelompok juta berisi 23, kelompok ribu berisi 312 yang ditulis 312 agar tiga angka, kelompok satuan 033; berikutnya hasilnya 23312033; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kelebihan nol dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada kelebihan nol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kelebihan nol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kelebihan nol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "dua puluh tiga juta tiga ratus dua belas ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 312 yang ditulis 312 agar tiga angka, kelompok satuan 033; hasilnya 23312033. Latihan: tuliskan "dua puluh tiga juta tiga ratus empat belas ribu tiga puluh tiga" sebagai lambang. Kunci: 23314033. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim menulis bilangan besar. Ruang subbab sebelumnya ("Kurang satu nol") dan subbab berikutnya ("Salah memecah kelompok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kelebihan nol; pokok "Salah memecah kelompok" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurang satu nol" sebagai bekal masuk; tanpa bekal itu, kelebihan nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah memecah kelompok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kelebihan nol sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Kurang satu nol" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Salah memecah kelompok". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4101,40 +2622,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memecah kelompok secara tepat dalam rangkaian kesalahan lazim menulis bilangan besar. Pada akhir subbab, pembaca sanggup membedakan salah memecah kelompok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim menulis bilangan besar.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah memecah kelompok sebagai bekal menguasai kesalahan lazim menulis bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah memecah kelompok dalam kesalahan lazim menulis bilangan besar</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kesalahan lazim menulis bilangan besar yang menjadi perhatian di sini ialah salah memecah kelompok</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang" sampai memperoleh kunci 39510059</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah memecah kelompok sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — salah memecah kelompok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim menulis bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada salah memecah kelompok: Ilustrasinya, 544904 dibaca "lima ratus empat puluh empat ribu sembilan ratus empat" dengan kelompok ribu 544.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah memecah kelompok diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah memecah kelompok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan salah memecah kelompok berjalan runtut: diawali kelompok juta berisi 39, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; diteruskan hasilnya 39508059; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah memecah kelompok dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada salah memecah kelompok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah memecah kelompok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah memecah kelompok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "tiga puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 39, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 39508059. Latihan: tuliskan "tiga puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 39510059. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim menulis bilangan besar. Ruang subbab sebelumnya ("Kelebihan nol") dan subbab berikutnya ("Salah satuan kata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada salah memecah kelompok; pokok "Salah satuan kata" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelebihan nol" sebagai bekal masuk; tanpa bekal itu, salah memecah kelompok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah satuan kata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah memecah kelompok sebagai bahan mentahnya.</p>
+  <p>Sesudah "Kelebihan nol", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah satuan kata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4144,40 +2649,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah satuan kata secara tepat dalam rangkaian kesalahan lazim menulis bilangan besar. Pada akhir subbab, pembaca sanggup membedakan salah satuan kata dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim menulis bilangan besar.</p>
-
+  <p>Pembaca diharapkan bisa salah satuan kata dengan tepat, sebagai bagian dari penguasaan kesalahan lazim menulis bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah satuan kata dalam kesalahan lazim menulis bilangan besar</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama kesalahan lazim menulis bilangan besar dibedah dari sisi salah satuan kata</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh sembilan juta tiga ratus delapan ribu tiga puluh sembilan" sebagai lambang" sampai memperoleh kunci 59308039</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah satuan kata dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — salah satuan kata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim menulis bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Pada subbab ini tekanan diberikan pada salah satuan kata: Ilustrasinya, 453403 dibaca "empat ratus lima puluh tiga ribu empat ratus tiga" dengan kelompok ribu 453.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah satuan kata bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah satuan kata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur salah satuan kata mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 59, kelompok ribu berisi 306 yang ditulis 306 agar tiga angka, kelompok satuan 039; sesudah itu hasilnya 59306039; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim menulis bilangan besar diambil kasus yang memuat salah satuan kata, lalu salah satuan kata dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah satuan kata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah satuan kata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "lima puluh sembilan juta tiga ratus enam ribu tiga puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 59, kelompok ribu berisi 306 yang ditulis 306 agar tiga angka, kelompok satuan 039; hasilnya 59306039. Latihan: tuliskan "lima puluh sembilan juta tiga ratus delapan ribu tiga puluh sembilan" sebagai lambang. Kunci: 59308039. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim menulis bilangan besar. Ruang subbab sebelumnya ("Salah memecah kelompok") dan subbab berikutnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah satuan kata; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memecah kelompok" sebagai bekal masuk; tanpa bekal itu, salah satuan kata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim menulis bilangan besar dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Salah memecah kelompok" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Cara memeriksa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4187,40 +2676,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa secara tepat dalam rangkaian kesalahan lazim menulis bilangan besar. Pada akhir subbab, pembaca sanggup membedakan cara memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim menulis bilangan besar.</p>
-
+  <p>Di akhir subbab, pembaca mampu cara memeriksa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa dalam kesalahan lazim menulis bilangan besar</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama kesalahan lazim menulis bilangan besar dibedah dari sisi cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh tiga juta tujuh ratus sepuluh ribu tujuh puluh tiga" sebagai lambang" sampai memperoleh kunci 63710073</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memeriksa dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — cara memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim menulis bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami cara memeriksa, pengertian pokok kesalahan lazim menulis bilangan besar perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 329909 dibaca "tiga ratus dua puluh sembilan ribu sembilan ratus sembilan" dengan kelompok ribu 329.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memeriksa bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur cara memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 63, kelompok ribu berisi 708 yang ditulis 708 agar tiga angka, kelompok satuan 073; sesudah itu hasilnya 63708073; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim menulis bilangan besar diambil kasus yang memuat cara memeriksa, lalu cara memeriksa dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "enam puluh tiga juta tujuh ratus delapan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 63, kelompok ribu berisi 708 yang ditulis 708 agar tiga angka, kelompok satuan 073; hasilnya 63708073. Latihan: tuliskan "enam puluh tiga juta tujuh ratus sepuluh ribu tujuh puluh tiga" sebagai lambang. Kunci: 63710073. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim menulis bilangan besar. Ruang subbab sebelumnya ("Salah satuan kata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada cara memeriksa; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita bilangan besar".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah satuan kata" sebagai bekal masuk; tanpa bekal itu, cara memeriksa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim menulis bilangan besar untuk dipakai pada bab berikutnya, "Soal cerita bilangan besar". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim menulis bilangan besar dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Salah satuan kata" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4229,7 +2702,7 @@
 <details>
 <summary><h2>Bab 17: Soal cerita bilangan besar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memilih data yang dipakai; Menghitung selisih; Menaksir total; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita bilangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memilih data yang dipakai; Menghitung selisih; Menaksir total; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita bilangan besar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih data yang dipakai</h3></summary>
@@ -4237,40 +2710,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih data yang dipakai secara tepat dalam rangkaian soal cerita bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih data yang dipakai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memilih data yang dipakai tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih data yang dipakai dalam soal cerita bilangan besar</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat memilih data yang dipakai</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 566856" sampai memperoleh kunci kelompok ribuannya 566 dan sisa satuannya 856</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih data yang dipakai dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memilih data yang dipakai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada memilih data yang dipakai: Ilustrasinya, 727206 dibaca "tujuh ratus dua puluh tujuh ribu dua ratus enam" dengan kelompok ribu 727.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih data yang dipakai bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih data yang dipakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memilih data yang dipakai mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 565 ribu = 565000, sisanya 855 diuraikan menjadi 800 + 50 + 5; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita bilangan besar diambil kasus yang memuat memilih data yang dipakai, lalu memilih data yang dipakai dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih data yang dipakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih data yang dipakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 565855 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 565 ribu = 565000, sisanya 855 diuraikan menjadi 800 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 566856. Kunci: kelompok ribuannya 566 dan sisa satuannya 856. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memilih data yang dipakai; pokok "Menghitung selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih data yang dipakai meletakkan bekal bagi seluruh rangkaian soal cerita bilangan besar. Ke depan, hasilnya diteruskan ke "Menghitung selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita bilangan besar dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menghitung selisih". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4280,43 +2737,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung selisih secara tepat dalam rangkaian soal cerita bilangan besar. Pada akhir subbab, pembaca sanggup membedakan menghitung selisih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita bilangan besar.</p>
-
+  <p>Pembaca diharapkan bisa menghitung selisih dengan tepat, sebagai bagian dari penguasaan soal cerita bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung selisih dalam soal cerita bilangan besar</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat menghitung selisih</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 345744" sampai memperoleh kunci kelompok ribuannya 345 dan sisa satuannya 744</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung selisih, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menghitung selisih) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada menghitung selisih: Ilustrasinya, 549509 dibaca "lima ratus empat puluh sembilan ribu lima ratus sembilan" dengan kelompok ribu 549.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung selisih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung selisih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menghitung selisih mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 344 ribu = 344000, sisanya 743 diuraikan menjadi 700 + 40 + 3; sesudah itu angka 4 pada tempat ribuan bernilai 4000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan besar yang memuat menghitung selisih: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menghitung selisih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung selisih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung selisih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 344743 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 344 ribu = 344000, sisanya 743 diuraikan menjadi 700 + 40 + 3; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 345744. Kunci: kelompok ribuannya 345 dan sisa satuannya 744. Angka 4 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita bilangan besar. Ruang subbab sebelumnya ("Memilih data yang dipakai") dan subbab berikutnya ("Menaksir total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung selisih; kelanjutannya pada "Menaksir total" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih data yang dipakai" sebagai bekal masuk; tanpa bekal itu, menghitung selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir total", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Memilih data yang dipakai" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menaksir total". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung selisih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menghitung selisih adalah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 700 + 40 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4326,43 +2766,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir total secara tepat dalam rangkaian soal cerita bilangan besar. Pada akhir subbab, pembaca sanggup membedakan menaksir total dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita bilangan besar.</p>
-
+  <p>Pembaca diharapkan bisa menaksir total dengan tepat, sebagai bagian dari penguasaan soal cerita bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir total dalam soal cerita bilangan besar</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat menaksir total</li>
+    <li>Keterampilan menyelesaikan soal "taksirlah 59900 + 34300" sampai memperoleh kunci sekitar 94000</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir total, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menaksir total) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada menaksir total: Ilustrasinya, 264504 dibaca "dua ratus enam puluh empat ribu lima ratus empat" dengan kelompok ribu 264.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir total.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir total, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menaksir total, langkah yang dilatih ialah: bulatkan keduanya ke ribuan, 59000 + 34000 = 93000; dilanjutkan hasil tepatnya 93000, jadi taksiran dekat; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan besar yang memuat menaksir total: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada menaksir total baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir total diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir total, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 58700 + 34300. Pengerjaan: bulatkan keduanya ke ribuan, 59000 + 34000 = 93000; hasil tepatnya 93000, jadi taksiran dekat. Latihan: taksirlah 59900 + 34300. Kunci: sekitar 94000. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita bilangan besar. Ruang subbab sebelumnya ("Menghitung selisih") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menaksir total; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung selisih" sebagai bekal masuk; tanpa bekal itu, menaksir total kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menghitung selisih" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir total ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menaksir total karena menaksir dengan bilangan tepat satu per satu sehingga taksiran sama lambatnya dengan hitungan tepat. Pada pengerjaan 58700 + 34300 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4372,40 +2795,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal cerita bilangan besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam soal cerita bilangan besar</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti soal cerita bilangan besar yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 445645" sampai memperoleh kunci kelompok ribuannya 445 dan sisa satuannya 645</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa hasil, pengertian pokok soal cerita bilangan besar perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 269409 dibaca "dua ratus enam puluh sembilan ribu empat ratus sembilan" dengan kelompok ribu 269.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 444 ribu = 444000, sisanya 644 diuraikan menjadi 600 + 40 + 4; sesudah itu angka 4 pada tempat ribuan bernilai 4000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita bilangan besar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 444644 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 444 ribu = 444000, sisanya 644 diuraikan menjadi 600 + 40 + 4; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 445645. Kunci: kelompok ribuannya 445 dan sisa satuannya 645. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita bilangan besar. Ruang subbab sebelumnya ("Menaksir total") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir total" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita bilangan besar dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menaksir total", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4415,43 +2822,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian soal cerita bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai soal cerita bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam soal cerita bilangan besar</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh lima juta lima ratus sepuluh ribu lima puluh lima" sebagai lambang" sampai memperoleh kunci 35510055</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, 640209 dibaca "enam ratus empat puluh ribu dua ratus sembilan" dengan kelompok ribu 640.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama kelompok juta berisi 35, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 055; berikutnya hasilnya 35508055; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan besar yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "tiga puluh lima juta lima ratus delapan ribu lima puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 055; hasilnya 35508055. Latihan: tuliskan "tiga puluh lima juta lima ratus sepuluh ribu lima puluh lima" sebagai lambang. Kunci: 35510055. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita bilangan besar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Memilih data yang dipakai pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Memilih data yang dipakai pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Memilih data yang dipakai pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memilih data yang dipakai pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis kesimpulan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menulis kesimpulan ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4461,43 +2851,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Memilih data yang dipakai pada soal sehari-hari secara tepat dalam rangkaian soal cerita bilangan besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Memilih data yang dipakai pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Memilih data yang dipakai pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Memilih data yang dipakai pada soal sehari-hari dalam soal cerita bilangan besar</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat penerapan Memilih data yang dipakai pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 526756" sampai memperoleh kunci kelompok ribuannya 526 dan sisa satuannya 756</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Memilih data yang dipakai pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Memilih data yang dipakai pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Memilih data yang dipakai pada soal sehari-hari: Ilustrasinya, 357707 dibaca "tiga ratus lima puluh tujuh ribu tujuh ratus tujuh" dengan kelompok ribu 357. Satu gambaran yang hanya dibahas di sini: 366806 dibaca "tiga ratus enam puluh enam ribu delapan ratus enam" dengan kelompok ribu 366. Dari gambaran itu pembaca melihat wujud nyata penerapan Memilih data yang dipakai pada soal sehari-hari dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Memilih data yang dipakai pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Memilih data yang dipakai pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Memilih data yang dipakai pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan besar yang memuat penerapan Memilih data yang dipakai pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Memilih data yang dipakai pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Memilih data yang dipakai pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Memilih data yang dipakai pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 525755 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 526756. Kunci: kelompok ribuannya 526 dan sisa satuannya 756. Angka 5 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita bilangan besar. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Memilih data yang dipakai pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji membaca dan menulis bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Memilih data yang dipakai pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita bilangan besar untuk dipakai pada bab berikutnya, "Menguji membaca dan menulis bilangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji membaca dan menulis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Memilih data yang dipakai pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Memilih data yang dipakai pada soal sehari-hari ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 700 + 50 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4506,7 +2879,7 @@
 <details>
 <summary><h2>Bab 18: Menguji membaca dan menulis bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui soal cepat; Membaca tabel; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji membaca dan menulis bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui soal cepat; Membaca tabel; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji membaca dan menulis bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4514,40 +2887,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji membaca dan menulis bilangan. Pada akhir subbab, pembaca sanggup membedakan soal cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji membaca dan menulis bilangan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal cepat sebagai bekal menguasai menguji membaca dan menulis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji membaca dan menulis bilangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama menguji membaca dan menulis bilangan dibedah dari sisi soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh empat juta tujuh ratus delapan ribu tujuh puluh empat" sebagai lambang" sampai memperoleh kunci 64708074</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cepat, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — soal cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji membaca dan menulis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada soal cepat: Ilustrasinya, 735905 dibaca "tujuh ratus tiga puluh lima ribu sembilan ratus lima" dengan kelompok ribu 735.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 64, kelompok ribu berisi 706 yang ditulis 706 agar tiga angka, kelompok satuan 074; sesudah itu hasilnya 64706074; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji membaca dan menulis bilangan yang memuat soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "enam puluh empat juta tujuh ratus enam ribu tujuh puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 64, kelompok ribu berisi 706 yang ditulis 706 agar tiga angka, kelompok satuan 074; hasilnya 64706074. Latihan: tuliskan "enam puluh empat juta tujuh ratus delapan ribu tujuh puluh empat" sebagai lambang. Kunci: 64708074. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji membaca dan menulis bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Membaca tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal cepat. Materi "Membaca tabel" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji membaca dan menulis bilangan. Ke depan, hasilnya diteruskan ke "Membaca tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca tabel". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4557,43 +2914,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca tabel secara tepat dalam rangkaian menguji membaca dan menulis bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa membaca tabel dengan tepat, sebagai bagian dari penguasaan menguji membaca dan menulis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca tabel dalam menguji membaca dan menulis bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti menguji membaca dan menulis bilangan yang menjadi perhatian di sini ialah membaca tabel</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "empat puluh sembilan juta enam ratus sebelas ribu enam puluh sembilan" sebagai lambang" sampai memperoleh kunci 49611069</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca tabel, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (membaca tabel) diurai lebih dulu, sebab kekeliruan pada menguji membaca dan menulis bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Dalam subbab ini pengertian tersebut difokuskan pada membaca tabel: Ilustrasinya, 655805 dibaca "enam ratus lima puluh lima ribu delapan ratus lima" dengan kelompok ribu 655.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca tabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca tabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membaca tabel dapat dibaca dari contoh: pertama kelompok juta berisi 49, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 069; berikutnya hasilnya 49609069; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji membaca dan menulis bilangan yang memuat membaca tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada membaca tabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca tabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "empat puluh sembilan juta enam ratus sembilan ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 49, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 069; hasilnya 49609069. Latihan: tuliskan "empat puluh sembilan juta enam ratus sebelas ribu enam puluh sembilan" sebagai lambang. Kunci: 49611069. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji membaca dan menulis bilangan. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca tabel; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, membaca tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca tabel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab membaca tabel adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4603,43 +2943,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji membaca dan menulis bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cerita dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil soal cerita tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji membaca dan menulis bilangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti menguji membaca dan menulis bilangan yang menjadi perhatian di sini ialah soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang" sampai memperoleh kunci 69510059</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cerita sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (soal cerita) diurai lebih dulu, sebab kekeliruan pada menguji membaca dan menulis bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami soal cerita, pengertian pokok menguji membaca dan menulis bilangan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 366506 dibaca "tiga ratus enam puluh enam ribu lima ratus enam" dengan kelompok ribu 366.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cerita diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cerita pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan soal cerita berjalan runtut: diawali kelompok juta berisi 69, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; diteruskan hasilnya 69508059; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cerita dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada soal cerita, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cerita yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cerita dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "enam puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 69508059. Latihan: tuliskan "enam puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 69510059. Latihan memakai bilangan lain, antara lain 9 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji membaca dan menulis bilangan. Ruang subbab sebelumnya ("Membaca tabel") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca tabel" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cerita sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Membaca tabel", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal cerita rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji membaca dan menulis bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat soal cerita karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4649,40 +2972,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji membaca dan menulis bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji membaca dan menulis bilangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh empat juta dua ratus sembilan ribu dua puluh empat" sebagai lambang" sampai memperoleh kunci 34209024</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jawaban dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa jawaban — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji membaca dan menulis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Pada subbab ini tekanan diberikan pada memeriksa jawaban: Ilustrasinya, 526806 dibaca "lima ratus dua puluh enam ribu delapan ratus enam" dengan kelompok ribu 526.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jawaban bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa jawaban dapat dibaca dari contoh: pertama kelompok juta berisi 34, kelompok ribu berisi 207 yang ditulis 207 agar tiga angka, kelompok satuan 024; berikutnya hasilnya 34207024; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji membaca dan menulis bilangan diambil kasus yang memuat memeriksa jawaban, lalu memeriksa jawaban dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "tiga puluh empat juta dua ratus tujuh ribu dua puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 34, kelompok ribu berisi 207 yang ditulis 207 agar tiga angka, kelompok satuan 024; hasilnya 34207024. Latihan: tuliskan "tiga puluh empat juta dua ratus sembilan ribu dua puluh empat" sebagai lambang. Kunci: 34209024. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji membaca dan menulis bilangan. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan strategi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji membaca dan menulis bilangan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4692,40 +2999,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji membaca dan menulis bilangan. Pada akhir subbab, pembaca sanggup membedakan menjelaskan strategi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji membaca dan menulis bilangan.</p>
-
+  <p>Pembaca diharapkan bisa menjelaskan strategi dengan tepat, sebagai bagian dari penguasaan menguji membaca dan menulis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji membaca dan menulis bilangan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "empat puluh tujuh juta tiga ratus dua belas ribu tiga puluh tujuh" sebagai lambang" sampai memperoleh kunci 47312037</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjelaskan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menjelaskan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji membaca dan menulis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menjelaskan strategi, pengertian pokok menguji membaca dan menulis bilangan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 749709 dibaca "tujuh ratus empat puluh sembilan ribu tujuh ratus sembilan" dengan kelompok ribu 749.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjelaskan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjelaskan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menjelaskan strategi, langkah yang dilatih ialah: kelompok juta berisi 47, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 037; dilanjutkan hasilnya 47310037; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji membaca dan menulis bilangan yang memuat menjelaskan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menjelaskan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjelaskan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjelaskan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "empat puluh tujuh juta tiga ratus sepuluh ribu tiga puluh tujuh" sebagai lambang. Pengerjaan: kelompok juta berisi 47, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 037; hasilnya 47310037. Latihan: tuliskan "empat puluh tujuh juta tiga ratus dua belas ribu tiga puluh tujuh" sebagai lambang. Kunci: 47312037. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji membaca dan menulis bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 
@@ -4735,43 +3026,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji membaca dan menulis bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Soal cepat pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Soal cepat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji membaca dan menulis bilangan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh tiga juta dua ratus dua belas ribu dua puluh tiga" sebagai lambang" sampai memperoleh kunci 23212023</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Soal cepat pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Soal cepat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji membaca dan menulis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, 745104 dibaca "tujuh ratus empat puluh lima ribu seratus empat" dengan kelompok ribu 745.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Soal cepat pada soal sehari-hari diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Soal cepat pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama kelompok juta berisi 23, kelompok ribu berisi 210 yang ditulis 210 agar tiga angka, kelompok satuan 023; berikutnya hasilnya 23210023; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Soal cepat pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada penerapan Soal cepat pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Soal cepat pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Soal cepat pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "dua puluh tiga juta dua ratus sepuluh ribu dua puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 210 yang ditulis 210 agar tiga angka, kelompok satuan 023; hasilnya 23210023. Latihan: tuliskan "dua puluh tiga juta dua ratus dua belas ribu dua puluh tiga" sebagai lambang. Kunci: 23212023. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji membaca dan menulis bilangan. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Soal cepat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Soal cepat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Soal cepat pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Soal cepat pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji membaca dan menulis bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4781,40 +3055,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji membaca dan menulis bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Soal cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji membaca dan menulis bilangan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh tiga juta tiga ratus sepuluh ribu tiga puluh tiga" sebagai lambang" sampai memperoleh kunci 53310033</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Soal cepat, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji membaca dan menulis bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian pokok menguji membaca dan menulis bilangan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 433403 dibaca "empat ratus tiga puluh tiga ribu empat ratus tiga" dengan kelompok ribu 433.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Soal cepat dapat dibaca dari contoh: pertama kelompok juta berisi 53, kelompok ribu berisi 308 yang ditulis 308 agar tiga angka, kelompok satuan 033; berikutnya hasilnya 53308033; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji membaca dan menulis bilangan yang memuat pemeriksaan hasil pekerjaan tentang Soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada pemeriksaan hasil pekerjaan tentang Soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan "lima puluh tiga juta tiga ratus delapan ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 308 yang ditulis 308 agar tiga angka, kelompok satuan 033; hasilnya 53308033. Latihan: tuliskan "lima puluh tiga juta tiga ratus sepuluh ribu tiga puluh tiga" sebagai lambang. Kunci: 53310033. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji membaca dan menulis bilangan. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Sistem Bilangan &amp; Penulisan. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
 
   </details>
 

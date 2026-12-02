@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Suhu di bawah nol</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui membaca termometer; Suhu naik dan turun; Selisih suhu; Rata-rata suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan suhu di bawah nol sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui membaca termometer; Suhu naik dan turun; Selisih suhu; Rata-rata suhu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan suhu di bawah nol sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca termometer</h3></summary>
@@ -15,43 +15,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca termometer secara tepat dalam rangkaian suhu di bawah nol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca termometer tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu membaca termometer sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca termometer dalam suhu di bawah nol</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama suhu di bawah nol dibedah dari sisi membaca termometer</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +16" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca termometer sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membaca termometer — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam suhu di bawah nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada membaca termometer: Ilustrasinya, perubahan dari −9 ke 5 ialah kenaikan 14. Sisi khas membaca termometer tampak ketika perubahan dari −7°C ke 4°C ialah kenaikan 11. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca termometer diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca termometer pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur membaca termometer mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 16 = 6; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca termometer dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada membaca termometer, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca termometer yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca termometer dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada termometer berskala °C, −4°C berada empat derajat di bawah nol dan 2°C di atas nol; −4 lebih kecil dari 2. Latihan: Manakah lebih dingin, −7°C atau 0°C? Kunci: −7°C. Satu lagi keadaan dari warung ibu yang melibatkan Bagas: suatu keadaan bernilai -10°C, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa membaca termometer bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini suhu di bawah nol dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Suhu naik dan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca termometer; kelanjutannya pada "Suhu naik dan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca termometer meletakkan bekal bagi seluruh rangkaian suhu di bawah nol. Ke depan, hasilnya diteruskan ke "Suhu naik dan turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca termometer sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Suhu naik dan turun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca termometer rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam suhu di bawah nol. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab membaca termometer adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -61,41 +44,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan suhu naik dan turun secara tepat dalam rangkaian suhu di bawah nol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai suhu naik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu suhu naik dan turun sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok suhu naik dalam suhu di bawah nol</li>
-    <li>Pokok turun pada subbab ini</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti suhu di bawah nol yang menjadi perhatian di sini ialah suhu naik dan turun</li>
+    <li>Keterampilan menyelesaikan soal "nilai berubah dari 8 menjadi -7" sampai memperoleh kunci -15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: suhu naik dan turun dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — suhu naik; turun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam suhu di bawah nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami suhu naik dan turun, pengertian pokok suhu di bawah nol perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −5 ke 2 ialah kenaikan 7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada suhu naik dan turun bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal suhu naik dan turun dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk suhu naik dan turun, langkah yang dilatih ialah: perubahan = -5 − 8 = -13; dilanjutkan tanda negatif menunjukkan penurunan sebesar 13; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi suhu di bawah nol diambil kasus yang memuat suhu naik, lalu suhu naik dan turun dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data suhu naik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga suhu naik dan turun harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nilai berubah dari 8 menjadi -5. Pengerjaan: perubahan = -5 − 8 = -13; tanda negatif menunjukkan penurunan sebesar 13. Latihan: nilai berubah dari 8 menjadi -7. Kunci: -15. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam suhu di bawah nol. Ruang subbab sebelumnya ("Membaca termometer") dan subbab berikutnya ("Selisih suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya suhu naik dan turun. Materi "Selisih suhu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca termometer" sebagai bekal masuk; tanpa bekal itu, suhu naik dan turun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih suhu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan suhu di bawah nol dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Membaca termometer", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Selisih suhu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -105,40 +71,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih suhu secara tepat dalam rangkaian suhu di bawah nol. Pada akhir subbab, pembaca sanggup membedakan selisih suhu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam suhu di bawah nol.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup selisih suhu sebagai bekal menguasai suhu di bawah nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih suhu dalam suhu di bawah nol</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama suhu di bawah nol dibedah dari sisi selisih suhu</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -11 menjadi 6" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih suhu dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — selisih suhu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam suhu di bawah nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Dalam subbab ini pengertian tersebut difokuskan pada selisih suhu: Ilustrasinya, perubahan dari −5 ke 7 ialah kenaikan 12. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −4°C ke 4°C ialah kenaikan 8. Keadaan itu dipakai untuk menunjukkan maksud selisih suhu secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih suhu bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal selisih suhu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur selisih suhu mengikuti alur pengerjaan contohnya sendiri: mula-mula perubahan = akhir dikurangi awal = 6 − (-8) = 14, bertanda positif karena keadaan naik; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi suhu di bawah nol diambil kasus yang memuat selisih suhu, lalu selisih suhu dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih suhu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -8 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-8) = 14, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 6. Kunci: 17. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam suhu di bawah nol. Ruang subbab sebelumnya ("Suhu naik dan turun") dan subbab berikutnya ("Rata-rata suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas selisih suhu; kelanjutannya pada "Rata-rata suhu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Suhu naik dan turun" sebagai bekal masuk; tanpa bekal itu, selisih suhu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rata-rata suhu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan suhu di bawah nol dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Suhu naik dan turun" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Rata-rata suhu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -148,40 +98,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rata-rata suhu secara tepat dalam rangkaian suhu di bawah nol. Pada akhir subbab, pembaca sanggup membedakan rata-rata suhu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam suhu di bawah nol.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup rata-rata suhu sebagai bekal menguasai suhu di bawah nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok rata-rata suhu dalam suhu di bawah nol</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok suhu di bawah nol ditinjau khusus lewat rata-rata suhu</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -7, 6, -2, 10" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rata-rata suhu sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (rata-rata suhu) diurai lebih dulu, sebab kekeliruan pada suhu di bawah nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada rata-rata suhu: Ilustrasinya, perubahan dari −4 ke 2 ialah kenaikan 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rata-rata suhu diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rata-rata suhu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk rata-rata suhu, langkah yang dilatih ialah: jumlah data = 9; dilanjutkan banyak data 4, jadi rata-ratanya 9÷4 = 2.25; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rata-rata suhu dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada rata-rata suhu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rata-rata suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rata-rata suhu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -5, 6, -2, 10. Pengerjaan: jumlah data = 9; banyak data 4, jadi rata-ratanya 9÷4 = 2.25. Latihan: rata-rata data -7, 6, -2, 10. Kunci: 1.75. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini suhu di bawah nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selisih suhu") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas rata-rata suhu; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih suhu" sebagai bekal masuk; tanpa bekal itu, rata-rata suhu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rata-rata suhu sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Selisih suhu" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -191,40 +125,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian suhu di bawah nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam suhu di bawah nol</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti suhu di bawah nol yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -8 berubah sebesar +8" sampai memperoleh kunci 0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di suhu di bawah nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, perubahan dari −3 ke 6 ialah kenaikan 9. Satu gambaran yang hanya dibahas di sini: perubahan dari −3°C ke 4°C ialah kenaikan 7. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -6 + 8 = 2; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -6 + 8 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +8. Kunci: 0. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Rina di warung ibu menghadapi keadaan ini: suatu keadaan bernilai -7°C, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -7 + 13 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam suhu di bawah nol. Ruang subbab sebelumnya ("Rata-rata suhu") dan subbab berikutnya ("penerapan Membaca termometer pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Membaca termometer pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rata-rata suhu" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca termometer pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Rata-rata suhu", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Membaca termometer pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -234,43 +152,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca termometer pada soal sehari-hari secara tepat dalam rangkaian suhu di bawah nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Membaca termometer pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Membaca termometer pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan suhu di bawah nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca termometer pada soal sehari-hari dalam suhu di bawah nol</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok suhu di bawah nol ditinjau khusus lewat penerapan Membaca termometer pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +12" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membaca termometer pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Membaca termometer pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam suhu di bawah nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Membaca termometer pada soal sehari-hari, pengertian pokok suhu di bawah nol perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −4 ke 6 ialah kenaikan 10. Sisi khas penerapan Membaca termometer pada soal sehari-hari tampak ketika perubahan dari −9°C ke 8°C ialah kenaikan 17. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −4°C ke 8°C ialah kenaikan 12; keadaan tersebut menjadi ciri penerapan Membaca termometer pada soal sehari-hari pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −9°C ke 6°C ialah kenaikan 15, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −6°C ke 7°C ialah kenaikan 13. Keadaan itu dipakai untuk menunjukkan maksud penerapan Membaca termometer pada soal sehari-hari secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −9°C ke 2°C ialah kenaikan 11; keadaan tersebut menjadi ciri penerapan Membaca termometer pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membaca termometer pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membaca termometer pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Membaca termometer pada soal sehari-hari berjalan runtut: diawali nilai akhir = -4 + 12 = 8; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang suhu di bawah nol yang memuat penerapan Membaca termometer pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Membaca termometer pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membaca termometer pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membaca termometer pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -4 + 12 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +12. Kunci: 6. Latihan memakai bilangan lain, antara lain 3 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Nina di warung ibu menghadapi keadaan ini: suatu keadaan bernilai -8°C, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Membaca termometer pada soal sehari-hari terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari taman dekat rumah yang melibatkan Sari: suatu keadaan bernilai -7°C, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Membaca termometer pada soal sehari-hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari pasar pagi yang melibatkan Fajar: suatu keadaan bernilai -8°C, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -8 + 14 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Membaca termometer pada soal sehari-hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari taman dekat rumah yang melibatkan Eko: suatu keadaan bernilai -10°C, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -10 + 12 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Membaca termometer pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam suhu di bawah nol. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Membaca termometer pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Data suhu harian".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca termometer pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal suhu di bawah nol untuk dipakai pada bab berikutnya, "Data suhu harian". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Data suhu harian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca termometer pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Membaca termometer pada soal sehari-hari karena membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Pada pengerjaan 4 + 12 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -279,7 +180,7 @@
 <details>
 <summary><h2>Bab 2: Data suhu harian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui mencatat data; Selisih tertinggi dan terendah; Perubahan dari hari ke hari; Membaca tabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan data suhu harian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui mencatat data; Selisih tertinggi dan terendah; Perubahan dari hari ke hari; Membaca tabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan data suhu harian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mencatat data</h3></summary>
@@ -287,40 +188,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat data secara tepat dalam rangkaian data suhu harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mencatat data sebagai bekal menguasai data suhu harian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat data dalam data suhu harian</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama data suhu harian dibedah dari sisi mencatat data</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +15" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat data sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — mencatat data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data suhu harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami mencatat data, pengertian pokok data suhu harian perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −3 ke 4 ialah kenaikan 7. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −3°C ke 3°C ialah kenaikan 6; keadaan tersebut menjadi ciri mencatat data pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −9°C ke 4°C ialah kenaikan 13. Keadaan itu dipakai untuk menunjukkan maksud mencatat data secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −3°C ke 3°C ialah kenaikan 6; keadaan tersebut menjadi ciri mencatat data pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −5°C ke 4°C ialah kenaikan 9. Keadaan itu dipakai untuk menunjukkan maksud mencatat data secara khusus. Sisi khas mencatat data tampak ketika perubahan dari −4°C ke 6°C ialah kenaikan 10. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat data diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk mencatat data, langkah yang dilatih ialah: nilai akhir = -10 + 15 = 5; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat data dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada mencatat data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +15. Kunci: 3. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -4°C, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -4 + 10 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar mencatat data terasa dekat dengan pengalaman pembaca. Di lapangan kampung, Maya menjumpai persoalan berikut: suatu keadaan bernilai -8°C, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -8 + 15 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di kelas seusai pelajaran, Sari menjumpai persoalan berikut: suatu keadaan bernilai -8°C, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari pasar pagi yang melibatkan Dedi: suatu keadaan bernilai -7°C, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -7 + 9 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa mencatat data bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data suhu harian. Ruang subbab berikutnya ("Selisih tertinggi dan terendah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mencatat data; kelanjutannya pada "Selisih tertinggi dan terendah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencatat data meletakkan bekal bagi seluruh rangkaian data suhu harian. Ke depan, hasilnya diteruskan ke "Selisih tertinggi dan terendah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat data sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Selisih tertinggi dan terendah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -330,41 +215,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih tertinggi dan terendah secara tepat dalam rangkaian data suhu harian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai selisih tertinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat selisih tertinggi dan terendah secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih tertinggi dalam data suhu harian</li>
-    <li>Pokok terendah pada subbab ini</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama data suhu harian dibedah dari sisi selisih tertinggi dan terendah</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -8 menjadi 3" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih tertinggi dan terendah dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — selisih tertinggi; terendah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data suhu harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami selisih tertinggi dan terendah, pengertian pokok data suhu harian perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −9 ke 4 ialah kenaikan 13. Catatan pembeda subbab ini: perubahan dari −9°C ke 5°C ialah kenaikan 14; gambaran itu menegaskan sisi selisih tertinggi dan terendah yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih tertinggi dan terendah bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal selisih tertinggi dan terendah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan selisih tertinggi dan terendah berjalan runtut: diawali perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data suhu harian diambil kasus yang memuat selisih tertinggi, lalu selisih tertinggi dan terendah dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih tertinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih tertinggi dan terendah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -5 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 3. Kunci: 11. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini data suhu harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat data") dan subbab berikutnya ("Perubahan dari hari ke hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada selisih tertinggi dan terendah; pokok "Perubahan dari hari ke hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat data" sebagai bekal masuk; tanpa bekal itu, selisih tertinggi dan terendah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perubahan dari hari ke hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan data suhu harian dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Mencatat data", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Perubahan dari hari ke hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -374,40 +242,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perubahan dari hari ke hari secara tepat dalam rangkaian data suhu harian. Pada akhir subbab, pembaca sanggup membedakan perubahan dari hari ke hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam data suhu harian.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil perubahan dari hari ke hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perubahan dari hari ke hari dalam data suhu harian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok data suhu harian ditinjau khusus lewat perubahan dari hari ke hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -9 berubah sebesar +10" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perubahan dari hari ke hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — perubahan dari hari ke hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data suhu harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami perubahan dari hari ke hari, pengertian pokok data suhu harian perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −8 ke 5 ialah kenaikan 13. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −6°C ke 5°C ialah kenaikan 11, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −5°C ke 3°C ialah kenaikan 8. Keadaan itu dipakai untuk menunjukkan maksud perubahan dari hari ke hari secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perubahan dari hari ke hari bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perubahan dari hari ke hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada perubahan dari hari ke hari dapat dibaca dari contoh: pertama nilai akhir = -7 + 10 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data suhu harian diambil kasus yang memuat perubahan dari hari ke hari, lalu perubahan dari hari ke hari dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perubahan dari hari ke hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perubahan dari hari ke hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +10. Kunci: 1. Latihan memakai bilangan lain, antara lain 6 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari warung ibu yang melibatkan Sinta: suatu keadaan bernilai -8°C, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa perubahan dari hari ke hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari dapur rumah yang melibatkan Sari: suatu keadaan bernilai -10°C, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa perubahan dari hari ke hari bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data suhu harian. Ruang subbab sebelumnya ("Selisih tertinggi dan terendah") dan subbab berikutnya ("Membaca tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada perubahan dari hari ke hari; pokok "Membaca tabel" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih tertinggi dan terendah" sebagai bekal masuk; tanpa bekal itu, perubahan dari hari ke hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan data suhu harian dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Selisih tertinggi dan terendah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca tabel". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -417,40 +269,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca tabel secara tepat dalam rangkaian data suhu harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca tabel tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca tabel dalam data suhu harian</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok data suhu harian ditinjau khusus lewat membaca tabel</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -7 berubah sebesar +8" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca tabel sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membaca tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data suhu harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami membaca tabel, pengertian pokok data suhu harian perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −3 ke 8 ialah kenaikan 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca tabel diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca tabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur membaca tabel mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -5 + 8 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca tabel dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada membaca tabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca tabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -5 + 8 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +8. Kunci: 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini data suhu harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perubahan dari hari ke hari") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca tabel; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perubahan dari hari ke hari" sebagai bekal masuk; tanpa bekal itu, membaca tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca tabel sebagai bahan mentahnya.</p>
+  <p>Sesudah "Perubahan dari hari ke hari", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -460,43 +296,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian data suhu harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam data suhu harian</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok data suhu harian ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -8 berubah sebesar +11" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data suhu harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menulis kesimpulan, pengertian pokok data suhu harian perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −6 ke 2 ialah kenaikan 8. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −7°C ke 2°C ialah kenaikan 9; keadaan tersebut menjadi ciri menulis kesimpulan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: nilai akhir = -6 + 11 = 5; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data suhu harian diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +11. Kunci: 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini data suhu harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Ketinggian dan kedalaman".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca tabel" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal data suhu harian untuk dipakai pada bab berikutnya, "Ketinggian dan kedalaman". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan data suhu harian dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Membaca tabel" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Ketinggian dan kedalaman". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis kesimpulan, kekeliruan khas pembaca adalah tertukar antara menulis kesimpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab menulis kesimpulan adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6 + 11 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -505,7 +324,7 @@
 <details>
 <summary><h2>Bab 3: Ketinggian dan kedalaman</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui permukaan laut sebagai nol; Kedalaman di bawah laut; Selisih ketinggian; Puncak gunung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketinggian dan kedalaman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui permukaan laut sebagai nol; Kedalaman di bawah laut; Selisih ketinggian; Puncak gunung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketinggian dan kedalaman sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Permukaan laut sebagai nol</h3></summary>
@@ -513,40 +332,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permukaan laut sebagai nol secara tepat dalam rangkaian ketinggian dan kedalaman. Pada akhir subbab, pembaca sanggup membedakan permukaan laut sebagai nol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketinggian dan kedalaman.</p>
-
+  <p>Pembaca diharapkan bisa permukaan laut sebagai nol dengan tepat, sebagai bagian dari penguasaan ketinggian dan kedalaman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok permukaan laut sebagai nol dalam ketinggian dan kedalaman</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok ketinggian dan kedalaman ditinjau khusus lewat permukaan laut sebagai nol</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +18" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah permukaan laut sebagai nol, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (permukaan laut sebagai nol) diurai lebih dulu, sebab kekeliruan pada ketinggian dan kedalaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Permukaan laut dipakai sebagai titik nol ketinggian: tempat di atasnya bertanda positif dan tempat di bawahnya, seperti kedalaman laut, bertanda negatif. Dengan acuan ini ketinggian gunung dan kedalaman penyelam dapat dibandingkan dan dijumlahkan pada satu garis bilangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks permukaan laut sebagai nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada permukaan laut sebagai nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tetapkan permukaan laut sebagai 0 meter, tulis ketinggian di atasnya positif dan kedalaman di bawahnya negatif, lalu hitung selisih atau jumlahnya sebagai bilangan bulat dan tafsirkan kembali dalam meter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketinggian dan kedalaman yang memuat permukaan laut sebagai nol: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada permukaan laut sebagai nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada permukaan laut sebagai nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada permukaan laut sebagai nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: seorang penyelam berada 15 meter di bawah permukaan dan sebuah pelampung 3 meter di atasnya. Pengerjaan: penyelam ditulis −15 dan pelampung +3; jarak keduanya 3 − (−15) = 18 meter. Latihan: seekor burung terbang 12 meter di atas permukaan dan ikan berenang 8 meter di bawahnya; berapa jaraknya? Kunci: 20 meter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketinggian dan kedalaman. Ruang subbab berikutnya ("Kedalaman di bawah laut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas permukaan laut sebagai nol; kelanjutannya pada "Kedalaman di bawah laut" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, permukaan laut sebagai nol meletakkan bekal bagi seluruh rangkaian ketinggian dan kedalaman. Ke depan, hasilnya diteruskan ke "Kedalaman di bawah laut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Kedalaman di bawah laut". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -556,40 +359,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kedalaman di bawah laut secara tepat dalam rangkaian ketinggian dan kedalaman. Pada akhir subbab, pembaca sanggup membedakan kedalaman di bawah laut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketinggian dan kedalaman.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat kedalaman di bawah laut secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kedalaman di bawah laut dalam ketinggian dan kedalaman</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama ketinggian dan kedalaman dibedah dari sisi kedalaman di bawah laut</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -9 berubah sebesar +11" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kedalaman di bawah laut, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — kedalaman di bawah laut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketinggian dan kedalaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada kedalaman di bawah laut: Ilustrasinya, perubahan dari −8 ke 6 ialah kenaikan 14. Sisi khas kedalaman di bawah laut tampak ketika perubahan dari −4 m ke 4 m ialah kenaikan 8. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kedalaman di bawah laut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kedalaman di bawah laut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan kedalaman di bawah laut berjalan runtut: diawali nilai akhir = -7 + 11 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketinggian dan kedalaman yang memuat kedalaman di bawah laut: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada kedalaman di bawah laut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kedalaman di bawah laut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kedalaman di bawah laut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di perpustakaan kecil, Rina menjumpai persoalan berikut: suatu keadaan bernilai -4 m, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ketinggian dan kedalaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Permukaan laut sebagai nol") dan subbab berikutnya ("Selisih ketinggian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kedalaman di bawah laut. Materi "Selisih ketinggian" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Permukaan laut sebagai nol" sebagai bekal masuk; tanpa bekal itu, kedalaman di bawah laut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih ketinggian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Permukaan laut sebagai nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Selisih ketinggian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -599,40 +386,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih ketinggian secara tepat dalam rangkaian ketinggian dan kedalaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil selisih ketinggian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat selisih ketinggian secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih ketinggian dalam ketinggian dan kedalaman</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti ketinggian dan kedalaman yang menjadi perhatian di sini ialah selisih ketinggian</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -10 menjadi 4" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah selisih ketinggian, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — selisih ketinggian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketinggian dan kedalaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada selisih ketinggian: Ilustrasinya, perubahan dari −7 ke 4 ialah kenaikan 11. Satu gambaran yang hanya dibahas di sini: perubahan dari −9 m ke 8 m ialah kenaikan 17. Dari gambaran itu pembaca melihat wujud nyata selisih ketinggian dalam bab ini. Satu gambaran yang hanya dibahas di sini: perubahan dari −5 m ke 3 m ialah kenaikan 8. Dari gambaran itu pembaca melihat wujud nyata selisih ketinggian dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks selisih ketinggian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada selisih ketinggian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada selisih ketinggian dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 4 − (-7) = 11, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketinggian dan kedalaman yang memuat selisih ketinggian: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada selisih ketinggian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada selisih ketinggian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada selisih ketinggian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -7 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-7) = 11, bertanda positif karena keadaan naik. Latihan: perubahan dari -10 menjadi 4. Kunci: 14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Joko di pasar pagi: keadaan berubah dari -5 m menjadi 9 m; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-5) = 14, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang selisih ketinggian tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Lala di warung ibu: keadaan berubah dari -9 m menjadi 3 m; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-9) = 12, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang selisih ketinggian tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketinggian dan kedalaman. Ruang subbab sebelumnya ("Kedalaman di bawah laut") dan subbab berikutnya ("Puncak gunung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada selisih ketinggian; pokok "Puncak gunung" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kedalaman di bawah laut" sebagai bekal masuk; tanpa bekal itu, selisih ketinggian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Puncak gunung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Kedalaman di bawah laut", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Puncak gunung". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -642,43 +413,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan puncak gunung secara tepat dalam rangkaian ketinggian dan kedalaman. Pada akhir subbab, pembaca sanggup membedakan puncak gunung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketinggian dan kedalaman.</p>
-
+  <p>Pembaca diharapkan bisa puncak gunung dengan tepat, sebagai bagian dari penguasaan ketinggian dan kedalaman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok puncak gunung dalam ketinggian dan kedalaman</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama ketinggian dan kedalaman dibedah dari sisi puncak gunung</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +12" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: puncak gunung dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — puncak gunung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketinggian dan kedalaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Dalam subbab ini pengertian tersebut difokuskan pada puncak gunung: Ilustrasinya, perubahan dari −4 ke 5 ialah kenaikan 9. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −9 m ke 8 m ialah kenaikan 17; keadaan tersebut menjadi ciri puncak gunung pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada puncak gunung bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal puncak gunung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada puncak gunung dapat dibaca dari contoh: pertama nilai akhir = -8 + 12 = 4; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketinggian dan kedalaman diambil kasus yang memuat puncak gunung, lalu puncak gunung dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data puncak gunung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga puncak gunung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Dedi di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -10 m, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -10 + 14 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar puncak gunung terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketinggian dan kedalaman. Ruang subbab sebelumnya ("Selisih ketinggian") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada puncak gunung; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih ketinggian" sebagai bekal masuk; tanpa bekal itu, puncak gunung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ketinggian dan kedalaman dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Selisih ketinggian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada puncak gunung, kekeliruan khas pembaca adalah tertukar antara puncak gunung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat puncak gunung ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Karena itu hasil pengerjaan 8 + 12 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -688,40 +442,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian ketinggian dan kedalaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan ketinggian dan kedalaman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam ketinggian dan kedalaman</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti ketinggian dan kedalaman yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -7 berubah sebesar +13" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketinggian dan kedalaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, perubahan dari −4 ke 6 ialah kenaikan 10. Catatan pembeda subbab ini: perubahan dari −9 m ke 8 m ialah kenaikan 17; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: perubahan dari −6 m ke 3 m ialah kenaikan 9; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -5 + 13 = 8; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -5 + 13 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +13. Kunci: 6. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 8, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Eko di kelas seusai pelajaran: suatu keadaan bernilai -7 m, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -7 + 15 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketinggian dan kedalaman. Ruang subbab sebelumnya ("Puncak gunung") dan subbab berikutnya ("penerapan Permukaan laut sebagai nol pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Permukaan laut sebagai nol pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Puncak gunung" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Permukaan laut sebagai nol pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Puncak gunung" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Permukaan laut sebagai nol pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -731,43 +469,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Permukaan laut sebagai nol pada soal sehari-hari secara tepat dalam rangkaian ketinggian dan kedalaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Permukaan laut sebagai nol pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Permukaan laut sebagai nol pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan ketinggian dan kedalaman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Permukaan laut sebagai nol pada soal sehari-hari dalam ketinggian dan kedalaman</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok ketinggian dan kedalaman ditinjau khusus lewat penerapan Permukaan laut sebagai nol pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +10" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Permukaan laut sebagai nol pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Permukaan laut sebagai nol pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketinggian dan kedalaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam soal sehari-hari tentang ketinggian, puncak gunung dan kedalaman laut dibaca terhadap permukaan laut sebagai nol. Selisih ketinggian dua tempat adalah jarak vertikalnya, diperoleh dari ketinggian yang lebih tinggi dikurangi yang lebih rendah, termasuk bila salah satunya negatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Permukaan laut sebagai nol pada soal sehari-hari diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Permukaan laut sebagai nol pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis kedua ketinggian dengan acuan permukaan laut, kurangkan yang lebih kecil dari yang lebih besar tanpa membuang tanda, dan nyatakan hasil dalam meter sebagai jarak vertikal kedua tempat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Permukaan laut sebagai nol pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Permukaan laut sebagai nol pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Permukaan laut sebagai nol pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Permukaan laut sebagai nol pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah puncak berketinggian 2.800 meter dan dasar laut di dekatnya −1.200 meter dari permukaan. Pengerjaan: selisihnya 2.800 − (−1.200) = 4.000 meter. Latihan: puncak 1.500 meter dan kedalaman −500 meter; berapa selisihnya? Kunci: 2.000 meter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketinggian dan kedalaman. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Permukaan laut sebagai nol pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Permukaan laut sebagai nol pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Permukaan laut sebagai nol pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Permukaan laut sebagai nol pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketinggian dan kedalaman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Permukaan laut sebagai nol pada soal sehari-hari ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 4 + 10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -777,40 +498,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol secara tepat dalam rangkaian ketinggian dan kedalaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol dalam ketinggian dan kedalaman</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama ketinggian dan kedalaman dibedah dari sisi pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -9 berubah sebesar +11" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketinggian dan kedalaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol, pengertian pokok ketinggian dan kedalaman perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −8 ke 6 ialah kenaikan 14. Catatan pembeda subbab ini: perubahan dari −7 m ke 2 m ialah kenaikan 9; gambaran itu menegaskan sisi pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol, langkah yang dilatih ialah: nilai akhir = -7 + 11 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketinggian dan kedalaman yang memuat pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Andi: suatu keadaan bernilai -6 m, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -6 + 13 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketinggian dan kedalaman. Ruang subbab sebelumnya ("penerapan Permukaan laut sebagai nol pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol; sambungan materinya diteruskan pada bab berikutnya, "Utang dan piutang".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Permukaan laut sebagai nol pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketinggian dan kedalaman untuk dipakai pada bab berikutnya, "Utang dan piutang". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "penerapan Permukaan laut sebagai nol pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Utang dan piutang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -819,7 +524,7 @@
 <details>
 <summary><h2>Bab 4: Utang dan piutang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo awal; Utang sebagai negatif; Pelunasan; Selisih saldo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan utang dan piutang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo awal; Utang sebagai negatif; Pelunasan; Selisih saldo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan utang dan piutang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Saldo awal</h3></summary>
@@ -827,40 +532,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan saldo awal secara tepat dalam rangkaian utang dan piutang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai saldo awal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat saldo awal secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok saldo awal dalam utang dan piutang</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti utang dan piutang yang menjadi perhatian di sini ialah saldo awal</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +15" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: saldo awal dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — saldo awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di utang dan piutang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Dalam subbab ini pengertian tersebut difokuskan pada saldo awal: Ilustrasinya, perubahan dari −9 ke 8 ialah kenaikan 17. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −7 ke 5 ialah kenaikan 12; keadaan tersebut menjadi ciri saldo awal pada bab ini. Catatan pembeda subbab ini: perubahan dari −4 ke 8 ialah kenaikan 12; gambaran itu menegaskan sisi saldo awal yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: perubahan dari −8 ke 8 ialah kenaikan 16; gambaran itu menegaskan sisi saldo awal yang tidak ditekankan subbab lain. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −8 ke 2 ialah kenaikan 10; keadaan tersebut menjadi ciri saldo awal pada bab ini. Catatan pembeda subbab ini: perubahan dari −3 ke 5 ialah kenaikan 8; gambaran itu menegaskan sisi saldo awal yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada saldo awal bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal saldo awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan saldo awal berjalan runtut: diawali nilai akhir = -10 + 15 = 5; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi utang dan piutang diambil kasus yang memuat saldo awal, lalu saldo awal dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data saldo awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga saldo awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +15. Kunci: 3. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Sinta di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar saldo awal terasa dekat dengan pengalaman pembaca. Di halaman sekolah, Sari menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Sebagai variasi, bayangkan Rudi di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar saldo awal terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Dedi di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -9, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -9 + 15 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar saldo awal terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini utang dan piutang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Utang sebagai negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada saldo awal; pokok "Utang sebagai negatif" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, saldo awal meletakkan bekal bagi seluruh rangkaian utang dan piutang. Ke depan, hasilnya diteruskan ke "Utang sebagai negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan utang dan piutang dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Utang sebagai negatif". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -870,40 +559,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan utang sebagai negatif secara tepat dalam rangkaian utang dan piutang. Pada akhir subbab, pembaca sanggup membedakan utang sebagai negatif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam utang dan piutang.</p>
-
+  <p>Pembaca diharapkan bisa utang sebagai negatif dengan tepat, sebagai bagian dari penguasaan utang dan piutang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok utang sebagai negatif dalam utang dan piutang</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti utang dan piutang yang menjadi perhatian di sini ialah utang sebagai negatif</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +8" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: utang sebagai negatif dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (utang sebagai negatif) diurai lebih dulu, sebab kekeliruan pada utang dan piutang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada utang sebagai negatif: Ilustrasinya, perubahan dari −4 ke 7 ialah kenaikan 11. Catatan pembeda subbab ini: perubahan dari −9 ke 6 ialah kenaikan 15; gambaran itu menegaskan sisi utang sebagai negatif yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −4 ke 6 ialah kenaikan 10. Keadaan itu dipakai untuk menunjukkan maksud utang sebagai negatif secara khusus. Catatan pembeda subbab ini: perubahan dari −7 ke 7 ialah kenaikan 14; gambaran itu menegaskan sisi utang sebagai negatif yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada utang sebagai negatif bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal utang sebagai negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan utang sebagai negatif berjalan runtut: diawali nilai akhir = -4 + 8 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi utang dan piutang diambil kasus yang memuat utang sebagai negatif, lalu utang sebagai negatif dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data utang sebagai negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga utang sebagai negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Maya di dapur rumah: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang utang sebagai negatif tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: suatu keadaan bernilai -7, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -7 + 9 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar utang sebagai negatif terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari pasar pagi yang melibatkan Tuti: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa utang sebagai negatif bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam utang dan piutang. Ruang subbab sebelumnya ("Saldo awal") dan subbab berikutnya ("Pelunasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya utang sebagai negatif. Materi "Pelunasan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Saldo awal" sebagai bekal masuk; tanpa bekal itu, utang sebagai negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelunasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan utang dan piutang dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Saldo awal", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pelunasan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -913,40 +586,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelunasan secara tepat dalam rangkaian utang dan piutang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelunasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pelunasan sebagai bekal menguasai utang dan piutang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pelunasan dalam utang dan piutang</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok utang dan piutang ditinjau khusus lewat pelunasan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -11 berubah sebesar +17" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelunasan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pelunasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di utang dan piutang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pelunasan, pengertian pokok utang dan piutang perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −7 ke 3 ialah kenaikan 10. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 6 ialah kenaikan 9. Keadaan itu dipakai untuk menunjukkan maksud pelunasan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelunasan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelunasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pelunasan dapat dibaca dari contoh: pertama nilai akhir = -9 + 17 = 8; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelunasan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada pelunasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelunasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelunasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -9 + 17 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +17. Kunci: 6. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam utang dan piutang. Ruang subbab sebelumnya ("Utang sebagai negatif") dan subbab berikutnya ("Selisih saldo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pelunasan; kelanjutannya pada "Selisih saldo" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Utang sebagai negatif" sebagai bekal masuk; tanpa bekal itu, pelunasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih saldo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelunasan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Utang sebagai negatif", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Selisih saldo". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -956,40 +613,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih saldo secara tepat dalam rangkaian utang dan piutang. Pada akhir subbab, pembaca sanggup membedakan selisih saldo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam utang dan piutang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil selisih saldo tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih saldo dalam utang dan piutang</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama utang dan piutang dibedah dari sisi selisih saldo</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -6 menjadi 4" sampai memperoleh kunci 10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih saldo dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — selisih saldo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di utang dan piutang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Dalam subbab ini pengertian tersebut difokuskan pada selisih saldo: Ilustrasinya, perubahan dari −4 ke 4 ialah kenaikan 8. Sisi khas selisih saldo tampak ketika perubahan dari −7 ke 7 ialah kenaikan 14. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih saldo bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal selisih saldo dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan selisih saldo berjalan runtut: diawali perubahan = akhir dikurangi awal = 4 − (-3) = 7, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi utang dan piutang diambil kasus yang memuat selisih saldo, lalu selisih saldo dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih saldo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih saldo harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -3 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-3) = 7, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 4. Kunci: 10. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di kelas seusai pelajaran, Putri menjumpai persoalan berikut: keadaan berubah dari -3 menjadi 8; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 8 − (-3) = 11, bertanda positif karena keadaan naik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini utang dan piutang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pelunasan") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas selisih saldo; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelunasan" sebagai bekal masuk; tanpa bekal itu, selisih saldo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan utang dan piutang dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Pelunasan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -999,40 +640,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian utang dan piutang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai utang dan piutang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam utang dan piutang</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti utang dan piutang yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -8 berubah sebesar +12" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam utang dan piutang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, perubahan dari −3 ke 3 ialah kenaikan 6. Satu gambaran yang hanya dibahas di sini: perubahan dari −5 ke 7 ialah kenaikan 12. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −9 ke 7 ialah kenaikan 16, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -6 + 12 = 6; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +12. Kunci: 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji. Di halaman sekolah, Lala menjumpai persoalan berikut: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam utang dan piutang. Ruang subbab sebelumnya ("Selisih saldo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Tabungan dan penarikan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih saldo" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal utang dan piutang untuk dipakai pada bab berikutnya, "Tabungan dan penarikan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Selisih saldo" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Tabungan dan penarikan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1041,7 +666,7 @@
 <details>
 <summary><h2>Bab 5: Tabungan dan penarikan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo tabungan; Setoran; Penarikan; Saldo menjadi negatif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabungan dan penarikan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo tabungan; Setoran; Penarikan; Saldo menjadi negatif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabungan dan penarikan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Saldo tabungan</h3></summary>
@@ -1049,40 +674,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan saldo tabungan secara tepat dalam rangkaian tabungan dan penarikan. Pada akhir subbab, pembaca sanggup membedakan saldo tabungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabungan dan penarikan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup saldo tabungan sebagai bekal menguasai tabungan dan penarikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok saldo tabungan dalam tabungan dan penarikan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok tabungan dan penarikan ditinjau khusus lewat saldo tabungan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -11 berubah sebesar +16" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti saldo tabungan sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — saldo tabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabungan dan penarikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada saldo tabungan: Ilustrasinya, perubahan dari −5 ke 4 ialah kenaikan 9. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −4 ke 2 ialah kenaikan 6. Keadaan itu dipakai untuk menunjukkan maksud saldo tabungan secara khusus. Satu gambaran yang hanya dibahas di sini: perubahan dari −6 ke 4 ialah kenaikan 10. Dari gambaran itu pembaca melihat wujud nyata saldo tabungan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur saldo tabungan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi saldo tabungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk saldo tabungan, langkah yang dilatih ialah: nilai akhir = -9 + 16 = 7; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus saldo tabungan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada saldo tabungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data saldo tabungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang saldo tabungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -9 + 16 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +16. Kunci: 5. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Joko di lapangan kampung: suatu keadaan bernilai -6, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -6 + 10 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang saldo tabungan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabungan dan penarikan. Ruang subbab berikutnya ("Setoran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya saldo tabungan. Materi "Setoran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, saldo tabungan meletakkan bekal bagi seluruh rangkaian tabungan dan penarikan. Ke depan, hasilnya diteruskan ke "Setoran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil saldo tabungan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Setoran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1092,43 +701,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setoran secara tepat dalam rangkaian tabungan dan penarikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setoran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu setoran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok setoran dalam tabungan dan penarikan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti tabungan dan penarikan yang menjadi perhatian di sini ialah setoran</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +10" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setoran sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — setoran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabungan dan penarikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setoran adalah uang yang dimasukkan ke tabungan dan menambah saldo, ditulis sebagai perubahan positif meskipun saldo sebelumnya negatif. Saldo sesudah setoran diperoleh dengan menambah setoran kepada saldo awal bertanda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setoran diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setoran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis saldo awal dengan tandanya, tambahkan setoran sebagai bilangan positif, lalu baca hasilnya: negatif berarti masih berutang dan positif berarti tabungan sudah berisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setoran dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada setoran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setoran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setoran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saldo tabungan Rudi −Rp20 ribu karena masih menunggak, lalu ia menyetor Rp50 ribu. Pengerjaan: −20 + 50 = 30, saldo akhirnya Rp30 ribu. Latihan: saldo −Rp35 ribu disetor Rp20 ribu; berapa saldonya? Kunci: −Rp15 ribu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabungan dan penarikan. Ruang subbab sebelumnya ("Saldo tabungan") dan subbab berikutnya ("Penarikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas setoran; kelanjutannya pada "Penarikan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Saldo tabungan" sebagai bekal masuk; tanpa bekal itu, setoran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penarikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setoran sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Saldo tabungan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Penarikan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada setoran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabungan dan penarikan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada setoran ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 4 + 10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1138,40 +730,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penarikan secara tepat dalam rangkaian tabungan dan penarikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penarikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penarikan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penarikan dalam tabungan dan penarikan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama tabungan dan penarikan dibedah dari sisi penarikan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +10" sampai memperoleh kunci 0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penarikan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — penarikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabungan dan penarikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada penarikan: Ilustrasinya, perubahan dari −8 ke 3 ialah kenaikan 11. Catatan pembeda subbab ini: perubahan dari −3 ke 3 ialah kenaikan 6; gambaran itu menegaskan sisi penarikan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penarikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penarikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk penarikan, langkah yang dilatih ialah: nilai akhir = -8 + 10 = 2; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabungan dan penarikan yang memuat penarikan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penarikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penarikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penarikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +10. Kunci: 0. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Dedi: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penarikan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabungan dan penarikan. Ruang subbab sebelumnya ("Setoran") dan subbab berikutnya ("Saldo menjadi negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penarikan; kelanjutannya pada "Saldo menjadi negatif" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setoran" sebagai bekal masuk; tanpa bekal itu, penarikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Saldo menjadi negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Setoran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Saldo menjadi negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1181,40 +757,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan saldo menjadi negatif secara tepat dalam rangkaian tabungan dan penarikan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok saldo menjadi negatif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu saldo menjadi negatif sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok saldo menjadi negatif dalam tabungan dan penarikan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok tabungan dan penarikan ditinjau khusus lewat saldo menjadi negatif</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +18" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: saldo menjadi negatif dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — saldo menjadi negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabungan dan penarikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada saldo menjadi negatif: Ilustrasinya, perubahan dari −4 ke 4 ialah kenaikan 8. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −7 ke 5 ialah kenaikan 12. Keadaan itu dipakai untuk menunjukkan maksud saldo menjadi negatif secara khusus. Catatan pembeda subbab ini: perubahan dari −3 ke 7 ialah kenaikan 10; gambaran itu menegaskan sisi saldo menjadi negatif yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada saldo menjadi negatif bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal saldo menjadi negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur saldo menjadi negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 18 = 8; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabungan dan penarikan diambil kasus yang memuat saldo menjadi negatif, lalu saldo menjadi negatif dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data saldo menjadi negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga saldo menjadi negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +18. Pengerjaan: nilai akhir = -10 + 18 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +18. Kunci: 6. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Rudi di kelas seusai pelajaran: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang saldo menjadi negatif tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabungan dan penarikan. Ruang subbab sebelumnya ("Penarikan") dan subbab berikutnya ("Memeriksa catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya saldo menjadi negatif. Materi "Memeriksa catatan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penarikan" sebagai bekal masuk; tanpa bekal itu, saldo menjadi negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa catatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan tabungan dan penarikan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Penarikan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa catatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1224,40 +784,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa catatan secara tepat dalam rangkaian tabungan dan penarikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa catatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa catatan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa catatan dalam tabungan dan penarikan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama tabungan dan penarikan dibedah dari sisi memeriksa catatan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +13" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa catatan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memeriksa catatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabungan dan penarikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada memeriksa catatan: Ilustrasinya, perubahan dari −9 ke 7 ialah kenaikan 16. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −8 ke 2 ialah kenaikan 10. Keadaan itu dipakai untuk menunjukkan maksud memeriksa catatan secara khusus. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −5 ke 7 ialah kenaikan 12. Keadaan itu dipakai untuk menunjukkan maksud memeriksa catatan secara khusus. Satu gambaran yang hanya dibahas di sini: perubahan dari −9 ke 3 ialah kenaikan 12. Dari gambaran itu pembaca melihat wujud nyata memeriksa catatan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa catatan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa catatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa catatan, langkah yang dilatih ialah: nilai akhir = -10 + 13 = 3; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabungan dan penarikan diambil kasus yang memuat memeriksa catatan, lalu memeriksa catatan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa catatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa catatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Lala di perpustakaan kecil: suatu keadaan bernilai -10, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -10 + 14 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa catatan tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Eko di perpustakaan kecil menghadapi keadaan ini: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa catatan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabungan dan penarikan. Ruang subbab sebelumnya ("Saldo menjadi negatif") dan subbab berikutnya ("penerapan Saldo tabungan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa catatan; pokok "penerapan Saldo tabungan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Saldo menjadi negatif" sebagai bekal masuk; tanpa bekal itu, memeriksa catatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Saldo tabungan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan tabungan dan penarikan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Saldo menjadi negatif", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Saldo tabungan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1267,43 +811,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Saldo tabungan pada soal sehari-hari secara tepat dalam rangkaian tabungan dan penarikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Saldo tabungan pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Saldo tabungan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Saldo tabungan pada soal sehari-hari dalam tabungan dan penarikan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok tabungan dan penarikan ditinjau khusus lewat penerapan Saldo tabungan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +15" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Saldo tabungan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (penerapan Saldo tabungan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada tabungan dan penarikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Catatan tabungan harian dibaca sebagai rangkaian perubahan bertanda: setoran menambah dan penarikan mengurang. Saldo akhir diperoleh dengan mengerjakan perubahan itu berurutan mulai dari saldo awal, dan tanda hasil akhir menyatakan tabungan berisi atau masih menunggak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Saldo tabungan pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Saldo tabungan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis saldo awal, susun setoran dan penarikan sesuai urutan kejadiannya, kerjakan langkah demi langkah, dan simpulkan saldo akhir dengan menyebut artinya dalam rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Saldo tabungan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Saldo tabungan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Saldo tabungan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Saldo tabungan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saldo pagi −Rp10 ribu, disetor Rp40 ribu, lalu ditarik Rp15 ribu. Pengerjaan: −10 + 40 = 30; 30 − 15 = 15, saldo akhir Rp15 ribu. Latihan: hitung saldo akhir dari 20 ribu, ditarik 35 ribu, lalu disetor 10 ribu. Kunci: −Rp5 ribu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabungan dan penarikan. Ruang subbab sebelumnya ("Memeriksa catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Saldo tabungan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Lantai gedung dan basement".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa catatan" sebagai bekal masuk; tanpa bekal itu, penerapan Saldo tabungan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabungan dan penarikan untuk dipakai pada bab berikutnya, "Lantai gedung dan basement". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Saldo tabungan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Memeriksa catatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Lantai gedung dan basement". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Saldo tabungan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabungan dan penarikan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Saldo tabungan pada soal sehari-hari ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 10 + 15 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1312,7 +839,7 @@
 <details>
 <summary><h2>Bab 6: Lantai gedung dan basement</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui nomor lantai; Lantai basement; Selisih dua lantai; Naik dan turun. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lantai gedung dan basement sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui nomor lantai; Lantai basement; Selisih dua lantai; Naik dan turun. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lantai gedung dan basement sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Nomor lantai</h3></summary>
@@ -1320,40 +847,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nomor lantai secara tepat dalam rangkaian lantai gedung dan basement. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nomor lantai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa nomor lantai dengan tepat, sebagai bagian dari penguasaan lantai gedung dan basement.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nomor lantai dalam lantai gedung dan basement</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti lantai gedung dan basement yang menjadi perhatian di sini ialah nomor lantai</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +18" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nomor lantai dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — nomor lantai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lantai gedung dan basement. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nomor lantai gedung memakai lantai dasar sebagai nol; lantai di atasnya bernomor positif dan lantai parkir bawah tanah atau basement bernomor negatif. Naik beberapa lantai berarti menambah dan turun berarti mengurang pada susunan nomor ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nomor lantai bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nomor lantai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis lantai awal sebagai bilangan bertanda, tambahkan banyak lantai yang dinaiki atau kurangkan yang dituruni, lalu baca hasilnya: positif berarti lantai di atas dasar dan negatif berarti basement.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lantai gedung dan basement diambil kasus yang memuat nomor lantai, lalu nomor lantai dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nomor lantai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nomor lantai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah lift mulai dari lantai −2 lalu naik 5 lantai. Pengerjaan: −2 + 5 = 3, lift berhenti di lantai 3. Latihan: dari lantai 4 lift turun 6 lantai; di mana berhentinya? Kunci: −2, yaitu basement 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lantai gedung dan basement dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lantai basement") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas nomor lantai; kelanjutannya pada "Lantai basement" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nomor lantai meletakkan bekal bagi seluruh rangkaian lantai gedung dan basement. Ke depan, hasilnya diteruskan ke "Lantai basement", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan lantai gedung dan basement dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Lantai basement". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1363,40 +874,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lantai basement secara tepat dalam rangkaian lantai gedung dan basement. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lantai basement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa lantai basement dengan tepat, sebagai bagian dari penguasaan lantai gedung dan basement.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lantai basement dalam lantai gedung dan basement</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti lantai gedung dan basement yang menjadi perhatian di sini ialah lantai basement</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +13" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lantai basement sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — lantai basement — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lantai gedung dan basement. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami lantai basement, pengertian pokok lantai gedung dan basement perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −7 ke 4 ialah kenaikan 11. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −8 ke 7 ialah kenaikan 15; keadaan tersebut menjadi ciri lantai basement pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lantai basement diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lantai basement pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk lantai basement, langkah yang dilatih ialah: nilai akhir = -8 + 13 = 5; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lantai basement dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada lantai basement, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lantai basement yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lantai basement dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -8 + 13 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +13. Kunci: 3. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di taman dekat rumah, Nina menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lantai gedung dan basement. Ruang subbab sebelumnya ("Nomor lantai") dan subbab berikutnya ("Selisih dua lantai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada lantai basement; pokok "Selisih dua lantai" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nomor lantai" sebagai bekal masuk; tanpa bekal itu, lantai basement kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih dua lantai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lantai basement sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Nomor lantai" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Selisih dua lantai". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1406,40 +901,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih dua lantai secara tepat dalam rangkaian lantai gedung dan basement. Pada akhir subbab, pembaca sanggup membedakan selisih dua lantai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lantai gedung dan basement.</p>
-
+  <p>Di akhir subbab, pembaca mampu selisih dua lantai sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih dua lantai dalam lantai gedung dan basement</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok lantai gedung dan basement ditinjau khusus lewat selisih dua lantai</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -11 menjadi 7" sampai memperoleh kunci 18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih dua lantai dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — selisih dua lantai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lantai gedung dan basement, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada selisih dua lantai: Ilustrasinya, perubahan dari −9 ke 5 ialah kenaikan 14. Satu gambaran yang hanya dibahas di sini: perubahan dari −6 ke 2 ialah kenaikan 8. Dari gambaran itu pembaca melihat wujud nyata selisih dua lantai dalam bab ini. Catatan pembeda subbab ini: perubahan dari −6 ke 6 ialah kenaikan 12; gambaran itu menegaskan sisi selisih dua lantai yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih dua lantai bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal selisih dua lantai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada selisih dua lantai dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 7 − (-8) = 15, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lantai gedung dan basement diambil kasus yang memuat selisih dua lantai, lalu selisih dua lantai dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih dua lantai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih dua lantai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -8 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-8) = 15, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 7. Kunci: 18. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sari di dapur rumah: keadaan berubah dari -6 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-6) = 12, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang selisih dua lantai tanpa bantuan lambang contoh utama. Di lapangan kampung, Bagas menjumpai persoalan berikut: keadaan berubah dari -4 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-4) = 11, bertanda positif karena keadaan naik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lantai gedung dan basement. Ruang subbab sebelumnya ("Lantai basement") dan subbab berikutnya ("Naik dan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya selisih dua lantai. Materi "Naik dan turun" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lantai basement" sebagai bekal masuk; tanpa bekal itu, selisih dua lantai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Naik dan turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan lantai gedung dan basement dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Lantai basement" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Naik dan turun". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1449,44 +928,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan naik dan turun secara tepat dalam rangkaian lantai gedung dan basement. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil naik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa naik dan turun dengan tepat, sebagai bagian dari penguasaan lantai gedung dan basement.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok naik dalam lantai gedung dan basement</li>
-    <li>Pokok turun pada subbab ini</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama lantai gedung dan basement dibedah dari sisi naik dan turun</li>
+    <li>Keterampilan menyelesaikan soal "nilai berubah dari 4 menjadi -6" sampai memperoleh kunci -10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti naik dan turun sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — naik; turun — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lantai gedung dan basement, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada naik dan turun: Ilustrasinya, perubahan dari −4 ke 8 ialah kenaikan 12.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur naik dan turun diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi naik dan turun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada naik dan turun dapat dibaca dari contoh: pertama perubahan = -4 − 4 = -8; berikutnya tanda negatif menunjukkan penurunan sebesar 8; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus naik dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada naik dan turun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang naik dan turun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nilai berubah dari 4 menjadi -4. Pengerjaan: perubahan = -4 − 4 = -8; tanda negatif menunjukkan penurunan sebesar 8. Latihan: nilai berubah dari 4 menjadi -6. Kunci: -10. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lantai gedung dan basement. Ruang subbab sebelumnya ("Selisih dua lantai") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas naik dan turun; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih dua lantai" sebagai bekal masuk; tanpa bekal itu, naik dan turun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil naik dan turun sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Selisih dua lantai" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada naik dan turun rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lantai gedung dan basement. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat naik dan turun ialah menulis penurunan tanpa tanda negatif sehingga terbaca sebagai kenaikan. Karena itu hasil pengerjaan 4 − 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1496,40 +957,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian lantai gedung dan basement. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam lantai gedung dan basement</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama lantai gedung dan basement dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -9 berubah sebesar +12" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lantai gedung dan basement, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, perubahan dari −5 ke 2 ialah kenaikan 7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali nilai akhir = -7 + 12 = 5; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -7 + 12 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +12. Kunci: 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lantai gedung dan basement. Ruang subbab sebelumnya ("Naik dan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Skor dan poin permainan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Naik dan turun" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lantai gedung dan basement untuk dipakai pada bab berikutnya, "Skor dan poin permainan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Naik dan turun" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Skor dan poin permainan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1538,7 +983,7 @@
 <details>
 <summary><h2>Bab 7: Skor dan poin permainan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui poin tambahan; Poin pengurangan; Total skor; Selisih skor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skor dan poin permainan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui poin tambahan; Poin pengurangan; Total skor; Selisih skor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skor dan poin permainan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Poin tambahan</h3></summary>
@@ -1546,40 +991,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan poin tambahan secara tepat dalam rangkaian skor dan poin permainan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai poin tambahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup poin tambahan sebagai bekal menguasai skor dan poin permainan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok poin tambahan dalam skor dan poin permainan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama skor dan poin permainan dibedah dari sisi poin tambahan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +7" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti poin tambahan sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (poin tambahan) diurai lebih dulu, sebab kekeliruan pada skor dan poin permainan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada poin tambahan: Ilustrasinya, perubahan dari −4 ke 5 ialah kenaikan 9. Catatan pembeda subbab ini: perubahan dari −7 ke 4 ialah kenaikan 11; gambaran itu menegaskan sisi poin tambahan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur poin tambahan diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi poin tambahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk poin tambahan, langkah yang dilatih ialah: nilai akhir = -4 + 7 = 3; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus poin tambahan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada poin tambahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data poin tambahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang poin tambahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +7. Pengerjaan: nilai akhir = -4 + 7 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +7. Kunci: 1. Angka 3 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Joko menjumpai persoalan berikut: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini skor dan poin permainan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Poin pengurangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya poin tambahan. Materi "Poin pengurangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, poin tambahan meletakkan bekal bagi seluruh rangkaian skor dan poin permainan. Ke depan, hasilnya diteruskan ke "Poin pengurangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil poin tambahan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Poin pengurangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1589,40 +1018,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan poin pengurangan secara tepat dalam rangkaian skor dan poin permainan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai poin pengurangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu poin pengurangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok poin pengurangan dalam skor dan poin permainan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama skor dan poin permainan dibedah dari sisi poin pengurangan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +10" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah poin pengurangan, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — poin pengurangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di skor dan poin permainan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab poin pengurangan, pengertian bab skor dan poin permainan itu dipakai dalam keadaan khusus: perubahan dari −5 ke 2 ialah kenaikan 7. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks poin pengurangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada poin pengurangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur poin pengurangan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -4 + 10 = 6; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skor dan poin permainan yang memuat poin pengurangan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada poin pengurangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada poin pengurangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada poin pengurangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di lapangan kampung, Fajar diminta menyelesaikan persoalan suatu keadaan bernilai -8, lalu berubah sebesar +13. Cara ia menyelesaikannya tertulis runtut: nilai akhir = -8 + 13 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Sebagai latihan mandiri ia kemudian mengerjakan keadaan -10 berubah sebesar +13. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini skor dan poin permainan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Poin tambahan") dan subbab berikutnya ("Total skor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada poin pengurangan; pokok "Total skor" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Poin tambahan" sebagai bekal masuk; tanpa bekal itu, poin pengurangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Total skor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Poin tambahan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Total skor". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1632,40 +1045,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan total skor secara tepat dalam rangkaian skor dan poin permainan. Pada akhir subbab, pembaca sanggup membedakan total skor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam skor dan poin permainan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup total skor sebagai bekal menguasai skor dan poin permainan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok total skor dalam skor dan poin permainan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama skor dan poin permainan dibedah dari sisi total skor</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -7 berubah sebesar +9" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: total skor dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — total skor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skor dan poin permainan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada total skor: Ilustrasinya, perubahan dari −4 ke 7 ialah kenaikan 11. Sisi khas total skor tampak ketika perubahan dari −3 ke 8 ialah kenaikan 11. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada total skor bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal total skor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur total skor mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -5 + 9 = 4; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skor dan poin permainan diambil kasus yang memuat total skor, lalu total skor dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data total skor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga total skor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +9. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam skor dan poin permainan. Ruang subbab sebelumnya ("Poin pengurangan") dan subbab berikutnya ("Selisih skor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas total skor; kelanjutannya pada "Selisih skor" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Poin pengurangan" sebagai bekal masuk; tanpa bekal itu, total skor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih skor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan skor dan poin permainan dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Poin pengurangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Selisih skor". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1675,40 +1072,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih skor secara tepat dalam rangkaian skor dan poin permainan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil selisih skor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa selisih skor dengan tepat, sebagai bagian dari penguasaan skor dan poin permainan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih skor dalam skor dan poin permainan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti skor dan poin permainan yang menjadi perhatian di sini ialah selisih skor</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -8 menjadi 9" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih skor dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (selisih skor) diurai lebih dulu, sebab kekeliruan pada skor dan poin permainan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Tekanan subbab ini ada pada selisih skor: Ilustrasinya, perubahan dari −7 ke 2 ialah kenaikan 9. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −6 ke 4 ialah kenaikan 10. Keadaan itu dipakai untuk menunjukkan maksud selisih skor secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih skor bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal selisih skor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan selisih skor berjalan runtut: diawali perubahan = akhir dikurangi awal = 9 − (-5) = 14, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skor dan poin permainan diambil kasus yang memuat selisih skor, lalu selisih skor dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih skor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih skor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -5 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-5) = 14, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 9. Kunci: 17. Angka 5 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bagas di taman dekat rumah menghadapi keadaan ini: keadaan berubah dari -9 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-9) = 15, bertanda positif karena keadaan naik. Keadaan keseharian semacam itu sengaja dipilih agar selisih skor terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini skor dan poin permainan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Total skor") dan subbab berikutnya ("Menyusun peringkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas selisih skor; kelanjutannya pada "Menyusun peringkat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Total skor" sebagai bekal masuk; tanpa bekal itu, selisih skor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun peringkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan skor dan poin permainan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Total skor" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menyusun peringkat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1718,43 +1099,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun peringkat secara tepat dalam rangkaian skor dan poin permainan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun peringkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menyusun peringkat dengan tepat, sebagai bagian dari penguasaan skor dan poin permainan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun peringkat dalam skor dan poin permainan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti skor dan poin permainan yang menjadi perhatian di sini ialah menyusun peringkat</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -12 dan -6" sampai memperoleh kunci -6 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun peringkat, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menyusun peringkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di skor dan poin permainan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada menyusun peringkat: Ilustrasinya, perubahan dari −4 ke 7 ialah kenaikan 11. Satu gambaran yang hanya dibahas di sini: −11 lebih kecil daripada −5 sebab letaknya lebih ke kiri. Dari gambaran itu pembaca melihat wujud nyata menyusun peringkat dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun peringkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun peringkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menyusun peringkat mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skor dan poin permainan yang memuat menyusun peringkat: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menyusun peringkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun peringkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun peringkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dua keadaan tercatat -10 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6. Latihan: bandingkan -12 dan -6. Kunci: -6 lebih besar. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari pasar pagi yang melibatkan Rudi: dua keadaan tercatat -10 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -10, jadi -4 lebih besar walaupun angka 10 lebih besar daripada 4. Keadaan tambahan ini memperlihatkan bahwa menyusun peringkat bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam skor dan poin permainan. Ruang subbab sebelumnya ("Selisih skor") dan subbab berikutnya ("penerapan Poin tambahan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun peringkat; kelanjutannya pada "penerapan Poin tambahan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih skor" sebagai bekal masuk; tanpa bekal itu, menyusun peringkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Poin tambahan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Selisih skor" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Poin tambahan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun peringkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menyusun peringkat adalah menyatakan −2 derajat lebih dingin daripada −9 derajat karena 2 lebih kecil. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1764,43 +1128,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Poin tambahan pada soal sehari-hari secara tepat dalam rangkaian skor dan poin permainan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Poin tambahan pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Poin tambahan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan skor dan poin permainan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Poin tambahan pada soal sehari-hari dalam skor dan poin permainan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama skor dan poin permainan dibedah dari sisi penerapan Poin tambahan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +6" sampai memperoleh kunci 0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Poin tambahan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Poin tambahan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skor dan poin permainan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Poin tambahan pada soal sehari-hari: Ilustrasinya, perubahan dari −7 ke 6 ialah kenaikan 13.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Poin tambahan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Poin tambahan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Poin tambahan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -4 + 6 = 2; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skor dan poin permainan yang memuat penerapan Poin tambahan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada penerapan Poin tambahan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Poin tambahan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Poin tambahan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +6. Kunci: 0. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam skor dan poin permainan. Ruang subbab sebelumnya ("Menyusun peringkat") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Poin tambahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Poin tambahan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Poin tambahan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun peringkat" sebagai bekal masuk; tanpa bekal itu, penerapan Poin tambahan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Poin tambahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menyusun peringkat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Poin tambahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Poin tambahan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Poin tambahan pada soal sehari-hari karena membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Pada pengerjaan 4 + 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1810,40 +1157,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Poin tambahan secara tepat dalam rangkaian skor dan poin permainan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Poin tambahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Poin tambahan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Poin tambahan dalam skor dan poin permainan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti skor dan poin permainan yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Poin tambahan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -7 berubah sebesar +9" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Poin tambahan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Poin tambahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skor dan poin permainan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Poin tambahan: Ilustrasinya, perubahan dari −8 ke 8 ialah kenaikan 16.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Poin tambahan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Poin tambahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Poin tambahan, langkah yang dilatih ialah: nilai akhir = -5 + 9 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skor dan poin permainan diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Poin tambahan, lalu pemeriksaan hasil pekerjaan tentang Poin tambahan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Poin tambahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Poin tambahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +9. Kunci: 2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini skor dan poin permainan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Poin tambahan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Poin tambahan; sambungan materinya diteruskan pada bab berikutnya, "Kedalaman menyelam".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Poin tambahan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Poin tambahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal skor dan poin permainan untuk dipakai pada bab berikutnya, "Kedalaman menyelam". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan skor dan poin permainan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Poin tambahan pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Kedalaman menyelam". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1852,7 +1183,7 @@
 <details>
 <summary><h2>Bab 8: Kedalaman menyelam</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kedalaman penyelam; Naik ke permukaan; Selisih kedalaman; Batas aman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kedalaman menyelam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kedalaman penyelam; Naik ke permukaan; Selisih kedalaman; Batas aman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kedalaman menyelam sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kedalaman penyelam</h3></summary>
@@ -1860,40 +1191,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kedalaman penyelam secara tepat dalam rangkaian kedalaman menyelam. Pada akhir subbab, pembaca sanggup membedakan kedalaman penyelam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kedalaman menyelam.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil kedalaman penyelam tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kedalaman penyelam dalam kedalaman menyelam</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama kedalaman menyelam dibedah dari sisi kedalaman penyelam</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -9 berubah sebesar +11" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kedalaman penyelam, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — kedalaman penyelam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kedalaman menyelam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Tekanan subbab ini ada pada kedalaman penyelam: Ilustrasinya, perubahan dari −9 ke 8 ialah kenaikan 17. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −9 m ke 5 m ialah kenaikan 14; keadaan tersebut menjadi ciri kedalaman penyelam pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −4 m ke 6 m ialah kenaikan 10. Keadaan itu dipakai untuk menunjukkan maksud kedalaman penyelam secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kedalaman penyelam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kedalaman penyelam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur kedalaman penyelam mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -7 + 11 = 4; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kedalaman menyelam yang memuat kedalaman penyelam: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada kedalaman penyelam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kedalaman penyelam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kedalaman penyelam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Maya di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -8 m, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar kedalaman penyelam terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Sari di lapangan kampung menghadapi keadaan ini: suatu keadaan bernilai -10 m, lalu berubah sebesar +18. Pengerjaan: nilai akhir = -10 + 18 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar kedalaman penyelam terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kedalaman menyelam dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Naik ke permukaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas kedalaman penyelam; kelanjutannya pada "Naik ke permukaan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kedalaman penyelam meletakkan bekal bagi seluruh rangkaian kedalaman menyelam. Ke depan, hasilnya diteruskan ke "Naik ke permukaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Naik ke permukaan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1903,40 +1218,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan naik ke permukaan secara tepat dalam rangkaian kedalaman menyelam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok naik ke permukaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat naik ke permukaan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok naik ke permukaan dalam kedalaman menyelam</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kedalaman menyelam yang menjadi perhatian di sini ialah naik ke permukaan</li>
+    <li>Keterampilan menyelesaikan soal "nilai berubah dari -4 menjadi 9" sampai memperoleh kunci naik 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah naik ke permukaan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (naik ke permukaan) diurai lebih dulu, sebab kekeliruan pada kedalaman menyelam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada naik ke permukaan: Ilustrasinya, perubahan dari −9 ke 4 ialah kenaikan 13.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks naik ke permukaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada naik ke permukaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan naik ke permukaan berjalan runtut: diawali kenaikan = 5 − (-4) = 9; diteruskan hasilnya positif menunjukkan kenaikan sebesar 9; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kedalaman menyelam yang memuat naik ke permukaan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada naik ke permukaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada naik ke permukaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada naik ke permukaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nilai berubah dari -4 menjadi 5. Pengerjaan: kenaikan = 5 − (-4) = 9; hasilnya positif menunjukkan kenaikan sebesar 9. Latihan: nilai berubah dari -4 menjadi 9. Kunci: naik 13. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kedalaman menyelam. Ruang subbab sebelumnya ("Kedalaman penyelam") dan subbab berikutnya ("Selisih kedalaman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas naik ke permukaan; kelanjutannya pada "Selisih kedalaman" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kedalaman penyelam" sebagai bekal masuk; tanpa bekal itu, naik ke permukaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih kedalaman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Kedalaman penyelam", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Selisih kedalaman". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1946,40 +1245,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih kedalaman secara tepat dalam rangkaian kedalaman menyelam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok selisih kedalaman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat selisih kedalaman secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih kedalaman dalam kedalaman menyelam</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kedalaman menyelam yang menjadi perhatian di sini ialah selisih kedalaman</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -8 menjadi 4" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti selisih kedalaman sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (selisih kedalaman) diurai lebih dulu, sebab kekeliruan pada kedalaman menyelam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada selisih kedalaman: Ilustrasinya, perubahan dari −9 ke 6 ialah kenaikan 15. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −6 m ke 2 m ialah kenaikan 8, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur selisih kedalaman diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi selisih kedalaman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur selisih kedalaman mengikuti alur pengerjaan contohnya sendiri: mula-mula perubahan = akhir dikurangi awal = 4 − (-5) = 9, bertanda positif karena keadaan naik; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus selisih kedalaman dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada selisih kedalaman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data selisih kedalaman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang selisih kedalaman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -5 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-5) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 4. Kunci: 12. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kedalaman menyelam. Ruang subbab sebelumnya ("Naik ke permukaan") dan subbab berikutnya ("Batas aman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada selisih kedalaman; pokok "Batas aman" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Naik ke permukaan" sebagai bekal masuk; tanpa bekal itu, selisih kedalaman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas aman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil selisih kedalaman sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Naik ke permukaan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Batas aman". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -1989,40 +1272,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas aman secara tepat dalam rangkaian kedalaman menyelam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa batas aman dengan tepat, sebagai bagian dari penguasaan kedalaman menyelam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas aman dalam kedalaman menyelam</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok kedalaman menyelam ditinjau khusus lewat batas aman</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +12" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas aman sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — batas aman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kedalaman menyelam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada batas aman: Ilustrasinya, perubahan dari −3 ke 5 ialah kenaikan 8. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −7 m ke 2 m ialah kenaikan 9. Keadaan itu dipakai untuk menunjukkan maksud batas aman secara khusus. Catatan pembeda subbab ini: perubahan dari −8 m ke 2 m ialah kenaikan 10; gambaran itu menegaskan sisi batas aman yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas aman diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas aman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk batas aman, langkah yang dilatih ialah: nilai akhir = -8 + 12 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas aman dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada batas aman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas aman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Andi di lapangan kampung menghadapi keadaan ini: suatu keadaan bernilai -8 m, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar batas aman terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kedalaman menyelam. Ruang subbab sebelumnya ("Selisih kedalaman") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada batas aman; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih kedalaman" sebagai bekal masuk; tanpa bekal itu, batas aman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas aman sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Selisih kedalaman" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2032,40 +1299,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian kedalaman menyelam. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kedalaman menyelam.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai kedalaman menyelam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam kedalaman menyelam</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kedalaman menyelam yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +8" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menulis kesimpulan) diurai lebih dulu, sebab kekeliruan pada kedalaman menyelam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, perubahan dari −6 ke 2 ialah kenaikan 8. Catatan pembeda subbab ini: perubahan dari −8 m ke 8 m ialah kenaikan 16; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -4 + 8 = 4; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kedalaman menyelam diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Andi di dapur rumah: suatu keadaan bernilai -6 m, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -6 + 10 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kedalaman menyelam. Ruang subbab sebelumnya ("Batas aman") dan subbab berikutnya ("penerapan Kedalaman penyelam pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Kedalaman penyelam pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas aman" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Kedalaman penyelam pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kedalaman menyelam dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Batas aman" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Kedalaman penyelam pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2075,43 +1326,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Kedalaman penyelam pada soal sehari-hari secara tepat dalam rangkaian kedalaman menyelam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Kedalaman penyelam pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Kedalaman penyelam pada soal sehari-hari sebagai bekal menguasai kedalaman menyelam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Kedalaman penyelam pada soal sehari-hari dalam kedalaman menyelam</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti kedalaman menyelam yang menjadi perhatian di sini ialah penerapan Kedalaman penyelam pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +9" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Kedalaman penyelam pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Kedalaman penyelam pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kedalaman menyelam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada penerapan Kedalaman penyelam pada soal sehari-hari: Ilustrasinya, perubahan dari −9 ke 5 ialah kenaikan 14. Catatan pembeda subbab ini: perubahan dari −6 m ke 8 m ialah kenaikan 14; gambaran itu menegaskan sisi penerapan Kedalaman penyelam pada soal sehari-hari yang tidak ditekankan subbab lain. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −6 m ke 5 m ialah kenaikan 11; keadaan tersebut menjadi ciri penerapan Kedalaman penyelam pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Kedalaman penyelam pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Kedalaman penyelam pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Kedalaman penyelam pada soal sehari-hari dapat dibaca dari contoh: pertama nilai akhir = -4 + 9 = 5; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kedalaman menyelam yang memuat penerapan Kedalaman penyelam pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada penerapan Kedalaman penyelam pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Kedalaman penyelam pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Kedalaman penyelam pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +9. Kunci: 3. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Putri di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -6 m, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -6 + 10 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Kedalaman penyelam pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kedalaman menyelam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Kedalaman penyelam pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Grafik naik dan turun".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Kedalaman penyelam pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kedalaman menyelam untuk dipakai pada bab berikutnya, "Grafik naik dan turun". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Grafik naik dan turun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Kedalaman penyelam pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Kedalaman penyelam pada soal sehari-hari ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 4 + 9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2120,7 +1354,7 @@
 <details>
 <summary><h2>Bab 9: Grafik naik dan turun</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui membaca grafik; Menandai nilai negatif; Selisih pada grafik; Menafsirkan arah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan grafik naik dan turun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui membaca grafik; Menandai nilai negatif; Selisih pada grafik; Menafsirkan arah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan grafik naik dan turun sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca grafik</h3></summary>
@@ -2128,40 +1362,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca grafik secara tepat dalam rangkaian grafik naik dan turun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca grafik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa membaca grafik dengan tepat, sebagai bagian dari penguasaan grafik naik dan turun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca grafik dalam grafik naik dan turun</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok grafik naik dan turun ditinjau khusus lewat membaca grafik</li>
+    <li>Keterampilan menyelesaikan soal "nilai berubah dari 3 menjadi -5" sampai memperoleh kunci -8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca grafik sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — membaca grafik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafik naik dan turun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penurunan dinyatakan sebagai perubahan negatif, yaitu nilai akhir dikurangi nilai awal yang hasilnya di bawah nol. Pada subbab ini tekanan diberikan pada membaca grafik: Ilustrasinya, perubahan dari −8 ke 6 ialah kenaikan 14.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca grafik diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca grafik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membaca grafik, langkah yang dilatih ialah: perubahan = -3 − 3 = -6; dilanjutkan tanda negatif menunjukkan penurunan sebesar 6; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca grafik dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada membaca grafik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca grafik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca grafik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nilai berubah dari 3 menjadi -3. Pengerjaan: perubahan = -3 − 3 = -6; tanda negatif menunjukkan penurunan sebesar 6. Latihan: nilai berubah dari 3 menjadi -5. Kunci: -8. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grafik naik dan turun. Ruang subbab berikutnya ("Menandai nilai negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca grafik; pokok "Menandai nilai negatif" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca grafik meletakkan bekal bagi seluruh rangkaian grafik naik dan turun. Ke depan, hasilnya diteruskan ke "Menandai nilai negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca grafik sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menandai nilai negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2171,40 +1389,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai nilai negatif secara tepat dalam rangkaian grafik naik dan turun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai nilai negatif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menandai nilai negatif sebagai bekal menguasai grafik naik dan turun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menandai nilai negatif dalam grafik naik dan turun</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti grafik naik dan turun yang menjadi perhatian di sini ialah menandai nilai negatif</li>
+    <li>Keterampilan menyelesaikan soal "nilai berubah dari 3 menjadi -11" sampai memperoleh kunci -14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai nilai negatif sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menandai nilai negatif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafik naik dan turun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bila nilai akhir berada di bawah nilai awal, perubahan tercatat negatif. Dalam subbab ini pengertian tersebut difokuskan pada menandai nilai negatif: Ilustrasinya, perubahan dari −4 ke 8 ialah kenaikan 12.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai nilai negatif diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai nilai negatif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menandai nilai negatif berjalan runtut: diawali perubahan = -9 − 3 = -12; diteruskan tanda negatif menunjukkan penurunan sebesar 12; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai nilai negatif dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menandai nilai negatif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai nilai negatif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai nilai negatif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nilai berubah dari 3 menjadi -9. Pengerjaan: perubahan = -9 − 3 = -12; tanda negatif menunjukkan penurunan sebesar 12. Latihan: nilai berubah dari 3 menjadi -11. Kunci: -14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini grafik naik dan turun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca grafik") dan subbab berikutnya ("Selisih pada grafik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menandai nilai negatif; kelanjutannya pada "Selisih pada grafik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca grafik" sebagai bekal masuk; tanpa bekal itu, menandai nilai negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih pada grafik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai nilai negatif sebagai bahan mentahnya.</p>
+  <p>Sesudah "Membaca grafik", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Selisih pada grafik". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2214,40 +1416,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih pada grafik secara tepat dalam rangkaian grafik naik dan turun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai selisih pada grafik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa selisih pada grafik dengan tepat, sebagai bagian dari penguasaan grafik naik dan turun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih pada grafik dalam grafik naik dan turun</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti grafik naik dan turun yang menjadi perhatian di sini ialah selisih pada grafik</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -9 menjadi 9" sampai memperoleh kunci 18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti selisih pada grafik sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — selisih pada grafik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafik naik dan turun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bila nilai akhir berada di bawah nilai awal, perubahan tercatat negatif. Pada subbab ini tekanan diberikan pada selisih pada grafik: Ilustrasinya, perubahan dari −9 ke 6 ialah kenaikan 15. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −5 ke 3 ialah kenaikan 8, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur selisih pada grafik diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi selisih pada grafik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan selisih pada grafik berjalan runtut: diawali perubahan = akhir dikurangi awal = 9 − (-6) = 15, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus selisih pada grafik dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada selisih pada grafik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data selisih pada grafik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang selisih pada grafik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -6 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-6) = 15, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 9. Kunci: 18. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Tuti: keadaan berubah dari -8 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-8) = 11, bertanda positif karena keadaan naik. Keadaan tambahan ini memperlihatkan bahwa selisih pada grafik bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grafik naik dan turun. Ruang subbab sebelumnya ("Menandai nilai negatif") dan subbab berikutnya ("Menafsirkan arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas selisih pada grafik; kelanjutannya pada "Menafsirkan arah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai nilai negatif" sebagai bekal masuk; tanpa bekal itu, selisih pada grafik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil selisih pada grafik sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Menandai nilai negatif" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menafsirkan arah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2257,40 +1443,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan arah secara tepat dalam rangkaian grafik naik dan turun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menafsirkan arah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menafsirkan arah secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan arah dalam grafik naik dan turun</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok grafik naik dan turun ditinjau khusus lewat menafsirkan arah</li>
+    <li>Keterampilan menyelesaikan soal "nilai berubah dari 4 menjadi -10" sampai memperoleh kunci -14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menafsirkan arah dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menafsirkan arah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafik naik dan turun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penurunan dinyatakan sebagai perubahan negatif, yaitu nilai akhir dikurangi nilai awal yang hasilnya di bawah nol. Tekanan subbab ini ada pada menafsirkan arah: Ilustrasinya, perubahan dari −5 ke 2 ialah kenaikan 7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menafsirkan arah bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menafsirkan arah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menafsirkan arah, langkah yang dilatih ialah: perubahan = -8 − 4 = -12; dilanjutkan tanda negatif menunjukkan penurunan sebesar 12; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grafik naik dan turun diambil kasus yang memuat menafsirkan arah, lalu menafsirkan arah dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menafsirkan arah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menafsirkan arah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nilai berubah dari 4 menjadi -8. Pengerjaan: perubahan = -8 − 4 = -12; tanda negatif menunjukkan penurunan sebesar 12. Latihan: nilai berubah dari 4 menjadi -10. Kunci: -14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grafik naik dan turun. Ruang subbab sebelumnya ("Selisih pada grafik") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menafsirkan arah; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih pada grafik" sebagai bekal masuk; tanpa bekal itu, menafsirkan arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan grafik naik dan turun dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Selisih pada grafik", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2300,40 +1470,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian grafik naik dan turun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam grafik naik dan turun</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama grafik naik dan turun dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "nilai berubah dari 5 menjadi -7" sampai memperoleh kunci -12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grafik naik dan turun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bila nilai akhir berada di bawah nilai awal, perubahan tercatat negatif. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, perubahan dari −4 ke 4 ialah kenaikan 8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: perubahan = -5 − 5 = -10; dilanjutkan tanda negatif menunjukkan penurunan sebesar 10; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nilai berubah dari 5 menjadi -5. Pengerjaan: perubahan = -5 − 5 = -10; tanda negatif menunjukkan penurunan sebesar 10. Latihan: nilai berubah dari 5 menjadi -7. Kunci: -12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini grafik naik dan turun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menafsirkan arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Perubahan dan selisih".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan arah" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grafik naik dan turun untuk dipakai pada bab berikutnya, "Perubahan dan selisih". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Menafsirkan arah", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perubahan dan selisih". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2342,7 +1496,7 @@
 <details>
 <summary><h2>Bab 10: Perubahan dan selisih</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui perubahan naik; Perubahan turun; Selisih sebagai jarak; Tanda pada perubahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perubahan dan selisih sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui perubahan naik; Perubahan turun; Selisih sebagai jarak; Tanda pada perubahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perubahan dan selisih sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Perubahan naik</h3></summary>
@@ -2350,43 +1504,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perubahan naik secara tepat dalam rangkaian perubahan dan selisih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perubahan naik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu perubahan naik sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perubahan naik dalam perubahan dan selisih</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti perubahan dan selisih yang menjadi perhatian di sini ialah perubahan naik</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -11 menjadi 4" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perubahan naik sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — perubahan naik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perubahan dan selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Perubahan dihitung dari akhir dikurangi awal; tandanya menunjukkan arah perubahan. Dalam subbab ini pengertian tersebut difokuskan pada perubahan naik: Ilustrasinya, perubahan dari −4 ke 4 ialah kenaikan 8. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −6 ke 2 ialah kenaikan 8; keadaan tersebut menjadi ciri perubahan naik pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perubahan naik diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perubahan naik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada perubahan naik dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 4 − (-8) = 12, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perubahan naik dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada perubahan naik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perubahan naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perubahan naik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -8 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-8) = 12, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 4. Kunci: 15. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perubahan dan selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Perubahan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas perubahan naik; kelanjutannya pada "Perubahan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perubahan naik meletakkan bekal bagi seluruh rangkaian perubahan dan selisih. Ke depan, hasilnya diteruskan ke "Perubahan turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perubahan naik sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Perubahan turun". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perubahan naik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perubahan dan selisih. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab perubahan naik adalah menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2396,40 +1533,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perubahan turun secara tepat dalam rangkaian perubahan dan selisih. Pada akhir subbab, pembaca sanggup membedakan perubahan turun dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perubahan dan selisih.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil perubahan turun tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perubahan turun dalam perubahan dan selisih</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama perubahan dan selisih dibedah dari sisi perubahan turun</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -9 menjadi 3" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perubahan turun dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — perubahan turun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perubahan dan selisih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Selisih dua keadaan bertanda adalah perubahan dari keadaan awal ke keadaan akhir, lengkap dengan arahnya. Tekanan subbab ini ada pada perubahan turun: Ilustrasinya, perubahan dari −7 ke 2 ialah kenaikan 9. Satu gambaran yang hanya dibahas di sini: perubahan dari −7 ke 2 ialah kenaikan 9. Dari gambaran itu pembaca melihat wujud nyata perubahan turun dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perubahan turun bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perubahan turun dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada perubahan turun dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 3 − (-6) = 9, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perubahan dan selisih diambil kasus yang memuat perubahan turun, lalu perubahan turun dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perubahan turun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perubahan turun harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -6 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-6) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 3. Kunci: 12. Angka 6 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bagas di kelas seusai pelajaran menghadapi keadaan ini: keadaan berubah dari -3 menjadi 8; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 8 − (-3) = 11, bertanda positif karena keadaan naik. Keadaan keseharian semacam itu sengaja dipilih agar perubahan turun terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perubahan dan selisih. Ruang subbab sebelumnya ("Perubahan naik") dan subbab berikutnya ("Selisih sebagai jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya perubahan turun. Materi "Selisih sebagai jarak" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perubahan naik" sebagai bekal masuk; tanpa bekal itu, perubahan turun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih sebagai jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perubahan dan selisih dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Perubahan naik", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Selisih sebagai jarak". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2439,40 +1560,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih sebagai jarak secara tepat dalam rangkaian perubahan dan selisih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil selisih sebagai jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa selisih sebagai jarak dengan tepat, sebagai bagian dari penguasaan perubahan dan selisih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih sebagai jarak dalam perubahan dan selisih</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama perubahan dan selisih dibedah dari sisi selisih sebagai jarak</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -6 menjadi 5" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti selisih sebagai jarak sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — selisih sebagai jarak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perubahan dan selisih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami selisih sebagai jarak, pengertian pokok perubahan dan selisih perlu ditegaskan lebih dulu. Perubahan dihitung dari akhir dikurangi awal; tandanya menunjukkan arah perubahan. Ilustrasinya, perubahan dari −3 ke 6 ialah kenaikan 9. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −8 ke 5 ialah kenaikan 13. Keadaan itu dipakai untuk menunjukkan maksud selisih sebagai jarak secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur selisih sebagai jarak diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi selisih sebagai jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan selisih sebagai jarak berjalan runtut: diawali perubahan = akhir dikurangi awal = 5 − (-3) = 8, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus selisih sebagai jarak dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada selisih sebagai jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data selisih sebagai jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang selisih sebagai jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -3 menjadi 5; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 5 − (-3) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 5. Kunci: 11. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Eko di dapur rumah menghadapi keadaan ini: keadaan berubah dari -3 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-3) = 12, bertanda positif karena keadaan naik. Keadaan keseharian semacam itu sengaja dipilih agar selisih sebagai jarak terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perubahan dan selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perubahan turun") dan subbab berikutnya ("Tanda pada perubahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas selisih sebagai jarak; kelanjutannya pada "Tanda pada perubahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perubahan turun" sebagai bekal masuk; tanpa bekal itu, selisih sebagai jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanda pada perubahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil selisih sebagai jarak sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Perubahan turun" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Tanda pada perubahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2482,40 +1587,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda pada perubahan secara tepat dalam rangkaian perubahan dan selisih. Pada akhir subbab, pembaca sanggup membedakan tanda pada perubahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perubahan dan selisih.</p>
-
+  <p>Pembaca diharapkan bisa tanda pada perubahan dengan tepat, sebagai bagian dari penguasaan perubahan dan selisih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tanda pada perubahan dalam perubahan dan selisih</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok perubahan dan selisih ditinjau khusus lewat tanda pada perubahan</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -8 menjadi 3" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanda pada perubahan dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (tanda pada perubahan) diurai lebih dulu, sebab kekeliruan pada perubahan dan selisih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami tanda pada perubahan, pengertian pokok perubahan dan selisih perlu ditegaskan lebih dulu. Perubahan dihitung dari akhir dikurangi awal; tandanya menunjukkan arah perubahan. Ilustrasinya, perubahan dari −8 ke 7 ialah kenaikan 15. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −4 ke 5 ialah kenaikan 9, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanda pada perubahan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanda pada perubahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada tanda pada perubahan dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perubahan dan selisih diambil kasus yang memuat tanda pada perubahan, lalu tanda pada perubahan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanda pada perubahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanda pada perubahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -5 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 3. Kunci: 11. Angka 5 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Fajar di taman dekat rumah: keadaan berubah dari -6 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-6) = 10, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang tanda pada perubahan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perubahan dan selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selisih sebagai jarak") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas tanda pada perubahan; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih sebagai jarak" sebagai bekal masuk; tanpa bekal itu, tanda pada perubahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perubahan dan selisih dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Selisih sebagai jarak", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2525,40 +1614,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian perubahan dan selisih. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perubahan dan selisih.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan perubahan dan selisih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam perubahan dan selisih</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama perubahan dan selisih dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -6 menjadi 6" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perubahan dan selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Perubahan dihitung dari akhir dikurangi awal; tandanya menunjukkan arah perubahan. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, perubahan dari −6 ke 5 ialah kenaikan 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali perubahan = akhir dikurangi awal = 6 − (-3) = 9, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perubahan dan selisih yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -3 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-3) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 6. Kunci: 12. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perubahan dan selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tanda pada perubahan") dan subbab berikutnya ("penerapan Perubahan naik pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Perubahan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda pada perubahan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Perubahan naik pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Tanda pada perubahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Perubahan naik pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2568,43 +1641,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Perubahan naik pada soal sehari-hari secara tepat dalam rangkaian perubahan dan selisih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Perubahan naik pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Perubahan naik pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan perubahan dan selisih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Perubahan naik pada soal sehari-hari dalam perubahan dan selisih</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok perubahan dan selisih ditinjau khusus lewat penerapan Perubahan naik pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -7 menjadi 5" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Perubahan naik pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Perubahan naik pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perubahan dan selisih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Perubahan naik pada soal sehari-hari, pengertian pokok perubahan dan selisih perlu ditegaskan lebih dulu. Selisih dua keadaan bertanda adalah perubahan dari keadaan awal ke keadaan akhir, lengkap dengan arahnya. Ilustrasinya, perubahan dari −8 ke 2 ialah kenaikan 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Perubahan naik pada soal sehari-hari bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Perubahan naik pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Perubahan naik pada soal sehari-hari berjalan runtut: diawali perubahan = akhir dikurangi awal = 5 − (-4) = 9, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perubahan dan selisih diambil kasus yang memuat penerapan Perubahan naik pada soal sehari-hari, lalu penerapan Perubahan naik pada soal sehari-hari dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Perubahan naik pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Perubahan naik pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -4 menjadi 5; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 5 − (-4) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -7 menjadi 5. Kunci: 12. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perubahan dan selisih. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Perubahan naik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Perubahan naik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Perubahan naik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Perubahan naik pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Perubahan naik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perubahan dan selisih dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Perubahan naik". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Perubahan naik pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Perubahan naik pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Perubahan naik pada soal sehari-hari karena menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2614,40 +1670,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Perubahan naik secara tepat dalam rangkaian perubahan dan selisih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Perubahan naik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Perubahan naik dengan tepat, sebagai bagian dari penguasaan perubahan dan selisih.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Perubahan naik dalam perubahan dan selisih</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok perubahan dan selisih ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Perubahan naik</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -12 menjadi 4" sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Perubahan naik dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Perubahan naik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perubahan dan selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Selisih dua keadaan bertanda adalah perubahan dari keadaan awal ke keadaan akhir, lengkap dengan arahnya. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Perubahan naik: Ilustrasinya, perubahan dari −6 ke 8 ialah kenaikan 14.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Perubahan naik bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Perubahan naik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Perubahan naik berjalan runtut: diawali perubahan = akhir dikurangi awal = 4 − (-9) = 13, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perubahan dan selisih diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Perubahan naik, lalu pemeriksaan hasil pekerjaan tentang Perubahan naik dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Perubahan naik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Perubahan naik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -9 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-9) = 13, bertanda positif karena keadaan naik. Latihan: perubahan dari -12 menjadi 4. Kunci: 16. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perubahan dan selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Perubahan naik pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Perubahan naik; sambungan materinya diteruskan pada bab berikutnya, "Operasi pada konteks negatif".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Perubahan naik pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Perubahan naik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perubahan dan selisih untuk dipakai pada bab berikutnya, "Operasi pada konteks negatif". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perubahan dan selisih dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "penerapan Perubahan naik pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Operasi pada konteks negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2656,7 +1696,7 @@
 <details>
 <summary><h2>Bab 11: Operasi pada konteks negatif</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menambah nilai negatif; Mengurangi nilai negatif; Mengalikan; Membagi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi pada konteks negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menambah nilai negatif; Mengurangi nilai negatif; Mengalikan; Membagi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi pada konteks negatif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menambah nilai negatif</h3></summary>
@@ -2664,40 +1704,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah nilai negatif secara tepat dalam rangkaian operasi pada konteks negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menambah nilai negatif dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menambah nilai negatif tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menambah nilai negatif dalam operasi pada konteks negatif</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok operasi pada konteks negatif ditinjau khusus lewat menambah nilai negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung -11 + 7" sampai memperoleh kunci -4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menambah nilai negatif, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menambah nilai negatif) diurai lebih dulu, sebab kekeliruan pada operasi pada konteks negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada menambah nilai negatif: Ilustrasinya, perubahan dari −8 ke 4 ialah kenaikan 12.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menambah nilai negatif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menambah nilai negatif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menambah nilai negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula kedua tanda berbeda, cari selisih nilai mutlaknya 8 − 7 = 1; sesudah itu tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -1; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang operasi pada konteks negatif yang memuat menambah nilai negatif: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menambah nilai negatif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menambah nilai negatif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menambah nilai negatif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung -8 + 7. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 8 − 7 = 1; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -1. Latihan: hitung -11 + 7. Kunci: -4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam operasi pada konteks negatif. Ruang subbab berikutnya ("Mengurangi nilai negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menambah nilai negatif. Materi "Mengurangi nilai negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menambah nilai negatif meletakkan bekal bagi seluruh rangkaian operasi pada konteks negatif. Ke depan, hasilnya diteruskan ke "Mengurangi nilai negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Mengurangi nilai negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2707,43 +1731,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurangi nilai negatif secara tepat dalam rangkaian operasi pada konteks negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengurangi nilai negatif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengurangi nilai negatif tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurangi nilai negatif dalam operasi pada konteks negatif</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama operasi pada konteks negatif dibedah dari sisi mengurangi nilai negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung 11 − (-6)" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurangi nilai negatif dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — mengurangi nilai negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam operasi pada konteks negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada mengurangi nilai negatif: Ilustrasinya, perubahan dari −8 ke 3 ialah kenaikan 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurangi nilai negatif bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurangi nilai negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk mengurangi nilai negatif, langkah yang dilatih ialah: mengurangi -6 diganti menambah lawannya, menjadi 9 + 6 = 15; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi operasi pada konteks negatif diambil kasus yang memuat mengurangi nilai negatif, lalu mengurangi nilai negatif dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurangi nilai negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurangi nilai negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 9 − (-6). Pengerjaan: mengurangi -6 diganti menambah lawannya, menjadi 9 + 6 = 15. Latihan: hitung 11 − (-6). Kunci: 17. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini operasi pada konteks negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menambah nilai negatif") dan subbab berikutnya ("Mengalikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengurangi nilai negatif; pokok "Mengalikan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah nilai negatif" sebagai bekal masuk; tanpa bekal itu, mengurangi nilai negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengalikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan operasi pada konteks negatif dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menambah nilai negatif" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengalikan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurangi nilai negatif, kekeliruan khas pembaca adalah tertukar antara mengurangi nilai negatif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengurangi nilai negatif ialah menghitung 5 − (−2) sebagai 5 − 2, padahal mengurangi negatif berarti menambah lawan. Obatnya, pengerjaan 9 + 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2753,43 +1760,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengalikan secara tepat dalam rangkaian operasi pada konteks negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengalikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengalikan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengalikan dalam operasi pada konteks negatif</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok operasi pada konteks negatif ditinjau khusus lewat mengalikan</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−4)×5" sampai memperoleh kunci −20</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengalikan, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — mengalikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di operasi pada konteks negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada mengalikan: Ilustrasinya, perubahan dari −6 ke 4 ialah kenaikan 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengalikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengalikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan mengalikan berjalan runtut: diawali tanda kedua faktor pada -3×5 berbeda, hasilnya negatif: −15; diteruskan tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 15; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang operasi pada konteks negatif yang memuat mengalikan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada mengalikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengalikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengalikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung -3×5 dan (−3)×(−5). Pengerjaan: tanda kedua faktor pada -3×5 berbeda, hasilnya negatif: −15; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 15. Latihan: hitung (−4)×5. Kunci: −20. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini operasi pada konteks negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengurangi nilai negatif") dan subbab berikutnya ("Membagi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengalikan. Materi "Membagi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurangi nilai negatif" sebagai bekal masuk; tanpa bekal itu, mengalikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membagi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Mengurangi nilai negatif", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membagi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengalikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengalikan ialah mengira negatif kali negatif hasilnya negatif, meniru aturan penjumlahan tanda sama. Obatnya, pengerjaan 3×5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2799,43 +1789,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi secara tepat dalam rangkaian operasi pada konteks negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membagi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu membagi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi dalam operasi pada konteks negatif</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok operasi pada konteks negatif ditinjau khusus lewat membagi</li>
+    <li>Keterampilan menyelesaikan soal "hitung −25÷5" sampai memperoleh kunci −5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membagi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membagi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di operasi pada konteks negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami membagi, pengertian pokok operasi pada konteks negatif perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −8 ke 3 ialah kenaikan 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membagi diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membagi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membagi dapat dibaca dari contoh: pertama 20÷5 = 4; berikutnya karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membagi dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada membagi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membagi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membagi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung −20÷5 dan 20÷(−5). Pengerjaan: 20÷5 = 4; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4. Latihan: hitung −25÷5. Kunci: −5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam operasi pada konteks negatif. Ruang subbab sebelumnya ("Mengalikan") dan subbab berikutnya ("Memilih operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membagi; kelanjutannya pada "Memilih operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengalikan" sebagai bekal masuk; tanpa bekal itu, membagi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membagi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Mengalikan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih operasi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membagi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam operasi pada konteks negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab membagi adalah membagi tanpa memeriksa tanda, sehingga hasil bagi bertanda keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 20÷5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2845,43 +1818,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih operasi secara tepat dalam rangkaian operasi pada konteks negatif. Pada akhir subbab, pembaca sanggup membedakan memilih operasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam operasi pada konteks negatif.</p>
-
+  <p>Pembaca diharapkan bisa memilih operasi dengan tepat, sebagai bagian dari penguasaan operasi pada konteks negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih operasi dalam operasi pada konteks negatif</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok operasi pada konteks negatif ditinjau khusus lewat memilih operasi</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -11 berubah sebesar +11" sampai memperoleh kunci 0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih operasi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (memilih operasi) diurai lebih dulu, sebab kekeliruan pada operasi pada konteks negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada memilih operasi: Ilustrasinya, perubahan dari −9 ke 8 ialah kenaikan 17. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −5 ke 6 ialah kenaikan 11. Keadaan itu dipakai untuk menunjukkan maksud memilih operasi secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memilih operasi berjalan runtut: diawali nilai akhir = -9 + 11 = 2; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang operasi pada konteks negatif yang memuat memilih operasi: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada memilih operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih operasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -9 + 11 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +11. Kunci: 0. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam operasi pada konteks negatif. Ruang subbab sebelumnya ("Membagi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memilih operasi; sambungan materinya diteruskan pada bab berikutnya, "Rata-rata dengan nilai negatif".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi" sebagai bekal masuk; tanpa bekal itu, memilih operasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal operasi pada konteks negatif untuk dipakai pada bab berikutnya, "Rata-rata dengan nilai negatif". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membagi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Rata-rata dengan nilai negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada memilih operasi ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 9 + 11 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2890,7 +1846,7 @@
 <details>
 <summary><h2>Bab 12: Rata-rata dengan nilai negatif</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menjumlah data; Banyak data; Menghitung rata-rata; Tanda hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rata-rata dengan nilai negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menjumlah data; Banyak data; Menghitung rata-rata; Tanda hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rata-rata dengan nilai negatif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah data</h3></summary>
@@ -2898,43 +1854,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah data secara tepat dalam rangkaian rata-rata dengan nilai negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjumlah data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menjumlah data tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah data dalam rata-rata dengan nilai negatif</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama rata-rata dengan nilai negatif dibedah dari sisi menjumlah data</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -8, 4, -3, 5" sampai memperoleh kunci -0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah data dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menjumlah data) diurai lebih dulu, sebab kekeliruan pada rata-rata dengan nilai negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rata-rata data bertanda diperoleh dengan menjumlahkan seluruh data lalu membaginya dengan banyak data. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah data: Ilustrasinya, data −9, 4, −6 berjumlah -11 sebelum dibagi banyak data. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: data −4, 5, −5 berjumlah -4 sebelum dibagi banyak data, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah data bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menjumlah data berjalan runtut: diawali jumlah data = 0; diteruskan banyak data 4, jadi rata-ratanya 0÷4 = 0; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rata-rata dengan nilai negatif diambil kasus yang memuat menjumlah data, lalu menjumlah data dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -6, 4, -3, 5. Pengerjaan: jumlah data = 0; banyak data 4, jadi rata-ratanya 0÷4 = 0. Latihan: rata-rata data -8, 4, -3, 5. Kunci: -0.5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam rata-rata dengan nilai negatif. Ruang subbab berikutnya ("Banyak data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjumlah data; pokok "Banyak data" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menjumlah data meletakkan bekal bagi seluruh rangkaian rata-rata dengan nilai negatif. Ke depan, hasilnya diteruskan ke "Banyak data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan rata-rata dengan nilai negatif dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Banyak data". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah data, kekeliruan khas pembaca adalah tertukar antara menjumlah data dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menjumlah data ialah membagi jumlah data dengan banyak data yang salah hitung, misalnya melewatkan nilai nol. Karena itu hasil pengerjaan 0÷4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2944,40 +1883,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan banyak data secara tepat dalam rangkaian rata-rata dengan nilai negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok banyak data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil banyak data tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok banyak data dalam rata-rata dengan nilai negatif</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama rata-rata dengan nilai negatif dibedah dari sisi banyak data</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -6, 7, -4, 12" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: banyak data dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — banyak data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rata-rata dengan nilai negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah data bertanda bisa positif, negatif, atau nol, dan rata-rata mengikuti tanda jumlahnya. Dalam subbab ini pengertian tersebut difokuskan pada banyak data: Ilustrasinya, data −9, 4, −3 berjumlah -8 sebelum dibagi banyak data. Catatan pembeda subbab ini: data −7, 7, −3 berjumlah -3 sebelum dibagi banyak data; gambaran itu menegaskan sisi banyak data yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada banyak data bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal banyak data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan banyak data berjalan runtut: diawali jumlah data = 11; diteruskan banyak data 4, jadi rata-ratanya 11÷4 = 2.75; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rata-rata dengan nilai negatif diambil kasus yang memuat banyak data, lalu banyak data dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data banyak data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga banyak data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -4, 7, -4, 12. Pengerjaan: jumlah data = 11; banyak data 4, jadi rata-ratanya 11÷4 = 2.75. Latihan: rata-rata data -6, 7, -4, 12. Kunci: 2.25. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rata-rata dengan nilai negatif. Ruang subbab sebelumnya ("Menjumlah data") dan subbab berikutnya ("Menghitung rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada banyak data; pokok "Menghitung rata-rata" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah data" sebagai bekal masuk; tanpa bekal itu, banyak data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan rata-rata dengan nilai negatif dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menjumlah data", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menghitung rata-rata". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -2987,43 +1910,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung rata-rata secara tepat dalam rangkaian rata-rata dengan nilai negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung rata-rata sebagai bekal menguasai rata-rata dengan nilai negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung rata-rata dalam rata-rata dengan nilai negatif</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok rata-rata dengan nilai negatif ditinjau khusus lewat menghitung rata-rata</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -11, 5, -3, 12" sampai memperoleh kunci 0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung rata-rata dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menghitung rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rata-rata dengan nilai negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rata-rata data bertanda diperoleh dengan menjumlahkan seluruh data lalu membaginya dengan banyak data. Pada subbab ini tekanan diberikan pada menghitung rata-rata: Ilustrasinya, data −5, 6, −5 berjumlah -4 sebelum dibagi banyak data.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung rata-rata bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menghitung rata-rata, langkah yang dilatih ialah: jumlah data = 5; dilanjutkan banyak data 4, jadi rata-ratanya 5÷4 = 1.25; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rata-rata dengan nilai negatif diambil kasus yang memuat menghitung rata-rata, lalu menghitung rata-rata dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -9, 5, -3, 12. Pengerjaan: jumlah data = 5; banyak data 4, jadi rata-ratanya 5÷4 = 1.25. Latihan: rata-rata data -11, 5, -3, 12. Kunci: 0.75. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rata-rata dengan nilai negatif. Ruang subbab sebelumnya ("Banyak data") dan subbab berikutnya ("Tanda hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung rata-rata; kelanjutannya pada "Tanda hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Banyak data" sebagai bekal masuk; tanpa bekal itu, menghitung rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanda hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan rata-rata dengan nilai negatif dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Banyak data" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Tanda hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung rata-rata, kekeliruan khas pembaca adalah tertukar antara menghitung rata-rata dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menghitung rata-rata ialah membagi jumlah data dengan banyak data yang salah hitung, misalnya melewatkan nilai nol. Obatnya, pengerjaan 5÷4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3033,43 +1939,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda hasil secara tepat dalam rangkaian rata-rata dengan nilai negatif. Pada akhir subbab, pembaca sanggup membedakan tanda hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rata-rata dengan nilai negatif.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat tanda hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tanda hasil dalam rata-rata dengan nilai negatif</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti rata-rata dengan nilai negatif yang menjadi perhatian di sini ialah tanda hasil</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -6, 5, -4, 10" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tanda hasil sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — tanda hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rata-rata dengan nilai negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Jumlah data bertanda bisa positif, negatif, atau nol, dan rata-rata mengikuti tanda jumlahnya. Tekanan subbab ini ada pada tanda hasil: Ilustrasinya, data −5, 3, −6 berjumlah -8 sebelum dibagi banyak data.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tanda hasil diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tanda hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada tanda hasil dapat dibaca dari contoh: pertama jumlah data = 7; berikutnya banyak data 4, jadi rata-ratanya 7÷4 = 1.75; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tanda hasil dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada tanda hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tanda hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tanda hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -4, 5, -4, 10. Pengerjaan: jumlah data = 7; banyak data 4, jadi rata-ratanya 7÷4 = 1.75. Latihan: rata-rata data -6, 5, -4, 10. Kunci: 1.25. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini rata-rata dengan nilai negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung rata-rata") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya tanda hasil. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung rata-rata" sebagai bekal masuk; tanpa bekal itu, tanda hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tanda hasil sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menghitung rata-rata", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tanda hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rata-rata dengan nilai negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada tanda hasil ialah membagi jumlah data dengan banyak data yang salah hitung, misalnya melewatkan nilai nol. Obatnya, pengerjaan 7÷4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3079,40 +1968,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian rata-rata dengan nilai negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa hasil dengan tepat, sebagai bagian dari penguasaan rata-rata dengan nilai negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam rata-rata dengan nilai negatif</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama rata-rata dengan nilai negatif dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -6, 2, -2, 6" sampai memperoleh kunci 0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada rata-rata dengan nilai negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rata-rata data bertanda diperoleh dengan menjumlahkan seluruh data lalu membaginya dengan banyak data. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, data −6, 2, −3 berjumlah -7 sebelum dibagi banyak data.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula jumlah data = 2; sesudah itu banyak data 4, jadi rata-ratanya 2÷4 = 0.5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -4, 2, -2, 6. Pengerjaan: jumlah data = 2; banyak data 4, jadi rata-ratanya 2÷4 = 0.5. Latihan: rata-rata data -6, 2, -2, 6. Kunci: 0. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rata-rata dengan nilai negatif. Ruang subbab sebelumnya ("Tanda hasil") dan subbab berikutnya ("penerapan Menjumlah data pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "penerapan Menjumlah data pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menjumlah data pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Tanda hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Menjumlah data pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3122,43 +1995,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menjumlah data pada soal sehari-hari secara tepat dalam rangkaian rata-rata dengan nilai negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menjumlah data pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menjumlah data pada soal sehari-hari sebagai bekal menguasai rata-rata dengan nilai negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menjumlah data pada soal sehari-hari dalam rata-rata dengan nilai negatif</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti rata-rata dengan nilai negatif yang menjadi perhatian di sini ialah penerapan Menjumlah data pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -11, 6, -6, 8" sampai memperoleh kunci -0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menjumlah data pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (penerapan Menjumlah data pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada rata-rata dengan nilai negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rata-rata data bertanda diperoleh dengan menjumlahkan seluruh data lalu membaginya dengan banyak data. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menjumlah data pada soal sehari-hari: Ilustrasinya, data −7, 5, −3 berjumlah -5 sebelum dibagi banyak data.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menjumlah data pada soal sehari-hari diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menjumlah data pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Menjumlah data pada soal sehari-hari berjalan runtut: diawali jumlah data = -1; diteruskan banyak data 4, jadi rata-ratanya -1÷4 = -0.25; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menjumlah data pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada penerapan Menjumlah data pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menjumlah data pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menjumlah data pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -9, 6, -6, 8. Pengerjaan: jumlah data = -1; banyak data 4, jadi rata-ratanya -1÷4 = -0.25. Latihan: rata-rata data -11, 6, -6, 8. Kunci: -0.75. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini rata-rata dengan nilai negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menjumlah data pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan dua situasi".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Menjumlah data pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rata-rata dengan nilai negatif untuk dipakai pada bab berikutnya, "Membandingkan dua situasi". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menjumlah data pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan dua situasi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menjumlah data pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rata-rata dengan nilai negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menjumlah data pada soal sehari-hari karena membagi jumlah data dengan banyak data yang salah hitung, misalnya melewatkan nilai nol. Pada pengerjaan 1÷4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3167,7 +2023,7 @@
 <details>
 <summary><h2>Bab 13: Membandingkan dua situasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lebih dingin; Lebih dalam; Lebih berutang; Memeriksa dengan garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua situasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lebih dingin; Lebih dalam; Lebih berutang; Memeriksa dengan garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua situasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Lebih dingin</h3></summary>
@@ -3175,43 +2031,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lebih dingin secara tepat dalam rangkaian membandingkan dua situasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lebih dingin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa lebih dingin dengan tepat, sebagai bagian dari penguasaan membandingkan dua situasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lebih dingin dalam membandingkan dua situasi</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama membandingkan dua situasi dibedah dari sisi lebih dingin</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -14 dan -6" sampai memperoleh kunci -6 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lebih dingin, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — lebih dingin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua situasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami lebih dingin, pengertian pokok membandingkan dua situasi perlu ditegaskan lebih dulu. Suhu −7 lebih dingin daripada −2 walaupun 7 lebih besar daripada 2. Ilustrasinya, −8 lebih kecil daripada −4 sebab letaknya lebih ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lebih dingin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lebih dingin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk lebih dingin, langkah yang dilatih ialah: pada garis bilangan -6 lebih ke kanan daripada -12, jadi -6 lebih besar walaupun angka 12 lebih besar daripada 6; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua situasi yang memuat lebih dingin: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada lebih dingin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lebih dingin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lebih dingin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dua keadaan tercatat -12 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -12, jadi -6 lebih besar walaupun angka 12 lebih besar daripada 6. Latihan: bandingkan -14 dan -6. Kunci: -6 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dua situasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lebih dalam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas lebih dingin; kelanjutannya pada "Lebih dalam" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lebih dingin meletakkan bekal bagi seluruh rangkaian membandingkan dua situasi. Ke depan, hasilnya diteruskan ke "Lebih dalam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Lebih dalam". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lebih dingin ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada lebih dingin ialah menyatakan −2 derajat lebih dingin daripada −9 derajat karena 2 lebih kecil. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3221,40 +2060,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lebih dalam secara tepat dalam rangkaian membandingkan dua situasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lebih dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil lebih dalam tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lebih dalam dalam membandingkan dua situasi</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok membandingkan dua situasi ditinjau khusus lewat lebih dalam</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -12 dan -6" sampai memperoleh kunci -6 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lebih dalam, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (lebih dalam) diurai lebih dulu, sebab kekeliruan pada membandingkan dua situasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membandingkan keadaan bertanda berarti memutuskan mana yang lebih besar pada garis bilangan, bukan dari besar angkanya semata. Pada subbab ini tekanan diberikan pada lebih dalam: Ilustrasinya, −8 lebih kecil daripada −3 sebab letaknya lebih ke kiri. Pembeda nyatanya terletak pada keadaan berikut: −10 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Keadaan itu dipakai untuk menunjukkan maksud lebih dalam secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lebih dalam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lebih dalam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur lebih dalam mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua situasi yang memuat lebih dalam: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada lebih dalam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lebih dalam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lebih dalam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dua keadaan tercatat -10 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6. Latihan: bandingkan -12 dan -6. Kunci: -6 lebih besar. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Andi di halaman sekolah: dua keadaan tercatat -12 dan -2; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -2 lebih ke kanan daripada -12, jadi -2 lebih besar walaupun angka 12 lebih besar daripada 2. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang lebih dalam tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua situasi. Ruang subbab sebelumnya ("Lebih dingin") dan subbab berikutnya ("Lebih berutang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada lebih dalam; pokok "Lebih berutang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lebih dingin" sebagai bekal masuk; tanpa bekal itu, lebih dalam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lebih berutang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Lebih dingin" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Lebih berutang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3264,40 +2087,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lebih berutang secara tepat dalam rangkaian membandingkan dua situasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lebih berutang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat lebih berutang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lebih berutang dalam membandingkan dua situasi</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok membandingkan dua situasi ditinjau khusus lewat lebih berutang</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -12 dan -2" sampai memperoleh kunci -2 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lebih berutang sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (lebih berutang) diurai lebih dulu, sebab kekeliruan pada membandingkan dua situasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Suhu −7 lebih dingin daripada −2 walaupun 7 lebih besar daripada 2. Pada subbab ini tekanan diberikan pada lebih berutang: Ilustrasinya, −5 lebih kecil daripada −5 sebab letaknya lebih ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lebih berutang diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lebih berutang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk lebih berutang, langkah yang dilatih ialah: pada garis bilangan -2 lebih ke kanan daripada -10, jadi -2 lebih besar walaupun angka 10 lebih besar daripada 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lebih berutang dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada lebih berutang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lebih berutang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lebih berutang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: dua keadaan tercatat -10 dan -2; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -2 lebih ke kanan daripada -10, jadi -2 lebih besar walaupun angka 10 lebih besar daripada 2. Latihan: bandingkan -12 dan -2. Kunci: -2 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dua situasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lebih dalam") dan subbab berikutnya ("Memeriksa dengan garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lebih berutang. Materi "Memeriksa dengan garis bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lebih dalam" sebagai bekal masuk; tanpa bekal itu, lebih berutang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan garis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lebih berutang sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Lebih dalam" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan garis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3307,40 +2114,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan garis bilangan secara tepat dalam rangkaian membandingkan dua situasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan garis bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa dengan garis bilangan sebagai bekal menguasai membandingkan dua situasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan garis bilangan dalam membandingkan dua situasi</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok membandingkan dua situasi ditinjau khusus lewat memeriksa dengan garis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -14 dan -4" sampai memperoleh kunci -4 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dengan garis bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan garis bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua situasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memeriksa dengan garis bilangan, pengertian pokok membandingkan dua situasi perlu ditegaskan lebih dulu. Membandingkan keadaan bertanda berarti memutuskan mana yang lebih besar pada garis bilangan, bukan dari besar angkanya semata. Ilustrasinya, −11 lebih kecil daripada −3 sebab letaknya lebih ke kiri. Satu gambaran yang hanya dibahas di sini: −10 lebih kecil daripada −8 sebab letaknya lebih ke kiri. Dari gambaran itu pembaca melihat wujud nyata memeriksa dengan garis bilangan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dengan garis bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dengan garis bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa dengan garis bilangan dapat dibaca dari contoh: pertama pada garis bilangan -4 lebih ke kanan daripada -12, jadi -4 lebih besar walaupun angka 12 lebih besar daripada 4; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua situasi yang memuat memeriksa dengan garis bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada memeriksa dengan garis bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dengan garis bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dengan garis bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dua keadaan tercatat -12 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -12, jadi -4 lebih besar walaupun angka 12 lebih besar daripada 4. Latihan: bandingkan -14 dan -4. Kunci: -4 lebih besar. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Nina di pasar pagi: dua keadaan tercatat -11 dan -2; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -2 lebih ke kanan daripada -11, jadi -2 lebih besar walaupun angka 11 lebih besar daripada 2. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa dengan garis bilangan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua situasi. Ruang subbab sebelumnya ("Lebih berutang") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan garis bilangan; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lebih berutang" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan garis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Lebih berutang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3350,40 +2141,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian membandingkan dua situasi. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan dua situasi.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan membandingkan dua situasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam membandingkan dua situasi</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok membandingkan dua situasi ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -9 dan -4" sampai memperoleh kunci -4 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dua situasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membandingkan keadaan bertanda berarti memutuskan mana yang lebih besar pada garis bilangan, bukan dari besar angkanya semata. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, −6 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Satu gambaran yang hanya dibahas di sini: −6 lebih kecil daripada −5 sebab letaknya lebih ke kiri. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama pada garis bilangan -4 lebih ke kanan daripada -7, jadi -4 lebih besar walaupun angka 7 lebih besar daripada 4; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dua situasi diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dua keadaan tercatat -7 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -7, jadi -4 lebih besar walaupun angka 7 lebih besar daripada 4. Latihan: bandingkan -9 dan -4. Kunci: -4 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji. Di pasar pagi, Joko menjumpai persoalan berikut: dua keadaan tercatat -8 dan -5; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -5 lebih ke kanan daripada -8, jadi -5 lebih besar walaupun angka 8 lebih besar daripada 5. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua situasi. Ruang subbab sebelumnya ("Memeriksa dengan garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Membaca berita berangka negatif".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan garis bilangan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dua situasi untuk dipakai pada bab berikutnya, "Membaca berita berangka negatif". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan dua situasi dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan garis bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca berita berangka negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3392,7 +2167,7 @@
 <details>
 <summary><h2>Bab 14: Membaca berita berangka negatif</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui istilah yang dipakai; Angka dan satuannya; Menafsirkan arti; Memeriksa kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca berita berangka negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui istilah yang dipakai; Angka dan satuannya; Menafsirkan arti; Memeriksa kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca berita berangka negatif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Istilah yang dipakai</h3></summary>
@@ -3400,43 +2175,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan istilah yang dipakai secara tepat dalam rangkaian membaca berita berangka negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai istilah yang dipakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil istilah yang dipakai tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok istilah yang dipakai dalam membaca berita berangka negatif</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok membaca berita berangka negatif ditinjau khusus lewat istilah yang dipakai</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +16" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: istilah yang dipakai dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (istilah yang dipakai) diurai lebih dulu, sebab kekeliruan pada membaca berita berangka negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada istilah yang dipakai: Ilustrasinya, perubahan dari −9 ke 8 ialah kenaikan 17. Satu gambaran yang hanya dibahas di sini: perubahan dari −4 ke 5 ialah kenaikan 9. Dari gambaran itu pembaca melihat wujud nyata istilah yang dipakai dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada istilah yang dipakai bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal istilah yang dipakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk istilah yang dipakai, langkah yang dilatih ialah: nilai akhir = -8 + 16 = 8; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca berita berangka negatif diambil kasus yang memuat istilah yang dipakai, lalu istilah yang dipakai dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data istilah yang dipakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga istilah yang dipakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -8 + 16 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +16. Kunci: 6. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Nina di pasar pagi menghadapi keadaan ini: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar istilah yang dipakai terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca berita berangka negatif. Ruang subbab berikutnya ("Angka dan satuannya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas istilah yang dipakai; kelanjutannya pada "Angka dan satuannya" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, istilah yang dipakai meletakkan bekal bagi seluruh rangkaian membaca berita berangka negatif. Ke depan, hasilnya diteruskan ke "Angka dan satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca berita berangka negatif dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Angka dan satuannya". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada istilah yang dipakai, kekeliruan khas pembaca adalah tertukar antara istilah yang dipakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab istilah yang dipakai adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 8 + 16 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3446,44 +2204,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka dan satuannya secara tepat dalam rangkaian membaca berita berangka negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok angka tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil angka dan satuannya tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok angka dalam membaca berita berangka negatif</li>
-    <li>Pokok satuannya pada subbab ini</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok membaca berita berangka negatif ditinjau khusus lewat angka dan satuannya</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +16" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: angka dan satuannya dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (angka; satuannya) diurai lebih dulu, sebab kekeliruan pada membaca berita berangka negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Tekanan subbab ini ada pada angka dan satuannya: Ilustrasinya, perubahan dari −3 ke 6 ialah kenaikan 9. Satu gambaran yang hanya dibahas di sini: perubahan dari −9 ke 3 ialah kenaikan 12. Dari gambaran itu pembaca melihat wujud nyata angka dan satuannya dalam bab ini. Sisi khas angka dan satuannya tampak ketika perubahan dari −8 ke 8 ialah kenaikan 16. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: perubahan dari −6 ke 7 ialah kenaikan 13. Dari gambaran itu pembaca melihat wujud nyata angka dan satuannya dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −8 ke 4 ialah kenaikan 12; keadaan tersebut menjadi ciri angka dan satuannya pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada angka dan satuannya bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal angka dan satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur angka dan satuannya mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 16 = 6; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca berita berangka negatif diambil kasus yang memuat angka, lalu angka dan satuannya dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data angka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga angka dan satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -10 + 16 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +16. Kunci: 4. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bima di warung ibu menghadapi keadaan ini: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar angka dan satuannya terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Maya di halaman sekolah: suatu keadaan bernilai -8, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -8 + 15 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang angka dan satuannya tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca berita berangka negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Istilah yang dipakai") dan subbab berikutnya ("Menafsirkan arti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada angka dan satuannya; pokok "Menafsirkan arti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Istilah yang dipakai" sebagai bekal masuk; tanpa bekal itu, angka dan satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan arti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca berita berangka negatif dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Istilah yang dipakai" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menafsirkan arti". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada angka dan satuannya, kekeliruan khas pembaca adalah tertukar antara angka dan satuannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada angka dan satuannya ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 10 + 16 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3493,40 +2233,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan arti secara tepat dalam rangkaian membaca berita berangka negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menafsirkan arti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menafsirkan arti dengan tepat, sebagai bagian dari penguasaan membaca berita berangka negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan arti dalam membaca berita berangka negatif</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok membaca berita berangka negatif ditinjau khusus lewat menafsirkan arti</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -7 berubah sebesar +12" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menafsirkan arti sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menafsirkan arti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca berita berangka negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Dalam subbab ini pengertian tersebut difokuskan pada menafsirkan arti: Ilustrasinya, perubahan dari −7 ke 4 ialah kenaikan 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menafsirkan arti diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menafsirkan arti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menafsirkan arti, langkah yang dilatih ialah: nilai akhir = -5 + 12 = 7; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menafsirkan arti dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menafsirkan arti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menafsirkan arti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menafsirkan arti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -5 + 12 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +12. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca berita berangka negatif. Ruang subbab sebelumnya ("Angka dan satuannya") dan subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menafsirkan arti; kelanjutannya pada "Memeriksa kewajaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Angka dan satuannya" sebagai bekal masuk; tanpa bekal itu, menafsirkan arti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menafsirkan arti sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Angka dan satuannya" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa kewajaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3536,43 +2260,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian membaca berita berangka negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa kewajaran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam membaca berita berangka negatif</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti membaca berita berangka negatif yang menjadi perhatian di sini ialah memeriksa kewajaran</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +12" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada membaca berita berangka negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa kewajaran: Ilustrasinya, perubahan dari −3 ke 2 ialah kenaikan 5. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 8 ialah kenaikan 11. Keadaan itu dipakai untuk menunjukkan maksud memeriksa kewajaran secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa kewajaran berjalan runtut: diawali nilai akhir = -8 + 12 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Rudi di halaman sekolah: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa kewajaran tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca berita berangka negatif. Ruang subbab sebelumnya ("Menafsirkan arti") dan subbab berikutnya ("Menulis ringkasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa kewajaran; kelanjutannya pada "Menulis ringkasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan arti" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis ringkasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menafsirkan arti" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis ringkasan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kewajaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca berita berangka negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memeriksa kewajaran ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Karena itu hasil pengerjaan 8 + 12 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3582,43 +2289,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis ringkasan secara tepat dalam rangkaian membaca berita berangka negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis ringkasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis ringkasan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis ringkasan dalam membaca berita berangka negatif</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti membaca berita berangka negatif yang menjadi perhatian di sini ialah menulis ringkasan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +17" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis ringkasan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menulis ringkasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca berita berangka negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis ringkasan: Ilustrasinya, perubahan dari −5 ke 3 ialah kenaikan 8. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −3 ke 4 ialah kenaikan 7; keadaan tersebut menjadi ciri menulis ringkasan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis ringkasan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis ringkasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menulis ringkasan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 17 = 7; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca berita berangka negatif diambil kasus yang memuat menulis ringkasan, lalu menulis ringkasan dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis ringkasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis ringkasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -10 + 17 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +17. Kunci: 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -7, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -7 + 15 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar menulis ringkasan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca berita berangka negatif. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("penerapan Istilah yang dipakai pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis ringkasan; kelanjutannya pada "penerapan Istilah yang dipakai pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menulis ringkasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Istilah yang dipakai pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca berita berangka negatif dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Memeriksa kewajaran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Istilah yang dipakai pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis ringkasan, kekeliruan khas pembaca adalah tertukar antara menulis ringkasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab menulis ringkasan adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 10 + 17 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3628,43 +2318,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Istilah yang dipakai pada soal sehari-hari secara tepat dalam rangkaian membaca berita berangka negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Istilah yang dipakai pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Istilah yang dipakai pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Istilah yang dipakai pada soal sehari-hari dalam membaca berita berangka negatif</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok membaca berita berangka negatif ditinjau khusus lewat penerapan Istilah yang dipakai pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +13" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Istilah yang dipakai pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Istilah yang dipakai pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada membaca berita berangka negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Istilah yang dipakai pada soal sehari-hari: Ilustrasinya, perubahan dari −9 ke 2 ialah kenaikan 11. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −8 ke 7 ialah kenaikan 15. Keadaan itu dipakai untuk menunjukkan maksud penerapan Istilah yang dipakai pada soal sehari-hari secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Istilah yang dipakai pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Istilah yang dipakai pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Istilah yang dipakai pada soal sehari-hari dapat dibaca dari contoh: pertama nilai akhir = -10 + 13 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca berita berangka negatif yang memuat penerapan Istilah yang dipakai pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada penerapan Istilah yang dipakai pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Istilah yang dipakai pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Istilah yang dipakai pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Sari menjumpai persoalan berikut: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca berita berangka negatif. Ruang subbab sebelumnya ("Menulis ringkasan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Istilah yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Istilah yang dipakai pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Istilah yang dipakai" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis ringkasan" sebagai bekal masuk; tanpa bekal itu, penerapan Istilah yang dipakai pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Istilah yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis ringkasan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Istilah yang dipakai". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Istilah yang dipakai pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Istilah yang dipakai pada soal sehari-hari ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 10 + 13 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3674,40 +2347,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Istilah yang dipakai secara tepat dalam rangkaian membaca berita berangka negatif. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Istilah yang dipakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca berita berangka negatif.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Istilah yang dipakai tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Istilah yang dipakai dalam membaca berita berangka negatif</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti membaca berita berangka negatif yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Istilah yang dipakai</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -8 berubah sebesar +13" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Istilah yang dipakai dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Istilah yang dipakai) diurai lebih dulu, sebab kekeliruan pada membaca berita berangka negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Istilah yang dipakai: Ilustrasinya, perubahan dari −9 ke 3 ialah kenaikan 12. Satu gambaran yang hanya dibahas di sini: perubahan dari −9 ke 6 ialah kenaikan 15. Dari gambaran itu pembaca melihat wujud nyata pemeriksaan hasil pekerjaan tentang Istilah yang dipakai dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Istilah yang dipakai bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Istilah yang dipakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Istilah yang dipakai mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -6 + 13 = 7; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca berita berangka negatif diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Istilah yang dipakai, lalu pemeriksaan hasil pekerjaan tentang Istilah yang dipakai dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Istilah yang dipakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Istilah yang dipakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -6 + 13 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +13. Kunci: 5. Angka 5 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Lala menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca berita berangka negatif. Ruang subbab sebelumnya ("penerapan Istilah yang dipakai pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Istilah yang dipakai; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim bilangan negatif".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Istilah yang dipakai pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Istilah yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca berita berangka negatif untuk dipakai pada bab berikutnya, "Kesalahan lazim bilangan negatif". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca berita berangka negatif dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Istilah yang dipakai pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim bilangan negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3716,7 +2373,7 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim bilangan negatif</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui salah menulis tanda; Salah mengurutkan; Salah menghitung selisih; Salah satuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bilangan negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui salah menulis tanda; Salah mengurutkan; Salah menghitung selisih; Salah satuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bilangan negatif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menulis tanda</h3></summary>
@@ -3724,40 +2381,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menulis tanda secara tepat dalam rangkaian kesalahan lazim bilangan negatif. Pada akhir subbab, pembaca sanggup membedakan salah menulis tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim bilangan negatif.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat salah menulis tanda secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menulis tanda dalam kesalahan lazim bilangan negatif</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti kesalahan lazim bilangan negatif yang menjadi perhatian di sini ialah salah menulis tanda</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +12" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah menulis tanda dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — salah menulis tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim bilangan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami salah menulis tanda, pengertian pokok kesalahan lazim bilangan negatif perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −5 ke 7 ialah kenaikan 12. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −8 ke 3 ialah kenaikan 11; keadaan tersebut menjadi ciri salah menulis tanda pada bab ini. Satu gambaran yang hanya dibahas di sini: perubahan dari −3 ke 2 ialah kenaikan 5. Dari gambaran itu pembaca melihat wujud nyata salah menulis tanda dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah menulis tanda bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah menulis tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur salah menulis tanda mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -4 + 12 = 8; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim bilangan negatif diambil kasus yang memuat salah menulis tanda, lalu salah menulis tanda dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah menulis tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah menulis tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -4 + 12 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +12. Kunci: 6. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bagas di perpustakaan kecil menghadapi keadaan ini: suatu keadaan bernilai -9, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -9 + 11 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar salah menulis tanda terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Sinta di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -4, lalu berubah sebesar +7. Pengerjaan: nilai akhir = -4 + 7 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar salah menulis tanda terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim bilangan negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah mengurutkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah menulis tanda; kelanjutannya pada "Salah mengurutkan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah menulis tanda meletakkan bekal bagi seluruh rangkaian kesalahan lazim bilangan negatif. Ke depan, hasilnya diteruskan ke "Salah mengurutkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim bilangan negatif dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah mengurutkan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3767,43 +2408,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah mengurutkan secara tepat dalam rangkaian kesalahan lazim bilangan negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah mengurutkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil salah mengurutkan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah mengurutkan dalam kesalahan lazim bilangan negatif</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama kesalahan lazim bilangan negatif dibedah dari sisi salah mengurutkan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +9" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah mengurutkan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — salah mengurutkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim bilangan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada salah mengurutkan: Ilustrasinya, perubahan dari −5 ke 2 ialah kenaikan 7. Sisi khas salah mengurutkan tampak ketika perubahan dari −4 ke 8 ialah kenaikan 12. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah mengurutkan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah mengurutkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan salah mengurutkan berjalan runtut: diawali nilai akhir = -4 + 9 = 5; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah mengurutkan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada salah mengurutkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah mengurutkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah mengurutkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +9. Kunci: 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim bilangan negatif. Ruang subbab sebelumnya ("Salah menulis tanda") dan subbab berikutnya ("Salah menghitung selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada salah mengurutkan; pokok "Salah menghitung selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menulis tanda" sebagai bekal masuk; tanpa bekal itu, salah mengurutkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menghitung selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah mengurutkan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Salah menulis tanda" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah menghitung selisih". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah mengurutkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim bilangan negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat salah mengurutkan ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Karena itu hasil pengerjaan 4 + 9 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3813,43 +2437,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menghitung selisih secara tepat dalam rangkaian kesalahan lazim bilangan negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menghitung selisih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu salah menghitung selisih sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menghitung selisih dalam kesalahan lazim bilangan negatif</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti kesalahan lazim bilangan negatif yang menjadi perhatian di sini ialah salah menghitung selisih</li>
+    <li>Keterampilan menyelesaikan soal "perubahan dari -9 menjadi 7" sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menghitung selisih, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — salah menghitung selisih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim bilangan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami salah menghitung selisih, pengertian pokok kesalahan lazim bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −6 ke 6 ialah kenaikan 12.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menghitung selisih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menghitung selisih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk salah menghitung selisih, langkah yang dilatih ialah: perubahan = akhir dikurangi awal = 7 − (-6) = 13, bertanda positif karena keadaan naik; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim bilangan negatif yang memuat salah menghitung selisih: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada salah menghitung selisih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menghitung selisih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menghitung selisih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: keadaan berubah dari -6 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-6) = 13, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 7. Kunci: 16. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim bilangan negatif. Ruang subbab sebelumnya ("Salah mengurutkan") dan subbab berikutnya ("Salah satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada salah menghitung selisih; pokok "Salah satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah mengurutkan" sebagai bekal masuk; tanpa bekal itu, salah menghitung selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Salah mengurutkan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Salah satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah menghitung selisih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab salah menghitung selisih adalah menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3859,40 +2466,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah satuan secara tepat dalam rangkaian kesalahan lazim bilangan negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil salah satuan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah satuan dalam kesalahan lazim bilangan negatif</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama kesalahan lazim bilangan negatif dibedah dari sisi salah satuan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -11 berubah sebesar +12" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah satuan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (salah satuan) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada salah satuan: Ilustrasinya, perubahan dari −7 ke 5 ialah kenaikan 12. Catatan pembeda subbab ini: perubahan dari −6 ke 4 ialah kenaikan 10; gambaran itu menegaskan sisi salah satuan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah satuan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur salah satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -9 + 12 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah satuan dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada salah satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +12. Kunci: 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim bilangan negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah menghitung selisih") dan subbab berikutnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah satuan; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menghitung selisih" sebagai bekal masuk; tanpa bekal itu, salah satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah satuan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Salah menghitung selisih" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cara memeriksa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3902,40 +2493,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa secara tepat dalam rangkaian kesalahan lazim bilangan negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa cara memeriksa dengan tepat, sebagai bagian dari penguasaan kesalahan lazim bilangan negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa dalam kesalahan lazim bilangan negatif</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kesalahan lazim bilangan negatif yang menjadi perhatian di sini ialah cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -11 berubah sebesar +13" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memeriksa, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — cara memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim bilangan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami cara memeriksa, pengertian pokok kesalahan lazim bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −6 ke 2 ialah kenaikan 8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan cara memeriksa berjalan runtut: diawali nilai akhir = -9 + 13 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim bilangan negatif yang memuat cara memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada cara memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +13. Kunci: 2. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim bilangan negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah satuan") dan subbab berikutnya ("penerapan Salah menulis tanda pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "penerapan Salah menulis tanda pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah satuan" sebagai bekal masuk; tanpa bekal itu, cara memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Salah menulis tanda pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Salah satuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Salah menulis tanda pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -3945,43 +2520,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Salah menulis tanda pada soal sehari-hari secara tepat dalam rangkaian kesalahan lazim bilangan negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Salah menulis tanda pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Salah menulis tanda pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan kesalahan lazim bilangan negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Salah menulis tanda pada soal sehari-hari dalam kesalahan lazim bilangan negatif</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok kesalahan lazim bilangan negatif ditinjau khusus lewat penerapan Salah menulis tanda pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -11 berubah sebesar +17" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Salah menulis tanda pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Salah menulis tanda pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim bilangan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Tekanan subbab ini ada pada penerapan Salah menulis tanda pada soal sehari-hari: Ilustrasinya, perubahan dari −5 ke 6 ialah kenaikan 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Salah menulis tanda pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Salah menulis tanda pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Salah menulis tanda pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -9 + 17 = 8; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim bilangan negatif yang memuat penerapan Salah menulis tanda pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada penerapan Salah menulis tanda pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Salah menulis tanda pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Salah menulis tanda pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -9 + 17 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +17. Kunci: 6. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim bilangan negatif. Ruang subbab sebelumnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Salah menulis tanda pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita bilangan negatif".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memeriksa" sebagai bekal masuk; tanpa bekal itu, penerapan Salah menulis tanda pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim bilangan negatif untuk dipakai pada bab berikutnya, "Soal cerita bilangan negatif". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Cara memeriksa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita bilangan negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Salah menulis tanda pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Salah menulis tanda pada soal sehari-hari ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Karena itu hasil pengerjaan 9 + 17 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3990,7 +2548,7 @@
 <details>
 <summary><h2>Bab 16: Soal cerita bilangan negatif</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memilih operasi; Menulis kalimat matematika; Menyusun langkah; Memeriksa kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita bilangan negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memilih operasi; Menulis kalimat matematika; Menyusun langkah; Memeriksa kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita bilangan negatif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih operasi</h3></summary>
@@ -3998,43 +2556,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih operasi secara tepat dalam rangkaian soal cerita bilangan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memilih operasi sebagai bekal menguasai soal cerita bilangan negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih operasi dalam soal cerita bilangan negatif</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok soal cerita bilangan negatif ditinjau khusus lewat memilih operasi</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +13" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih operasi dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memilih operasi) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada memilih operasi: Ilustrasinya, perubahan dari −7 ke 2 ialah kenaikan 9. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −8 ke 2 ialah kenaikan 10. Keadaan itu dipakai untuk menunjukkan maksud memilih operasi secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −5 ke 3 ialah kenaikan 8, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −9 ke 2 ialah kenaikan 11. Keadaan itu dipakai untuk menunjukkan maksud memilih operasi secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih operasi bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memilih operasi mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 13 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita bilangan negatif diambil kasus yang memuat memilih operasi, lalu memilih operasi dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Rudi di lapangan kampung: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memilih operasi tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Maya di halaman sekolah menghadapi keadaan ini: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar memilih operasi terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita bilangan negatif. Ruang subbab berikutnya ("Menulis kalimat matematika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memilih operasi; kelanjutannya pada "Menulis kalimat matematika" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih operasi meletakkan bekal bagi seluruh rangkaian soal cerita bilangan negatif. Ke depan, hasilnya diteruskan ke "Menulis kalimat matematika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita bilangan negatif dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kalimat matematika". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memilih operasi, kekeliruan khas pembaca adalah tertukar antara memilih operasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memilih operasi ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Karena itu hasil pengerjaan 10 + 13 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4044,40 +2585,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kalimat matematika secara tepat dalam rangkaian soal cerita bilangan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kalimat matematika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kalimat matematika sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kalimat matematika dalam soal cerita bilangan negatif</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok soal cerita bilangan negatif ditinjau khusus lewat menulis kalimat matematika</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -8 berubah sebesar +12" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kalimat matematika, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menulis kalimat matematika) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menulis kalimat matematika, pengertian pokok soal cerita bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −8 ke 6 ialah kenaikan 14.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kalimat matematika.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kalimat matematika, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menulis kalimat matematika, langkah yang dilatih ialah: nilai akhir = -6 + 12 = 6; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan negatif yang memuat menulis kalimat matematika: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menulis kalimat matematika baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kalimat matematika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kalimat matematika, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +12. Kunci: 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita bilangan negatif. Ruang subbab sebelumnya ("Memilih operasi") dan subbab berikutnya ("Menyusun langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kalimat matematika; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih operasi" sebagai bekal masuk; tanpa bekal itu, menulis kalimat matematika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memilih operasi" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menyusun langkah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4087,43 +2612,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian soal cerita bilangan negatif. Pada akhir subbab, pembaca sanggup membedakan menyusun langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita bilangan negatif.</p>
-
+  <p>Pembaca diharapkan bisa menyusun langkah dengan tepat, sebagai bagian dari penguasaan soal cerita bilangan negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam soal cerita bilangan negatif</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama soal cerita bilangan negatif dibedah dari sisi menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +10" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun langkah, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menyusun langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita bilangan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menyusun langkah pada soal cerita bilangan negatif berarti memecah kisah menjadi perubahan-perubahan berurutan, mengerjakannya satu per satu, dan menyimpan hasil antara sebelum langkah berikut dikerjakan. Setiap langkah memakai hasil langkah sebelumnya, bukan kembali ke bilangan awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca cerita sampai tuntas, daftarkan urutan perubahannya, kerjakan langkah pertama dan tuliskan hasil antaranya dengan jelas, lanjutkan dari hasil antara itu, dan simpulkan keadaan akhir dalam kalimat utuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan negatif yang memuat menyusun langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menyusun langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suhu −3°C naik 7 derajat lalu turun 2 derajat. Pengerjaan: langkah pertama −3 + 7 = 4; langkah kedua 4 − 2 = 2, jadi suhu akhirnya 2°C. Latihan: suhu 2°C turun 6 derajat lalu naik 3 derajat. Kunci: −1°C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita bilangan negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kalimat matematika") dan subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyusun langkah. Materi "Memeriksa kewajaran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kalimat matematika" sebagai bekal masuk; tanpa bekal itu, menyusun langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis kalimat matematika" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa kewajaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Obatnya, pengerjaan 4 + 10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4133,40 +2641,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian soal cerita bilangan negatif. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita bilangan negatif.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa kewajaran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam soal cerita bilangan negatif</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti soal cerita bilangan negatif yang menjadi perhatian di sini ialah memeriksa kewajaran</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +8" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Tekanan subbab ini ada pada memeriksa kewajaran: Ilustrasinya, perubahan dari −3 ke 5 ialah kenaikan 8. Catatan pembeda subbab ini: perubahan dari −3 ke 2 ialah kenaikan 5; gambaran itu menegaskan sisi memeriksa kewajaran yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa kewajaran berjalan runtut: diawali nilai akhir = -4 + 8 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita bilangan negatif diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Joko: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa memeriksa kewajaran bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita bilangan negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa kewajaran; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita bilangan negatif dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menyusun langkah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4176,40 +2668,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian soal cerita bilangan negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam soal cerita bilangan negatif</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti soal cerita bilangan negatif yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +11" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menulis kesimpulan) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, perubahan dari −6 ke 6 ialah kenaikan 12. Sisi khas menulis kesimpulan tampak ketika perubahan dari −4 ke 7 ialah kenaikan 11. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -8 + 11 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita bilangan negatif diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +11. Kunci: 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Sinta di kelas seusai pelajaran: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita bilangan negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Menyusun tabel data negatif".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita bilangan negatif untuk dipakai pada bab berikutnya, "Menyusun tabel data negatif". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita bilangan negatif dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun tabel data negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4218,7 +2694,7 @@
 <details>
 <summary><h2>Bab 17: Menyusun tabel data negatif</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menentukan kolom; Menulis tanda negatif; Menghitung rata-rata; Menyajikan tabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun tabel data negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui menentukan kolom; Menulis tanda negatif; Menghitung rata-rata; Menyajikan tabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun tabel data negatif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menentukan kolom</h3></summary>
@@ -4226,43 +2702,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan kolom secara tepat dalam rangkaian menyusun tabel data negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menentukan kolom — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menentukan kolom secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan kolom dalam menyusun tabel data negatif</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok menyusun tabel data negatif ditinjau khusus lewat menentukan kolom</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -11 berubah sebesar +13" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menentukan kolom dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — menentukan kolom — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel data negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menentukan kolom: Ilustrasinya, perubahan dari −5 ke 2 ialah kenaikan 7. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −6 ke 3 ialah kenaikan 9. Keadaan itu dipakai untuk menunjukkan maksud menentukan kolom secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menentukan kolom bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menentukan kolom dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menentukan kolom, langkah yang dilatih ialah: nilai akhir = -9 + 13 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun tabel data negatif diambil kasus yang memuat menentukan kolom, lalu menentukan kolom dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menentukan kolom dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menentukan kolom harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +13. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Fajar di perpustakaan kecil menghadapi keadaan ini: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar menentukan kolom terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel data negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menulis tanda negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menentukan kolom. Materi "Menulis tanda negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menentukan kolom meletakkan bekal bagi seluruh rangkaian menyusun tabel data negatif. Ke depan, hasilnya diteruskan ke "Menulis tanda negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menyusun tabel data negatif dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis tanda negatif". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menentukan kolom, kekeliruan khas pembaca adalah tertukar antara menentukan kolom dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab menentukan kolom adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 + 13 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4272,43 +2731,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis tanda negatif secara tepat dalam rangkaian menyusun tabel data negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis tanda negatif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis tanda negatif sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis tanda negatif dalam menyusun tabel data negatif</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menyusun tabel data negatif ditinjau khusus lewat menulis tanda negatif</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +11" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis tanda negatif sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menulis tanda negatif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun tabel data negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menulis tanda negatif, pengertian pokok menyusun tabel data negatif perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −7 ke 7 ialah kenaikan 14. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −9 ke 2 ialah kenaikan 11; keadaan tersebut menjadi ciri menulis tanda negatif pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis tanda negatif diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis tanda negatif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis tanda negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -8 + 11 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis tanda negatif dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menulis tanda negatif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis tanda negatif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis tanda negatif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +11. Kunci: 1. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun tabel data negatif. Ruang subbab sebelumnya ("Menentukan kolom") dan subbab berikutnya ("Menghitung rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis tanda negatif. Materi "Menghitung rata-rata" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan kolom" sebagai bekal masuk; tanpa bekal itu, menulis tanda negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis tanda negatif sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menentukan kolom" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menghitung rata-rata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis tanda negatif rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun tabel data negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menulis tanda negatif karena membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Pada pengerjaan 8 + 11 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4318,43 +2760,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung rata-rata secara tepat dalam rangkaian menyusun tabel data negatif. Pada akhir subbab, pembaca sanggup membedakan menghitung rata-rata dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel data negatif.</p>
-
+  <p>Di akhir subbab, pembaca mampu menghitung rata-rata sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung rata-rata dalam menyusun tabel data negatif</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menyusun tabel data negatif dibedah dari sisi menghitung rata-rata</li>
+    <li>Keterampilan menyelesaikan soal "rata-rata data -5, 8, -6, 8" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung rata-rata sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — menghitung rata-rata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel data negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Dalam subbab ini pengertian tersebut difokuskan pada menghitung rata-rata: Ilustrasinya, perubahan dari −6 ke 7 ialah kenaikan 13.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung rata-rata diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung rata-rata pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung rata-rata dapat dibaca dari contoh: pertama jumlah data = 7; berikutnya banyak data 4, jadi rata-ratanya 7÷4 = 1.75; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung rata-rata dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menghitung rata-rata, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung rata-rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung rata-rata dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung rata-rata data -3, 8, -6, 8. Pengerjaan: jumlah data = 7; banyak data 4, jadi rata-ratanya 7÷4 = 1.75. Latihan: rata-rata data -5, 8, -6, 8. Kunci: 1.25. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun tabel data negatif. Ruang subbab sebelumnya ("Menulis tanda negatif") dan subbab berikutnya ("Menyajikan tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung rata-rata; kelanjutannya pada "Menyajikan tabel" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis tanda negatif" sebagai bekal masuk; tanpa bekal itu, menghitung rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung rata-rata sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menulis tanda negatif" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menyajikan tabel". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rata-rata rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun tabel data negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menghitung rata-rata karena membagi jumlah data dengan banyak data yang salah hitung, misalnya melewatkan nilai nol. Pada pengerjaan 7÷4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4364,43 +2789,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan tabel secara tepat dalam rangkaian menyusun tabel data negatif. Pada akhir subbab, pembaca sanggup membedakan menyajikan tabel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel data negatif.</p>
-
+  <p>Pembaca diharapkan bisa menyajikan tabel dengan tepat, sebagai bagian dari penguasaan menyusun tabel data negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan tabel dalam menyusun tabel data negatif</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti menyusun tabel data negatif yang menjadi perhatian di sini ialah menyajikan tabel</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -9 berubah sebesar +10" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyajikan tabel dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menyajikan tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun tabel data negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menyajikan tabel, pengertian pokok menyusun tabel data negatif perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −3 ke 3 ialah kenaikan 6. Catatan pembeda subbab ini: perubahan dari −5 ke 7 ialah kenaikan 12; gambaran itu menegaskan sisi menyajikan tabel yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyajikan tabel bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyajikan tabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyajikan tabel dapat dibaca dari contoh: pertama nilai akhir = -7 + 10 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun tabel data negatif diambil kasus yang memuat menyajikan tabel, lalu menyajikan tabel dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyajikan tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyajikan tabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +10. Kunci: 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun tabel data negatif. Ruang subbab sebelumnya ("Menghitung rata-rata") dan subbab berikutnya ("Memeriksa konsistensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyajikan tabel; pokok "Memeriksa konsistensi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung rata-rata" sebagai bekal masuk; tanpa bekal itu, menyajikan tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa konsistensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menyusun tabel data negatif dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menghitung rata-rata" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa konsistensi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyajikan tabel, kekeliruan khas pembaca adalah tertukar antara menyajikan tabel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyajikan tabel ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Karena itu hasil pengerjaan 7 + 10 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4410,40 +2818,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa konsistensi secara tepat dalam rangkaian menyusun tabel data negatif. Pada akhir subbab, pembaca sanggup membedakan memeriksa konsistensi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel data negatif.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa konsistensi dengan tepat, sebagai bagian dari penguasaan menyusun tabel data negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa konsistensi dalam menyusun tabel data negatif</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menyusun tabel data negatif ditinjau khusus lewat memeriksa konsistensi</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +11" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa konsistensi dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa konsistensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun tabel data negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa konsistensi: Ilustrasinya, perubahan dari −3 ke 3 ialah kenaikan 6. Catatan pembeda subbab ini: perubahan dari −8 ke 3 ialah kenaikan 11; gambaran itu menegaskan sisi memeriksa konsistensi yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa konsistensi bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa konsistensi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa konsistensi mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -4 + 11 = 7; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun tabel data negatif diambil kasus yang memuat memeriksa konsistensi, lalu memeriksa konsistensi dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa konsistensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa konsistensi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -4 + 11 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +11. Kunci: 5. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun tabel data negatif. Ruang subbab sebelumnya ("Menyajikan tabel") dan subbab berikutnya ("penerapan Menentukan kolom pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa konsistensi; pokok "penerapan Menentukan kolom pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan tabel" sebagai bekal masuk; tanpa bekal itu, memeriksa konsistensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menentukan kolom pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menyusun tabel data negatif dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menyajikan tabel" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menentukan kolom pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4453,43 +2845,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menentukan kolom pada soal sehari-hari secara tepat dalam rangkaian menyusun tabel data negatif. Pada akhir subbab, pembaca sanggup membedakan penerapan Menentukan kolom pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel data negatif.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menentukan kolom pada soal sehari-hari sebagai bekal menguasai menyusun tabel data negatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menentukan kolom pada soal sehari-hari dalam menyusun tabel data negatif</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti menyusun tabel data negatif yang menjadi perhatian di sini ialah penerapan Menentukan kolom pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +12" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menentukan kolom pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menentukan kolom pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun tabel data negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Menentukan kolom pada soal sehari-hari, pengertian pokok menyusun tabel data negatif perlu ditegaskan lebih dulu. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Ilustrasinya, perubahan dari −9 ke 6 ialah kenaikan 15. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 3 ialah kenaikan 6. Keadaan itu dipakai untuk menunjukkan maksud penerapan Menentukan kolom pada soal sehari-hari secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −7 ke 5 ialah kenaikan 12, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menentukan kolom pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menentukan kolom pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk penerapan Menentukan kolom pada soal sehari-hari, langkah yang dilatih ialah: nilai akhir = -8 + 12 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel data negatif yang memuat penerapan Menentukan kolom pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada penerapan Menentukan kolom pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menentukan kolom pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menentukan kolom pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari pasar pagi yang melibatkan Sinta: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Menentukan kolom pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel data negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa konsistensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menentukan kolom pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji bilangan negatif".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa konsistensi" sebagai bekal masuk; tanpa bekal itu, penerapan Menentukan kolom pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun tabel data negatif untuk dipakai pada bab berikutnya, "Menguji bilangan negatif". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Memeriksa konsistensi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji bilangan negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menentukan kolom pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menentukan kolom pada soal sehari-hari karena membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Pada pengerjaan 8 + 12 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4498,7 +2873,7 @@
 <details>
 <summary><h2>Bab 18: Menguji bilangan negatif</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui soal cepat; Soal konteks; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji bilangan negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui soal cepat; Soal konteks; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji bilangan negatif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4506,40 +2881,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji bilangan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji bilangan negatif</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menguji bilangan negatif ditinjau khusus lewat soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -8 berubah sebesar +9" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cepat, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — soal cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji bilangan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Tekanan subbab ini ada pada soal cepat: Ilustrasinya, perubahan dari −6 ke 5 ialah kenaikan 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal cepat dapat dibaca dari contoh: pertama nilai akhir = -6 + 9 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji bilangan negatif yang memuat soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +9. Kunci: 1. Latihan memakai bilangan lain, antara lain 5 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji bilangan negatif. Ruang subbab berikutnya ("Soal konteks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cepat; pokok "Soal konteks" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji bilangan negatif. Ke depan, hasilnya diteruskan ke "Soal konteks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Soal konteks". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4549,40 +2908,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal konteks secara tepat dalam rangkaian menguji bilangan negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal konteks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal konteks secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal konteks dalam menguji bilangan negatif</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menguji bilangan negatif ditinjau khusus lewat soal konteks</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -6 berubah sebesar +10" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal konteks dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — soal konteks — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji bilangan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami soal konteks, pengertian pokok menguji bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −3 ke 7 ialah kenaikan 10. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −4 ke 6 ialah kenaikan 10, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 3 ialah kenaikan 6. Keadaan itu dipakai untuk menunjukkan maksud soal konteks secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal konteks bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal konteks dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal konteks dapat dibaca dari contoh: pertama nilai akhir = -4 + 10 = 6; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan negatif diambil kasus yang memuat soal konteks, lalu soal konteks dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal konteks dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal konteks harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -4 + 10 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +10. Kunci: 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Sinta di dapur rumah: suatu keadaan bernilai -8, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -8 + 15 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang soal konteks tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Maya di halaman sekolah menghadapi keadaan ini: suatu keadaan bernilai -10, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -10 + 17 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar soal konteks terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji bilangan negatif. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal konteks; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal konteks kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan negatif dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4592,40 +2935,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji bilangan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cerita — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal cerita secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji bilangan negatif</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menguji bilangan negatif ditinjau khusus lewat soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -10 berubah sebesar +13" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal cerita dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (soal cerita) diurai lebih dulu, sebab kekeliruan pada menguji bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada soal cerita: Ilustrasinya, perubahan dari −9 ke 5 ialah kenaikan 14.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal cerita bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal cerita dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal cerita dapat dibaca dari contoh: pertama nilai akhir = -8 + 13 = 5; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan negatif diambil kasus yang memuat soal cerita, lalu soal cerita dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal cerita dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal cerita harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -8 + 13 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +13. Kunci: 3. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji bilangan negatif. Ruang subbab sebelumnya ("Soal konteks") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal konteks" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan negatif dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Soal konteks", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4635,40 +2962,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji bilangan negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji bilangan negatif</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menguji bilangan negatif dibedah dari sisi memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -9 berubah sebesar +11" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jawaban dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa jawaban) diurai lebih dulu, sebab kekeliruan pada menguji bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa jawaban, pengertian pokok menguji bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −8 ke 4 ialah kenaikan 12. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −8 ke 2 ialah kenaikan 10. Keadaan itu dipakai untuk menunjukkan maksud memeriksa jawaban secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jawaban bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa jawaban dapat dibaca dari contoh: pertama nilai akhir = -7 + 11 = 4; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan negatif diambil kasus yang memuat memeriksa jawaban, lalu memeriksa jawaban dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji bilangan negatif. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan negatif dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Soal cerita", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan strategi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4678,40 +2989,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji bilangan negatif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjelaskan strategi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menjelaskan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji bilangan negatif</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menguji bilangan negatif ditinjau khusus lewat menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +15" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjelaskan strategi dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menjelaskan strategi) diurai lebih dulu, sebab kekeliruan pada menguji bilangan negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam rangkaian menguji bilangan negatif, subbab menjelaskan strategi bertumpu pada pengertian berikut. Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Wujudnya terlihat ketika perubahan dari −6 ke 6 ialah kenaikan 12; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjelaskan strategi bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjelaskan strategi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menjelaskan strategi berjalan runtut: diawali nilai akhir = -10 + 15 = 5; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan negatif diambil kasus yang memuat menjelaskan strategi, lalu menjelaskan strategi dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjelaskan strategi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjelaskan strategi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Nina di lapangan kampung menghadapi soal suatu keadaan bernilai -10, lalu berubah sebesar +15. Penyelesaiannya berjalan sebagai berikut: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Soal latihan yang sejajar dengannya ialah keadaan -12 berubah sebesar +15. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji bilangan negatif. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menjelaskan strategi. Materi "penerapan Soal cepat pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan negatif dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 
@@ -4721,43 +3016,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji bilangan negatif. Pada akhir subbab, pembaca sanggup membedakan penerapan Soal cepat pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji bilangan negatif.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Soal cepat pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji bilangan negatif</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama menguji bilangan negatif dibedah dari sisi penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -12 berubah sebesar +15" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Soal cepat pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Soal cepat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji bilangan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Soal cepat pada konteks negatif meminta perubahan dua keadaan dibaca langsung: perubahan adalah nilai akhir dikurangi nilai awal, dan tandanya menunjukkan naik atau turun. Jawaban cepat tetap ditulis beserta kalimat hitungnya agar dapat diperiksa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Soal cepat pada soal sehari-hari bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Soal cepat pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis nilai awal dan akhir dengan tandanya, kurangkan awal dari akhir, dan baca tanda hasil sebagai arah perubahan sebelum menyebut besarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan negatif diambil kasus yang memuat penerapan Soal cepat pada soal sehari-hari, lalu penerapan Soal cepat pada soal sehari-hari dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Soal cepat pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Soal cepat pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suhu berubah dari −6°C menjadi 2°C. Pengerjaan: perubahan = 2 − (−6) = 8, suhu naik 8 derajat. Latihan: suhu berubah dari −8°C menjadi −1°C; berapa perubahannya? Kunci: naik 7 derajat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji bilangan negatif. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Soal cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Soal cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan negatif dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Soal cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Soal cepat pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Soal cepat pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 10 + 15 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4767,40 +3045,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji bilangan negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Soal cepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji bilangan negatif</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti menguji bilangan negatif yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "keadaan -8 berubah sebesar +11" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Soal cepat dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji bilangan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, perubahan dari −7 ke 6 ialah kenaikan 13. Sisi khas pemeriksaan hasil pekerjaan tentang Soal cepat tampak ketika perubahan dari −6 ke 5 ialah kenaikan 11. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Soal cepat bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Soal cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -6 + 11 = 5; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan negatif diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Soal cepat, lalu pemeriksaan hasil pekerjaan tentang Soal cepat dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Soal cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Soal cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +11. Kunci: 3. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Bima: suatu keadaan bernilai -6, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -6 + 14 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Soal cepat bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji bilangan negatif. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Sistem Bilangan &amp; Penulisan. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan negatif dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Soal cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  
 
   </details>
 

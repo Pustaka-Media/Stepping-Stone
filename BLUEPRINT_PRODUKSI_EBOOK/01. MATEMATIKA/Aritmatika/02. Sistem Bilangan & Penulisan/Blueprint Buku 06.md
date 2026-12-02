@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Arti bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui bilangan positif dan negatif; Nol sebagai batas; Lawan suatu bilangan; Contoh pada garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui bilangan positif dan negatif; Nol sebagai batas; Lawan suatu bilangan; Contoh pada garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Bilangan positif dan negatif</h3></summary>
@@ -15,41 +15,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan positif dan negatif secara tepat dalam rangkaian arti bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan positif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil bilangan positif dan negatif tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bilangan positif dalam arti bilangan bulat</li>
-    <li>Pokok negatif pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok arti bilangan bulat ditinjau khusus lewat bilangan positif dan negatif</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -11, 0, dan 6" sampai memperoleh kunci -11, 0, 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bilangan positif dan negatif dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — bilangan positif; negatif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan positif lebih besar dari nol dan negatif lebih kecil dari nol; nol bukan positif atau negatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bilangan positif dan negatif bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bilangan positif dan negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur bilangan positif dan negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 7 terletak 7 satuan di kanan nol sehingga positif; sesudah itu urutannya -9 lebih kecil dari 0 lebih kecil dari 7; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti bilangan bulat diambil kasus yang memuat bilangan positif, lalu bilangan positif dan negatif dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bilangan positif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bilangan positif dan negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada garis bilangan, −3 lebih kecil dari 0 lebih kecil dari 2: −3 negatif, 2 positif dan 0 bukan positif atau negatif. Latihan: Urutkan −5, 0, 1. Kunci: −5, 0, 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti bilangan bulat. Ruang subbab berikutnya ("Nol sebagai batas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya bilangan positif dan negatif. Materi "Nol sebagai batas" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bilangan positif dan negatif meletakkan bekal bagi seluruh rangkaian arti bilangan bulat. Ke depan, hasilnya diteruskan ke "Nol sebagai batas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti bilangan bulat dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Nol sebagai batas". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -59,40 +42,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol sebagai batas secara tepat dalam rangkaian arti bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan nol sebagai batas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti bilangan bulat.</p>
-
+  <p>Pembaca diharapkan bisa nol sebagai batas dengan tepat, sebagai bagian dari penguasaan arti bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol sebagai batas dalam arti bilangan bulat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti arti bilangan bulat yang menjadi perhatian di sini ialah nol sebagai batas</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -5, 0, dan 7" sampai memperoleh kunci -5, 0, 7</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nol sebagai batas, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — nol sebagai batas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami nol sebagai batas, pengertian pokok arti bilangan bulat perlu ditegaskan lebih dulu. Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Ilustrasinya, −6 terletak 6 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nol sebagai batas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nol sebagai batas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur nol sebagai batas mengikuti alur pengerjaan contohnya sendiri: mula-mula -3 terletak 3 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 8 terletak 8 satuan di kanan nol sehingga positif; sesudah itu urutannya -3 lebih kecil dari 0 lebih kecil dari 8; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti bilangan bulat yang memuat nol sebagai batas: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada nol sebagai batas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nol sebagai batas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nol sebagai batas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada garis bilangan −1 lebih kecil dari 0 lebih kecil dari 1; nol terletak di antara −1 dan 1. Latihan: Klasifikasikan nol: positif atau negatif? Kunci: nol bukan positif maupun negatif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bilangan positif dan negatif") dan subbab berikutnya ("Lawan suatu bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas nol sebagai batas; kelanjutannya pada "Lawan suatu bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan positif dan negatif" sebagai bekal masuk; tanpa bekal itu, nol sebagai batas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lawan suatu bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Bilangan positif dan negatif" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Lawan suatu bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -102,40 +69,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lawan suatu bilangan secara tepat dalam rangkaian arti bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lawan suatu bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat lawan suatu bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lawan suatu bilangan dalam arti bilangan bulat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama arti bilangan bulat dibedah dari sisi lawan suatu bilangan</li>
+    <li>Keterampilan menyelesaikan soal "tentukan lawan dari 14" sampai memperoleh kunci −14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lawan suatu bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (lawan suatu bilangan) diurai lebih dulu, sebab kekeliruan pada arti bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Tekanan subbab ini ada pada lawan suatu bilangan: Ilustrasinya, −5 terletak 5 satuan di kiri nol dan 7 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lawan suatu bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lawan suatu bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan lawan suatu bilangan berjalan runtut: diawali lawan 9 ialah −9 karena sama-sama berjarak 9 dari nol pada arah berlawanan; diteruskan lawan dari −9 ialah 9, dan keduanya berjumlah 9 + (−9) = 0; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti bilangan bulat yang memuat lawan suatu bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada lawan suatu bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lawan suatu bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lawan suatu bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tentukan lawan dari 9 dan dari −9. Pengerjaan: lawan 9 ialah −9 karena sama-sama berjarak 9 dari nol pada arah berlawanan; lawan dari −9 ialah 9, dan keduanya berjumlah 9 + (−9) = 0. Latihan: tentukan lawan dari 14. Kunci: −14. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti bilangan bulat. Ruang subbab sebelumnya ("Nol sebagai batas") dan subbab berikutnya ("Contoh pada garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas lawan suatu bilangan; kelanjutannya pada "Contoh pada garis bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol sebagai batas" sebagai bekal masuk; tanpa bekal itu, lawan suatu bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pada garis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Nol sebagai batas" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Contoh pada garis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -145,43 +96,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pada garis bilangan secara tepat dalam rangkaian arti bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan contoh pada garis bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti bilangan bulat.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh pada garis bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pada garis bilangan dalam arti bilangan bulat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti arti bilangan bulat yang menjadi perhatian di sini ialah contoh pada garis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pada garis bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (contoh pada garis bilangan) diurai lebih dulu, sebab kekeliruan pada arti bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Pada subbab ini tekanan diberikan pada contoh pada garis bilangan: Ilustrasinya, −7 terletak 7 satuan di kiri nol dan 4 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pada garis bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pada garis bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan contoh pada garis bilangan berjalan runtut: diawali mulai dari nol, melangkah 8 satuan ke kiri karena tandanya negatif, berhenti pada titik -8; diteruskan titik 5 berada 5 satuan di kanan nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti bilangan bulat yang memuat contoh pada garis bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada contoh pada garis bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pada garis bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pada garis bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tandai -8 pada garis bilangan. Pengerjaan: mulai dari nol, melangkah 8 satuan ke kiri karena tandanya negatif, berhenti pada titik -8; titik 5 berada 5 satuan di kanan nol. Latihan: bilangan berapa yang terletak 4 satuan di kiri -1? Kunci: -5. Latihan memakai bilangan lain, antara lain 6 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti bilangan bulat. Ruang subbab sebelumnya ("Lawan suatu bilangan") dan subbab berikutnya ("Menulis tanda bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh pada garis bilangan. Materi "Menulis tanda bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lawan suatu bilangan" sebagai bekal masuk; tanpa bekal itu, contoh pada garis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis tanda bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Lawan suatu bilangan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis tanda bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pada garis bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada contoh pada garis bilangan ialah menempatkan bilangan negatif di sebelah kanan nol karena angkanya tampak besar. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -191,40 +125,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis tanda bilangan secara tepat dalam rangkaian arti bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis tanda bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis tanda bilangan sebagai bekal menguasai arti bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis tanda bilangan dalam arti bilangan bulat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok arti bilangan bulat ditinjau khusus lewat menulis tanda bilangan</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -8, 0, dan 6" sampai memperoleh kunci -8, 0, 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis tanda bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menulis tanda bilangan) diurai lebih dulu, sebab kekeliruan pada arti bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Dalam subbab ini pengertian tersebut difokuskan pada menulis tanda bilangan: Ilustrasinya, −9 terletak 9 satuan di kiri nol dan 2 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis tanda bilangan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis tanda bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis tanda bilangan dapat dibaca dari contoh: pertama -6 terletak 6 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 7 terletak 7 satuan di kanan nol sehingga positif; berikutnya urutannya -6 lebih kecil dari 0 lebih kecil dari 7; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti bilangan bulat diambil kasus yang memuat menulis tanda bilangan, lalu menulis tanda bilangan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis tanda bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis tanda bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -6, 0, dan 7 pada garis bilangan. Pengerjaan: -6 terletak 6 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 7 terletak 7 satuan di kanan nol sehingga positif; urutannya -6 lebih kecil dari 0 lebih kecil dari 7. Latihan: urutkan -8, 0, dan 6. Kunci: -8, 0, 6. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pada garis bilangan") dan subbab berikutnya ("penerapan Bilangan positif dan negatif pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis tanda bilangan. Materi "penerapan Bilangan positif dan negatif pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pada garis bilangan" sebagai bekal masuk; tanpa bekal itu, menulis tanda bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Bilangan positif dan negatif pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti bilangan bulat dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Contoh pada garis bilangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Bilangan positif dan negatif pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -234,44 +152,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Bilangan positif dan negatif pada soal sehari-hari secara tepat dalam rangkaian arti bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Bilangan positif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Bilangan positif dan negatif pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Bilangan positif dalam arti bilangan bulat</li>
-    <li>Pokok negatif pada soal sehari-hari pada subbab ini</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti arti bilangan bulat yang menjadi perhatian di sini ialah penerapan Bilangan positif dan negatif pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -6, 0, dan 2" sampai memperoleh kunci -6, 0, 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Bilangan positif dan negatif pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Bilangan positif; negatif pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam soal sehari-hari, bilangan positif menyatakan keadaan seperti suhu di atas nol, saldo surplus, dan ketinggian di atas acuan, sedangkan bilangan negatif menyatakan lawannya: suhu di bawah nol, utang, dan kedalaman. Tanda dipilih dari kedudukan keadaan terhadap titik acuan nol, bukan dari besar angkanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Bilangan positif dan negatif pada soal sehari-hari bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Bilangan positif dan negatif pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tentukan lebih dulu titik nol keadaan (nol derajat, saldo kosong, permukaan acuan), beri tanda positif untuk keadaan di atasnya dan negatif untuk di bawahnya, lalu operasikan seperti bilangan bulat biasa dan tafsirkan kembali hasilnya ke keadaan awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti bilangan bulat diambil kasus yang memuat penerapan Bilangan positif, lalu penerapan Bilangan positif dan negatif pada soal sehari-hari dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Bilangan positif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Bilangan positif dan negatif pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Rani berutang Rp20.000 yang ditulis −20 ribu, lalu ia menerima Rp35.000. Pengerjaan: −20 + 35 = 15, jadi keadaan akhirnya surplus Rp15.000. Latihan: utang Rp40.000 dibayar Rp25.000; bagaimana saldo akhirnya? Kunci: −15 ribu, artinya masih berutang Rp15.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis tanda bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Bilangan positif dan negatif pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Garis bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis tanda bilangan" sebagai bekal masuk; tanpa bekal itu, penerapan Bilangan positif dan negatif pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arti bilangan bulat untuk dipakai pada bab berikutnya, "Garis bilangan bulat". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti bilangan bulat dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis tanda bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Garis bilangan bulat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Bilangan positif dan negatif pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Bilangan positif dan negatif pada soal sehari-hari, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Bilangan positif dan negatif pada soal sehari-hari ialah menganggap bilangan negatif yang angkanya besar pasti bernilai besar pula. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -280,7 +180,7 @@
 <details>
 <summary><h2>Bab 2: Garis bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui titik nol sebagai pusat; Jarak satu satuan; Arah kanan dan kiri; Menandai titik bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui titik nol sebagai pusat; Jarak satu satuan; Arah kanan dan kiri; Menandai titik bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Titik nol sebagai pusat</h3></summary>
@@ -288,40 +188,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik nol sebagai pusat secara tepat dalam rangkaian garis bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik nol sebagai pusat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup titik nol sebagai pusat sebagai bekal menguasai garis bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik nol sebagai pusat dalam garis bilangan bulat</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama garis bilangan bulat dibedah dari sisi titik nol sebagai pusat</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik nol sebagai pusat, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — titik nol sebagai pusat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap bilangan bulat menempati satu titik pada garis lurus yang membentang tanpa ujung ke dua arah. Dalam subbab ini pengertian tersebut difokuskan pada titik nol sebagai pusat: Ilustrasinya, −4 terletak 4 satuan di kiri nol dan 8 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik nol sebagai pusat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik nol sebagai pusat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur titik nol sebagai pusat mengikuti alur pengerjaan contohnya sendiri: mula-mula mulai dari nol, melangkah 5 satuan ke kiri karena tandanya negatif, berhenti pada titik -5; sesudah itu titik 4 berada 4 satuan di kanan nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis bilangan bulat yang memuat titik nol sebagai pusat: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada titik nol sebagai pusat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik nol sebagai pusat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik nol sebagai pusat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tandai -5 pada garis bilangan. Pengerjaan: mulai dari nol, melangkah 5 satuan ke kiri karena tandanya negatif, berhenti pada titik -5; titik 4 berada 4 satuan di kanan nol. Latihan: bilangan berapa yang terletak 2 satuan di kiri 0? Kunci: -2. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis bilangan bulat. Ruang subbab berikutnya ("Jarak satu satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas titik nol sebagai pusat; kelanjutannya pada "Jarak satu satuan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik nol sebagai pusat meletakkan bekal bagi seluruh rangkaian garis bilangan bulat. Ke depan, hasilnya diteruskan ke "Jarak satu satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Jarak satu satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -331,40 +215,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak satu satuan secara tepat dalam rangkaian garis bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jarak satu satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat jarak satu satuan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak satu satuan dalam garis bilangan bulat</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti garis bilangan bulat yang menjadi perhatian di sini ialah jarak satu satuan</li>
+    <li>Keterampilan menyelesaikan soal "hitung jarak antara -6 dan 10" sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jarak satu satuan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — jarak satu satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami jarak satu satuan, pengertian pokok garis bilangan bulat perlu ditegaskan lebih dulu. Garis bilangan bulat menempatkan nol di tengah, bilangan positif di kanan, dan bilangan negatif di kiri. Ilustrasinya, −4 terletak 4 satuan di kiri nol dan 7 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jarak satu satuan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jarak satu satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan jarak satu satuan berjalan runtut: diawali jarak sama dengan nilai mutlak selisihnya, |10 − (-4)| = |14| = 14 satuan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jarak satu satuan dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada jarak satu satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jarak satu satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jarak satu satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung jarak antara -4 dan 10 pada garis bilangan. Pengerjaan: jarak sama dengan nilai mutlak selisihnya, |10 − (-4)| = |14| = 14 satuan. Latihan: hitung jarak antara -6 dan 10. Kunci: 16. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Titik nol sebagai pusat") dan subbab berikutnya ("Arah kanan dan kiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas jarak satu satuan; kelanjutannya pada "Arah kanan dan kiri" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik nol sebagai pusat" sebagai bekal masuk; tanpa bekal itu, jarak satu satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Arah kanan dan kiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jarak satu satuan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Titik nol sebagai pusat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Arah kanan dan kiri". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -374,41 +242,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arah kanan dan kiri secara tepat dalam rangkaian garis bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arah kanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa arah kanan dan kiri dengan tepat, sebagai bagian dari penguasaan garis bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arah kanan dalam garis bilangan bulat</li>
-    <li>Pokok kiri pada subbab ini</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok garis bilangan bulat ditinjau khusus lewat arah kanan dan kiri</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti arah kanan dan kiri sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (arah kanan; kiri) diurai lebih dulu, sebab kekeliruan pada garis bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Garis bilangan bulat menempatkan nol di tengah, bilangan positif di kanan, dan bilangan negatif di kiri. Dalam subbab ini pengertian tersebut difokuskan pada arah kanan dan kiri: Ilustrasinya, −3 terletak 3 satuan di kiri nol dan 6 di kanan nol. Sisi khas arah kanan dan kiri tampak ketika −9 terletak 9 satuan di kiri nol dan 8 di kanan nol. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: −6 terletak 6 satuan di kiri nol dan 3 di kanan nol. Keadaan itu dipakai untuk menunjukkan maksud arah kanan dan kiri secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur arah kanan dan kiri diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi arah kanan dan kiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk arah kanan dan kiri, langkah yang dilatih ialah: mulai dari nol, melangkah 5 satuan ke kiri karena tandanya negatif, berhenti pada titik -5; dilanjutkan titik 6 berada 6 satuan di kanan nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus arah kanan dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada arah kanan dan kiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data arah kanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang arah kanan dan kiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tandai -5 pada garis bilangan. Pengerjaan: mulai dari nol, melangkah 5 satuan ke kiri karena tandanya negatif, berhenti pada titik -5; titik 6 berada 6 satuan di kanan nol. Latihan: bilangan berapa yang terletak 5 satuan di kiri 3? Kunci: -2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 6 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Putri di warung ibu menghadapi keadaan ini: tandai -8 pada garis bilangan. Pengerjaan: mulai dari nol, melangkah 8 satuan ke kiri karena tandanya negatif, berhenti pada titik -8; titik 3 berada 3 satuan di kanan nol. Keadaan keseharian semacam itu sengaja dipilih agar arah kanan dan kiri terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis bilangan bulat. Ruang subbab sebelumnya ("Jarak satu satuan") dan subbab berikutnya ("Menandai titik bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas arah kanan dan kiri; kelanjutannya pada "Menandai titik bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak satu satuan" sebagai bekal masuk; tanpa bekal itu, arah kanan dan kiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai titik bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil arah kanan dan kiri sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Jarak satu satuan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menandai titik bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -418,40 +269,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai titik bilangan secara tepat dalam rangkaian garis bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan menandai titik bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis bilangan bulat.</p>
-
+  <p>Di akhir subbab, pembaca mampu menandai titik bilangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menandai titik bilangan dalam garis bilangan bulat</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok garis bilangan bulat ditinjau khusus lewat menandai titik bilangan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai titik bilangan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menandai titik bilangan) diurai lebih dulu, sebab kekeliruan pada garis bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Garis bilangan bulat menempatkan nol di tengah, bilangan positif di kanan, dan bilangan negatif di kiri. Dalam subbab ini pengertian tersebut difokuskan pada menandai titik bilangan: Ilustrasinya, −3 terletak 3 satuan di kiri nol dan 7 di kanan nol. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −8 terletak 8 satuan di kiri nol dan 7 di kanan nol, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: −3 terletak 3 satuan di kiri nol dan 2 di kanan nol; gambaran itu menegaskan sisi menandai titik bilangan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai titik bilangan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai titik bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menandai titik bilangan, langkah yang dilatih ialah: mulai dari nol, melangkah 6 satuan ke kiri karena tandanya negatif, berhenti pada titik -6; dilanjutkan titik 2 berada 2 satuan di kanan nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai titik bilangan dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menandai titik bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai titik bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai titik bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tandai -6 pada garis bilangan. Pengerjaan: mulai dari nol, melangkah 6 satuan ke kiri karena tandanya negatif, berhenti pada titik -6; titik 2 berada 2 satuan di kanan nol. Latihan: bilangan berapa yang terletak 2 satuan di kiri -1? Kunci: -3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal. Di kelas seusai pelajaran, Putri menjumpai persoalan berikut: tandai -6 pada garis bilangan. Pengerjaan: mulai dari nol, melangkah 6 satuan ke kiri karena tandanya negatif, berhenti pada titik -6; titik 5 berada 5 satuan di kanan nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arah kanan dan kiri") dan subbab berikutnya ("Membaca posisi titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menandai titik bilangan; pokok "Membaca posisi titik" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arah kanan dan kiri" sebagai bekal masuk; tanpa bekal itu, menandai titik bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca posisi titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai titik bilangan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Arah kanan dan kiri", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membaca posisi titik". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -461,40 +296,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca posisi titik secara tepat dalam rangkaian garis bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan membaca posisi titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis bilangan bulat.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca posisi titik sebagai bekal menguasai garis bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca posisi titik dalam garis bilangan bulat</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok garis bilangan bulat ditinjau khusus lewat membaca posisi titik</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca posisi titik, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (membaca posisi titik) diurai lebih dulu, sebab kekeliruan pada garis bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membaca posisi titik, pengertian pokok garis bilangan bulat perlu ditegaskan lebih dulu. Garis bilangan bulat menempatkan nol di tengah, bilangan positif di kanan, dan bilangan negatif di kiri. Ilustrasinya, −3 terletak 3 satuan di kiri nol dan 2 di kanan nol. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −5 terletak 5 satuan di kiri nol dan 6 di kanan nol, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca posisi titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca posisi titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur membaca posisi titik mengikuti alur pengerjaan contohnya sendiri: mula-mula mulai dari nol, melangkah 10 satuan ke kiri karena tandanya negatif, berhenti pada titik -10; sesudah itu titik 6 berada 6 satuan di kanan nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis bilangan bulat yang memuat membaca posisi titik: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada membaca posisi titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca posisi titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca posisi titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tandai -10 pada garis bilangan. Pengerjaan: mulai dari nol, melangkah 10 satuan ke kiri karena tandanya negatif, berhenti pada titik -10; titik 6 berada 6 satuan di kanan nol. Latihan: bilangan berapa yang terletak 6 satuan di kiri -1? Kunci: -7. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis bilangan bulat. Ruang subbab sebelumnya ("Menandai titik bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca posisi titik; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai titik bilangan" sebagai bekal masuk; tanpa bekal itu, membaca posisi titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis bilangan bulat untuk dipakai pada bab berikutnya, "Membandingkan bilangan bulat". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menandai titik bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan bilangan bulat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -503,7 +322,7 @@
 <details>
 <summary><h2>Bab 3: Membandingkan bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui makin ke kiri makin kecil; Tanda lebih besar dan kecil; Membandingkan campuran tanda; Mengurutkan tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui makin ke kiri makin kecil; Tanda lebih besar dan kecil; Membandingkan campuran tanda; Mengurutkan tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Makin ke kiri makin kecil</h3></summary>
@@ -511,40 +330,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan makin ke kiri makin kecil secara tepat dalam rangkaian membandingkan bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok makin ke kiri makin kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat makin ke kiri makin kecil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok makin ke kiri makin kecil dalam membandingkan bilangan bulat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama membandingkan bilangan bulat dibedah dari sisi makin ke kiri makin kecil</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -10 dan -4" sampai memperoleh kunci -4 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti makin ke kiri makin kecil sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — makin ke kiri makin kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Makin ke kiri letak sebuah bilangan pada garis bilangan, makin kecil nilainya. Kaidah ini paling terasa pada bilangan negatif: −9 berada lebih kiri daripada −4, sehingga −9 lebih kecil walaupun angka 9 lebih besar daripada 4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur makin ke kiri makin kecil diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi makin ke kiri makin kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Letakkan kedua bilangan pada garis bilangan, baca kedudukan relatifnya, lalu putuskan: yang lebih kiri lebih kecil. Periksa dengan membayangkan suhu: bilangan yang lebih kiri menyatakan keadaan yang lebih dingin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus makin ke kiri makin kecil dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada makin ke kiri makin kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data makin ke kiri makin kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang makin ke kiri makin kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan −9 dan −4. Pengerjaan: −9 terletak 5 satuan lebih kiri daripada −4, jadi −9 lebih kecil dari −4. Latihan: bandingkan −6 dan −11. Kunci: −11 lebih kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan bilangan bulat. Ruang subbab berikutnya ("Tanda lebih besar dan kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya makin ke kiri makin kecil. Materi "Tanda lebih besar dan kecil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, makin ke kiri makin kecil meletakkan bekal bagi seluruh rangkaian membandingkan bilangan bulat. Ke depan, hasilnya diteruskan ke "Tanda lebih besar dan kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil makin ke kiri makin kecil sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Tanda lebih besar dan kecil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -554,44 +357,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda lebih besar dan kecil secara tepat dalam rangkaian membandingkan bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tanda lebih besar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup tanda lebih besar dan kecil sebagai bekal menguasai membandingkan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tanda lebih besar dalam membandingkan bilangan bulat</li>
-    <li>Pokok kecil pada subbab ini</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti membandingkan bilangan bulat yang menjadi perhatian di sini ialah tanda lebih besar dan kecil</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -10 dan -9" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanda lebih besar dan kecil dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — tanda lebih besar; kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan negatif yang angkanya besar justru bernilai kecil, sebab letaknya lebih jauh ke kiri. Tekanan subbab ini ada pada tanda lebih besar dan kecil: Ilustrasinya, −9 lebih kecil daripada −5 sebab letaknya lebih ke kiri. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu −8 lebih kecil daripada −2 sebab letaknya lebih ke kiri; keadaan tersebut menjadi ciri tanda lebih besar dan kecil pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanda lebih besar dan kecil bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanda lebih besar dan kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur tanda lebih besar dan kecil mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -7 terletak lebih ke kanan daripada -8, jadi -7 lebih besar dari -8 walaupun angka 8 tampak lebih besar; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan bilangan bulat diambil kasus yang memuat tanda lebih besar, lalu tanda lebih besar dan kecil dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanda lebih besar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanda lebih besar dan kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -8 dan -7. Pengerjaan: pada garis bilangan -7 terletak lebih ke kanan daripada -8, jadi -7 lebih besar dari -8 walaupun angka 8 tampak lebih besar. Latihan: bandingkan -10 dan -9. Kunci: -9 lebih besar. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan bilangan bulat. Ruang subbab sebelumnya ("Makin ke kiri makin kecil") dan subbab berikutnya ("Membandingkan campuran tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya tanda lebih besar dan kecil. Materi "Membandingkan campuran tanda" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Makin ke kiri makin kecil" sebagai bekal masuk; tanpa bekal itu, tanda lebih besar dan kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan campuran tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan bilangan bulat dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Makin ke kiri makin kecil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membandingkan campuran tanda". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada tanda lebih besar dan kecil, kekeliruan khas pembaca adalah tertukar antara tanda lebih besar dan kecil, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat tanda lebih besar dan kecil ialah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -601,43 +386,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan campuran tanda secara tepat dalam rangkaian membandingkan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan membandingkan campuran tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan bilangan bulat.</p>
-
+  <p>Pembaca diharapkan bisa membandingkan campuran tanda dengan tepat, sebagai bagian dari penguasaan membandingkan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan campuran tanda dalam membandingkan bilangan bulat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama membandingkan bilangan bulat dibedah dari sisi membandingkan campuran tanda</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -9 dan -11" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan campuran tanda dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (membandingkan campuran tanda) diurai lebih dulu, sebab kekeliruan pada membandingkan bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membandingkan campuran tanda, pengertian pokok membandingkan bilangan bulat perlu ditegaskan lebih dulu. Bilangan negatif yang angkanya besar justru bernilai kecil, sebab letaknya lebih jauh ke kiri. Ilustrasinya, −7 lebih kecil daripada −4 sebab letaknya lebih ke kiri. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu −11 lebih kecil daripada −3 sebab letaknya lebih ke kiri; keadaan tersebut menjadi ciri membandingkan campuran tanda pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan campuran tanda bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan campuran tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan membandingkan campuran tanda berjalan runtut: diawali pada garis bilangan -7 terletak lebih ke kanan daripada -9, jadi -7 lebih besar dari -9 walaupun angka 9 tampak lebih besar; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan bilangan bulat diambil kasus yang memuat membandingkan campuran tanda, lalu membandingkan campuran tanda dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan campuran tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan campuran tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -7 dan -9. Pengerjaan: pada garis bilangan -7 terletak lebih ke kanan daripada -9, jadi -7 lebih besar dari -9 walaupun angka 9 tampak lebih besar. Latihan: bandingkan -9 dan -11. Kunci: -9 lebih besar. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tanda lebih besar dan kecil") dan subbab berikutnya ("Mengurutkan tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan campuran tanda; pokok "Mengurutkan tiga bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda lebih besar dan kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan campuran tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan bilangan bulat dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Tanda lebih besar dan kecil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengurutkan tiga bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan campuran tanda, kekeliruan khas pembaca adalah tertukar antara membandingkan campuran tanda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada membandingkan campuran tanda ialah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -647,43 +415,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan tiga bilangan secara tepat dalam rangkaian membandingkan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan mengurutkan tiga bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan bilangan bulat.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengurutkan tiga bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan tiga bilangan dalam membandingkan bilangan bulat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama membandingkan bilangan bulat dibedah dari sisi mengurutkan tiga bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -12 dan -9" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurutkan tiga bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mengurutkan tiga bilangan) diurai lebih dulu, sebab kekeliruan pada membandingkan bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengurutkan tiga bilangan bulat dilakukan dengan membacanya sebagai titik pada garis bilangan: yang paling kiri terkecil dan yang paling kanan terbesar. Bilangan negatif selalu mendahului nol dan bilangan positif, dan di antara dua bilangan negatif yang angkanya lebih besar justru lebih kecil nilainya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurutkan tiga bilangan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurutkan tiga bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tandai kedudukan ketiga bilangan pada garis bilangan, ambil yang paling kiri sebagai yang terkecil, lanjutkan ke kanan sampai yang terbesar. Periksa hasil dengan memastikan setiap bilangan berikutnya lebih besar dari sebelumnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan bilangan bulat diambil kasus yang memuat mengurutkan tiga bilangan, lalu mengurutkan tiga bilangan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurutkan tiga bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurutkan tiga bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: urutkan −7, 3, dan −2 dari yang terkecil. Pengerjaan: −7 paling kiri, disusul −2, lalu 3 paling kanan, jadi urutannya −7, −2, 3. Latihan: urutkan 4, −5, dan −1 dari yang terkecil. Kunci: −5, −1, 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan campuran tanda") dan subbab berikutnya ("Memeriksa dengan garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengurutkan tiga bilangan; kelanjutannya pada "Memeriksa dengan garis bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan campuran tanda" sebagai bekal masuk; tanpa bekal itu, mengurutkan tiga bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan garis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan bilangan bulat dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Membandingkan campuran tanda" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan garis bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurutkan tiga bilangan, kekeliruan khas pembaca adalah tertukar antara mengurutkan tiga bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab mengurutkan tiga bilangan adalah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -693,40 +444,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan garis bilangan secara tepat dalam rangkaian membandingkan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan garis bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan bilangan bulat.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa dengan garis bilangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan garis bilangan dalam membandingkan bilangan bulat</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama membandingkan bilangan bulat dibedah dari sisi memeriksa dengan garis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -10 dan -4" sampai memperoleh kunci -4 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan garis bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa dengan garis bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan negatif yang angkanya besar justru bernilai kecil, sebab letaknya lebih jauh ke kiri. Tekanan memeriksa dengan garis bilangan menjadi jelas lewat keadaan ini: −8 lebih kecil daripada −8 sebab letaknya lebih ke kiri. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab membandingkan bilangan bulat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan garis bilangan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan garis bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa dengan garis bilangan dapat dibaca dari contoh: pertama pada garis bilangan -2 terletak lebih ke kanan daripada -8, jadi -2 lebih besar dari -8 walaupun angka 8 tampak lebih besar; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan bilangan bulat diambil kasus yang memuat memeriksa dengan garis bilangan, lalu memeriksa dengan garis bilangan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan garis bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan garis bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Di warung ibu, Bima diminta menyelesaikan persoalan bandingkan -7 dan -5. Cara ia menyelesaikannya tertulis runtut: pada garis bilangan -5 terletak lebih ke kanan daripada -7, jadi -5 lebih besar dari -7 walaupun angka 7 tampak lebih besar. Sebagai latihan mandiri ia kemudian mengerjakan bandingkan -9 dan -7. Kunci: -7 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan bilangan bulat. Ruang subbab sebelumnya ("Mengurutkan tiga bilangan") dan subbab berikutnya ("penerapan Makin ke kiri makin kecil pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan garis bilangan; kelanjutannya pada "penerapan Makin ke kiri makin kecil pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan tiga bilangan" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan garis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Makin ke kiri makin kecil pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan bilangan bulat dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Mengurutkan tiga bilangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Makin ke kiri makin kecil pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -736,43 +471,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Makin ke kiri makin kecil pada soal sehari-hari secara tepat dalam rangkaian membandingkan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan penerapan Makin ke kiri makin kecil pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan bilangan bulat.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Makin ke kiri makin kecil pada soal sehari-hari sebagai bekal menguasai membandingkan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Makin ke kiri makin kecil pada soal sehari-hari dalam membandingkan bilangan bulat</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti membandingkan bilangan bulat yang menjadi perhatian di sini ialah penerapan Makin ke kiri makin kecil pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -10 dan -12" sampai memperoleh kunci -10 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Makin ke kiri makin kecil pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Makin ke kiri makin kecil pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada garis bilangan, bilangan yang terletak lebih ke kanan selalu lebih besar daripada yang di kirinya. Pada subbab ini tekanan diberikan pada penerapan Makin ke kiri makin kecil pada soal sehari-hari: Ilustrasinya, −11 lebih kecil daripada −8 sebab letaknya lebih ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Makin ke kiri makin kecil pada soal sehari-hari diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Makin ke kiri makin kecil pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Makin ke kiri makin kecil pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -8 terletak lebih ke kanan daripada -10, jadi -8 lebih besar dari -10 walaupun angka 10 tampak lebih besar; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Makin ke kiri makin kecil pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada penerapan Makin ke kiri makin kecil pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Makin ke kiri makin kecil pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Makin ke kiri makin kecil pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -8 dan -10. Pengerjaan: pada garis bilangan -8 terletak lebih ke kanan daripada -10, jadi -8 lebih besar dari -10 walaupun angka 10 tampak lebih besar. Latihan: bandingkan -10 dan -12. Kunci: -10 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan garis bilangan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Makin ke kiri makin kecil pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan garis bilangan" sebagai bekal masuk; tanpa bekal itu, penerapan Makin ke kiri makin kecil pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Makin ke kiri makin kecil pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memeriksa dengan garis bilangan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Makin ke kiri makin kecil pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Makin ke kiri makin kecil pada soal sehari-hari adalah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -782,43 +500,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil secara tepat dalam rangkaian membandingkan bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil dalam membandingkan bilangan bulat</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti membandingkan bilangan bulat yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -12 dan -9" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan negatif yang angkanya besar justru bernilai kecil, sebab letaknya lebih jauh ke kiri. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil: Ilustrasinya, −6 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −9 lebih kecil daripada −2 sebab letaknya lebih ke kiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil dapat dibaca dari contoh: pertama pada garis bilangan -7 terletak lebih ke kanan daripada -10, jadi -7 lebih besar dari -10 walaupun angka 10 tampak lebih besar; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan bilangan bulat yang memuat pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -10 dan -7. Pengerjaan: pada garis bilangan -7 terletak lebih ke kanan daripada -10, jadi -7 lebih besar dari -10 walaupun angka 10 tampak lebih besar. Latihan: bandingkan -12 dan -9. Kunci: -9 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan bilangan bulat. Ruang subbab sebelumnya ("penerapan Makin ke kiri makin kecil pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil; sambungan materinya diteruskan pada bab berikutnya, "Mengurutkan bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Makin ke kiri makin kecil pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan bilangan bulat untuk dipakai pada bab berikutnya, "Mengurutkan bilangan bulat". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "penerapan Makin ke kiri makin kecil pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Mengurutkan bilangan bulat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Makin ke kiri makin kecil ialah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -827,7 +528,7 @@
 <details>
 <summary><h2>Bab 4: Mengurutkan bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara dua bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara dua bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Urutan naik</h3></summary>
@@ -835,40 +536,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan naik secara tepat dalam rangkaian mengurutkan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan urutan naik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengurutkan bilangan bulat.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil urutan naik tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan naik dalam mengurutkan bilangan bulat</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama mengurutkan bilangan bulat dibedah dari sisi urutan naik</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -14 dan -9" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan naik, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — urutan naik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengurutkan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan negatif yang angkanya besar justru bernilai kecil, sebab letaknya lebih jauh ke kiri. Pada subbab ini tekanan diberikan pada urutan naik: Ilustrasinya, −8 lebih kecil daripada −4 sebab letaknya lebih ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan naik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan naik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada urutan naik dapat dibaca dari contoh: pertama pada garis bilangan -7 terletak lebih ke kanan daripada -12, jadi -7 lebih besar dari -12 walaupun angka 12 tampak lebih besar; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan bilangan bulat yang memuat urutan naik: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada urutan naik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan naik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan naik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -12 dan -7. Pengerjaan: pada garis bilangan -7 terletak lebih ke kanan daripada -12, jadi -7 lebih besar dari -12 walaupun angka 12 tampak lebih besar. Latihan: bandingkan -14 dan -9. Kunci: -9 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Urutan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada urutan naik; pokok "Urutan turun" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, urutan naik meletakkan bekal bagi seluruh rangkaian mengurutkan bilangan bulat. Ke depan, hasilnya diteruskan ke "Urutan turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Urutan turun". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -878,40 +563,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan turun secara tepat dalam rangkaian mengurutkan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan urutan turun dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengurutkan bilangan bulat.</p>
-
+  <p>Pembaca diharapkan bisa urutan turun dengan tepat, sebagai bagian dari penguasaan mengurutkan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan turun dalam mengurutkan bilangan bulat</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok mengurutkan bilangan bulat ditinjau khusus lewat urutan turun</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -11 dan -4" sampai memperoleh kunci -4 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan turun, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — urutan turun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengurutkan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pada garis bilangan, bilangan yang terletak lebih ke kanan selalu lebih besar daripada yang di kirinya. Tekanan subbab ini ada pada urutan turun: Ilustrasinya, −11 lebih kecil daripada −4 sebab letaknya lebih ke kiri. Satu gambaran yang hanya dibahas di sini: −11 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Dari gambaran itu pembaca melihat wujud nyata urutan turun dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan turun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan turun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur urutan turun mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -2 terletak lebih ke kanan daripada -9, jadi -2 lebih besar dari -9 walaupun angka 9 tampak lebih besar; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan bilangan bulat yang memuat urutan turun: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada urutan turun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan turun diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan turun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -9 dan -2. Pengerjaan: pada garis bilangan -2 terletak lebih ke kanan daripada -9, jadi -2 lebih besar dari -9 walaupun angka 9 tampak lebih besar. Latihan: bandingkan -11 dan -4. Kunci: -4 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari pasar pagi yang melibatkan Putri: bandingkan -11 dan -5. Pengerjaan: pada garis bilangan -5 terletak lebih ke kanan daripada -11, jadi -5 lebih besar dari -11 walaupun angka 11 tampak lebih besar. Keadaan tambahan ini memperlihatkan bahwa urutan turun bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengurutkan bilangan bulat. Ruang subbab sebelumnya ("Urutan naik") dan subbab berikutnya ("Mengurutkan lima bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada urutan turun; pokok "Mengurutkan lima bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan naik" sebagai bekal masuk; tanpa bekal itu, urutan turun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan lima bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Urutan naik" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengurutkan lima bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -921,43 +590,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan lima bilangan secara tepat dalam rangkaian mengurutkan bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengurutkan lima bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mengurutkan lima bilangan dengan tepat, sebagai bagian dari penguasaan mengurutkan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan lima bilangan dalam mengurutkan bilangan bulat</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama mengurutkan bilangan bulat dibedah dari sisi mengurutkan lima bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -9 dan -5" sampai memperoleh kunci -5 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengurutkan lima bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mengurutkan lima bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengurutkan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan negatif yang angkanya besar justru bernilai kecil, sebab letaknya lebih jauh ke kiri. Tekanan subbab ini ada pada mengurutkan lima bilangan: Ilustrasinya, −9 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Satu gambaran yang hanya dibahas di sini: −6 lebih kecil daripada −7 sebab letaknya lebih ke kiri. Dari gambaran itu pembaca melihat wujud nyata mengurutkan lima bilangan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengurutkan lima bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengurutkan lima bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur mengurutkan lima bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -3 terletak lebih ke kanan daripada -7, jadi -3 lebih besar dari -7 walaupun angka 7 tampak lebih besar; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan bilangan bulat yang memuat mengurutkan lima bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada mengurutkan lima bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengurutkan lima bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengurutkan lima bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -7 dan -3. Pengerjaan: pada garis bilangan -3 terletak lebih ke kanan daripada -7, jadi -3 lebih besar dari -7 walaupun angka 7 tampak lebih besar. Latihan: bandingkan -9 dan -5. Kunci: -5 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Eko di dapur rumah menghadapi keadaan ini: bandingkan -12 dan -6. Pengerjaan: pada garis bilangan -6 terletak lebih ke kanan daripada -12, jadi -6 lebih besar dari -12 walaupun angka 12 tampak lebih besar. Keadaan keseharian semacam itu sengaja dipilih agar mengurutkan lima bilangan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengurutkan bilangan bulat. Ruang subbab sebelumnya ("Urutan turun") dan subbab berikutnya ("Bilangan di antara dua bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengurutkan lima bilangan; pokok "Bilangan di antara dua bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan turun" sebagai bekal masuk; tanpa bekal itu, mengurutkan lima bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan di antara dua bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Urutan turun", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Bilangan di antara dua bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengurutkan lima bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengurutkan lima bilangan ialah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -967,40 +619,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan di antara dua bilangan secara tepat dalam rangkaian mengurutkan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan di antara dua bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu bilangan di antara dua bilangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bilangan di antara dua bilangan dalam mengurutkan bilangan bulat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama mengurutkan bilangan bulat dibedah dari sisi bilangan di antara dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -9 dan -10" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan di antara dua bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — bilangan di antara dua bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengurutkan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan di antara dua bilangan bulat adalah bilangan yang lebih besar daripada batas kiri tetapi lebih kecil daripada batas kanan. Kedua batas itu sendiri tidak ikut, dan pada garis bilangan bilangan di antara terletak persis pada ruas terbuka di tengah kedua batas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan di antara dua bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan di antara dua bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis kedua batas, sebutkan bilangan mulai dari satu langkah sesudah batas kiri, dan berhenti satu langkah sebelum batas kanan. Periksa tiap bilangan: ia harus sekaligus lebih besar dari batas kiri dan lebih kecil dari batas kanan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan bilangan bulat yang memuat bilangan di antara dua bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada bilangan di antara dua bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan di antara dua bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan di antara dua bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebutkan bilangan bulat di antara −5 dan 2. Pengerjaan: sesudah −5 berturut-turut −4, −3, −2, −1, 0, 1, dan berhenti sebelum 2. Latihan: sebutkan bilangan di antara −3 dan 3. Kunci: −2, −1, 0, 1, 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengurutkan bilangan bulat. Ruang subbab sebelumnya ("Mengurutkan lima bilangan") dan subbab berikutnya ("Urutan pada data suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya bilangan di antara dua bilangan. Materi "Urutan pada data suhu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan lima bilangan" sebagai bekal masuk; tanpa bekal itu, bilangan di antara dua bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Urutan pada data suhu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Mengurutkan lima bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Urutan pada data suhu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1010,40 +646,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pada data suhu secara tepat dalam rangkaian mengurutkan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan pada data suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil urutan pada data suhu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan pada data suhu dalam mengurutkan bilangan bulat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama mengurutkan bilangan bulat dibedah dari sisi urutan pada data suhu</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -10 dan -4" sampai memperoleh kunci -4 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan pada data suhu, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (urutan pada data suhu) diurai lebih dulu, sebab kekeliruan pada mengurutkan bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Urutan pada data suhu dibaca dengan kaidah garis bilangan: suhu paling dingin adalah bilangan terkecil dan suhu paling hangat adalah yang terbesar. Data suhu dari beberapa kota dapat diurutkan sesudah tiap suhu ditulis dengan tanda yang benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan pada data suhu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan pada data suhu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis seluruh data suhu dalam satu daftar bertanda, cari yang paling kecil sebagai awal urutan naik, lalu susul dengan yang lebih besar sampai suhu terhangat, dan periksa tidak ada data yang tertinggal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan bilangan bulat yang memuat urutan pada data suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada urutan pada data suhu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan pada data suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan pada data suhu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suhu empat kota ialah −3°C, 0°C, −8°C, dan 2°C. Urutan dari yang terdingin: −8, −3, 0, 2. Latihan: urutkan 1°C, −5°C, −1°C dari yang terdingin. Kunci: −5, −1, 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bilangan di antara dua bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada urutan pada data suhu; sambungan materinya diteruskan pada bab berikutnya, "Lawan dan nilai mutlak".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan di antara dua bilangan" sebagai bekal masuk; tanpa bekal itu, urutan pada data suhu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengurutkan bilangan bulat untuk dipakai pada bab berikutnya, "Lawan dan nilai mutlak". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Bilangan di antara dua bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Lawan dan nilai mutlak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1052,7 +672,7 @@
 <details>
 <summary><h2>Bab 5: Lawan dan nilai mutlak</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lawan bilangan; Arti nilai mutlak; Jarak ke nol; Menulis hasil nilai mutlak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lawan dan nilai mutlak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lawan bilangan; Arti nilai mutlak; Jarak ke nol; Menulis hasil nilai mutlak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lawan dan nilai mutlak sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Lawan bilangan</h3></summary>
@@ -1060,40 +680,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lawan bilangan secara tepat dalam rangkaian lawan dan nilai mutlak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lawan bilangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil lawan bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lawan bilangan dalam lawan dan nilai mutlak</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti lawan dan nilai mutlak yang menjadi perhatian di sini ialah lawan bilangan</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −12" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lawan bilangan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (lawan bilangan) diurai lebih dulu, sebab kekeliruan pada lawan dan nilai mutlak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai mutlak suatu bilangan adalah jaraknya dari nol, sehingga hasilnya tidak pernah negatif. Dalam subbab ini pengertian tersebut difokuskan pada lawan bilangan: Ilustrasinya, jarak −7 dari nol ialah 7, ditulis dengan nilai mutlak 7. Sisi khas lawan bilangan tampak ketika jarak −7 dari nol ialah 7, ditulis dengan nilai mutlak 7. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lawan bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lawan bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur lawan bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula jarak −8 dari nol ialah 8, jadi nilai mutlaknya 8; sesudah itu nilai mutlak 6 ialah 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lawan dan nilai mutlak yang memuat lawan bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada lawan bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lawan bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lawan bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −8 dan dari 6. Pengerjaan: jarak −8 dari nol ialah 8, jadi nilai mutlaknya 8; nilai mutlak 6 ialah 6; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −12. Kunci: 12. Angka 5 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lawan dan nilai mutlak. Ruang subbab berikutnya ("Arti nilai mutlak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lawan bilangan. Materi "Arti nilai mutlak" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lawan bilangan meletakkan bekal bagi seluruh rangkaian lawan dan nilai mutlak. Ke depan, hasilnya diteruskan ke "Arti nilai mutlak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Arti nilai mutlak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1103,43 +707,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti nilai mutlak secara tepat dalam rangkaian lawan dan nilai mutlak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arti nilai mutlak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu arti nilai mutlak sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti nilai mutlak dalam lawan dan nilai mutlak</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama lawan dan nilai mutlak dibedah dari sisi arti nilai mutlak</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −16" sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti arti nilai mutlak sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — arti nilai mutlak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lawan dan nilai mutlak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda dua garis tegak menyatakan nilai mutlak: jarak sebuah bilangan dari titik nol. Tekanan subbab ini ada pada arti nilai mutlak: Ilustrasinya, jarak −11 dari nol ialah 11, ditulis dengan nilai mutlak 11. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: jarak −6 dari nol ialah 6, ditulis dengan nilai mutlak 6, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur arti nilai mutlak diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi arti nilai mutlak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan arti nilai mutlak berjalan runtut: diawali jarak −12 dari nol ialah 12, jadi nilai mutlaknya 12; diteruskan nilai mutlak 10 ialah 10; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus arti nilai mutlak dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada arti nilai mutlak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data arti nilai mutlak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang arti nilai mutlak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −12 dan dari 10. Pengerjaan: jarak −12 dari nol ialah 12, jadi nilai mutlaknya 12; nilai mutlak 10 ialah 10; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −16. Kunci: 16. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lawan dan nilai mutlak. Ruang subbab sebelumnya ("Lawan bilangan") dan subbab berikutnya ("Jarak ke nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas arti nilai mutlak; kelanjutannya pada "Jarak ke nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lawan bilangan" sebagai bekal masuk; tanpa bekal itu, arti nilai mutlak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jarak ke nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil arti nilai mutlak sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Lawan bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Jarak ke nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada arti nilai mutlak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lawan dan nilai mutlak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab arti nilai mutlak adalah memberi tanda negatif pada hasil nilai mutlak, padahal jarak tidak pernah negatif. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1149,40 +736,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak ke nol secara tepat dalam rangkaian lawan dan nilai mutlak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jarak ke nol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu jarak ke nol sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak ke nol dalam lawan dan nilai mutlak</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok lawan dan nilai mutlak ditinjau khusus lewat jarak ke nol</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −14" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak ke nol dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (jarak ke nol) diurai lebih dulu, sebab kekeliruan pada lawan dan nilai mutlak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai mutlak suatu bilangan adalah jaraknya dari nol, sehingga hasilnya tidak pernah negatif. Pada subbab ini tekanan diberikan pada jarak ke nol: Ilustrasinya, jarak −8 dari nol ialah 8, ditulis dengan nilai mutlak 8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak ke nol bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jarak ke nol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan jarak ke nol berjalan runtut: diawali jarak −10 dari nol ialah 10, jadi nilai mutlaknya 10; diteruskan nilai mutlak 8 ialah 8; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lawan dan nilai mutlak diambil kasus yang memuat jarak ke nol, lalu jarak ke nol dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak ke nol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak ke nol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −10 dan dari 8. Pengerjaan: jarak −10 dari nol ialah 10, jadi nilai mutlaknya 10; nilai mutlak 8 ialah 8; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −14. Kunci: 14. Angka 7 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lawan dan nilai mutlak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arti nilai mutlak") dan subbab berikutnya ("Menulis hasil nilai mutlak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas jarak ke nol; kelanjutannya pada "Menulis hasil nilai mutlak" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti nilai mutlak" sebagai bekal masuk; tanpa bekal itu, jarak ke nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis hasil nilai mutlak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan lawan dan nilai mutlak dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Arti nilai mutlak" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis hasil nilai mutlak". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1192,40 +763,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis hasil nilai mutlak secara tepat dalam rangkaian lawan dan nilai mutlak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis hasil nilai mutlak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis hasil nilai mutlak sebagai bekal menguasai lawan dan nilai mutlak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis hasil nilai mutlak dalam lawan dan nilai mutlak</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama lawan dan nilai mutlak dibedah dari sisi menulis hasil nilai mutlak</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −13" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis hasil nilai mutlak sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menulis hasil nilai mutlak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lawan dan nilai mutlak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai mutlak suatu bilangan adalah jaraknya dari nol, sehingga hasilnya tidak pernah negatif. Pada subbab ini tekanan diberikan pada menulis hasil nilai mutlak: Ilustrasinya, jarak −10 dari nol ialah 10, ditulis dengan nilai mutlak 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis hasil nilai mutlak diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis hasil nilai mutlak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis hasil nilai mutlak, langkah yang dilatih ialah: jarak −9 dari nol ialah 9, jadi nilai mutlaknya 9; dilanjutkan nilai mutlak 7 ialah 7; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis hasil nilai mutlak dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menulis hasil nilai mutlak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis hasil nilai mutlak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis hasil nilai mutlak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −9 dan dari 7. Pengerjaan: jarak −9 dari nol ialah 9, jadi nilai mutlaknya 9; nilai mutlak 7 ialah 7; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −13. Kunci: 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lawan dan nilai mutlak. Ruang subbab sebelumnya ("Jarak ke nol") dan subbab berikutnya ("Contoh pada suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis hasil nilai mutlak. Materi "Contoh pada suhu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak ke nol" sebagai bekal masuk; tanpa bekal itu, menulis hasil nilai mutlak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pada suhu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis hasil nilai mutlak sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Jarak ke nol" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Contoh pada suhu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1235,40 +790,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pada suhu secara tepat dalam rangkaian lawan dan nilai mutlak. Pada akhir subbab, pembaca sanggup membedakan contoh pada suhu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lawan dan nilai mutlak.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh pada suhu secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pada suhu dalam lawan dan nilai mutlak</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama lawan dan nilai mutlak dibedah dari sisi contoh pada suhu</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −16" sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pada suhu, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — contoh pada suhu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lawan dan nilai mutlak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda dua garis tegak menyatakan nilai mutlak: jarak sebuah bilangan dari titik nol. Pada subbab ini tekanan diberikan pada contoh pada suhu: Ilustrasinya, jarak −11 dari nol ialah 11, ditulis dengan nilai mutlak 11. Catatan pembeda subbab ini: jarak −12 dari nol ialah 12, ditulis dengan nilai mutlak 12; gambaran itu menegaskan sisi contoh pada suhu yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pada suhu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pada suhu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh pada suhu dapat dibaca dari contoh: pertama jarak −12 dari nol ialah 12, jadi nilai mutlaknya 12; berikutnya nilai mutlak 10 ialah 10; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lawan dan nilai mutlak yang memuat contoh pada suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada contoh pada suhu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pada suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pada suhu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −12 dan dari 10. Pengerjaan: jarak −12 dari nol ialah 12, jadi nilai mutlaknya 12; nilai mutlak 10 ialah 10; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −16. Kunci: 16. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lawan dan nilai mutlak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis hasil nilai mutlak") dan subbab berikutnya ("penerapan Lawan bilangan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh pada suhu; pokok "penerapan Lawan bilangan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis hasil nilai mutlak" sebagai bekal masuk; tanpa bekal itu, contoh pada suhu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Lawan bilangan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Menulis hasil nilai mutlak" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Lawan bilangan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1278,43 +817,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Lawan bilangan pada soal sehari-hari secara tepat dalam rangkaian lawan dan nilai mutlak. Pada akhir subbab, pembaca sanggup membedakan penerapan Lawan bilangan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lawan dan nilai mutlak.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Lawan bilangan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Lawan bilangan pada soal sehari-hari dalam lawan dan nilai mutlak</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok lawan dan nilai mutlak ditinjau khusus lewat penerapan Lawan bilangan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −12" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Lawan bilangan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (penerapan Lawan bilangan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada lawan dan nilai mutlak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda dua garis tegak menyatakan nilai mutlak: jarak sebuah bilangan dari titik nol. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Lawan bilangan pada soal sehari-hari: Ilustrasinya, jarak −11 dari nol ialah 11, ditulis dengan nilai mutlak 11. Catatan pembeda subbab ini: jarak −8 dari nol ialah 8, ditulis dengan nilai mutlak 8; gambaran itu menegaskan sisi penerapan Lawan bilangan pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Lawan bilangan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Lawan bilangan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Lawan bilangan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula jarak −8 dari nol ialah 8, jadi nilai mutlaknya 8; sesudah itu nilai mutlak 6 ialah 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lawan dan nilai mutlak yang memuat penerapan Lawan bilangan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada penerapan Lawan bilangan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Lawan bilangan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Lawan bilangan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −8 dan dari 6. Pengerjaan: jarak −8 dari nol ialah 8, jadi nilai mutlaknya 8; nilai mutlak 6 ialah 6; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −12. Kunci: 12. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lawan dan nilai mutlak. Ruang subbab sebelumnya ("Contoh pada suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Lawan bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pada suhu" sebagai bekal masuk; tanpa bekal itu, penerapan Lawan bilangan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lawan dan nilai mutlak untuk dipakai pada bab berikutnya, "Penjumlahan bilangan bulat". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Contoh pada suhu" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan bilangan bulat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Lawan bilangan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab penerapan Lawan bilangan pada soal sehari-hari adalah memberi tanda negatif pada hasil nilai mutlak, padahal jarak tidak pernah negatif. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1323,7 +845,7 @@
 <details>
 <summary><h2>Bab 6: Penjumlahan bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui dua bilangan positif; Dua bilangan negatif; Berbeda tanda; Memakai garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui dua bilangan positif; Dua bilangan negatif; Berbeda tanda; Memakai garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dua bilangan positif</h3></summary>
@@ -1331,40 +853,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua bilangan positif secara tepat dalam rangkaian penjumlahan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan dua bilangan positif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan bilangan bulat.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil dua bilangan positif tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua bilangan positif dalam penjumlahan bilangan bulat</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama penjumlahan bilangan bulat dibedah dari sisi dua bilangan positif</li>
+    <li>Keterampilan menyelesaikan soal "hitung -13 + 5" sampai memperoleh kunci -8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua bilangan positif, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — dua bilangan positif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menjumlah bilangan bertanda mengikuti aturan tanda: searah dijumlahkan nilainya, berlawanan dicari selisihnya. Pada subbab ini tekanan diberikan pada dua bilangan positif: Ilustrasinya, −5 + 7 = 2 mengikuti tanda bilangan yang nilai mutlaknya terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua bilangan positif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua bilangan positif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan dua bilangan positif berjalan runtut: diawali kedua tanda berbeda, cari selisih nilai mutlaknya 10 − 5 = 5; diteruskan tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -5; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan bilangan bulat yang memuat dua bilangan positif: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada dua bilangan positif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua bilangan positif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua bilangan positif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung -10 + 5. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 10 − 5 = 5; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -5. Latihan: hitung -13 + 5. Kunci: -8. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan bilangan bulat. Ruang subbab berikutnya ("Dua bilangan negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada dua bilangan positif; pokok "Dua bilangan negatif" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua bilangan positif meletakkan bekal bagi seluruh rangkaian penjumlahan bilangan bulat. Ke depan, hasilnya diteruskan ke "Dua bilangan negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Dua bilangan negatif". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1374,40 +880,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua bilangan negatif secara tepat dalam rangkaian penjumlahan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan dua bilangan negatif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan bilangan bulat.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup dua bilangan negatif sebagai bekal menguasai penjumlahan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua bilangan negatif dalam penjumlahan bilangan bulat</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama penjumlahan bilangan bulat dibedah dari sisi dua bilangan negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung -8 + 8" sampai memperoleh kunci 0</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua bilangan negatif dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — dua bilangan negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menjumlah bilangan bertanda mengikuti aturan tanda: searah dijumlahkan nilainya, berlawanan dicari selisihnya. Tekanan subbab ini ada pada dua bilangan negatif: Ilustrasinya, −7 + 6 = -1 mengikuti tanda bilangan yang nilai mutlaknya terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua bilangan negatif bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua bilangan negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur dua bilangan negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula kedua tanda berbeda, cari selisih nilai mutlaknya 8 − 5 = 3; sesudah itu tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya 3; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan bilangan bulat diambil kasus yang memuat dua bilangan negatif, lalu dua bilangan negatif dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua bilangan negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua bilangan negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung -5 + 8. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 8 − 5 = 3; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya 3. Latihan: hitung -8 + 8. Kunci: 0. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan bilangan bulat. Ruang subbab sebelumnya ("Dua bilangan positif") dan subbab berikutnya ("Berbeda tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada dua bilangan negatif; pokok "Berbeda tanda" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua bilangan positif" sebagai bekal masuk; tanpa bekal itu, dua bilangan negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berbeda tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan bilangan bulat dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Dua bilangan positif", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Berbeda tanda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1417,43 +907,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berbeda tanda secara tepat dalam rangkaian penjumlahan bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil berbeda tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil berbeda tanda tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berbeda tanda dalam penjumlahan bilangan bulat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti penjumlahan bilangan bulat yang menjadi perhatian di sini ialah berbeda tanda</li>
+    <li>Keterampilan menyelesaikan soal "hitung -8 + 3" sampai memperoleh kunci -5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah berbeda tanda, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — berbeda tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami berbeda tanda, pengertian pokok penjumlahan bilangan bulat perlu ditegaskan lebih dulu. Menjumlah bilangan bertanda mengikuti aturan tanda: searah dijumlahkan nilainya, berlawanan dicari selisihnya. Ilustrasinya, −8 + 2 = -6 mengikuti tanda bilangan yang nilai mutlaknya terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks berbeda tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada berbeda tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur berbeda tanda mengikuti alur pengerjaan contohnya sendiri: mula-mula kedua tanda berbeda, cari selisih nilai mutlaknya 5 − 3 = 2; sesudah itu tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -2; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan bilangan bulat yang memuat berbeda tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada berbeda tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada berbeda tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada berbeda tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung -5 + 3. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 5 − 3 = 2; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -2. Latihan: hitung -8 + 3. Kunci: -5. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua bilangan negatif") dan subbab berikutnya ("Memakai garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas berbeda tanda; kelanjutannya pada "Memakai garis bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua bilangan negatif" sebagai bekal masuk; tanpa bekal itu, berbeda tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memakai garis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Dua bilangan negatif" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai garis bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada berbeda tanda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat berbeda tanda karena menjumlahkan −6 dan 3 dengan menjumlahkan 6 dan 3 begitu saja dan memberi tanda negatif. Pada pengerjaan 5 + 3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1463,43 +936,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai garis bilangan secara tepat dalam rangkaian penjumlahan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memakai garis bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memakai garis bilangan dengan tepat, sebagai bagian dari penguasaan penjumlahan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai garis bilangan dalam penjumlahan bilangan bulat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok penjumlahan bilangan bulat ditinjau khusus lewat memakai garis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "hitung -12 + 2" sampai memperoleh kunci -10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai garis bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memakai garis bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penjumlahan bertanda dapat dibayangkan sebagai langkah pada garis bilangan sesuai arah tandanya. Tekanan subbab ini ada pada memakai garis bilangan: Ilustrasinya, −5 + 4 = -1 mengikuti tanda bilangan yang nilai mutlaknya terbesar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −5 + 4 = -1 mengikuti tanda bilangan yang nilai mutlaknya terbesar, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu −9 + 5 = -4 mengikuti tanda bilangan yang nilai mutlaknya terbesar; keadaan tersebut menjadi ciri memakai garis bilangan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai garis bilangan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai garis bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memakai garis bilangan, langkah yang dilatih ialah: kedua tanda berbeda, cari selisih nilai mutlaknya 9 − 2 = 7; dilanjutkan tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -7; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan bilangan bulat diambil kasus yang memuat memakai garis bilangan, lalu memakai garis bilangan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai garis bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai garis bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung -9 + 2. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 9 − 2 = 7; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -7. Latihan: hitung -12 + 2. Kunci: -10. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Fajar di lapangan kampung: hitung -7 + 3. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 7 − 3 = 4; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -4. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memakai garis bilangan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan bilangan bulat. Ruang subbab sebelumnya ("Berbeda tanda") dan subbab berikutnya ("Menjumlah tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memakai garis bilangan; pokok "Menjumlah tiga bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berbeda tanda" sebagai bekal masuk; tanpa bekal itu, memakai garis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjumlah tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan bilangan bulat dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Berbeda tanda" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjumlah tiga bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memakai garis bilangan, kekeliruan khas pembaca adalah tertukar antara memakai garis bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memakai garis bilangan ialah menjumlahkan −6 dan 3 dengan menjumlahkan 6 dan 3 begitu saja dan memberi tanda negatif. Karena itu hasil pengerjaan 9 + 2 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1509,43 +965,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah tiga bilangan secara tepat dalam rangkaian penjumlahan bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menjumlah tiga bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjumlah tiga bilangan sebagai bekal menguasai penjumlahan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah tiga bilangan dalam penjumlahan bilangan bulat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama penjumlahan bilangan bulat dibedah dari sisi menjumlah tiga bilangan</li>
+    <li>Keterampilan menyelesaikan soal "hitung -14 + 6" sampai memperoleh kunci -8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah tiga bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menjumlah tiga bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penjumlahan bertanda dapat dibayangkan sebagai langkah pada garis bilangan sesuai arah tandanya. Tekanan subbab ini ada pada menjumlah tiga bilangan: Ilustrasinya, −6 + 2 = -4 mengikuti tanda bilangan yang nilai mutlaknya terbesar. Sisi khas menjumlah tiga bilangan tampak ketika −11 + 6 = -5 mengikuti tanda bilangan yang nilai mutlaknya terbesar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: −9 + 3 = -6 mengikuti tanda bilangan yang nilai mutlaknya terbesar; gambaran itu menegaskan sisi menjumlah tiga bilangan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah tiga bilangan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah tiga bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menjumlah tiga bilangan, langkah yang dilatih ialah: kedua tanda berbeda, cari selisih nilai mutlaknya 11 − 6 = 5; dilanjutkan tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -5; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan bilangan bulat diambil kasus yang memuat menjumlah tiga bilangan, lalu menjumlah tiga bilangan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah tiga bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah tiga bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung -11 + 6. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 11 − 6 = 5; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -5. Latihan: hitung -14 + 6. Kunci: -8. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Eko di halaman sekolah: hitung -7 + 7. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 7 − 7 = 0; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya 0. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menjumlah tiga bilangan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan bilangan bulat. Ruang subbab sebelumnya ("Memakai garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjumlah tiga bilangan; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai garis bilangan" sebagai bekal masuk; tanpa bekal itu, menjumlah tiga bilangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penjumlahan bilangan bulat untuk dipakai pada bab berikutnya, "Pengurangan bilangan bulat". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan bilangan bulat dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Memakai garis bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan bilangan bulat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah tiga bilangan, kekeliruan khas pembaca adalah tertukar antara menjumlah tiga bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menjumlah tiga bilangan ialah menjumlahkan −6 dan 3 dengan menjumlahkan 6 dan 3 begitu saja dan memberi tanda negatif. Obatnya, pengerjaan 11 + 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1554,7 +993,7 @@
 <details>
 <summary><h2>Bab 7: Pengurangan bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui mengurangi sebagai menambah lawan; Hasil negatif; Pengurangan berantai; Memeriksa dengan penjumlahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui mengurangi sebagai menambah lawan; Hasil negatif; Pengurangan berantai; Memeriksa dengan penjumlahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengurangi sebagai menambah lawan</h3></summary>
@@ -1562,43 +1001,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurangi sebagai menambah lawan secara tepat dalam rangkaian pengurangan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengurangi sebagai menambah lawan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengurangi sebagai menambah lawan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurangi sebagai menambah lawan dalam pengurangan bilangan bulat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti pengurangan bilangan bulat yang menjadi perhatian di sini ialah mengurangi sebagai menambah lawan</li>
+    <li>Keterampilan menyelesaikan soal "tentukan lawan dari 14" sampai memperoleh kunci −14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengurangi sebagai menambah lawan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mengurangi sebagai menambah lawan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami mengurangi sebagai menambah lawan, pengertian pokok pengurangan bilangan bulat perlu ditegaskan lebih dulu. Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Ilustrasinya, 8 − (−3) berubah menjadi 8 + 3 = 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengurangi sebagai menambah lawan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengurangi sebagai menambah lawan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk mengurangi sebagai menambah lawan, langkah yang dilatih ialah: lawan 9 ialah −9 karena sama-sama berjarak 9 dari nol pada arah berlawanan; dilanjutkan lawan dari −9 ialah 9, dan keduanya berjumlah 9 + (−9) = 0; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengurangi sebagai menambah lawan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada mengurangi sebagai menambah lawan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengurangi sebagai menambah lawan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengurangi sebagai menambah lawan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan lawan dari 9 dan dari −9. Pengerjaan: lawan 9 ialah −9 karena sama-sama berjarak 9 dari nol pada arah berlawanan; lawan dari −9 ialah 9, dan keduanya berjumlah 9 + (−9) = 0. Latihan: tentukan lawan dari 14. Kunci: −14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bilangan bulat. Ruang subbab berikutnya ("Hasil negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengurangi sebagai menambah lawan. Materi "Hasil negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengurangi sebagai menambah lawan meletakkan bekal bagi seluruh rangkaian pengurangan bilangan bulat. Ke depan, hasilnya diteruskan ke "Hasil negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengurangi sebagai menambah lawan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Hasil negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengurangi sebagai menambah lawan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengurangan bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat mengurangi sebagai menambah lawan ialah menulis lawan dari −4 sebagai −4 juga, padahal jaraknya ke nol harus ditempuh ke arah sebaliknya. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1608,40 +1030,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil negatif secara tepat dalam rangkaian pengurangan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hasil negatif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat hasil negatif secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hasil negatif dalam pengurangan bilangan bulat</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pengurangan bilangan bulat ditinjau khusus lewat hasil negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung 7 − (-6)" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hasil negatif sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (hasil negatif) diurai lebih dulu, sebab kekeliruan pada pengurangan bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Dalam subbab ini pengertian tersebut difokuskan pada hasil negatif: Ilustrasinya, 5 − (−8) berubah menjadi 5 + 8 = 13. Catatan pembeda subbab ini: 6 − (−3) berubah menjadi 6 + 3 = 9; gambaran itu menegaskan sisi hasil negatif yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 3 − (−6) berubah menjadi 3 + 6 = 9. Keadaan itu dipakai untuk menunjukkan maksud hasil negatif secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hasil negatif diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hasil negatif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk hasil negatif, langkah yang dilatih ialah: mengurangi -6 diganti menambah lawannya, menjadi 5 + 6 = 11; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hasil negatif dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada hasil negatif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hasil negatif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hasil negatif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 5 − (-6). Pengerjaan: mengurangi -6 diganti menambah lawannya, menjadi 5 + 6 = 11. Latihan: hitung 7 − (-6). Kunci: 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Lala: hitung 7 − (-5). Pengerjaan: mengurangi -5 diganti menambah lawannya, menjadi 7 + 5 = 12. Keadaan tambahan ini memperlihatkan bahwa hasil negatif bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Putri di lapangan kampung: hitung 8 − (-7). Pengerjaan: mengurangi -7 diganti menambah lawannya, menjadi 8 + 7 = 15. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang hasil negatif tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bilangan bulat. Ruang subbab sebelumnya ("Mengurangi sebagai menambah lawan") dan subbab berikutnya ("Pengurangan berantai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas hasil negatif; kelanjutannya pada "Pengurangan berantai" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurangi sebagai menambah lawan" sebagai bekal masuk; tanpa bekal itu, hasil negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengurangan berantai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hasil negatif sebagai bahan mentahnya.</p>
+  <p>Sesudah "Mengurangi sebagai menambah lawan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pengurangan berantai". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1651,40 +1057,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengurangan berantai secara tepat dalam rangkaian pengurangan bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan pengurangan berantai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan bilangan bulat.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pengurangan berantai secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengurangan berantai dalam pengurangan bilangan bulat</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pengurangan bilangan bulat ditinjau khusus lewat pengurangan berantai</li>
+    <li>Keterampilan menyelesaikan soal "hitung 8 − (-5)" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengurangan berantai sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pengurangan berantai) diurai lebih dulu, sebab kekeliruan pada pengurangan bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Pada subbab ini tekanan diberikan pada pengurangan berantai: Ilustrasinya, 5 − (−6) berubah menjadi 5 + 6 = 11. Sisi khas pengurangan berantai tampak ketika 7 − (−4) berubah menjadi 7 + 4 = 11. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 5 − (−2) berubah menjadi 5 + 2 = 7; keadaan tersebut menjadi ciri pengurangan berantai pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengurangan berantai diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengurangan berantai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk pengurangan berantai, langkah yang dilatih ialah: mengurangi -5 diganti menambah lawannya, menjadi 6 + 5 = 11; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengurangan berantai dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada pengurangan berantai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengurangan berantai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengurangan berantai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 6 − (-5). Pengerjaan: mengurangi -5 diganti menambah lawannya, menjadi 6 + 5 = 11. Latihan: hitung 8 − (-5). Kunci: 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Maya: hitung 9 − (-6). Pengerjaan: mengurangi -6 diganti menambah lawannya, menjadi 9 + 6 = 15. Keadaan tambahan ini memperlihatkan bahwa pengurangan berantai bekerja juga di luar soal bersimbol. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Fajar: hitung 9 − (-8). Pengerjaan: mengurangi -8 diganti menambah lawannya, menjadi 9 + 8 = 17. Keadaan tambahan ini memperlihatkan bahwa pengurangan berantai bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bilangan bulat. Ruang subbab sebelumnya ("Hasil negatif") dan subbab berikutnya ("Memeriksa dengan penjumlahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pengurangan berantai; pokok "Memeriksa dengan penjumlahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil negatif" sebagai bekal masuk; tanpa bekal itu, pengurangan berantai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan penjumlahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengurangan berantai sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Hasil negatif" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan penjumlahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1694,40 +1084,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan penjumlahan secara tepat dalam rangkaian pengurangan bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dengan penjumlahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa dengan penjumlahan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan penjumlahan dalam pengurangan bilangan bulat</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pengurangan bilangan bulat yang menjadi perhatian di sini ialah memeriksa dengan penjumlahan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 8 − (-9)" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dengan penjumlahan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan penjumlahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Pada subbab ini tekanan diberikan pada memeriksa dengan penjumlahan: Ilustrasinya, 3 − (−6) berubah menjadi 3 + 6 = 9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dengan penjumlahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dengan penjumlahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memeriksa dengan penjumlahan mengikuti alur pengerjaan contohnya sendiri: mula-mula mengurangi -9 diganti menambah lawannya, menjadi 6 + 9 = 15; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengurangan bilangan bulat yang memuat memeriksa dengan penjumlahan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada memeriksa dengan penjumlahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dengan penjumlahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dengan penjumlahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 6 − (-9). Pengerjaan: mengurangi -9 diganti menambah lawannya, menjadi 6 + 9 = 15. Latihan: hitung 8 − (-9). Kunci: 17. Latihan memakai bilangan lain, antara lain 6 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan bilangan bulat. Ruang subbab sebelumnya ("Pengurangan berantai") dan subbab berikutnya ("Cerita suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa dengan penjumlahan; pokok "Cerita suhu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengurangan berantai" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan penjumlahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cerita suhu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Pengurangan berantai", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cerita suhu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -1737,43 +1111,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerita suhu secara tepat dalam rangkaian pengurangan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerita suhu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup cerita suhu sebagai bekal menguasai pengurangan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cerita suhu dalam pengurangan bilangan bulat</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pengurangan bilangan bulat dibedah dari sisi cerita suhu</li>
+    <li>Keterampilan menyelesaikan soal "hitung 9 − (-4)" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerita suhu sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — cerita suhu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami cerita suhu, pengertian pokok pengurangan bilangan bulat perlu ditegaskan lebih dulu. Mengurangi suatu bilangan sama artinya dengan menambah lawannya, lalu mengikuti aturan penjumlahan bertanda. Ilustrasinya, 6 − (−4) berubah menjadi 6 + 4 = 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerita suhu diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerita suhu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur cerita suhu mengikuti alur pengerjaan contohnya sendiri: mula-mula mengurangi -4 diganti menambah lawannya, menjadi 7 + 4 = 11; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerita suhu dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada cerita suhu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerita suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerita suhu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 7 − (-4). Pengerjaan: mengurangi -4 diganti menambah lawannya, menjadi 7 + 4 = 11. Latihan: hitung 9 − (-4). Kunci: 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bilangan bulat. Ruang subbab sebelumnya ("Memeriksa dengan penjumlahan") dan subbab berikutnya ("penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada cerita suhu; pokok "penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan penjumlahan" sebagai bekal masuk; tanpa bekal itu, cerita suhu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerita suhu sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memeriksa dengan penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cerita suhu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengurangan bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada cerita suhu ialah menghitung 5 − (−2) sebagai 5 − 2, padahal mengurangi negatif berarti menambah lawan. Obatnya, pengerjaan 7 + 4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1783,43 +1140,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari secara tepat dalam rangkaian pengurangan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari dalam pengurangan bilangan bulat</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pengurangan bilangan bulat dibedah dari sisi penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "tentukan lawan dari 14" sampai memperoleh kunci −14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari: Ilustrasinya, 4 − (−5) berubah menjadi 4 + 5 = 9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari dapat dibaca dari contoh: pertama lawan 9 ialah −9 karena sama-sama berjarak 9 dari nol pada arah berlawanan; berikutnya lawan dari −9 ialah 9, dan keduanya berjumlah 9 + (−9) = 0; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan bilangan bulat diambil kasus yang memuat penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari, lalu penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tentukan lawan dari 9 dan dari −9. Pengerjaan: lawan 9 ialah −9 karena sama-sama berjarak 9 dari nol pada arah berlawanan; lawan dari −9 ialah 9, dan keduanya berjumlah 9 + (−9) = 0. Latihan: tentukan lawan dari 14. Kunci: −14. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bilangan bulat. Ruang subbab sebelumnya ("Cerita suhu") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cerita suhu" sebagai bekal masuk; tanpa bekal itu, penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan bilangan bulat dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Cerita suhu" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari ialah menulis lawan dari −4 sebagai −4 juga, padahal jaraknya ke nol harus ditempuh ke arah sebaliknya. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1829,43 +1169,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan secara tepat dalam rangkaian pengurangan bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan sebagai bekal menguasai pengurangan bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan dalam pengurangan bilangan bulat</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama pengurangan bilangan bulat dibedah dari sisi pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan</li>
+    <li>Keterampilan menyelesaikan soal "tentukan lawan dari 16" sampai memperoleh kunci −16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan, pengertian pokok pengurangan bilangan bulat perlu ditegaskan lebih dulu. Mengurangi suatu bilangan sama artinya dengan menambah lawannya, lalu mengikuti aturan penjumlahan bertanda. Ilustrasinya, 6 − (−2) berubah menjadi 6 + 2 = 8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan berjalan runtut: diawali lawan 11 ialah −11 karena sama-sama berjarak 11 dari nol pada arah berlawanan; diteruskan lawan dari −11 ialah 11, dan keduanya berjumlah 11 + (−11) = 0; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan lawan dari 11 dan dari −11. Pengerjaan: lawan 11 ialah −11 karena sama-sama berjarak 11 dari nol pada arah berlawanan; lawan dari −11 ialah 11, dan keduanya berjumlah 11 + (−11) = 0. Latihan: tentukan lawan dari 16. Kunci: −16. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengurangan bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan dan pengurangan campuran".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengurangan bilangan bulat untuk dipakai pada bab berikutnya, "Penjumlahan dan pengurangan campuran". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "penerapan Mengurangi sebagai menambah lawan pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan dan pengurangan campuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengurangan bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Mengurangi sebagai menambah lawan ialah menulis lawan dari −4 sebagai −4 juga, padahal jaraknya ke nol harus ditempuh ke arah sebaliknya. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1874,7 +1197,7 @@
 <details>
 <summary><h2>Bab 8: Penjumlahan dan pengurangan campuran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan tanda; Menyusun langkah rapi; Peran tanda kurung; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan dan pengurangan campuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan tanda; Menyusun langkah rapi; Peran tanda kurung; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan dan pengurangan campuran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan tanda</h3></summary>
@@ -1882,43 +1205,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan tanda secara tepat dalam rangkaian penjumlahan dan pengurangan campuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aturan tanda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa aturan tanda dengan tepat, sebagai bagian dari penguasaan penjumlahan dan pengurangan campuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan tanda dalam penjumlahan dan pengurangan campuran</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti penjumlahan dan pengurangan campuran yang menjadi perhatian di sini ialah aturan tanda</li>
+    <li>Keterampilan menyelesaikan soal "hitung 10 − (-7)" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aturan tanda, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (aturan tanda) diurai lebih dulu, sebab kekeliruan pada penjumlahan dan pengurangan campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Dalam subbab ini pengertian tersebut difokuskan pada aturan tanda: Ilustrasinya, 7 − (−6) berubah menjadi 7 + 6 = 13.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aturan tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aturan tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan aturan tanda berjalan runtut: diawali mengurangi -7 diganti menambah lawannya, menjadi 8 + 7 = 15; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan dan pengurangan campuran yang memuat aturan tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada aturan tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aturan tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aturan tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 8 − (-7). Pengerjaan: mengurangi -7 diganti menambah lawannya, menjadi 8 + 7 = 15. Latihan: hitung 10 − (-7). Kunci: 17. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan dan pengurangan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun langkah rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada aturan tanda; pokok "Menyusun langkah rapi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan tanda meletakkan bekal bagi seluruh rangkaian penjumlahan dan pengurangan campuran. Ke depan, hasilnya diteruskan ke "Menyusun langkah rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyusun langkah rapi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aturan tanda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat aturan tanda ialah menghitung 5 − (−2) sebagai 5 − 2, padahal mengurangi negatif berarti menambah lawan. Karena itu hasil pengerjaan 8 + 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1928,43 +1234,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah rapi secara tepat dalam rangkaian penjumlahan dan pengurangan campuran. Pada akhir subbab, pembaca sanggup membedakan menyusun langkah rapi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan dan pengurangan campuran.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun langkah rapi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah rapi dalam penjumlahan dan pengurangan campuran</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok penjumlahan dan pengurangan campuran ditinjau khusus lewat menyusun langkah rapi</li>
+    <li>Keterampilan menyelesaikan soal "hitung 8 − (-5)" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun langkah rapi dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menyusun langkah rapi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan dan pengurangan campuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menyusun langkah rapi, pengertian pokok penjumlahan dan pengurangan campuran perlu ditegaskan lebih dulu. Mengurangi suatu bilangan sama artinya dengan menambah lawannya, lalu mengikuti aturan penjumlahan bertanda. Ilustrasinya, 3 − (−5) berubah menjadi 3 + 5 = 8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun langkah rapi bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun langkah rapi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyusun langkah rapi dapat dibaca dari contoh: pertama mengurangi -5 diganti menambah lawannya, menjadi 6 + 5 = 11; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan dan pengurangan campuran diambil kasus yang memuat menyusun langkah rapi, lalu menyusun langkah rapi dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun langkah rapi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun langkah rapi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 6 − (-5). Pengerjaan: mengurangi -5 diganti menambah lawannya, menjadi 6 + 5 = 11. Latihan: hitung 8 − (-5). Kunci: 13. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan dan pengurangan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Aturan tanda") dan subbab berikutnya ("Peran tanda kurung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyusun langkah rapi. Materi "Peran tanda kurung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan tanda" sebagai bekal masuk; tanpa bekal itu, menyusun langkah rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran tanda kurung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan dan pengurangan campuran dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Aturan tanda" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Peran tanda kurung". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun langkah rapi, kekeliruan khas pembaca adalah tertukar antara menyusun langkah rapi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab menyusun langkah rapi adalah menghitung 5 − (−2) sebagai 5 − 2, padahal mengurangi negatif berarti menambah lawan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6 + 5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1974,40 +1263,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran tanda kurung secara tepat dalam rangkaian penjumlahan dan pengurangan campuran. Pada akhir subbab, pembaca sanggup membedakan peran tanda kurung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan dan pengurangan campuran.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat peran tanda kurung secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok peran tanda kurung dalam penjumlahan dan pengurangan campuran</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti penjumlahan dan pengurangan campuran yang menjadi perhatian di sini ialah peran tanda kurung</li>
+    <li>Keterampilan menyelesaikan soal "hitung 10 − (-9)" sampai memperoleh kunci 19</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran tanda kurung, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (peran tanda kurung) diurai lebih dulu, sebab kekeliruan pada penjumlahan dan pengurangan campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami peran tanda kurung, pengertian pokok penjumlahan dan pengurangan campuran perlu ditegaskan lebih dulu. Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Ilustrasinya, 9 − (−3) berubah menjadi 9 + 3 = 12. Pembeda nyatanya terletak pada keadaan berikut: 3 − (−2) berubah menjadi 3 + 2 = 5. Keadaan itu dipakai untuk menunjukkan maksud peran tanda kurung secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran tanda kurung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran tanda kurung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk peran tanda kurung, langkah yang dilatih ialah: mengurangi -9 diganti menambah lawannya, menjadi 8 + 9 = 17; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan dan pengurangan campuran yang memuat peran tanda kurung: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada peran tanda kurung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran tanda kurung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran tanda kurung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 8 − (-9). Pengerjaan: mengurangi -9 diganti menambah lawannya, menjadi 8 + 9 = 17. Latihan: hitung 10 − (-9). Kunci: 19. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan dan pengurangan campuran. Ruang subbab sebelumnya ("Menyusun langkah rapi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada peran tanda kurung; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah rapi" sebagai bekal masuk; tanpa bekal itu, peran tanda kurung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Menyusun langkah rapi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2017,43 +1290,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penjumlahan dan pengurangan campuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam penjumlahan dan pengurangan campuran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok penjumlahan dan pengurangan campuran ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "hitung 8 − (-7)" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan dan pengurangan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 4 − (−4) berubah menjadi 4 + 4 = 8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali mengurangi -7 diganti menambah lawannya, menjadi 6 + 7 = 13; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 6 − (-7). Pengerjaan: mengurangi -7 diganti menambah lawannya, menjadi 6 + 7 = 13. Latihan: hitung 8 − (-7). Kunci: 15. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan dan pengurangan campuran. Ruang subbab sebelumnya ("Peran tanda kurung") dan subbab berikutnya ("Cerita naik turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Cerita naik turun" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran tanda kurung" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cerita naik turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Peran tanda kurung" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita naik turun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penjumlahan dan pengurangan campuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah menghitung 5 − (−2) sebagai 5 − 2, padahal mengurangi negatif berarti menambah lawan. Obatnya, pengerjaan 6 + 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2063,40 +1319,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerita naik turun secara tepat dalam rangkaian penjumlahan dan pengurangan campuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cerita naik turun dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu cerita naik turun sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cerita naik turun dalam penjumlahan dan pengurangan campuran</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti penjumlahan dan pengurangan campuran yang menjadi perhatian di sini ialah cerita naik turun</li>
+    <li>Keterampilan menyelesaikan soal "hitung 5 − (-9)" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerita naik turun dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (cerita naik turun) diurai lebih dulu, sebab kekeliruan pada penjumlahan dan pengurangan campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengurangi suatu bilangan sama artinya dengan menambah lawannya, lalu mengikuti aturan penjumlahan bertanda. Pada subbab ini tekanan diberikan pada cerita naik turun: Ilustrasinya, 8 − (−3) berubah menjadi 8 + 3 = 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerita naik turun bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerita naik turun dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan cerita naik turun berjalan runtut: diawali mengurangi -9 diganti menambah lawannya, menjadi 3 + 9 = 12; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan dan pengurangan campuran diambil kasus yang memuat cerita naik turun, lalu cerita naik turun dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerita naik turun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerita naik turun harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 3 − (-9). Pengerjaan: mengurangi -9 diganti menambah lawannya, menjadi 3 + 9 = 12. Latihan: hitung 5 − (-9). Kunci: 14. Latihan memakai bilangan lain, antara lain 3 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan dan pengurangan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Aturan tanda pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya cerita naik turun. Materi "penerapan Aturan tanda pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, cerita naik turun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Aturan tanda pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan dan pengurangan campuran dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Aturan tanda pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2106,43 +1346,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Aturan tanda pada soal sehari-hari secara tepat dalam rangkaian penjumlahan dan pengurangan campuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Aturan tanda pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Aturan tanda pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Aturan tanda pada soal sehari-hari dalam penjumlahan dan pengurangan campuran</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti penjumlahan dan pengurangan campuran yang menjadi perhatian di sini ialah penerapan Aturan tanda pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "hitung 7 − (-4)" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Aturan tanda pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — penerapan Aturan tanda pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan dan pengurangan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Aturan tanda pada soal sehari-hari, pengertian pokok penjumlahan dan pengurangan campuran perlu ditegaskan lebih dulu. Pengurangan a − b selalu dapat diganti menjadi penjumlahan a + (−b) tanpa mengubah hasil. Ilustrasinya, 8 − (−2) berubah menjadi 8 + 2 = 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Aturan tanda pada soal sehari-hari bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Aturan tanda pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Aturan tanda pada soal sehari-hari dapat dibaca dari contoh: pertama mengurangi -4 diganti menambah lawannya, menjadi 5 + 4 = 9; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan dan pengurangan campuran diambil kasus yang memuat penerapan Aturan tanda pada soal sehari-hari, lalu penerapan Aturan tanda pada soal sehari-hari dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Aturan tanda pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Aturan tanda pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 5 − (-4). Pengerjaan: mengurangi -4 diganti menambah lawannya, menjadi 5 + 4 = 9. Latihan: hitung 7 − (-4). Kunci: 11. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan dan pengurangan campuran. Ruang subbab sebelumnya ("Cerita naik turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Aturan tanda pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cerita naik turun" sebagai bekal masuk; tanpa bekal itu, penerapan Aturan tanda pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penjumlahan dan pengurangan campuran untuk dipakai pada bab berikutnya, "Perkalian bilangan bulat". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan dan pengurangan campuran dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Cerita naik turun" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian bilangan bulat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Aturan tanda pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Aturan tanda pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Aturan tanda pada soal sehari-hari ialah menghitung 5 − (−2) sebagai 5 − 2, padahal mengurangi negatif berarti menambah lawan. Karena itu hasil pengerjaan 5 + 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2151,7 +1374,7 @@
 <details>
 <summary><h2>Bab 9: Perkalian bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui posititf kali positif; Positif kali negatif; Negatif kali negatif; Banyak faktor negatif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui posititf kali positif; Positif kali negatif; Negatif kali negatif; Banyak faktor negatif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Posititf kali positif</h3></summary>
@@ -2159,43 +1382,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan posititf kali positif secara tepat dalam rangkaian perkalian bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok posititf kali positif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa posititf kali positif dengan tepat, sebagai bagian dari penguasaan perkalian bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok posititf kali positif dalam perkalian bilangan bulat</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama perkalian bilangan bulat dibedah dari sisi posititf kali positif</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−6)×3" sampai memperoleh kunci −18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: posititf kali positif dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (posititf kali positif) diurai lebih dulu, sebab kekeliruan pada perkalian bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil kali dua bilangan bertanda positif bila kedua tanda sama dan negatif bila kedua tanda berbeda. Tekanan subbab ini ada pada posititf kali positif: Ilustrasinya, (−9)×5 = −45 karena kedua tanda berbeda. Sisi khas posititf kali positif tampak ketika (−7)×3 = −21 karena kedua tanda berbeda. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada posititf kali positif bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal posititf kali positif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk posititf kali positif, langkah yang dilatih ialah: tanda kedua faktor pada -5×3 berbeda, hasilnya negatif: −15; dilanjutkan tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 15; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perkalian bilangan bulat diambil kasus yang memuat posititf kali positif, lalu posititf kali positif dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data posititf kali positif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga posititf kali positif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung -5×3 dan (−5)×(−3). Pengerjaan: tanda kedua faktor pada -5×3 berbeda, hasilnya negatif: −15; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 15. Latihan: hitung (−6)×3. Kunci: −18. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari warung ibu yang melibatkan Joko: hitung -9×2 dan (−9)×(−2). Pengerjaan: tanda kedua faktor pada -9×2 berbeda, hasilnya negatif: −18; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 18. Keadaan tambahan ini memperlihatkan bahwa posititf kali positif bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Positif kali negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya posititf kali positif. Materi "Positif kali negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, posititf kali positif meletakkan bekal bagi seluruh rangkaian perkalian bilangan bulat. Ke depan, hasilnya diteruskan ke "Positif kali negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perkalian bilangan bulat dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Positif kali negatif". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada posititf kali positif, kekeliruan khas pembaca adalah tertukar antara posititf kali positif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat posititf kali positif karena mengira negatif kali negatif hasilnya negatif, meniru aturan penjumlahan tanda sama. Pada pengerjaan 5×3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2205,43 +1411,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan positif kali negatif secara tepat dalam rangkaian perkalian bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai positif kali negatif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat positif kali negatif secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok positif kali negatif dalam perkalian bilangan bulat</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti perkalian bilangan bulat yang menjadi perhatian di sini ialah positif kali negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−5)×4" sampai memperoleh kunci −20</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti positif kali negatif sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — positif kali negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perkalian bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil kali dua bilangan bertanda positif bila kedua tanda sama dan negatif bila kedua tanda berbeda. Tekanan subbab ini ada pada positif kali negatif: Ilustrasinya, (−8)×8 = −64 karena kedua tanda berbeda. Catatan pembeda subbab ini: (−6)×5 = −30 karena kedua tanda berbeda; gambaran itu menegaskan sisi positif kali negatif yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur positif kali negatif diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi positif kali negatif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan positif kali negatif berjalan runtut: diawali tanda kedua faktor pada -4×4 berbeda, hasilnya negatif: −16; diteruskan tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 16; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus positif kali negatif dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada positif kali negatif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data positif kali negatif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang positif kali negatif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung -4×4 dan (−4)×(−4). Pengerjaan: tanda kedua faktor pada -4×4 berbeda, hasilnya negatif: −16; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 16. Latihan: hitung (−5)×4. Kunci: −20. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Fajar di taman dekat rumah: hitung -8×6 dan (−8)×(−6). Pengerjaan: tanda kedua faktor pada -8×6 berbeda, hasilnya negatif: −48; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 48. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang positif kali negatif tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perkalian bilangan bulat. Ruang subbab sebelumnya ("Posititf kali positif") dan subbab berikutnya ("Negatif kali negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya positif kali negatif. Materi "Negatif kali negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Posititf kali positif" sebagai bekal masuk; tanpa bekal itu, positif kali negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Negatif kali negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil positif kali negatif sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Posititf kali positif" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Negatif kali negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada positif kali negatif rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perkalian bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat positif kali negatif karena mengira negatif kali negatif hasilnya negatif, meniru aturan penjumlahan tanda sama. Pada pengerjaan 4×4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2251,43 +1440,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan negatif kali negatif secara tepat dalam rangkaian perkalian bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok negatif kali negatif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup negatif kali negatif sebagai bekal menguasai perkalian bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok negatif kali negatif dalam perkalian bilangan bulat</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama perkalian bilangan bulat dibedah dari sisi negatif kali negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−5)×6" sampai memperoleh kunci −30</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah negatif kali negatif, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — negatif kali negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perkalian bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Hasil kali dua bilangan bertanda positif bila kedua tanda sama dan negatif bila kedua tanda berbeda. Pada subbab ini tekanan diberikan pada negatif kali negatif: Ilustrasinya, (−9)×2 = −18 karena kedua tanda berbeda. Sisi khas negatif kali negatif tampak ketika (−4)×6 = −24 karena kedua tanda berbeda. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks negatif kali negatif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada negatif kali negatif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan negatif kali negatif berjalan runtut: diawali tanda kedua faktor pada -4×6 berbeda, hasilnya negatif: −24; diteruskan tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 24; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perkalian bilangan bulat yang memuat negatif kali negatif: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada negatif kali negatif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada negatif kali negatif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada negatif kali negatif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung -4×6 dan (−4)×(−6). Pengerjaan: tanda kedua faktor pada -4×6 berbeda, hasilnya negatif: −24; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 24. Latihan: hitung (−5)×6. Kunci: −30. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal. Di halaman sekolah, Rudi menjumpai persoalan berikut: hitung -5×8 dan (−5)×(−8). Pengerjaan: tanda kedua faktor pada -5×8 berbeda, hasilnya negatif: −40; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 40. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Positif kali negatif") dan subbab berikutnya ("Banyak faktor negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya negatif kali negatif. Materi "Banyak faktor negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Positif kali negatif" sebagai bekal masuk; tanpa bekal itu, negatif kali negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Banyak faktor negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Positif kali negatif" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Banyak faktor negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada negatif kali negatif ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat negatif kali negatif karena mengira negatif kali negatif hasilnya negatif, meniru aturan penjumlahan tanda sama. Pada pengerjaan 4×6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2297,40 +1469,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan banyak faktor negatif secara tepat dalam rangkaian perkalian bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan banyak faktor negatif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perkalian bilangan bulat.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup banyak faktor negatif sebagai bekal menguasai perkalian bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok banyak faktor negatif dalam perkalian bilangan bulat</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok perkalian bilangan bulat ditinjau khusus lewat banyak faktor negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−5)×6" sampai memperoleh kunci −30</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: banyak faktor negatif dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — banyak faktor negatif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perkalian bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda hasil perkalian ditentukan oleh kesamaan atau perbedaan tanda kedua faktornya. Tekanan subbab ini ada pada banyak faktor negatif: Ilustrasinya, (−3)×7 = −21 karena kedua tanda berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada banyak faktor negatif bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal banyak faktor negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur banyak faktor negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula tanda kedua faktor pada -4×6 berbeda, hasilnya negatif: −24; sesudah itu tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 24; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perkalian bilangan bulat diambil kasus yang memuat banyak faktor negatif, lalu banyak faktor negatif dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data banyak faktor negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga banyak faktor negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung -4×6 dan (−4)×(−6). Pengerjaan: tanda kedua faktor pada -4×6 berbeda, hasilnya negatif: −24; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 24. Latihan: hitung (−5)×6. Kunci: −30. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perkalian bilangan bulat. Ruang subbab sebelumnya ("Negatif kali negatif") dan subbab berikutnya ("Memeriksa tanda hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya banyak faktor negatif. Materi "Memeriksa tanda hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Negatif kali negatif" sebagai bekal masuk; tanpa bekal itu, banyak faktor negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perkalian bilangan bulat dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Negatif kali negatif" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa tanda hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2340,40 +1496,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda hasil secara tepat dalam rangkaian perkalian bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa tanda hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda hasil dalam perkalian bilangan bulat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama perkalian bilangan bulat dibedah dari sisi memeriksa tanda hasil</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−10)×2" sampai memperoleh kunci −20</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda hasil dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa tanda hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perkalian bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memeriksa tanda hasil, pengertian pokok perkalian bilangan bulat perlu ditegaskan lebih dulu. Tanda hasil perkalian ditentukan oleh kesamaan atau perbedaan tanda kedua faktornya. Ilustrasinya, (−4)×4 = −16 karena kedua tanda berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda hasil bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa tanda hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula tanda kedua faktor pada -9×2 berbeda, hasilnya negatif: −18; sesudah itu tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 18; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perkalian bilangan bulat diambil kasus yang memuat memeriksa tanda hasil, lalu memeriksa tanda hasil dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung -9×2 dan (−9)×(−2). Pengerjaan: tanda kedua faktor pada -9×2 berbeda, hasilnya negatif: −18; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 18. Latihan: hitung (−10)×2. Kunci: −20. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perkalian bilangan bulat. Ruang subbab sebelumnya ("Banyak faktor negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa tanda hasil; sambungan materinya diteruskan pada bab berikutnya, "Pembagian bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Banyak faktor negatif" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perkalian bilangan bulat untuk dipakai pada bab berikutnya, "Pembagian bilangan bulat". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perkalian bilangan bulat dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Banyak faktor negatif", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian bilangan bulat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2382,7 +1522,7 @@
 <details>
 <summary><h2>Bab 10: Pembagian bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan tanda pembagian; Hasil negatif; Pembagian bersisa bertanda; Memeriksa dengan perkalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan tanda pembagian; Hasil negatif; Pembagian bersisa bertanda; Memeriksa dengan perkalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan tanda pembagian</h3></summary>
@@ -2390,40 +1530,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan tanda pembagian secara tepat dalam rangkaian pembagian bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aturan tanda pembagian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil aturan tanda pembagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan tanda pembagian dalam pembagian bilangan bulat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti pembagian bilangan bulat yang menjadi perhatian di sini ialah aturan tanda pembagian</li>
+    <li>Keterampilan menyelesaikan soal "hitung −25÷5" sampai memperoleh kunci −5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aturan tanda pembagian sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — aturan tanda pembagian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembagian bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pembagian bilangan bulat diperiksa dengan perkalian hasil bagi terhadap pembaginya. Pada subbab ini tekanan diberikan pada aturan tanda pembagian: Ilustrasinya, −32÷4 = −8 diperiksa dengan 4×(−8) = −32. Pembeda nyatanya terletak pada keadaan berikut: −40÷5 = −8 diperiksa dengan 5×(−8) = −40. Keadaan itu dipakai untuk menunjukkan maksud aturan tanda pembagian secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aturan tanda pembagian diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aturan tanda pembagian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk aturan tanda pembagian, langkah yang dilatih ialah: 20÷5 = 4; dilanjutkan karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aturan tanda pembagian dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada aturan tanda pembagian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aturan tanda pembagian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aturan tanda pembagian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung −20÷5 dan 20÷(−5). Pengerjaan: 20÷5 = 4; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4. Latihan: hitung −25÷5. Kunci: −5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Eko di kelas seusai pelajaran: hitung −15÷3 dan 15÷(−3). Pengerjaan: 15÷3 = 5; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −5. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang aturan tanda pembagian tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembagian bilangan bulat. Ruang subbab berikutnya ("Hasil negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas aturan tanda pembagian; kelanjutannya pada "Hasil negatif" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan tanda pembagian meletakkan bekal bagi seluruh rangkaian pembagian bilangan bulat. Ke depan, hasilnya diteruskan ke "Hasil negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aturan tanda pembagian sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Hasil negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2433,40 +1557,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil negatif secara tepat dalam rangkaian pembagian bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hasil negatif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat hasil negatif secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hasil negatif dalam pembagian bilangan bulat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pembagian bilangan bulat yang menjadi perhatian di sini ialah hasil negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung −25÷5" sampai memperoleh kunci −5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hasil negatif dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — hasil negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembagian bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Hasil bagi mengikuti aturan tanda yang sama dengan perkalian, dan nol tidak boleh menjadi pembagi. Dalam subbab ini pengertian tersebut difokuskan pada hasil negatif: Ilustrasinya, −12÷3 = −4 diperiksa dengan 3×(−4) = −12. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −18÷6 = −3 diperiksa dengan 6×(−3) = −18, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hasil negatif bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hasil negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada hasil negatif dapat dibaca dari contoh: pertama 20÷5 = 4; berikutnya karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembagian bilangan bulat diambil kasus yang memuat hasil negatif, lalu hasil negatif dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hasil negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hasil negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung −20÷5 dan 20÷(−5). Pengerjaan: 20÷5 = 4; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4. Latihan: hitung −25÷5. Kunci: −5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Bima di dapur rumah: hitung −8÷4 dan 8÷(−4). Pengerjaan: 8÷4 = 2; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −2. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang hasil negatif tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembagian bilangan bulat. Ruang subbab sebelumnya ("Aturan tanda pembagian") dan subbab berikutnya ("Pembagian bersisa bertanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya hasil negatif. Materi "Pembagian bersisa bertanda" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan tanda pembagian" sebagai bekal masuk; tanpa bekal itu, hasil negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembagian bersisa bertanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembagian bilangan bulat dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Aturan tanda pembagian" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Pembagian bersisa bertanda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2476,40 +1584,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembagian bersisa bertanda secara tepat dalam rangkaian pembagian bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan pembagian bersisa bertanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembagian bilangan bulat.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pembagian bersisa bertanda sebagai bekal menguasai pembagian bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembagian bersisa bertanda dalam pembagian bilangan bulat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama pembagian bilangan bulat dibedah dari sisi pembagian bersisa bertanda</li>
+    <li>Keterampilan menyelesaikan soal "hitung −32÷4" sampai memperoleh kunci −8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembagian bersisa bertanda dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pembagian bersisa bertanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembagian bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pembagian bilangan bulat diperiksa dengan perkalian hasil bagi terhadap pembaginya. Pada subbab ini tekanan diberikan pada pembagian bersisa bertanda: Ilustrasinya, −48÷8 = −6 diperiksa dengan 8×(−6) = −48.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembagian bersisa bertanda bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembagian bersisa bertanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pembagian bersisa bertanda berjalan runtut: diawali 28÷4 = 7; diteruskan karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −7; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembagian bilangan bulat diambil kasus yang memuat pembagian bersisa bertanda, lalu pembagian bersisa bertanda dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembagian bersisa bertanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembagian bersisa bertanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung −28÷4 dan 28÷(−4). Pengerjaan: 28÷4 = 7; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −7. Latihan: hitung −32÷4. Kunci: −8. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembagian bilangan bulat. Ruang subbab sebelumnya ("Hasil negatif") dan subbab berikutnya ("Memeriksa dengan perkalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pembagian bersisa bertanda; kelanjutannya pada "Memeriksa dengan perkalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil negatif" sebagai bekal masuk; tanpa bekal itu, pembagian bersisa bertanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan perkalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembagian bilangan bulat dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Hasil negatif", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan perkalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2519,40 +1611,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan perkalian secara tepat dalam rangkaian pembagian bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dengan perkalian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa dengan perkalian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan perkalian dalam pembagian bilangan bulat</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pembagian bilangan bulat yang menjadi perhatian di sini ialah memeriksa dengan perkalian</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−4)×7" sampai memperoleh kunci −28</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan perkalian sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa dengan perkalian) diurai lebih dulu, sebab kekeliruan pada pembagian bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian bilangan bulat diperiksa dengan perkalian hasil bagi terhadap pembaginya. Tekanan subbab ini ada pada memeriksa dengan perkalian: Ilustrasinya, −16÷4 = −4 diperiksa dengan 4×(−4) = −16.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan perkalian diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan perkalian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa dengan perkalian dapat dibaca dari contoh: pertama tanda kedua faktor pada -3×7 berbeda, hasilnya negatif: −21; berikutnya tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 21; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan perkalian dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada memeriksa dengan perkalian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan perkalian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan perkalian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung -3×7 dan (−3)×(−7). Pengerjaan: tanda kedua faktor pada -3×7 berbeda, hasilnya negatif: −21; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 21. Latihan: hitung (−4)×7. Kunci: −28. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembagian bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembagian bersisa bertanda") dan subbab berikutnya ("Cerita pembagian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan perkalian; kelanjutannya pada "Cerita pembagian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembagian bersisa bertanda" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan perkalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cerita pembagian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan perkalian sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Pembagian bersisa bertanda" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2562,40 +1638,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerita pembagian secara tepat dalam rangkaian pembagian bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerita pembagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil cerita pembagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cerita pembagian dalam pembagian bilangan bulat</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pembagian bilangan bulat ditinjau khusus lewat cerita pembagian</li>
+    <li>Keterampilan menyelesaikan soal "hitung −32÷4" sampai memperoleh kunci −8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerita pembagian, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — cerita pembagian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembagian bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pembagian bilangan bulat diperiksa dengan perkalian hasil bagi terhadap pembaginya. Dalam subbab ini pengertian tersebut difokuskan pada cerita pembagian: Ilustrasinya, −15÷5 = −3 diperiksa dengan 5×(−3) = −15.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerita pembagian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerita pembagian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk cerita pembagian, langkah yang dilatih ialah: 28÷4 = 7; dilanjutkan karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −7; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembagian bilangan bulat yang memuat cerita pembagian: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada cerita pembagian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerita pembagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerita pembagian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung −28÷4 dan 28÷(−4). Pengerjaan: 28÷4 = 7; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −7. Latihan: hitung −32÷4. Kunci: −8. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembagian bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan perkalian") dan subbab berikutnya ("penerapan Aturan tanda pembagian pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada cerita pembagian; pokok "penerapan Aturan tanda pembagian pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan perkalian" sebagai bekal masuk; tanpa bekal itu, cerita pembagian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Aturan tanda pembagian pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan perkalian" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Aturan tanda pembagian pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2605,43 +1665,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Aturan tanda pembagian pada soal sehari-hari secara tepat dalam rangkaian pembagian bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan penerapan Aturan tanda pembagian pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembagian bilangan bulat.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Aturan tanda pembagian pada soal sehari-hari sebagai bekal menguasai pembagian bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Aturan tanda pembagian pada soal sehari-hari dalam pembagian bilangan bulat</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pembagian bilangan bulat dibedah dari sisi penerapan Aturan tanda pembagian pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "hitung −27÷3" sampai memperoleh kunci −9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Aturan tanda pembagian pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Aturan tanda pembagian pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembagian bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil bagi mengikuti aturan tanda yang sama dengan perkalian, dan nol tidak boleh menjadi pembagi. Tekanan subbab ini ada pada penerapan Aturan tanda pembagian pada soal sehari-hari: Ilustrasinya, −18÷3 = −6 diperiksa dengan 3×(−6) = −18.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Aturan tanda pembagian pada soal sehari-hari diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Aturan tanda pembagian pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Aturan tanda pembagian pada soal sehari-hari dapat dibaca dari contoh: pertama 24÷3 = 8; berikutnya karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −8; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Aturan tanda pembagian pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada penerapan Aturan tanda pembagian pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Aturan tanda pembagian pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Aturan tanda pembagian pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung −24÷3 dan 24÷(−3). Pengerjaan: 24÷3 = 8; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −8. Latihan: hitung −27÷3. Kunci: −9. Latihan memakai bilangan lain, antara lain 3 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembagian bilangan bulat. Ruang subbab sebelumnya ("Cerita pembagian") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Aturan tanda pembagian pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cerita pembagian" sebagai bekal masuk; tanpa bekal itu, penerapan Aturan tanda pembagian pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Aturan tanda pembagian pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Cerita pembagian" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Aturan tanda pembagian pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pembagian bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Aturan tanda pembagian pada soal sehari-hari ialah membagi tanpa memeriksa tanda, sehingga hasil bagi bertanda keliru. Karena itu hasil pengerjaan 24÷3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2651,40 +1694,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian secara tepat dalam rangkaian pembagian bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian sebagai bekal menguasai pembagian bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian dalam pembagian bilangan bulat</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pembagian bilangan bulat ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian</li>
+    <li>Keterampilan menyelesaikan soal "hitung −24÷4" sampai memperoleh kunci −6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembagian bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian bilangan bulat diperiksa dengan perkalian hasil bagi terhadap pembaginya. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian: Ilustrasinya, −63÷9 = −7 diperiksa dengan 9×(−7) = −63.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian berjalan runtut: diawali 20÷4 = 5; diteruskan karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −5; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembagian bilangan bulat diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian, lalu pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung −20÷4 dan 20÷(−4). Pengerjaan: 20÷4 = 5; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −5. Latihan: hitung −24÷4. Kunci: −6. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembagian bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Aturan tanda pembagian pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian; sambungan materinya diteruskan pada bab berikutnya, "Urutan operasi bertanda".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Aturan tanda pembagian pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Aturan tanda pembagian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembagian bilangan bulat untuk dipakai pada bab berikutnya, "Urutan operasi bertanda". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembagian bilangan bulat dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "penerapan Aturan tanda pembagian pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Urutan operasi bertanda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2693,7 +1720,7 @@
 <details>
 <summary><h2>Bab 11: Urutan operasi bertanda</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kali dan bagi lebih dahulu; Tanda kurung; Operasi campuran; Menentukan tanda hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan urutan operasi bertanda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kali dan bagi lebih dahulu; Tanda kurung; Operasi campuran; Menentukan tanda hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan urutan operasi bertanda sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kali dan bagi lebih dahulu</h3></summary>
@@ -2701,44 +1728,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kali dan bagi lebih dahulu secara tepat dalam rangkaian urutan operasi bertanda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kali tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil kali dan bagi lebih dahulu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kali dalam urutan operasi bertanda</li>
-    <li>Pokok bagi lebih dahulu pada subbab ini</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti urutan operasi bertanda yang menjadi perhatian di sini ialah kali dan bagi lebih dahulu</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−10)×4" sampai memperoleh kunci −40</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kali dan bagi lebih dahulu dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — kali; bagi lebih dahulu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di urutan operasi bertanda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami kali dan bagi lebih dahulu, pengertian pokok urutan operasi bertanda perlu ditegaskan lebih dulu. Bilangan negatif yang angkanya besar justru bernilai kecil, sebab letaknya lebih jauh ke kiri. Ilustrasinya, −5 lebih kecil daripada −2 sebab letaknya lebih ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kali dan bagi lebih dahulu bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kali dan bagi lebih dahulu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan kali dan bagi lebih dahulu berjalan runtut: diawali tanda kedua faktor pada -9×4 berbeda, hasilnya negatif: −36; diteruskan tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 36; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi urutan operasi bertanda diambil kasus yang memuat kali, lalu kali dan bagi lebih dahulu dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kali dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kali dan bagi lebih dahulu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung -9×4 dan (−9)×(−4). Pengerjaan: tanda kedua faktor pada -9×4 berbeda, hasilnya negatif: −36; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 36. Latihan: hitung (−10)×4. Kunci: −40. Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam urutan operasi bertanda. Ruang subbab berikutnya ("Tanda kurung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kali dan bagi lebih dahulu; pokok "Tanda kurung" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kali dan bagi lebih dahulu meletakkan bekal bagi seluruh rangkaian urutan operasi bertanda. Ke depan, hasilnya diteruskan ke "Tanda kurung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan urutan operasi bertanda dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Tanda kurung". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kali dan bagi lebih dahulu, kekeliruan khas pembaca adalah tertukar antara kali dan bagi lebih dahulu, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat kali dan bagi lebih dahulu karena mengira negatif kali negatif hasilnya negatif, meniru aturan penjumlahan tanda sama. Pada pengerjaan 9×4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2748,40 +1757,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda kurung secara tepat dalam rangkaian urutan operasi bertanda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tanda kurung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat tanda kurung secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tanda kurung dalam urutan operasi bertanda</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti urutan operasi bertanda yang menjadi perhatian di sini ialah tanda kurung</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -9 dan -10" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tanda kurung, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — tanda kurung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam urutan operasi bertanda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda kurung pada operasi bertanda memaksa isi kurung diselesaikan lebih dulu, mengalahkan urutan kali-bagi dan tambah-kurang. Hasil isi kurung diperlakukan sebagai satu bilangan bertanda utuh pada langkah berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tanda kurung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tanda kurung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan isi kurung sampai menjadi satu bilangan, tulis ulang kalimat tanpa kurung dengan bilangan itu, lalu selesaikan sisa operasi mengikuti urutan biasa. Periksa dengan menghitung tanpa kurung bila kalimatnya memungkinkan cara kedua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang urutan operasi bertanda yang memuat tanda kurung: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada tanda kurung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tanda kurung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tanda kurung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung −2 + (3 − 7). Pengerjaan: isi kurung 3 − 7 = −4; kalimat menjadi −2 + (−4) = −6. Latihan: hitung 5 + (−6 + 2). Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam urutan operasi bertanda. Ruang subbab sebelumnya ("Kali dan bagi lebih dahulu") dan subbab berikutnya ("Operasi campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya tanda kurung. Materi "Operasi campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kali dan bagi lebih dahulu" sebagai bekal masuk; tanpa bekal itu, tanda kurung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Operasi campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Kali dan bagi lebih dahulu" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Operasi campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2791,43 +1784,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operasi campuran secara tepat dalam rangkaian urutan operasi bertanda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operasi campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat operasi campuran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok operasi campuran dalam urutan operasi bertanda</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti urutan operasi bertanda yang menjadi perhatian di sini ialah operasi campuran</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -8 dan -4" sampai memperoleh kunci -4 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operasi campuran sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — operasi campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam urutan operasi bertanda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Operasi campuran bertanda menggabungkan tambah, kurang, kali, dan bagi dalam satu kalimat yang memuat bilangan negatif. Urutan pengerjaannya tetap: kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang, dengan tanda hasil ditentukan pada setiap tahap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operasi campuran diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operasi campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tandai operasi kali dan bagi, kerjakan lebih dulu sambil menentukan tandanya, tulis ulang kalimat yang tersisa, lalu selesaikan tambah-kurang dari kiri ke kanan. Periksa tanda akhir dengan taksiran arah pada garis bilangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operasi campuran dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada operasi campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operasi campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operasi campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 5 − 3×(−2). Pengerjaan: perkalian lebih dulu, 3×(−2) = −6; kalimat menjadi 5 − (−6) = 11. Latihan: hitung −4 + 2×3. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam urutan operasi bertanda. Ruang subbab sebelumnya ("Tanda kurung") dan subbab berikutnya ("Menentukan tanda hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada operasi campuran; pokok "Menentukan tanda hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda kurung" sebagai bekal masuk; tanpa bekal itu, operasi campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menentukan tanda hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operasi campuran sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Tanda kurung" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menentukan tanda hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada operasi campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam urutan operasi bertanda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab operasi campuran adalah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2837,43 +1813,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan tanda hasil secara tepat dalam rangkaian urutan operasi bertanda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menentukan tanda hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menentukan tanda hasil dengan tepat, sebagai bagian dari penguasaan urutan operasi bertanda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan tanda hasil dalam urutan operasi bertanda</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok urutan operasi bertanda ditinjau khusus lewat menentukan tanda hasil</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -13 dan -10" sampai memperoleh kunci -10 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menentukan tanda hasil, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — menentukan tanda hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di urutan operasi bertanda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada garis bilangan, bilangan yang terletak lebih ke kanan selalu lebih besar daripada yang di kirinya. Pada subbab ini tekanan diberikan pada menentukan tanda hasil: Ilustrasinya, −6 lebih kecil daripada −2 sebab letaknya lebih ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menentukan tanda hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menentukan tanda hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menentukan tanda hasil dapat dibaca dari contoh: pertama pada garis bilangan -8 terletak lebih ke kanan daripada -11, jadi -8 lebih besar dari -11 walaupun angka 11 tampak lebih besar; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang urutan operasi bertanda yang memuat menentukan tanda hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menentukan tanda hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menentukan tanda hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menentukan tanda hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -11 dan -8. Pengerjaan: pada garis bilangan -8 terletak lebih ke kanan daripada -11, jadi -8 lebih besar dari -11 walaupun angka 11 tampak lebih besar. Latihan: bandingkan -13 dan -10. Kunci: -10 lebih besar. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam urutan operasi bertanda. Ruang subbab sebelumnya ("Operasi campuran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menentukan tanda hasil. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Operasi campuran" sebagai bekal masuk; tanpa bekal itu, menentukan tanda hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Operasi campuran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menentukan tanda hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menentukan tanda hasil ialah membandingkan −9 dan −2 hanya dari angkanya lalu menyimpulkan −9 lebih besar. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2883,40 +1842,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian urutan operasi bertanda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa hasil dengan tepat, sebagai bagian dari penguasaan urutan operasi bertanda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam urutan operasi bertanda</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama urutan operasi bertanda dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -9 dan -11" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada urutan operasi bertanda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa hasil, pengertian pokok urutan operasi bertanda perlu ditegaskan lebih dulu. Pada garis bilangan, bilangan yang terletak lebih ke kanan selalu lebih besar daripada yang di kirinya. Ilustrasinya, −10 lebih kecil daripada −4 sebab letaknya lebih ke kiri. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −10 lebih kecil daripada −5 sebab letaknya lebih ke kiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −11 lebih kecil daripada −6 sebab letaknya lebih ke kiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: −9 lebih kecil daripada −6 sebab letaknya lebih ke kiri; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: pada garis bilangan -7 terletak lebih ke kanan daripada -9, jadi -7 lebih besar dari -9 walaupun angka 9 tampak lebih besar; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang urutan operasi bertanda yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -7 dan -9. Pengerjaan: pada garis bilangan -7 terletak lebih ke kanan daripada -9, jadi -7 lebih besar dari -9 walaupun angka 9 tampak lebih besar. Latihan: bandingkan -9 dan -11. Kunci: -9 lebih besar. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Putri: bandingkan -9 dan -2. Pengerjaan: pada garis bilangan -2 terletak lebih ke kanan daripada -9, jadi -2 lebih besar dari -9 walaupun angka 9 tampak lebih besar. Keadaan tambahan ini memperlihatkan bahwa memeriksa hasil bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Eko di taman dekat rumah menghadapi keadaan ini: bandingkan -6 dan -8. Pengerjaan: pada garis bilangan -6 terletak lebih ke kanan daripada -8, jadi -6 lebih besar dari -8 walaupun angka 8 tampak lebih besar. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Bima di warung ibu: bandingkan -9 dan -6. Pengerjaan: pada garis bilangan -6 terletak lebih ke kanan daripada -9, jadi -6 lebih besar dari -9 walaupun angka 9 tampak lebih besar. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa hasil tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam urutan operasi bertanda. Ruang subbab sebelumnya ("Menentukan tanda hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Persamaan nilai mutlak sederhana".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan tanda hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal urutan operasi bertanda untuk dipakai pada bab berikutnya, "Persamaan nilai mutlak sederhana". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menentukan tanda hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Persamaan nilai mutlak sederhana". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -2925,7 +1868,7 @@
 <details>
 <summary><h2>Bab 12: Persamaan nilai mutlak sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui bentuk nilai mutlak; Jarak pada garis bilangan; Dua kemungkinan jawaban; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan nilai mutlak sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui bentuk nilai mutlak; Jarak pada garis bilangan; Dua kemungkinan jawaban; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan nilai mutlak sederhana sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Bentuk nilai mutlak</h3></summary>
@@ -2933,43 +1876,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk nilai mutlak secara tepat dalam rangkaian persamaan nilai mutlak sederhana. Pada akhir subbab, pembaca sanggup membedakan bentuk nilai mutlak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan nilai mutlak sederhana.</p>
-
+  <p>Pembaca diharapkan bisa bentuk nilai mutlak dengan tepat, sebagai bagian dari penguasaan persamaan nilai mutlak sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk nilai mutlak dalam persamaan nilai mutlak sederhana</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok persamaan nilai mutlak sederhana ditinjau khusus lewat bentuk nilai mutlak</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −11" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk nilai mutlak, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — bentuk nilai mutlak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan nilai mutlak sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda dua garis tegak menyatakan nilai mutlak: jarak sebuah bilangan dari titik nol. Tekanan bentuk nilai mutlak menjadi jelas lewat keadaan ini: jarak −8 dari nol ialah 8, ditulis dengan nilai mutlak 8. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab persamaan nilai mutlak sederhana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk nilai mutlak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk nilai mutlak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur bentuk nilai mutlak mengikuti alur pengerjaan contohnya sendiri: mula-mula jarak −7 dari nol ialah 7, jadi nilai mutlaknya 7; sesudah itu nilai mutlak 5 ialah 5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan nilai mutlak sederhana yang memuat bentuk nilai mutlak: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada bentuk nilai mutlak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk nilai mutlak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk nilai mutlak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Dedi di taman dekat rumah menghadapi soal hitung nilai mutlak dari −12 dan dari 10. Penyelesaiannya berjalan sebagai berikut: jarak −12 dari nol ialah 12, jadi nilai mutlaknya 12; nilai mutlak 10 ialah 10; keduanya tidak bertanda negatif. Soal latihan yang sejajar dengannya ialah hitung nilai mutlak dari −16. Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan nilai mutlak sederhana. Ruang subbab berikutnya ("Jarak pada garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya bentuk nilai mutlak. Materi "Jarak pada garis bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk nilai mutlak meletakkan bekal bagi seluruh rangkaian persamaan nilai mutlak sederhana. Ke depan, hasilnya diteruskan ke "Jarak pada garis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Jarak pada garis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bentuk nilai mutlak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat bentuk nilai mutlak ialah memberi tanda negatif pada hasil nilai mutlak, padahal jarak tidak pernah negatif. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2979,40 +1905,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak pada garis bilangan secara tepat dalam rangkaian persamaan nilai mutlak sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jarak pada garis bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa jarak pada garis bilangan dengan tepat, sebagai bagian dari penguasaan persamaan nilai mutlak sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak pada garis bilangan dalam persamaan nilai mutlak sederhana</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama persamaan nilai mutlak sederhana dibedah dari sisi jarak pada garis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −11" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jarak pada garis bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (jarak pada garis bilangan) diurai lebih dulu, sebab kekeliruan pada persamaan nilai mutlak sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda dua garis tegak menyatakan nilai mutlak: jarak sebuah bilangan dari titik nol. Pada subbab jarak pada garis bilangan, pengertian bab persamaan nilai mutlak sederhana itu dipakai dalam keadaan khusus: jarak −10 dari nol ialah 10, ditulis dengan nilai mutlak 10. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jarak pada garis bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jarak pada garis bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur jarak pada garis bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula jarak −7 dari nol ialah 7, jadi nilai mutlaknya 7; sesudah itu nilai mutlak 5 ialah 5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan nilai mutlak sederhana yang memuat jarak pada garis bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada jarak pada garis bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jarak pada garis bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jarak pada garis bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di lapangan kampung, Putri diminta menyelesaikan persoalan hitung nilai mutlak dari −9 dan dari 7. Cara ia menyelesaikannya tertulis runtut: jarak −9 dari nol ialah 9, jadi nilai mutlaknya 9; nilai mutlak 7 ialah 7; keduanya tidak bertanda negatif. Sebagai latihan mandiri ia kemudian mengerjakan hitung nilai mutlak dari −13. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan nilai mutlak sederhana. Ruang subbab sebelumnya ("Bentuk nilai mutlak") dan subbab berikutnya ("Dua kemungkinan jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya jarak pada garis bilangan. Materi "Dua kemungkinan jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk nilai mutlak" sebagai bekal masuk; tanpa bekal itu, jarak pada garis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Dua kemungkinan jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Bentuk nilai mutlak", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Dua kemungkinan jawaban". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3022,43 +1932,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua kemungkinan jawaban secara tepat dalam rangkaian persamaan nilai mutlak sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua kemungkinan jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat dua kemungkinan jawaban secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua kemungkinan jawaban dalam persamaan nilai mutlak sederhana</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama persamaan nilai mutlak sederhana dibedah dari sisi dua kemungkinan jawaban</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −12" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua kemungkinan jawaban dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — dua kemungkinan jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan nilai mutlak sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai mutlak suatu bilangan adalah jaraknya dari nol, sehingga hasilnya tidak pernah negatif. Tekanan subbab ini ada pada dua kemungkinan jawaban: Ilustrasinya, jarak −10 dari nol ialah 10, ditulis dengan nilai mutlak 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua kemungkinan jawaban bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua kemungkinan jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan dua kemungkinan jawaban berjalan runtut: diawali jarak −8 dari nol ialah 8, jadi nilai mutlaknya 8; diteruskan nilai mutlak 6 ialah 6; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan nilai mutlak sederhana diambil kasus yang memuat dua kemungkinan jawaban, lalu dua kemungkinan jawaban dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua kemungkinan jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua kemungkinan jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −8 dan dari 6. Pengerjaan: jarak −8 dari nol ialah 8, jadi nilai mutlaknya 8; nilai mutlak 6 ialah 6; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −12. Kunci: 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan nilai mutlak sederhana. Ruang subbab sebelumnya ("Jarak pada garis bilangan") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas dua kemungkinan jawaban; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak pada garis bilangan" sebagai bekal masuk; tanpa bekal itu, dua kemungkinan jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan persamaan nilai mutlak sederhana dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Jarak pada garis bilangan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dua kemungkinan jawaban, kekeliruan khas pembaca adalah tertukar antara dua kemungkinan jawaban dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat dua kemungkinan jawaban ialah memberi tanda negatif pada hasil nilai mutlak, padahal jarak tidak pernah negatif. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3068,40 +1961,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian persamaan nilai mutlak sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam persamaan nilai mutlak sederhana</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok persamaan nilai mutlak sederhana ditinjau khusus lewat memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −15" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jawaban, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan nilai mutlak sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai mutlak suatu bilangan adalah jaraknya dari nol, sehingga hasilnya tidak pernah negatif. Pada subbab ini tekanan diberikan pada memeriksa jawaban: Ilustrasinya, jarak −9 dari nol ialah 9, ditulis dengan nilai mutlak 9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jawaban.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jawaban, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa jawaban, langkah yang dilatih ialah: jarak −11 dari nol ialah 11, jadi nilai mutlaknya 11; dilanjutkan nilai mutlak 9 ialah 9; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan nilai mutlak sederhana yang memuat memeriksa jawaban: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa jawaban baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jawaban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jawaban, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −11 dan dari 9. Pengerjaan: jarak −11 dari nol ialah 11, jadi nilai mutlaknya 11; nilai mutlak 9 ialah 9; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −15. Kunci: 15. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan nilai mutlak sederhana. Ruang subbab sebelumnya ("Dua kemungkinan jawaban") dan subbab berikutnya ("Cerita jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Cerita jarak" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua kemungkinan jawaban" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cerita jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Dua kemungkinan jawaban" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Cerita jarak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3111,40 +1988,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerita jarak secara tepat dalam rangkaian persamaan nilai mutlak sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerita jarak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil cerita jarak tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cerita jarak dalam persamaan nilai mutlak sederhana</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok persamaan nilai mutlak sederhana ditinjau khusus lewat cerita jarak</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −11" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerita jarak, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — cerita jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan nilai mutlak sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami cerita jarak, pengertian pokok persamaan nilai mutlak sederhana perlu ditegaskan lebih dulu. Tanda dua garis tegak menyatakan nilai mutlak: jarak sebuah bilangan dari titik nol. Ilustrasinya, jarak −11 dari nol ialah 11, ditulis dengan nilai mutlak 11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerita jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerita jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk cerita jarak, langkah yang dilatih ialah: jarak −7 dari nol ialah 7, jadi nilai mutlaknya 7; dilanjutkan nilai mutlak 5 ialah 5; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan nilai mutlak sederhana yang memuat cerita jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada cerita jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerita jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerita jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −7 dan dari 5. Pengerjaan: jarak −7 dari nol ialah 7, jadi nilai mutlaknya 7; nilai mutlak 5 ialah 5; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −11. Kunci: 11. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan nilai mutlak sederhana. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Bentuk nilai mutlak pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas cerita jarak; kelanjutannya pada "penerapan Bentuk nilai mutlak pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, cerita jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Bentuk nilai mutlak pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Bentuk nilai mutlak pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3154,43 +2015,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Bentuk nilai mutlak pada soal sehari-hari secara tepat dalam rangkaian persamaan nilai mutlak sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Bentuk nilai mutlak pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Bentuk nilai mutlak pada soal sehari-hari sebagai bekal menguasai persamaan nilai mutlak sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Bentuk nilai mutlak pada soal sehari-hari dalam persamaan nilai mutlak sederhana</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama persamaan nilai mutlak sederhana dibedah dari sisi penerapan Bentuk nilai mutlak pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −15" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Bentuk nilai mutlak pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Bentuk nilai mutlak pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan nilai mutlak sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Bentuk nilai mutlak pada soal sehari-hari, pengertian pokok persamaan nilai mutlak sederhana perlu ditegaskan lebih dulu. Tanda dua garis tegak menyatakan nilai mutlak: jarak sebuah bilangan dari titik nol. Ilustrasinya, jarak −8 dari nol ialah 8, ditulis dengan nilai mutlak 8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Bentuk nilai mutlak pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Bentuk nilai mutlak pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Bentuk nilai mutlak pada soal sehari-hari dapat dibaca dari contoh: pertama jarak −11 dari nol ialah 11, jadi nilai mutlaknya 11; berikutnya nilai mutlak 9 ialah 9; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan nilai mutlak sederhana yang memuat penerapan Bentuk nilai mutlak pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada penerapan Bentuk nilai mutlak pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Bentuk nilai mutlak pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Bentuk nilai mutlak pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −11 dan dari 9. Pengerjaan: jarak −11 dari nol ialah 11, jadi nilai mutlaknya 11; nilai mutlak 9 ialah 9; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −15. Kunci: 15. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan nilai mutlak sederhana. Ruang subbab sebelumnya ("Cerita jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Bentuk nilai mutlak pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Jarak dua bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cerita jarak" sebagai bekal masuk; tanpa bekal itu, penerapan Bentuk nilai mutlak pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan nilai mutlak sederhana untuk dipakai pada bab berikutnya, "Jarak dua bilangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Cerita jarak", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Jarak dua bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Bentuk nilai mutlak pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Bentuk nilai mutlak pada soal sehari-hari karena memberi tanda negatif pada hasil nilai mutlak, padahal jarak tidak pernah negatif. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3199,7 +2043,7 @@
 <details>
 <summary><h2>Bab 13: Jarak dua bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui selisih dua bilangan; Jarak sebagai panjang; Jarak tidak pernah negatif; Memakai nilai mutlak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jarak dua bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui selisih dua bilangan; Jarak sebagai panjang; Jarak tidak pernah negatif; Memakai nilai mutlak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jarak dua bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Selisih dua bilangan</h3></summary>
@@ -3207,40 +2051,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih dua bilangan secara tepat dalam rangkaian jarak dua bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil selisih dua bilangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat selisih dua bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih dua bilangan dalam jarak dua bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok jarak dua bilangan ditinjau khusus lewat selisih dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "hitung jarak antara -7 dan 10" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah selisih dua bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (selisih dua bilangan) diurai lebih dulu, sebab kekeliruan pada jarak dua bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jarak dua bilangan pada garis bilangan adalah nilai mutlak selisihnya dan tidak pernah bernilai negatif. Dalam subbab ini pengertian tersebut difokuskan pada selisih dua bilangan: Ilustrasinya, jarak −9 ke 3 pada garis bilangan ialah 12 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks selisih dua bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada selisih dua bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada selisih dua bilangan dapat dibaca dari contoh: pertama jarak sama dengan nilai mutlak selisihnya, |10 − (-5)| = |15| = 15 satuan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak dua bilangan yang memuat selisih dua bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada selisih dua bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada selisih dua bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada selisih dua bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung jarak antara -5 dan 10 pada garis bilangan. Pengerjaan: jarak sama dengan nilai mutlak selisihnya, |10 − (-5)| = |15| = 15 satuan. Latihan: hitung jarak antara -7 dan 10. Kunci: 17. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jarak dua bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Jarak sebagai panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas selisih dua bilangan; kelanjutannya pada "Jarak sebagai panjang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, selisih dua bilangan meletakkan bekal bagi seluruh rangkaian jarak dua bilangan. Ke depan, hasilnya diteruskan ke "Jarak sebagai panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Jarak sebagai panjang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3250,43 +2078,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak sebagai panjang secara tepat dalam rangkaian jarak dua bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jarak sebagai panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa jarak sebagai panjang dengan tepat, sebagai bagian dari penguasaan jarak dua bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak sebagai panjang dalam jarak dua bilangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama jarak dua bilangan dibedah dari sisi jarak sebagai panjang</li>
+    <li>Keterampilan menyelesaikan soal "hitung jarak antara -10 dan 8" sampai memperoleh kunci 18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jarak sebagai panjang, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — jarak sebagai panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak dua bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak dua bilangan pada garis bilangan adalah nilai mutlak selisihnya dan tidak pernah bernilai negatif. Dalam subbab ini pengertian tersebut difokuskan pada jarak sebagai panjang: Ilustrasinya, jarak −8 ke 2 pada garis bilangan ialah 10 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jarak sebagai panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jarak sebagai panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk jarak sebagai panjang, langkah yang dilatih ialah: jarak sama dengan nilai mutlak selisihnya, |8 − (-8)| = |16| = 16 satuan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak dua bilangan yang memuat jarak sebagai panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada jarak sebagai panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jarak sebagai panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jarak sebagai panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung jarak antara -8 dan 8 pada garis bilangan. Pengerjaan: jarak sama dengan nilai mutlak selisihnya, |8 − (-8)| = |16| = 16 satuan. Latihan: hitung jarak antara -10 dan 8. Kunci: 18. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jarak dua bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selisih dua bilangan") dan subbab berikutnya ("Jarak tidak pernah negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya jarak sebagai panjang. Materi "Jarak tidak pernah negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih dua bilangan" sebagai bekal masuk; tanpa bekal itu, jarak sebagai panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jarak tidak pernah negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Selisih dua bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Jarak tidak pernah negatif". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jarak sebagai panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada jarak sebagai panjang ialah mengurangkan dua bilangan tanpa nilai mutlak sehingga jarak tertulis negatif. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3296,40 +2107,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak tidak pernah negatif secara tepat dalam rangkaian jarak dua bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jarak tidak pernah negatif dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat jarak tidak pernah negatif secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak tidak pernah negatif dalam jarak dua bilangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok jarak dua bilangan ditinjau khusus lewat jarak tidak pernah negatif</li>
+    <li>Keterampilan menyelesaikan soal "hitung jarak antara -10 dan 5" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jarak tidak pernah negatif, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — jarak tidak pernah negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jarak dua bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Panjang ruas antara dua titik bilangan tidak bergantung pada arah membacanya. Dalam subbab ini pengertian tersebut difokuskan pada jarak tidak pernah negatif: Ilustrasinya, jarak −6 ke 3 pada garis bilangan ialah 9 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jarak tidak pernah negatif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jarak tidak pernah negatif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk jarak tidak pernah negatif, langkah yang dilatih ialah: jarak sama dengan nilai mutlak selisihnya, |5 − (-8)| = |13| = 13 satuan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak dua bilangan yang memuat jarak tidak pernah negatif: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada jarak tidak pernah negatif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jarak tidak pernah negatif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jarak tidak pernah negatif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung jarak antara -8 dan 5 pada garis bilangan. Pengerjaan: jarak sama dengan nilai mutlak selisihnya, |5 − (-8)| = |13| = 13 satuan. Latihan: hitung jarak antara -10 dan 5. Kunci: 15. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak dua bilangan. Ruang subbab sebelumnya ("Jarak sebagai panjang") dan subbab berikutnya ("Memakai nilai mutlak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya jarak tidak pernah negatif. Materi "Memakai nilai mutlak" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak sebagai panjang" sebagai bekal masuk; tanpa bekal itu, jarak tidak pernah negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memakai nilai mutlak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Jarak sebagai panjang" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai nilai mutlak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3339,40 +2134,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai nilai mutlak secara tepat dalam rangkaian jarak dua bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memakai nilai mutlak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memakai nilai mutlak dengan tepat, sebagai bagian dari penguasaan jarak dua bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai nilai mutlak dalam jarak dua bilangan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama jarak dua bilangan dibedah dari sisi memakai nilai mutlak</li>
+    <li>Keterampilan menyelesaikan soal "hitung nilai mutlak dari −15" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai nilai mutlak dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memakai nilai mutlak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak dua bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak dua bilangan pada garis bilangan adalah nilai mutlak selisihnya dan tidak pernah bernilai negatif. Pada subbab ini tekanan diberikan pada memakai nilai mutlak: Ilustrasinya, jarak −5 ke 5 pada garis bilangan ialah 10 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai nilai mutlak bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai nilai mutlak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memakai nilai mutlak dapat dibaca dari contoh: pertama jarak −11 dari nol ialah 11, jadi nilai mutlaknya 11; berikutnya nilai mutlak 9 ialah 9; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jarak dua bilangan diambil kasus yang memuat memakai nilai mutlak, lalu memakai nilai mutlak dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai nilai mutlak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai nilai mutlak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung nilai mutlak dari −11 dan dari 9. Pengerjaan: jarak −11 dari nol ialah 11, jadi nilai mutlaknya 11; nilai mutlak 9 ialah 9; keduanya tidak bertanda negatif. Latihan: hitung nilai mutlak dari −15. Kunci: 15. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jarak dua bilangan. Ruang subbab sebelumnya ("Jarak tidak pernah negatif") dan subbab berikutnya ("Cerita jarak suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memakai nilai mutlak; kelanjutannya pada "Cerita jarak suhu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak tidak pernah negatif" sebagai bekal masuk; tanpa bekal itu, memakai nilai mutlak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cerita jarak suhu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jarak dua bilangan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Jarak tidak pernah negatif", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita jarak suhu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3382,40 +2161,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerita jarak suhu secara tepat dalam rangkaian jarak dua bilangan. Pada akhir subbab, pembaca sanggup membedakan cerita jarak suhu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jarak dua bilangan.</p>
-
+  <p>Di akhir subbab, pembaca mampu cerita jarak suhu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cerita jarak suhu dalam jarak dua bilangan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama jarak dua bilangan dibedah dari sisi cerita jarak suhu</li>
+    <li>Keterampilan menyelesaikan soal "hitung jarak antara -5 dan 8" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerita jarak suhu, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (cerita jarak suhu) diurai lebih dulu, sebab kekeliruan pada jarak dua bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami cerita jarak suhu, pengertian pokok jarak dua bilangan perlu ditegaskan lebih dulu. Jarak dua bilangan pada garis bilangan adalah nilai mutlak selisihnya dan tidak pernah bernilai negatif. Ilustrasinya, jarak −4 ke 2 pada garis bilangan ialah 6 satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerita jarak suhu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerita jarak suhu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan cerita jarak suhu berjalan runtut: diawali jarak sama dengan nilai mutlak selisihnya, |8 − (-3)| = |11| = 11 satuan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak dua bilangan yang memuat cerita jarak suhu: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada cerita jarak suhu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerita jarak suhu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerita jarak suhu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung jarak antara -3 dan 8 pada garis bilangan. Pengerjaan: jarak sama dengan nilai mutlak selisihnya, |8 − (-3)| = |11| = 11 satuan. Latihan: hitung jarak antara -5 dan 8. Kunci: 13. Angka 3 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jarak dua bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai nilai mutlak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada cerita jarak suhu; sambungan materinya diteruskan pada bab berikutnya, "Suhu dan ketinggian".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai nilai mutlak" sebagai bekal masuk; tanpa bekal itu, cerita jarak suhu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jarak dua bilangan untuk dipakai pada bab berikutnya, "Suhu dan ketinggian". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memakai nilai mutlak" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Suhu dan ketinggian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3424,7 +2187,7 @@
 <details>
 <summary><h2>Bab 14: Suhu dan ketinggian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui suhu naik dan turun; Selisih suhu; Ketinggian di bawah permukaan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan suhu dan ketinggian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui suhu naik dan turun; Selisih suhu; Ketinggian di bawah permukaan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan suhu dan ketinggian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Suhu naik dan turun</h3></summary>
@@ -3432,41 +2195,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan suhu naik dan turun secara tepat dalam rangkaian suhu dan ketinggian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok suhu naik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat suhu naik dan turun secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok suhu naik dalam suhu dan ketinggian</li>
-    <li>Pokok turun pada subbab ini</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok suhu dan ketinggian ditinjau khusus lewat suhu naik dan turun</li>
+    <li>Keterampilan menyelesaikan soal "selisih suhu −11°C dan 4°C" sampai memperoleh kunci 15 derajat</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti suhu naik dan turun sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — suhu naik; turun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam suhu dan ketinggian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suhu di bawah nol ditulis dengan tanda negatif, dan selisih suhu dihitung sebagai jarak dua pembacaan. Pada subbab ini tekanan diberikan pada suhu naik dan turun: Ilustrasinya, −7°C lebih dingin 12 derajat daripada 5°C.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur suhu naik dan turun diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi suhu naik dan turun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan suhu naik dan turun berjalan runtut: diawali selisih = 4 − (-9) = 13 derajat, dan -9°C lebih dingin daripada 4°C; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus suhu naik dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada suhu naik dan turun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data suhu naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang suhu naik dan turun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suhu pagi -9°C dan siang 4°C; hitung selisihnya. Pengerjaan: selisih = 4 − (-9) = 13 derajat, dan -9°C lebih dingin daripada 4°C. Latihan: selisih suhu −11°C dan 4°C. Kunci: 15 derajat. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam suhu dan ketinggian. Ruang subbab berikutnya ("Selisih suhu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas suhu naik dan turun; kelanjutannya pada "Selisih suhu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, suhu naik dan turun meletakkan bekal bagi seluruh rangkaian suhu dan ketinggian. Ke depan, hasilnya diteruskan ke "Selisih suhu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil suhu naik dan turun sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Selisih suhu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3476,40 +2222,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih suhu secara tepat dalam rangkaian suhu dan ketinggian. Pada akhir subbab, pembaca sanggup membedakan selisih suhu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam suhu dan ketinggian.</p>
-
+  <p>Pembaca diharapkan bisa selisih suhu dengan tepat, sebagai bagian dari penguasaan suhu dan ketinggian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih suhu dalam suhu dan ketinggian</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok suhu dan ketinggian ditinjau khusus lewat selisih suhu</li>
+    <li>Keterampilan menyelesaikan soal "selisih suhu −6°C dan 5°C" sampai memperoleh kunci 11 derajat</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih suhu dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (selisih suhu) diurai lebih dulu, sebab kekeliruan pada suhu dan ketinggian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami selisih suhu, pengertian pokok suhu dan ketinggian perlu ditegaskan lebih dulu. Pembacaan termometer di bawah titik beku air dinyatakan dengan bilangan negatif. Ilustrasinya, −4°C lebih dingin 9 derajat daripada 5°C.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih suhu bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal selisih suhu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan selisih suhu berjalan runtut: diawali selisih = 5 − (-4) = 9 derajat, dan -4°C lebih dingin daripada 5°C; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi suhu dan ketinggian diambil kasus yang memuat selisih suhu, lalu selisih suhu dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih suhu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih suhu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suhu pagi -4°C dan siang 5°C; hitung selisihnya. Pengerjaan: selisih = 5 − (-4) = 9 derajat, dan -4°C lebih dingin daripada 5°C. Latihan: selisih suhu −6°C dan 5°C. Kunci: 11 derajat. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini suhu dan ketinggian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Suhu naik dan turun") dan subbab berikutnya ("Ketinggian di bawah permukaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya selisih suhu. Materi "Ketinggian di bawah permukaan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Suhu naik dan turun" sebagai bekal masuk; tanpa bekal itu, selisih suhu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketinggian di bawah permukaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan suhu dan ketinggian dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Suhu naik dan turun" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Ketinggian di bawah permukaan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3519,43 +2249,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian di bawah permukaan secara tepat dalam rangkaian suhu dan ketinggian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian di bawah permukaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil ketinggian di bawah permukaan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ketinggian di bawah permukaan dalam suhu dan ketinggian</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok suhu dan ketinggian ditinjau khusus lewat ketinggian di bawah permukaan</li>
+    <li>Keterampilan menyelesaikan soal "selisih suhu −8°C dan 6°C" sampai memperoleh kunci 14 derajat</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian di bawah permukaan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (ketinggian di bawah permukaan) diurai lebih dulu, sebab kekeliruan pada suhu dan ketinggian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami ketinggian di bawah permukaan, pengertian pokok suhu dan ketinggian perlu ditegaskan lebih dulu. Suhu di bawah nol ditulis dengan tanda negatif, dan selisih suhu dihitung sebagai jarak dua pembacaan. Ilustrasinya, −9°C lebih dingin 14 derajat daripada 5°C. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu −6°C lebih dingin 10 derajat daripada 4°C; keadaan tersebut menjadi ciri ketinggian di bawah permukaan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian di bawah permukaan diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian di bawah permukaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur ketinggian di bawah permukaan mengikuti alur pengerjaan contohnya sendiri: mula-mula selisih = 6 − (-6) = 12 derajat, dan -6°C lebih dingin daripada 6°C; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian di bawah permukaan dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada ketinggian di bawah permukaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian di bawah permukaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian di bawah permukaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suhu pagi -6°C dan siang 6°C; hitung selisihnya. Pengerjaan: selisih = 6 − (-6) = 12 derajat, dan -6°C lebih dingin daripada 6°C. Latihan: selisih suhu −8°C dan 6°C. Kunci: 14 derajat. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini suhu dan ketinggian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selisih suhu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya ketinggian di bawah permukaan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih suhu" sebagai bekal masuk; tanpa bekal itu, ketinggian di bawah permukaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian di bawah permukaan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Selisih suhu" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketinggian di bawah permukaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam suhu dan ketinggian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ketinggian di bawah permukaan adalah menghitung selisih suhu dari 3 derajat ke −4 derajat sebagai 1 derajat, bukan 7 derajat. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3565,40 +2278,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian suhu dan ketinggian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai suhu dan ketinggian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam suhu dan ketinggian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok suhu dan ketinggian ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "selisih suhu −6°C dan 3°C" sampai memperoleh kunci 9 derajat</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di suhu dan ketinggian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pembacaan termometer di bawah titik beku air dinyatakan dengan bilangan negatif. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, −3°C lebih dingin 11 derajat daripada 8°C.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama selisih = 3 − (-4) = 7 derajat, dan -4°C lebih dingin daripada 3°C; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang suhu dan ketinggian yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suhu pagi -4°C dan siang 3°C; hitung selisihnya. Pengerjaan: selisih = 3 − (-4) = 7 derajat, dan -4°C lebih dingin daripada 3°C. Latihan: selisih suhu −6°C dan 3°C. Kunci: 9 derajat. Angka 4 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam suhu dan ketinggian. Ruang subbab sebelumnya ("Ketinggian di bawah permukaan") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketinggian di bawah permukaan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Ketinggian di bawah permukaan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3608,40 +2305,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian suhu dan ketinggian. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam suhu dan ketinggian.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan suhu dan ketinggian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam suhu dan ketinggian</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama suhu dan ketinggian dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "selisih suhu −5°C dan 7°C" sampai memperoleh kunci 12 derajat</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam suhu dan ketinggian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suhu di bawah nol ditulis dengan tanda negatif, dan selisih suhu dihitung sebagai jarak dua pembacaan. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, −8°C lebih dingin 16 derajat daripada 8°C.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali selisih = 7 − (-3) = 10 derajat, dan -3°C lebih dingin daripada 7°C; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang suhu dan ketinggian yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suhu pagi -3°C dan siang 7°C; hitung selisihnya. Pengerjaan: selisih = 7 − (-3) = 10 derajat, dan -3°C lebih dingin daripada 7°C. Latihan: selisih suhu −5°C dan 7°C. Kunci: 12 derajat. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam suhu dan ketinggian. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Suhu naik dan turun pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Suhu naik dan turun pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Suhu naik dan turun pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Suhu naik dan turun pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3651,44 +2332,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Suhu naik dan turun pada soal sehari-hari secara tepat dalam rangkaian suhu dan ketinggian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Suhu naik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Suhu naik dan turun pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Suhu naik dalam suhu dan ketinggian</li>
-    <li>Pokok turun pada soal sehari-hari pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok suhu dan ketinggian ditinjau khusus lewat penerapan Suhu naik dan turun pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "selisih suhu −11°C dan 8°C" sampai memperoleh kunci 19 derajat</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Suhu naik dan turun pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Suhu naik; turun pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada suhu dan ketinggian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pembacaan termometer di bawah titik beku air dinyatakan dengan bilangan negatif. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Suhu naik dan turun pada soal sehari-hari: Ilustrasinya, −3°C lebih dingin 6 derajat daripada 3°C.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Suhu naik dan turun pada soal sehari-hari diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Suhu naik dan turun pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penerapan Suhu naik dan turun pada soal sehari-hari, langkah yang dilatih ialah: selisih = 8 − (-9) = 17 derajat, dan -9°C lebih dingin daripada 8°C; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Suhu naik dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Suhu naik dan turun pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Suhu naik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Suhu naik dan turun pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: suhu pagi -9°C dan siang 8°C; hitung selisihnya. Pengerjaan: selisih = 8 − (-9) = 17 derajat, dan -9°C lebih dingin daripada 8°C. Latihan: selisih suhu −11°C dan 8°C. Kunci: 19 derajat. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini suhu dan ketinggian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Suhu naik dan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Suhu naik dan turun pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Suhu naik dan turun" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Suhu naik dan turun pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Suhu naik dan turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Suhu naik dan turun pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Suhu naik dan turun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Suhu naik dan turun pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam suhu dan ketinggian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Suhu naik dan turun pada soal sehari-hari karena menghitung selisih suhu dari 3 derajat ke −4 derajat sebagai 1 derajat, bukan 7 derajat. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3698,41 +2361,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Suhu naik dan turun secara tepat dalam rangkaian suhu dan ketinggian. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Suhu naik dari turun dan memilih pendekatan yang tepat untuk masing-masing di dalam suhu dan ketinggian.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Suhu naik dan turun dengan tepat, sebagai bagian dari penguasaan suhu dan ketinggian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Suhu naik dalam suhu dan ketinggian</li>
-    <li>Pokok turun pada subbab ini</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok suhu dan ketinggian ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Suhu naik dan turun</li>
+    <li>Keterampilan menyelesaikan soal "selisih suhu −5°C dan 6°C" sampai memperoleh kunci 11 derajat</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Suhu naik dan turun, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Suhu naik; turun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam suhu dan ketinggian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Suhu naik dan turun, pengertian pokok suhu dan ketinggian perlu ditegaskan lebih dulu. Suhu di bawah nol ditulis dengan tanda negatif, dan selisih suhu dihitung sebagai jarak dua pembacaan. Ilustrasinya, −4°C lebih dingin 9 derajat daripada 5°C. Pembeda nyatanya terletak pada keadaan berikut: −5°C lebih dingin 7 derajat daripada 2°C. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Suhu naik dan turun secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Suhu naik dan turun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Suhu naik dan turun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Suhu naik dan turun mengikuti alur pengerjaan contohnya sendiri: mula-mula selisih = 6 − (-3) = 9 derajat, dan -3°C lebih dingin daripada 6°C; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang suhu dan ketinggian yang memuat pemeriksaan hasil pekerjaan tentang Suhu naik: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada pemeriksaan hasil pekerjaan tentang Suhu naik dan turun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Suhu naik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Suhu naik dan turun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suhu pagi -3°C dan siang 6°C; hitung selisihnya. Pengerjaan: selisih = 6 − (-3) = 9 derajat, dan -3°C lebih dingin daripada 6°C. Latihan: selisih suhu −5°C dan 6°C. Kunci: 11 derajat. Angka 3 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini suhu dan ketinggian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Suhu naik dan turun pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Suhu naik dan turun; sambungan materinya diteruskan pada bab berikutnya, "Utang dan tabungan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Suhu naik dan turun pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Suhu naik dan turun kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal suhu dan ketinggian untuk dipakai pada bab berikutnya, "Utang dan tabungan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "penerapan Suhu naik dan turun pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Utang dan tabungan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3741,7 +2387,7 @@
 <details>
 <summary><h2>Bab 15: Utang dan tabungan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo tabungan; Utang sebagai bilangan negatif; Pelunasan utang; Memeriksa saldo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan utang dan tabungan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo tabungan; Utang sebagai bilangan negatif; Pelunasan utang; Memeriksa saldo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan utang dan tabungan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Saldo tabungan</h3></summary>
@@ -3749,40 +2395,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan saldo tabungan secara tepat dalam rangkaian utang dan tabungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok saldo tabungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup saldo tabungan sebagai bekal menguasai utang dan tabungan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok saldo tabungan dalam utang dan tabungan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama utang dan tabungan dibedah dari sisi saldo tabungan</li>
+    <li>Keterampilan menyelesaikan soal "saldo −Rp700 ribu disetor Rp300 ribu" sampai memperoleh kunci -400 ribu rupiah</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti saldo tabungan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — saldo tabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam utang dan tabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami saldo tabungan, pengertian pokok utang dan tabungan perlu ditegaskan lebih dulu. Utang dan kekurangan saldo ditulis negatif, sedangkan tabungan dan pemasukan ditulis positif. Ilustrasinya, saldo −Rp800 ribu berarti utang sebesar Rp800 ribu. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu saldo −Rp700 ribu berarti utang sebesar Rp700 ribu; keadaan tersebut menjadi ciri saldo tabungan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur saldo tabungan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi saldo tabungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur saldo tabungan mengikuti alur pengerjaan contohnya sendiri: mula-mula saldo baru = −600 + 300 = -300 (dalam ribu rupiah); sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus saldo tabungan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada saldo tabungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data saldo tabungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang saldo tabungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saldo Rani −Rp600 ribu berarti berutang Rp600 ribu; ia menyetor Rp300 ribu. Pengerjaan: saldo baru = −600 + 300 = -300 (dalam ribu rupiah). Latihan: saldo −Rp700 ribu disetor Rp300 ribu. Kunci: -400 ribu rupiah. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam utang dan tabungan. Ruang subbab berikutnya ("Utang sebagai bilangan negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada saldo tabungan; pokok "Utang sebagai bilangan negatif" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, saldo tabungan meletakkan bekal bagi seluruh rangkaian utang dan tabungan. Ke depan, hasilnya diteruskan ke "Utang sebagai bilangan negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil saldo tabungan sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Utang sebagai bilangan negatif". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3792,40 +2422,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan utang sebagai bilangan negatif secara tepat dalam rangkaian utang dan tabungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok utang sebagai bilangan negatif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil utang sebagai bilangan negatif tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok utang sebagai bilangan negatif dalam utang dan tabungan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama utang dan tabungan dibedah dari sisi utang sebagai bilangan negatif</li>
+    <li>Keterampilan menyelesaikan soal "saldo −Rp1100 ribu disetor Rp300 ribu" sampai memperoleh kunci -800 ribu rupiah</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: utang sebagai bilangan negatif dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — utang sebagai bilangan negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam utang dan tabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami utang sebagai bilangan negatif, pengertian pokok utang dan tabungan perlu ditegaskan lebih dulu. Utang dan kekurangan saldo ditulis negatif, sedangkan tabungan dan pemasukan ditulis positif. Ilustrasinya, saldo −Rp600 ribu berarti utang sebesar Rp600 ribu. Pembeda nyatanya terletak pada keadaan berikut: saldo −Rp900 ribu berarti utang sebesar Rp900 ribu. Keadaan itu dipakai untuk menunjukkan maksud utang sebagai bilangan negatif secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada utang sebagai bilangan negatif bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal utang sebagai bilangan negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan utang sebagai bilangan negatif berjalan runtut: diawali saldo baru = −1000 + 300 = -700 (dalam ribu rupiah); diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi utang dan tabungan diambil kasus yang memuat utang sebagai bilangan negatif, lalu utang sebagai bilangan negatif dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data utang sebagai bilangan negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga utang sebagai bilangan negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: saldo Rani −Rp1000 ribu berarti berutang Rp1000 ribu; ia menyetor Rp300 ribu. Pengerjaan: saldo baru = −1000 + 300 = -700 (dalam ribu rupiah). Latihan: saldo −Rp1100 ribu disetor Rp300 ribu. Kunci: -800 ribu rupiah. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam utang dan tabungan. Ruang subbab sebelumnya ("Saldo tabungan") dan subbab berikutnya ("Pelunasan utang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada utang sebagai bilangan negatif; pokok "Pelunasan utang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Saldo tabungan" sebagai bekal masuk; tanpa bekal itu, utang sebagai bilangan negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelunasan utang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan utang dan tabungan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Saldo tabungan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Pelunasan utang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3835,43 +2449,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelunasan utang secara tepat dalam rangkaian utang dan tabungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelunasan utang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pelunasan utang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pelunasan utang dalam utang dan tabungan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama utang dan tabungan dibedah dari sisi pelunasan utang</li>
+    <li>Keterampilan menyelesaikan soal "saldo −Rp1100 ribu disetor Rp400 ribu" sampai memperoleh kunci -700 ribu rupiah</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelunasan utang, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pelunasan utang) diurai lebih dulu, sebab kekeliruan pada utang dan tabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Utang dan kekurangan saldo ditulis negatif, sedangkan tabungan dan pemasukan ditulis positif. Tekanan subbab ini ada pada pelunasan utang: Ilustrasinya, saldo −Rp400 ribu berarti utang sebesar Rp400 ribu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelunasan utang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelunasan utang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pelunasan utang dapat dibaca dari contoh: pertama saldo baru = −1000 + 400 = -600 (dalam ribu rupiah); berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang utang dan tabungan yang memuat pelunasan utang: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada pelunasan utang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelunasan utang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelunasan utang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: saldo Rani −Rp1000 ribu berarti berutang Rp1000 ribu; ia menyetor Rp400 ribu. Pengerjaan: saldo baru = −1000 + 400 = -600 (dalam ribu rupiah). Latihan: saldo −Rp1100 ribu disetor Rp400 ribu. Kunci: -700 ribu rupiah. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam utang dan tabungan. Ruang subbab sebelumnya ("Utang sebagai bilangan negatif") dan subbab berikutnya ("Memeriksa saldo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pelunasan utang. Materi "Memeriksa saldo" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Utang sebagai bilangan negatif" sebagai bekal masuk; tanpa bekal itu, pelunasan utang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa saldo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Utang sebagai bilangan negatif" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa saldo". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pelunasan utang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat pelunasan utang ialah menganggap saldo −150 ribu berarti memiliki uang 150 ribu, bukan utang. Karena itu hasil pengerjaan 1000 + 400 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3881,43 +2478,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa saldo secara tepat dalam rangkaian utang dan tabungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa saldo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa saldo dengan tepat, sebagai bagian dari penguasaan utang dan tabungan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa saldo dalam utang dan tabungan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok utang dan tabungan ditinjau khusus lewat memeriksa saldo</li>
+    <li>Keterampilan menyelesaikan soal "saldo −Rp1100 ribu disetor Rp500 ribu" sampai memperoleh kunci -600 ribu rupiah</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa saldo, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa saldo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di utang dan tabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Utang dan kekurangan saldo ditulis negatif, sedangkan tabungan dan pemasukan ditulis positif. Pada subbab ini tekanan diberikan pada memeriksa saldo: Ilustrasinya, saldo −Rp500 ribu berarti utang sebesar Rp500 ribu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa saldo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa saldo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa saldo, langkah yang dilatih ialah: saldo baru = −1000 + 500 = -500 (dalam ribu rupiah); dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang utang dan tabungan yang memuat memeriksa saldo: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada memeriksa saldo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa saldo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa saldo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: saldo Rani −Rp1000 ribu berarti berutang Rp1000 ribu; ia menyetor Rp500 ribu. Pengerjaan: saldo baru = −1000 + 500 = -500 (dalam ribu rupiah). Latihan: saldo −Rp1100 ribu disetor Rp500 ribu. Kunci: -600 ribu rupiah. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam utang dan tabungan. Ruang subbab sebelumnya ("Pelunasan utang") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa saldo. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelunasan utang" sebagai bekal masuk; tanpa bekal itu, memeriksa saldo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Pelunasan utang" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa saldo ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa saldo karena menganggap saldo −150 ribu berarti memiliki uang 150 ribu, bukan utang. Pada pengerjaan 1000 + 500 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3927,40 +2507,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian utang dan tabungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam utang dan tabungan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti utang dan tabungan yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "saldo −Rp1000 ribu disetor Rp700 ribu" sampai memperoleh kunci -300 ribu rupiah</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di utang dan tabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Saldo negatif berarti kewajiban yang masih harus dibayar melebihi uang yang tersedia. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, saldo −Rp500 ribu berarti utang sebesar Rp500 ribu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama saldo baru = −900 + 700 = -200 (dalam ribu rupiah); berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi utang dan tabungan diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: saldo Rani −Rp900 ribu berarti berutang Rp900 ribu; ia menyetor Rp700 ribu. Pengerjaan: saldo baru = −900 + 700 = -200 (dalam ribu rupiah). Latihan: saldo −Rp1000 ribu disetor Rp700 ribu. Kunci: -300 ribu rupiah. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam utang dan tabungan. Ruang subbab sebelumnya ("Memeriksa saldo") dan subbab berikutnya ("penerapan Saldo tabungan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Saldo tabungan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa saldo" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Saldo tabungan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan utang dan tabungan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Memeriksa saldo" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Saldo tabungan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -3970,43 +2534,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Saldo tabungan pada soal sehari-hari secara tepat dalam rangkaian utang dan tabungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Saldo tabungan pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Saldo tabungan pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Saldo tabungan pada soal sehari-hari dalam utang dan tabungan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti utang dan tabungan yang menjadi perhatian di sini ialah penerapan Saldo tabungan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "saldo −Rp900 ribu disetor Rp300 ribu" sampai memperoleh kunci -600 ribu rupiah</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Saldo tabungan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Saldo tabungan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam utang dan tabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Utang dan kekurangan saldo ditulis negatif, sedangkan tabungan dan pemasukan ditulis positif. Pada subbab ini tekanan diberikan pada penerapan Saldo tabungan pada soal sehari-hari: Ilustrasinya, saldo −Rp700 ribu berarti utang sebesar Rp700 ribu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Saldo tabungan pada soal sehari-hari diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Saldo tabungan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Saldo tabungan pada soal sehari-hari berjalan runtut: diawali saldo baru = −800 + 300 = -500 (dalam ribu rupiah); diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Saldo tabungan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada penerapan Saldo tabungan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Saldo tabungan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Saldo tabungan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saldo Rani −Rp800 ribu berarti berutang Rp800 ribu; ia menyetor Rp300 ribu. Pengerjaan: saldo baru = −800 + 300 = -500 (dalam ribu rupiah). Latihan: saldo −Rp900 ribu disetor Rp300 ribu. Kunci: -600 ribu rupiah. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam utang dan tabungan. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Saldo tabungan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Saldo tabungan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal utang dan tabungan untuk dipakai pada bab berikutnya, "Kesalahan lazim bilangan bulat". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Saldo tabungan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim bilangan bulat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Saldo tabungan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam utang dan tabungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Saldo tabungan pada soal sehari-hari adalah menganggap saldo −150 ribu berarti memiliki uang 150 ribu, bukan utang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 800 + 300 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4015,7 +2562,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui salah menulis tanda; Salah aturan urutan; Lupa menambah lawan; Salah tanda kurung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui salah menulis tanda; Salah aturan urutan; Lupa menambah lawan; Salah tanda kurung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menulis tanda</h3></summary>
@@ -4023,40 +2570,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menulis tanda secara tepat dalam rangkaian kesalahan lazim bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah menulis tanda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu salah menulis tanda sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menulis tanda dalam kesalahan lazim bilangan bulat</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok kesalahan lazim bilangan bulat ditinjau khusus lewat salah menulis tanda</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -10, 0, dan 5" sampai memperoleh kunci -10, 0, 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menulis tanda, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — salah menulis tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Dalam subbab ini pengertian tersebut difokuskan pada salah menulis tanda: Ilustrasinya, −7 terletak 7 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menulis tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menulis tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk salah menulis tanda, langkah yang dilatih ialah: -8 terletak 8 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; dilanjutkan urutannya -8 lebih kecil dari 0 lebih kecil dari 6; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim bilangan bulat yang memuat salah menulis tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada salah menulis tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menulis tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menulis tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -8, 0, dan 6 pada garis bilangan. Pengerjaan: -8 terletak 8 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; urutannya -8 lebih kecil dari 0 lebih kecil dari 6. Latihan: urutkan -10, 0, dan 5. Kunci: -10, 0, 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim bilangan bulat. Ruang subbab berikutnya ("Salah aturan urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada salah menulis tanda; pokok "Salah aturan urutan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah menulis tanda meletakkan bekal bagi seluruh rangkaian kesalahan lazim bilangan bulat. Ke depan, hasilnya diteruskan ke "Salah aturan urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Salah aturan urutan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4066,40 +2597,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah aturan urutan secara tepat dalam rangkaian kesalahan lazim bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan salah aturan urutan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim bilangan bulat.</p>
-
+  <p>Pembaca diharapkan bisa salah aturan urutan dengan tepat, sebagai bagian dari penguasaan kesalahan lazim bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah aturan urutan dalam kesalahan lazim bilangan bulat</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama kesalahan lazim bilangan bulat dibedah dari sisi salah aturan urutan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan -13 dan -9" sampai memperoleh kunci -9 lebih besar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah aturan urutan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (salah aturan urutan) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Tekanan subbab ini ada pada salah aturan urutan: Ilustrasinya, −3 terletak 3 satuan di kiri nol dan 2 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah aturan urutan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah aturan urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada salah aturan urutan dapat dibaca dari contoh: pertama pada garis bilangan -7 terletak lebih ke kanan daripada -11, jadi -7 lebih besar dari -11 walaupun angka 11 tampak lebih besar; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah aturan urutan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada salah aturan urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah aturan urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah aturan urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan -11 dan -7. Pengerjaan: pada garis bilangan -7 terletak lebih ke kanan daripada -11, jadi -7 lebih besar dari -11 walaupun angka 11 tampak lebih besar. Latihan: bandingkan -13 dan -9. Kunci: -9 lebih besar. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah menulis tanda") dan subbab berikutnya ("Lupa menambah lawan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah aturan urutan; kelanjutannya pada "Lupa menambah lawan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menulis tanda" sebagai bekal masuk; tanpa bekal itu, salah aturan urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa menambah lawan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah aturan urutan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Salah menulis tanda", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Lupa menambah lawan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4109,40 +2624,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menambah lawan secara tepat dalam rangkaian kesalahan lazim bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa menambah lawan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa lupa menambah lawan dengan tepat, sebagai bagian dari penguasaan kesalahan lazim bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa menambah lawan dalam kesalahan lazim bilangan bulat</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kesalahan lazim bilangan bulat ditinjau khusus lewat lupa menambah lawan</li>
+    <li>Keterampilan menyelesaikan soal "tentukan lawan dari 15" sampai memperoleh kunci −15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa menambah lawan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — lupa menambah lawan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Pada subbab ini tekanan diberikan pada lupa menambah lawan: Ilustrasinya, −4 terletak 4 satuan di kiri nol dan 6 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa menambah lawan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa menambah lawan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk lupa menambah lawan, langkah yang dilatih ialah: lawan 10 ialah −10 karena sama-sama berjarak 10 dari nol pada arah berlawanan; dilanjutkan lawan dari −10 ialah 10, dan keduanya berjumlah 10 + (−10) = 0; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim bilangan bulat diambil kasus yang memuat lupa menambah lawan, lalu lupa menambah lawan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa menambah lawan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa menambah lawan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tentukan lawan dari 10 dan dari −10. Pengerjaan: lawan 10 ialah −10 karena sama-sama berjarak 10 dari nol pada arah berlawanan; lawan dari −10 ialah 10, dan keduanya berjumlah 10 + (−10) = 0. Latihan: tentukan lawan dari 15. Kunci: −15. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim bilangan bulat. Ruang subbab sebelumnya ("Salah aturan urutan") dan subbab berikutnya ("Salah tanda kurung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lupa menambah lawan. Materi "Salah tanda kurung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah aturan urutan" sebagai bekal masuk; tanpa bekal itu, lupa menambah lawan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tanda kurung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim bilangan bulat dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Salah aturan urutan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah tanda kurung". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4152,40 +2651,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda kurung secara tepat dalam rangkaian kesalahan lazim bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah tanda kurung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah tanda kurung sebagai bekal menguasai kesalahan lazim bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tanda kurung dalam kesalahan lazim bilangan bulat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama kesalahan lazim bilangan bulat dibedah dari sisi salah tanda kurung</li>
+    <li>Keterampilan menyelesaikan soal "hitung 4 − (−5)×2" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tanda kurung, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (salah tanda kurung) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami salah tanda kurung, pengertian pokok kesalahan lazim bilangan bulat perlu ditegaskan lebih dulu. Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Ilustrasinya, −6 terletak 6 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah tanda kurung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah tanda kurung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur salah tanda kurung mengikuti alur pengerjaan contohnya sendiri: mula-mula perkalian didahulukan, (−5)×2 = −10; sesudah itu lalu 7 + (−10) = -3; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim bilangan bulat yang memuat salah tanda kurung: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada salah tanda kurung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah tanda kurung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah tanda kurung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 7 + (−5)×2. Pengerjaan: perkalian didahulukan, (−5)×2 = −10; lalu 7 + (−10) = -3. Latihan: hitung 4 − (−5)×2. Kunci: 14. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim bilangan bulat. Ruang subbab sebelumnya ("Lupa menambah lawan") dan subbab berikutnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah tanda kurung; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menambah lawan" sebagai bekal masuk; tanpa bekal itu, salah tanda kurung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Lupa menambah lawan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Cara memeriksa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4195,40 +2678,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa secara tepat dalam rangkaian kesalahan lazim bilangan bulat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa cara memeriksa dengan tepat, sebagai bagian dari penguasaan kesalahan lazim bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa dalam kesalahan lazim bilangan bulat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti kesalahan lazim bilangan bulat yang menjadi perhatian di sini ialah cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -10, 0, dan 7" sampai memperoleh kunci -10, 0, 7</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memeriksa sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — cara memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Cara memeriksa jawaban bilangan bulat ialah membuktikan hasil dengan pengerjaan balik atau dengan langkah garis bilangan yang independen. Jawaban baru diterima bila kedua jalan memberi bilangan yang sama; bila berbeda, letak selisihnya dicari langkah demi langkah, bukan dengan mengulang pengerjaan yang sama persis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memeriksa diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis hasil yang akan diperiksa, kerjakan operasi kebalikannya mulai dari hasil itu, dan bandingkan dengan bilangan awal soal. Lengkapi dengan satu langkah garis bilangan sebagai saksi kedua sebelum jawaban dinyatakan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada cara memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa jawaban −7 + 5 = −2. Pengerjaan: pengerjaan balik −2 − 5 = −7 cocok dengan bilangan awal; pada garis bilangan, mulai −7 melangkah 5 ke kanan berhenti tepat di −2. Latihan: periksa hasil 4 − 9. Kunci: −5, sebab −5 + 9 = 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim bilangan bulat. Ruang subbab sebelumnya ("Salah tanda kurung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada cara memeriksa; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda kurung" sebagai bekal masuk; tanpa bekal itu, cara memeriksa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim bilangan bulat untuk dipakai pada bab berikutnya, "Soal cerita bilangan bulat". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memeriksa sebagai bahan mentahnya.</p>
+  <p>Sesudah "Salah tanda kurung", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita bilangan bulat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4237,7 +2704,7 @@
 <details>
 <summary><h2>Bab 17: Soal cerita bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memilih operasi; Menulis kalimat matematika; Menyusun langkah; Memeriksa kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui memilih operasi; Menulis kalimat matematika; Menyusun langkah; Memeriksa kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih operasi</h3></summary>
@@ -4245,43 +2712,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih operasi secara tepat dalam rangkaian soal cerita bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih operasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memilih operasi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih operasi dalam soal cerita bilangan bulat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti soal cerita bilangan bulat yang menjadi perhatian di sini ialah memilih operasi</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -11, 0, dan 2" sampai memperoleh kunci -11, 0, 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih operasi, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memilih operasi) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Pada subbab ini tekanan diberikan pada memilih operasi: Ilustrasinya, −6 terletak 6 satuan di kiri nol dan 2 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memilih operasi mengikuti alur pengerjaan contohnya sendiri: mula-mula -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 3 terletak 3 satuan di kanan nol sehingga positif; sesudah itu urutannya -9 lebih kecil dari 0 lebih kecil dari 3; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan bulat yang memuat memilih operasi: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memilih operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih operasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -9, 0, dan 3 pada garis bilangan. Pengerjaan: -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 3 terletak 3 satuan di kanan nol sehingga positif; urutannya -9 lebih kecil dari 0 lebih kecil dari 3. Latihan: urutkan -11, 0, dan 2. Kunci: -11, 0, 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menulis kalimat matematika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memilih operasi. Materi "Menulis kalimat matematika" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih operasi meletakkan bekal bagi seluruh rangkaian soal cerita bilangan bulat. Ke depan, hasilnya diteruskan ke "Menulis kalimat matematika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menulis kalimat matematika". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada memilih operasi ialah menganggap bilangan negatif yang angkanya besar pasti bernilai besar pula. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4291,40 +2741,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kalimat matematika secara tepat dalam rangkaian soal cerita bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kalimat matematika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis kalimat matematika dengan tepat, sebagai bagian dari penguasaan soal cerita bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kalimat matematika dalam soal cerita bilangan bulat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti soal cerita bilangan bulat yang menjadi perhatian di sini ialah menulis kalimat matematika</li>
+    <li>Keterampilan menyelesaikan soal "hitung (−7)×8" sampai memperoleh kunci −56</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kalimat matematika, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kalimat matematika — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Tekanan subbab ini ada pada menulis kalimat matematika: Ilustrasinya, −5 terletak 5 satuan di kiri nol dan 6 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kalimat matematika.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kalimat matematika, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menulis kalimat matematika, langkah yang dilatih ialah: tanda kedua faktor pada -6×8 berbeda, hasilnya negatif: −48; dilanjutkan tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 48; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita bilangan bulat yang memuat menulis kalimat matematika: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menulis kalimat matematika baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kalimat matematika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kalimat matematika, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung -6×8 dan (−6)×(−8). Pengerjaan: tanda kedua faktor pada -6×8 berbeda, hasilnya negatif: −48; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 48. Latihan: hitung (−7)×8. Kunci: −56. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita bilangan bulat. Ruang subbab sebelumnya ("Memilih operasi") dan subbab berikutnya ("Menyusun langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kalimat matematika; kelanjutannya pada "Menyusun langkah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih operasi" sebagai bekal masuk; tanpa bekal itu, menulis kalimat matematika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memilih operasi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menyusun langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4334,43 +2768,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian soal cerita bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan menyusun langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita bilangan bulat.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun langkah sebagai bekal menguasai soal cerita bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam soal cerita bilangan bulat</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti soal cerita bilangan bulat yang menjadi perhatian di sini ialah menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -5, 0, dan 5" sampai memperoleh kunci -5, 0, 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun langkah dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menyusun langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Tekanan subbab ini ada pada menyusun langkah: Ilustrasinya, −5 terletak 5 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun langkah bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyusun langkah dapat dibaca dari contoh: pertama -3 terletak 3 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; berikutnya urutannya -3 lebih kecil dari 0 lebih kecil dari 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita bilangan bulat diambil kasus yang memuat menyusun langkah, lalu menyusun langkah dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -3, 0, dan 6 pada garis bilangan. Pengerjaan: -3 terletak 3 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; urutannya -3 lebih kecil dari 0 lebih kecil dari 6. Latihan: urutkan -5, 0, dan 5. Kunci: -5, 0, 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita bilangan bulat. Ruang subbab sebelumnya ("Menulis kalimat matematika") dan subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memeriksa kewajaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kalimat matematika" sebagai bekal masuk; tanpa bekal itu, menyusun langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita bilangan bulat dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis kalimat matematika" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa kewajaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun langkah, kekeliruan khas pembaca adalah tertukar antara menyusun langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah menganggap bilangan negatif yang angkanya besar pasti bernilai besar pula. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4380,40 +2797,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian soal cerita bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa kewajaran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam soal cerita bilangan bulat</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti soal cerita bilangan bulat yang menjadi perhatian di sini ialah memeriksa kewajaran</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -9, 0, dan 7" sampai memperoleh kunci -9, 0, 7</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa kewajaran: Ilustrasinya, −9 terletak 9 satuan di kiri nol dan 7 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa kewajaran mengikuti alur pengerjaan contohnya sendiri: mula-mula -7 terletak 7 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 8 terletak 8 satuan di kanan nol sehingga positif; sesudah itu urutannya -7 lebih kecil dari 0 lebih kecil dari 8; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita bilangan bulat diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -7, 0, dan 8 pada garis bilangan. Pengerjaan: -7 terletak 7 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 8 terletak 8 satuan di kanan nol sehingga positif; urutannya -7 lebih kecil dari 0 lebih kecil dari 8. Latihan: urutkan -9, 0, dan 7. Kunci: -9, 0, 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita bilangan bulat. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa kewajaran. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita bilangan bulat dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4423,40 +2824,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian soal cerita bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita bilangan bulat.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam soal cerita bilangan bulat</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti soal cerita bilangan bulat yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -11, 0, dan 3" sampai memperoleh kunci -11, 0, 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, −6 terletak 6 satuan di kiri nol dan 2 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 4 terletak 4 satuan di kanan nol sehingga positif; berikutnya urutannya -9 lebih kecil dari 0 lebih kecil dari 4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -9, 0, dan 4 pada garis bilangan. Pengerjaan: -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 4 terletak 4 satuan di kanan nol sehingga positif; urutannya -9 lebih kecil dari 0 lebih kecil dari 4. Latihan: urutkan -11, 0, dan 3. Kunci: -11, 0, 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("penerapan Memilih operasi pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Memilih operasi pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Memilih operasi pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Memeriksa kewajaran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Memilih operasi pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4466,43 +2851,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Memilih operasi pada soal sehari-hari secara tepat dalam rangkaian soal cerita bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Memilih operasi pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Memilih operasi pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Memilih operasi pada soal sehari-hari dalam soal cerita bilangan bulat</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok soal cerita bilangan bulat ditinjau khusus lewat penerapan Memilih operasi pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -11, 0, dan 5" sampai memperoleh kunci -11, 0, 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Memilih operasi pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Memilih operasi pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada soal cerita bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Himpunan bilangan bulat memuat bilangan cacah, nol, dan lawan-lawannya pada arah negatif. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Memilih operasi pada soal sehari-hari: Ilustrasinya, −7 terletak 7 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Memilih operasi pada soal sehari-hari diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Memilih operasi pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penerapan Memilih operasi pada soal sehari-hari, langkah yang dilatih ialah: -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; dilanjutkan urutannya -9 lebih kecil dari 0 lebih kecil dari 6; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Memilih operasi pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada penerapan Memilih operasi pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Memilih operasi pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Memilih operasi pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -9, 0, dan 6 pada garis bilangan. Pengerjaan: -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; urutannya -9 lebih kecil dari 0 lebih kecil dari 6. Latihan: urutkan -11, 0, dan 5. Kunci: -11, 0, 5. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita bilangan bulat. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Memilih operasi pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji bilangan bulat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Memilih operasi pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita bilangan bulat untuk dipakai pada bab berikutnya, "Menguji bilangan bulat". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Memilih operasi pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji bilangan bulat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Memilih operasi pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Memilih operasi pada soal sehari-hari karena menganggap bilangan negatif yang angkanya besar pasti bernilai besar pula. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4511,7 +2879,7 @@
 <details>
 <summary><h2>Bab 18: Menguji bilangan bulat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Bulat dan Garis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hitung cepat</h3></summary>
@@ -4519,43 +2887,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hitung cepat secara tepat dalam rangkaian menguji bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hitung cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat hitung cepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hitung cepat dalam menguji bilangan bulat</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti menguji bilangan bulat yang menjadi perhatian di sini ialah hitung cepat</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -6, 0, dan 1" sampai memperoleh kunci -6, 0, 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hitung cepat, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — hitung cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Tekanan subbab ini ada pada hitung cepat: Ilustrasinya, −8 terletak 8 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hitung cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hitung cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk hitung cepat, langkah yang dilatih ialah: -4 terletak 4 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 2 terletak 2 satuan di kanan nol sehingga positif; dilanjutkan urutannya -4 lebih kecil dari 0 lebih kecil dari 2; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji bilangan bulat yang memuat hitung cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada hitung cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hitung cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hitung cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -4, 0, dan 2 pada garis bilangan. Pengerjaan: -4 terletak 4 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 2 terletak 2 satuan di kanan nol sehingga positif; urutannya -4 lebih kecil dari 0 lebih kecil dari 2. Latihan: urutkan -6, 0, dan 1. Kunci: -6, 0, 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya hitung cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hitung cepat meletakkan bekal bagi seluruh rangkaian menguji bilangan bulat. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal campuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hitung cepat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat hitung cepat karena menganggap bilangan negatif yang angkanya besar pasti bernilai besar pula. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4565,40 +2916,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji bilangan bulat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal campuran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji bilangan bulat</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menguji bilangan bulat dibedah dari sisi soal campuran</li>
+    <li>Keterampilan menyelesaikan soal "hitung 11 − (−4)×2" sampai memperoleh kunci 19</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Pada subbab ini tekanan diberikan pada soal campuran: Ilustrasinya, −3 terletak 3 satuan di kiri nol dan 4 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur soal campuran mengikuti alur pengerjaan contohnya sendiri: mula-mula perkalian didahulukan, (−4)×5 = −20; sesudah itu lalu 6 + (−20) = -14; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan bulat diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 6 + (−4)×5. Pengerjaan: perkalian didahulukan, (−4)×5 = −20; lalu 6 + (−20) = -14. Latihan: hitung 11 − (−4)×2. Kunci: 19. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji bilangan bulat. Ruang subbab sebelumnya ("Hitung cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal campuran; kelanjutannya pada "Soal cerita" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hitung cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan bulat dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Hitung cepat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4608,40 +2943,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cerita dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil soal cerita tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji bilangan bulat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti menguji bilangan bulat yang menjadi perhatian di sini ialah soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -7, 0, dan 5" sampai memperoleh kunci -7, 0, 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cerita sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — soal cerita — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji bilangan bulat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Pada subbab ini tekanan diberikan pada soal cerita: Ilustrasinya, −7 terletak 7 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cerita diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cerita pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal cerita dapat dibaca dari contoh: pertama -5 terletak 5 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; berikutnya urutannya -5 lebih kecil dari 0 lebih kecil dari 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cerita dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada soal cerita, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cerita yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cerita dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -5, 0, dan 6 pada garis bilangan. Pengerjaan: -5 terletak 5 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 6 terletak 6 satuan di kanan nol sehingga positif; urutannya -5 lebih kecil dari 0 lebih kecil dari 6. Latihan: urutkan -7, 0, dan 5. Kunci: -7, 0, 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji bilangan bulat. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cerita sebagai bahan mentahnya.</p>
+  <p>Sesudah "Soal campuran", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4651,40 +2970,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jawaban dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa jawaban dengan tepat, sebagai bagian dari penguasaan menguji bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji bilangan bulat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama menguji bilangan bulat dibedah dari sisi memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -11, 0, dan 2" sampai memperoleh kunci -11, 0, 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jawaban sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa jawaban — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa jawaban: Ilustrasinya, −4 terletak 4 satuan di kiri nol dan 3 di kanan nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jawaban diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jawaban pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa jawaban berjalan runtut: diawali -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 3 terletak 3 satuan di kanan nol sehingga positif; diteruskan urutannya -9 lebih kecil dari 0 lebih kecil dari 3; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jawaban dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada memeriksa jawaban, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jawaban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jawaban dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -9, 0, dan 3 pada garis bilangan. Pengerjaan: -9 terletak 9 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 3 terletak 3 satuan di kanan nol sehingga positif; urutannya -9 lebih kecil dari 0 lebih kecil dari 3. Latihan: urutkan -11, 0, dan 2. Kunci: -11, 0, 2. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji bilangan bulat. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jawaban sebagai bahan mentahnya.</p>
+  <p>Sesudah "Soal cerita", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4694,40 +2997,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji bilangan bulat. Pada akhir subbab, pembaca sanggup membedakan menjelaskan strategi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji bilangan bulat.</p>
-
+  <p>Pembaca diharapkan bisa menjelaskan strategi dengan tepat, sebagai bagian dari penguasaan menguji bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji bilangan bulat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menguji bilangan bulat ditinjau khusus lewat menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -6, 0, dan 2" sampai memperoleh kunci -6, 0, 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjelaskan strategi sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menjelaskan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan bulat meliputi bilangan negatif, nol, dan bilangan positif yang tersusun pada satu garis bilangan. Tekanan subbab ini ada pada menjelaskan strategi: Ilustrasinya, −6 terletak 6 satuan di kiri nol dan 5 di kanan nol. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: −5 terletak 5 satuan di kiri nol dan 6 di kanan nol, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjelaskan strategi diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjelaskan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menjelaskan strategi berjalan runtut: diawali -4 terletak 4 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 3 terletak 3 satuan di kanan nol sehingga positif; diteruskan urutannya -4 lebih kecil dari 0 lebih kecil dari 3; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjelaskan strategi dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menjelaskan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjelaskan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjelaskan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan kedudukan -4, 0, dan 3 pada garis bilangan. Pengerjaan: -4 terletak 4 satuan di kiri nol sehingga negatif, 0 menjadi batas tengah, dan 3 terletak 3 satuan di kanan nol sehingga positif; urutannya -4 lebih kecil dari 0 lebih kecil dari 3. Latihan: urutkan -6, 0, dan 2. Kunci: -6, 0, 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji bilangan bulat. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Hitung cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menjelaskan strategi. Materi "penerapan Hitung cepat pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Hitung cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjelaskan strategi sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung cepat pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
+  
 
   </details>
 
@@ -4737,43 +3024,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Hitung cepat pada soal sehari-hari secara tepat dalam rangkaian menguji bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Hitung cepat pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Hitung cepat pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Hitung cepat pada soal sehari-hari dalam menguji bilangan bulat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti menguji bilangan bulat yang menjadi perhatian di sini ialah penerapan Hitung cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -6, 0, dan 2" sampai memperoleh kunci -6, 0, 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Hitung cepat pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Hitung cepat pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menguji bilangan bulat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Soal cepat sehari-hari menuntut bilangan bertanda dikenali langsung dari keadaan: poin yang hilang ditulis negatif, poin yang diperoleh positif, suhu yang turun dicatat sebagai perubahan negatif. Kecepatan dijaga dengan menulis kalimat hitungnya dalam satu baris pendek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Hitung cepat pada soal sehari-hari diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Hitung cepat pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Baca keadaan, tulis tiap perubahan sebagai bilangan bertanda dalam satu kalimat, kerjakan dari kiri ke kanan sambil menandai hasil antara, lalu baca hasil akhir kembali sebagai keadaan nyata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Hitung cepat pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Hitung cepat pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Hitung cepat pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Hitung cepat pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: skor sebuah tim berturut-turut −5, lalu memperoleh 8, lalu kehilangan 3. Pengerjaan: −5 + 8 = 3; 3 − 3 = 0, jadi skor akhirnya 0. Latihan: hitung cepat −7 + 4 − 2. Kunci: −5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Hitung cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Hitung cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Hitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Hitung cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Hitung cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Hitung cepat pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Hitung cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Hitung cepat pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji bilangan bulat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Hitung cepat pada soal sehari-hari ialah menganggap bilangan negatif yang angkanya besar pasti bernilai besar pula. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4783,43 +3053,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Hitung cepat secara tepat dalam rangkaian menguji bilangan bulat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Hitung cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Hitung cepat dengan tepat, sebagai bagian dari penguasaan menguji bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Hitung cepat dalam menguji bilangan bulat</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok menguji bilangan bulat ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Hitung cepat</li>
+    <li>Keterampilan menyelesaikan soal "urutkan -10, 0, dan 7" sampai memperoleh kunci -10, 0, 7</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Hitung cepat dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Hitung cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji bilangan bulat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pemeriksaan pada soal hitung cepat berarti membuktikan jawaban kilat dengan satu pengerjaan balik singkat sebelum beranjak ke soal berikutnya. Pada bab pengujian, pemeriksaan tidak menulis ulang seluruh langkah, cukup satu operasi kebalikan yang menembus langsung ke bilangan awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Hitung cepat bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Hitung cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca hasil cepat yang tertulis, lakukan operasi kebalikannya dalam satu baris, lalu cocokkan dengan bilangan pertama soal. Bila tidak cocok, hitung ulang soal itu perlahan dan tandai langkah yang keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji bilangan bulat diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Hitung cepat, lalu pemeriksaan hasil pekerjaan tentang Hitung cepat dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Hitung cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Hitung cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan cepat −6 − 4 = −10. Pengerjaan: −6 − 4 sama dengan −6 + (−4) = −10; pemeriksaannya −10 + 4 = −6 kembali ke bilangan awal. Latihan: periksa −3 − 8 dengan pengerjaan balik. Kunci: hasilnya −11, dibuktikan −11 + 8 = −3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji bilangan bulat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Hitung cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Hitung cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Hitung cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Hitung cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Sistem Bilangan &amp; Penulisan. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji bilangan bulat dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "penerapan Hitung cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Hitung cepat, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Hitung cepat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab pemeriksaan hasil pekerjaan tentang Hitung cepat adalah menganggap bilangan negatif yang angkanya besar pasti bernilai besar pula. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
