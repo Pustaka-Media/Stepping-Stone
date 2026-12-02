@@ -1,1910 +1,3514 @@
-# Bahasa Aljabar: Bilangan, Notasi, dan Manipulasi Ekspresi Simbolik
+<h1>Bahasa Aljabar: Bilangan, Notasi, dan Manipulasi Ekspresi Simbolik</h1>
 
-## Daftar Bab Buku 01
+<h2>Daftar Bab Buku 01</h2>
 
 <details>
-<summary><strong>Bab 1: Dari kalimat ke simbol — peran bahasa aljabar</strong></summary>
+<summary><h2>Bab 1: Dari kalimat ke simbol — peran bahasa aljabar</h2></summary>
 
-**Catatan:** Bab pembuka menempatkan aljabar sebagai sistem tanda yang dipakai untuk menyatakan gagasan matematika secara ringkas dan tanpa ambiguitas. Isinya membangun kebiasaan membaca dan menulis simbol sebagai bahasa, belum menghitung: seluruh bab berhenti pada penggunaan variabel, ekspresi, dan konvensi penulisan, sementara aturan pangkat, persamaan, dan pertidaksamaan diambil alih Buku 02–04.
+<p><strong>Catatan:</strong> Bab pembuka menempatkan aljabar sebagai sistem tanda yang dipakai untuk menyatakan gagasan matematika secara ringkas dan tanpa ambiguitas. Isinya membangun kebiasaan membaca dan menulis simbol sebagai bahasa, belum menghitung: seluruh bab berhenti pada penggunaan variabel, ekspresi, dan konvensi penulisan, sementara aturan pangkat, persamaan, dan pertidaksamaan diambil alih Buku 02–04.</p>
 
+  <details>
+  <summary><h3>A. Ketepatan bahasa sehari-hari yang hilang saat dihitung</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembuka menunjukkan dengan satu dua situasi bahwa kalimat sehari-hari sering menafsirkan dua arah, sehingga matematika memerlukan tulisan yang satu arti; dari sinilah kebutuhan simbol muncul sebagai kesepakatan pembacaan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyebut minimal dua sumber salah tafsir pada kalimat hitung sehari-hari dan menjelaskan mengapa tulisan simbolik dibutuhkan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>kalimat ambigu seperti "tambah dua lalu kali tiga" yang bisa dibaca dua cara; peran simbol sebagai kesepakatan pembacaan; aljabar sebagai bahasa ringkas untuk situasi berulang.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>aljabar — sistem tanda dan aturan yang menyatakan besaran serta hubungannya; belum ada simbol baru diperkenalkan di subbab ini.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca situasi → tunjuk bagian yang pasti artinya → tunjuk bagian yang bisa ditafsirkan → catat tafsir yang berbeda.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>bandingkan dua kalimat: "tiga kali n, lalu ditambah empat" → 3n + 4 dan "tiga kali jumlah n dan empat" → 3(n + 4); untuk n = 5 hasilnya 19 dan 27, sehingga tanda kurung harus mengikuti makna kalimat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>baru meninjau cara menulis, belum menyelesaikan hitungan apa pun; pendekatan situasi konkret bukan model matematis yang lengkap.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>pembuka buku ini; kesinambungan langsung ke simbol pada Bab 2. Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap kalimat yang terdengar jelas pasti tertulis jelas — kesalahan tafsir baru muncul justru setelah ekspresi disusun sembarangan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Simbol sebagai jalan pintas yang disepakati bersama</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengklarifikasi bahwa setiap simbol aljabar bernilai tetap artinya karena disepakati, sehingga membaca tulisan orang lain maupun menulis sendiri memakai kaidah yang sama; penekanan pada sifat kesepakatan inilah yang membuat notasi dapat diandalkan lintas buku.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menjelaskan fungsi simbol sebagai kesepakatan dan menyebut tiga simbol yang sudah dikenalnya beserta arti baku.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>kesepakatan di balik simbol (+, −, =, ≥); kesepakatan sebagai alasan notasi seragam antar penulis; membaca simbol dari kiri ke kanan sesuai urutan operasi yang disepakati nanti.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>notasi — cara menulis gagasan memakai simbol yang artinya disepakati; tanda = menyatakan kedua sisi bernilai sama.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur membaca: kenali tanda → tentukan sisi kiri dan kanan → susun kalimat ulang dengan kata-kata sendiri.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>ubah "7 + 5 = 12" menjadi kalimat lisan, lalu tulis ulang kalimat "jumlah dua bilangan itu sama dengan sepuluh" memakai simbol.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya mengenalkan makna baca simbol; aturan operasi lanjutan menjadi milik Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melanjutkan gagasan Bab 1A; menjadi bekal membaca himpunan pada Bab 3. (Sumber: OpenStax, Prealgebra 2e (2020), §2.2.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Variabel sebagai wadah nilai</h3></summary>
+
+  <p><strong>Catatan:</strong> Variabel diperkenalkan sebagai tempat yang boleh diisi berbagai bilangan, bukan sebagai benda yang harus ditebak; dengan begitu pembaca memahami bahwa satu ekspresi aljabar mewakili banyak perhitungan sekaligus.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyatakan perbedaan variabel dan bilangan tetap, lalu memakai huruf sebagai wadah nilai dengan tepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>huruf berperan sebagai wadah yang boleh berganti isi; membedakan variabel dari bilangan yang sudah tetap; kebiasaan menulis variabel secara konsisten sepanjang satu situasi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>variabel — huruf yang menyatakan bilangan yang dapat berganti; konstanta — bilangan yang nilainya tetap; contoh baku: x, y, a, n.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tetapkan arti tiap huruf sekali → ganti huruf dengan nilai saat diminta → hitung sesuai urutan yang disepakati.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>nyatakan "bilangan apa pun" sebagai n, lalu tulis bilangan itu ditambah 7 sebagai n + 7, dan hitung untuk n = 3 serta n = −3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>huruf boleh menggantikan bilangan apa pun yang diperbolehkan situasi; belum membahas himpunan nilai yang sah (domain formal di Buku 06).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menyiapkan bahan utama ekspresi pada Bab 11. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap satu huruf harus selalu berarti bilangan yang sama di seluruh halaman buku tanpa menyebut artinya kembali; dan mengira variabel selalu positif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ekspresi sebagai kesatuan yang dibaca utuh</h3></summary>
+
+  <p><strong>Catatan:</strong> Ekspresi aljabar diperkenalkan sebagai satu kesatuan yang dibaca menurut urutan simbolnya, bukan kumpulan simbol lepas; pembedaan ini penting agar pembaca tidak memutus-mutus tulisan saat menyederhanakan nanti.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mendefinisikan ekspresi aljabar dan membacanya sebagai kesatuan beserta bagian-bagiannya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>pengertian ekspresi; bagian yang boleh berupa bilangan, variabel, atau gabungannya; contoh ekspresi sederhana dan non-ekspresi (persamaan, kalimat biasa).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ekspresi aljabar — tulisan yang dibentuk dari bilangan, variabel, dan simbol operasi tanpa tanda pernyataan =, kurang dari, lebih dari; contoh: 3x + 5, a − b.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur membaca: mulai dari dalam ke luar dan dari kiri ke kanan, tandai setiap tanda operasi sebelum menafsirkannya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>kelompokkan mana yang ekspresi dan mana yang bukan dari daftar: 2x + 1, x + 2 = 5, 7, "x lebih besar 3".</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>ekspresi belum diperbolehkan berisi tanda pernyataan; aturan penyusunan lanjutan mengikuti Bab 13 dan Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>mengikuti pengenalan variabel; dipakai ulang pada seluruh sisa buku. Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membaca dan menulis ulang ekspresi ke dalam kalimat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab melatih dua arah terjemahan — dari simbol ke kalimat dan dari kalimat ke simbol — supaya pemahaman tidak terjebak pada hafalan tulisan; latihan dua arah ini menjadi pemeriksaan baku sebelum masuk ke penerjemahan situasi lengkap pada Bab 12.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menuliskan ulang sebuah ekspresi sebagai kalimat matematika yang jelas dan sebaliknya tanpa kehilangan arti.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>membaca ekspresi menjadi kalimat berurutan; menjaga urutan operasi saat menulis kalimat; memeriksa hasil terjemahan dengan membacanya kembali.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>kalimat matematika — pernyataan tertulis yang memuat istilah dan angka; penulisan ulang tidak mengubah nilai ekspresi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca ekspresi per bagian → tulis kalimat → baca ulang → cocokkan urutan tanda dengan tulisan awal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: pada 4x + 3 dengan x = 2, nilainya 4·2 + 3 = 11; latihan: tulis kalimat untuk (x − 4)/2 dan tulis simbol untuk "setengah dari selisih bilangan itu dengan empat".</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>kalimat hanya menyampaikan makna ekspresi; belum diminta menyelesaikan nilai apa pun.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menjadi jembatan ke penerjemahan situasi nyata pada Bab 12. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Peta penggunaan bahasa aljabar di seluruh seri Aljabar</h3></summary>
+
+  <p><strong>Catatan:</strong> Penutup bab memetakan bahwa bahasa yang dipelajari di sini dipakai ulang utuh oleh Buku 02 sampai 06 dengan pembagian tugas yang jelas; dengan menyebut batas tiap buku, pembaca tahu ke mana ia harus mencari ketika materi berikutnya belum dikenalnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyebut perbedaan tugas Buku 01 dengan Buku 02 sampai 06 dan menempatkan materi yang baru dipelajarinya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>cakupan buku ini: notasi, sifat operasi, manipulasi ekspresi; arah ke Buku 02 (pangkat dan eksponen), 03 (persamaan), 04 (pertidaksamaan), 05 (polinomial), 06 (fungsi aljabar); penggunaan silang lintas cabang untuk geometri sekolah dan trigonometri.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>istilah buku dan rumpun — satuan seri dengan cakupan sendiri; seluruh istilah teknis memakai ejaan baku seri (misalnya bilangan rasional, bukan campuran sinonim).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur memilih buku: baca judul → cocokkan dengan jenis persoalan → baca label Batas &amp; asumsi pada brief terkait.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>tentukan buku tujuan untuk empat persoalan: menyederhanakan 3(x+2), menyelesaikan 3x+2=11, menentukan akar polinomial, menggambar grafik y = x² − 1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>peta ini bersifat penunjuk arah, bukan materi buku lain; detail isi buku lain tidak dibahas di sini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 1 dan membuka Bab 2 pada himpunan bilangan sebagai bahan baku seri. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Himpunan bilangan — ℕ, ℤ, ℚ, dan ℝ</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membangun empat himpunan bilangan yang menjadi panggung seluruh seri: bilangan cacah, bulat, rasional, dan real, beserta rantai keanggotaannya. Penekanan pada arti keanggotaan dan bukan-keanggotaan menyiapkan pembaca agar tepat saat bekerja dengan notasi himpunan pada Bab 3 dan pemetaan bilangan pada Bab 4.</p>
+
+  <details>
+  <summary><h3>A. Himpunan: kumpulan dengan keanggotaan yang jelas</h3></summary>
+
+  <p><strong>Catatan:</strong> Himpunan diperkenalkan melalui syarat keanggotaan yang tegas — sebuah bilangan pasti anggota atau pasti bukan anggota — sehingga seluruh diskusi bilangan berikutnya memakai satu cara menentukan posisi yang sama.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mendefinisikan himpunan lewat keanggotaan dan menilai keanggotaan sebuah bilangan terhadap himpunan yang diberikan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>himpunan sebagai kumpulan objek dengan syarat jelas; anggota vs bukan anggota; menulis himpunan dari syarat keanggotaan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>himpunan — kumpulan objek yang dibedakan dengan jelas; ∈ artinya "adalah anggota", ∉ artinya "bukan anggota"; himpunan sering disusun kurung kurawal { }.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur menilai: ambil objeknya → cocokkan dengan syarat keanggotaan → tulis hasil dengan ∈ atau ∉.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3 adalah anggota {1, 3, 5} sebab 3 tercantum; {1, 3} dan {3, 5} beririsan {3}; latihan: dengan syarat "bilangan kurang dari 5", tentukan keanggotaan 4, 5, dan −2 terhadap himpunan itu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>himpunan dibatasi pada kumpulan bilangan dulu; operasi himpunan penuh ada di Bab 3.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dasar langsung untuk empat himpunan bilangan berikutnya. (Sumber: OpenStax, Prealgebra 2e (2020), §7.1.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bilangan cacah dan bilangan bulat (ℕ dan ℤ)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab menetapkan isi ℕ dan ℤ beserta titik perdebatannya: apakah nol termasuk bilangan cacah dan mengapa bilangan negatif menyusul setelah bilangan positif; kejelasan ini mencegah salah klasifikasi saat bekerja dengan tanda.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyebut anggota ℕ dan ℤ secara tepat, termasuk posisi nol dan bilangan negatif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>bilangan cacah sebagai bilangan hitungan; bilangan bulat menambahkan nol dan lawan negatif; posisi nol di kedua himpunan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ℕ = {1, 2, 3, …} memakai konvensi seri tanpa nol; ℤ = {…, −2, −1, 0, 1, 2, …}; tanda … untuk lanjutan yang berpola.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur klasifikasi: tanyakan apakah perlu dihitung (→ ℕ), apakah bisa negatif atau nol (→ ℤ, keluar dari ℕ).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 4 bukan anggota {1, 3, 5} sebab tidak tercantum; gabungannya dengan {4} menjadi {1, 3, 4, 5}; latihan: kelompokkan −7, 0, 3, 12 ke himpunan yang tepat, lalu tulis dua anggota ℤ yang bukan anggota ℕ.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>konvensi seri memakai ℕ tanpa nol; bila sumber lain memakai nol, anggap beda kesepakatan, bukan kesalahan hitung.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dibaca ulang sebagai bagian rantai pada Bab 2D. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap nol bilangan positif; menganggap bilangan negatif "lebih kecil nilainya" sehingga boleh dilepas tanda saat menulis urutan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bilangan rasional ℚ sebagai hasil bagi</h3></summary>
+
+  <p><strong>Catatan:</strong> ℚ diperkenalkan lewat sifat dasarnya sebagai hasil bagi dua bilangan bulat dengan penyebut tidak nol, disertai contoh pecahan yang sudah biasa dipakai; fokus pada syarat penyebut menyiapkan kewaspadaan yang dipakai lagi pada Bab 16.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menentukan apakah sebuah bilangan tergolong ℚ berdasarkan bentuk hasil baginya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>syarat penyebut tidak nol; bilangan bulat sebagai pecahan dengan penyebut 1; posisi bilangan bulat di dalam ℚ.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ℚ = {p/q: p, q ∈ ℤ, q ≠ 0}; pembacaan "p dibagi q".</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tulis bilangan sebagai p/q dengan p, q bulat → periksa q ≠ 0 → simpulkan keanggotaan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>tunjukkan 5, −3/4, dan 0,25 = 1/4 semuanya anggota ℚ, sedangkan bentuk dengan penyebut 0 tidak mendefinisikan bilangan apa pun.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>belum membahas bentuk desimal berulang atau penyederhanaan; operasi pecahan lanjut di Bab 7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melengkapi rantai keanggotaan di Bab 2D. Sumber: OpenStax, Contemporary Mathematics (2023), §1.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bilangan real ℝ dan rantai keanggotaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Seluruh himpunan disatukan dalam satu rantai keanggotaan ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ beserta alasan tiap penyertaan, sehingga pembaca dapat memposisikan setiap bilangan yang dihadapinya pada tingkat yang paling sempit benarnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menempatkan sebuah bilangan pada himpunan terkecil yang memuatnya serta menjelaskan alasan rantai keanggotaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>rantai ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ; alasan tiap bilangan asli sekaligus bulat, rasional, dan real; bilangan real sebagai isi garis bilangan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ℝ — bilangan real, seluruh titik pada garis bilangan; ⊂ — himpunan bagian sejati; ∈ untuk anggota, ⊂ untuk himpunan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur penempatan: mulai dari ℕ → ℤ → ℚ → ℝ, berhenti di tingkat pertama yang mampu memuatnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: {2, 4} adalah himpunan bagian dari {1, 2, 3, 4} sebab semua anggotanya tercantum di himpunan besar; latihan: tempatkan −7, 0, 3/4, 0,3 berulang, √5, dan π pada rantai keanggotaannya masing-masing.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pembuktian formal sifat irasional tidak dikerjakan di sini; daftar irasional ada di Bab 8.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dirujuk kembali pada Bab 4 saat memetankan bilangan ke garis bilangan. Sumber: OpenStax, Prealgebra 2e (2020), §7.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap ℚ dan ℝ himpunan yang sama sehingga √2 dikira rasional; menyebut rantai secara terbalik menjadi ℝ ⊂ ℚ.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan diagnosis keanggotaan bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Latihan ini menguji alasan keanggotaan yang telah dipelajari, bukan mengulang definisi himpunan. Pembaca mengoreksi pernyataan dengan menyebut syarat dan konvensi ℕ yang dipakai.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenali dan memperbaiki minimal tiga salah klasifikasi bilangan dengan menimbang ulang syarat keanggotaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>diagnosis nol sebagai bilangan cacah dan bulat; −7/1 sebagai bilangan bulat dan rasional; pecahan negatif yang bukan bulat; bedakan contoh anggota dan contoh penyangkal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>klasifikasi bertingkat — memilih himpunan terkecil yang benar; tidak ada himpunan baru diperkenalkan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur perbaikan: baca ulang syarat keanggotaan → uji satu per satu → tulis simpulan pada tingkat terkecil yang terbukti.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3 adalah anggota {1, 3, 5} sebab 3 tercantum; {1, 3} dan {3, 5} beririsan {3}; latihan: audit tiga pernyataan: "0 bukan cacah", "−3 adalah cacah", "5/1 bukan bulat". Tulis koreksi dan syarat keanggotaannya; untuk 0 ∈ ℕ, nyatakan dahulu konvensi ℕ pada Bab 2A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>tidak mengulang daftar definisi Bab 2A–2D; seluruh butir berupa diagnosis dengan alasan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 2; Bab 3 memakai himpunan yang sama untuk bekerja dengan notasi. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.8.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Notasi himpunan dan simbol-simbol pembacanya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membekali simbol baca himpunan: cara menulis, menggabung, memotong, dan menyusun himpunan dari ketentuan tertulis. Seluruh contoh memakai himpunan bilangan agar fokus tetap pada notasi, sekaligus memperkuat Bab 2; operasi himpunan atas objek non-bilangan tidak disinggung karena tidak menjadi cakupan buku.</p>
+
+  <details>
+  <summary><h3>A. Simbol ∈ dan cara menetapkan anggota sebuah himpunan</h3></summary>
+
+  <p><strong>Catatan:</strong> Simbol ∈ dipakai ulang secara formal di sini: satu pernyataan ∈ atau ∉ selalu dibuktikan dengan menunjukkan syarat keanggotaan yang dipenuhi, sehingga kebiasaan beralasan sebelum menulis simpulan terbentuk sejak awal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menulis pernyataan keanggotaan yang benar beserta alasannya berdasarkan syarat himpunannya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>bentuk pernyataan a ∈ A dan a ∉ A; membuktikan keanggotaan dengan menunjukkan syarat; pernyataan keanggotaan yang salah hanya karena syarat tidak terpenuhi sepenuhnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>∈ (adalah anggota), ∉ (bukan anggota); a menyatakan elemen, A menyatakan himpunan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tulis syarat A → uji elemen terhadap seluruh syarat → simpulkan ∈ atau ∉.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: frasa "tiga ditambah bilangan n" ditulis 3 + n; pada n = 4 nilainya 7; latihan: buktikan keanggotaan 4 ∈ {bilangan kurang dari 5} dan −3 ∉ {bilangan prima}, masing-masing dengan satu kalimat alasan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>syarat himpunan selalu diberikan lengkap; tidak ada penafsiran tambahan di luar tulisan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai simbol yang sama dengan Bab 2A; menjadi pembuka rangkaian notasi bab ini. Sumber: OpenStax, Contemporary Mathematics (2023), §1.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Dua cara menulis himpunan: daftar dan pembentukan</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembaca diperkenalkan pada dua cara menulis himpunan — mendaftar langsung dan membangun dari ketentuan — beserta kapan masing-masing dipakai, sehingga ia tidak kehilangan makna saat berganti bentuk tulisan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menulis himpunan dalam bentuk daftar maupun bentuk pembentukan dan menjelaskan pilihan bentuknya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>notasi daftar {a, b, c}; notasi pembentukan {x | syarat x}; batas pemakaian titik tiga pada daftar tak hingga; penerapan kedua bentuk pada himpunan bilangan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>{x | P(x)} dibaca "himpunan semua x yang memenuhi P"; tanda | dipisahkan dari syarat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca syarat → sebutkan anggota satu per satu bila jumlahnya terbatas → tulis dengan titik tiga bila berpola tak hingga.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 4 bukan anggota {1, 3, 5} sebab tidak tercantum; gabungannya dengan {4} menjadi {1, 3, 4, 5}; latihan: tulis {bilangan bulat antara −2 dan 3} sebagai daftar, lalu tulis daftar {2, 4, 6, 8} dalam bentuk pembentukan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>himpunan yang dibentuk dibatasi himpunan bilangan; himpunan yang keanggotaannya tidak terdefinisi tegas tidak ditulis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai syarat keanggotaan Bab 2. Sumber: OpenStax, Contemporary Mathematics (2023), §1.4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Himpunan kosong dan himpunan semesta yang disepakati</h3></summary>
+
+  <p><strong>Catatan:</strong> Dua kasus khusus — himpunan tanpa anggota dan himpunan acuan yang selalu ditulis melingkupi — diperkenalkan agar penyusunan himpunan lain tetap memiliki dasar perbandingan dan tidak kehilangan arti saat ternyata kosong.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menjelaskan arti himpunan kosong dan memakai himpunan semesta dengan tepat pada situasi yang memerlukan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>himpunan kosong sebagai hasil ketika tidak ada bilangan yang memenuhi syarat; kesepakatan himpunan semesta saat bekerja dengan bilangan; membedakan ∅ dari {0}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>∅ — himpunan kosong, tidak berisi elemen; U atau himpunan semesta — acuan yang ditentukan per situasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: uji syarat terhadap seluruh kandidat → bila tak ada yang lolos → hasilnya ∅, bukan himpunan yang ditulis lengkap tanpa anggota.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: {2, 4} adalah himpunan bagian dari {1, 2, 3, 4} sebab semua anggotanya tercantum di himpunan besar; latihan: tulis himpunan bilangan bulat yang lebih besar dari 10 sekaligus lebih kecil dari 5, lalu jelaskan mengapa hasilnya ∅.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>himpunan semesta hanya dipakai saat operasi pelengkap dibahas; tidak ada perhitungan lain di subbab ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menyiapkan pelengkap pada Bab 3F. Sumber: OpenStax, Prealgebra 2e (2020), §7.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap {0} sama dengan ∅; menganggap himpunan yang belum ditulis anggotanya pasti kosong.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Himpunan bagian ⊂ dan hubungannya dengan ∈</h3></summary>
+
+  <p><strong>Catatan:</strong> Simbol ⊂ dipisahkan tegas dari ∈: yang satu membandingkan dua himpunan, yang satu lagi memasukkan satu elemen ke himpunan; pemisahan ini mencegah salah baca yang paling sering muncul pada notasi himpunan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menulis hubungan himpunan bagian dengan benar dan membedakan pembacaan ⊂ dari ∈.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>setiap anggota A juga anggota B sebagai arti A ⊂ B; hubungan ⊂ yang berantai; memeriksa himpunan bagian lewat keanggotaan elemennya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A ⊂ B dibaca "A himpunan bagian dari B"; ⊆ untuk bagian atau sama dengan; ∈ untuk satu elemen terhadap himpunan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur pemeriksaan: ambil sembarang elemen A → tunjukkan elemen itu juga anggota B → simpulkan A ⊂ B.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3 adalah anggota {1, 3, 5} sebab 3 tercantum; {1, 3} dan {3, 5} beririsan {3}; latihan: periksa apakah {1, 3} ⊂ ℚ, apakah −2 ∈ {1, 3}, lalu tulis perbedaan membaca kedua pernyataan itu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pemeriksaan pada himpunan beranggota jelas atau berpola sederhana; pembuktian himpunan tak hingga tidak diminta.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>rantai keanggotaan Bab 2D kini bisa ditulis ulang dengan ⊂. Sumber: OpenStax, Contemporary Mathematics (2023), §1.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Gabungan ∪ dan irisan ∩ di atas himpunan bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Dua operasi utama diperkenalkan beserta cara membacanya pada himpunan bilangan konkret; penekanan pada perbedaan "atau" dan "dan" di balik simbol membuat pembaca tidak tertukar saat menyusun hasilnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menghitung gabungan dan irisan dua himpunan bilangan serta menuliskannya dengan notasi yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>∪ sebagai penggabungan seluruh anggota; ∪ sebagai penyatuan semua anggota; irisan hanya mengambil anggota yang dimiliki bersama; sifat hasil tetap himpunan, anggota tidak ditulis ganda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A ∪ B — gabungan; A ∩ B — irisan; dibaca "gabungan A dan B", "irisan A dan B".</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: daftar anggota A → daftar anggota B → gabungkan lalu buang ganda (untuk ∪) atau ambil yang muncul di kedua daftar (untuk ∩).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 4 bukan anggota {1, 3, 5} sebab tidak tercantum; gabungannya dengan {4} menjadi {1, 3, 4, 5}; latihan: hitung A = {1, 2, 3, 4} dan B = {3, 4, 5} dalam A ∪ B dan A ∩ B, lalu ulangi dengan A = ℤ dan B = himpunan bilangan positif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>operasi hanya dibaca pada himpunan yang sudah didefinisikan; sifat aljabar ∪ dan ∩ tidak dirumuskan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>berpasangan dengan selisih pada subbab berikutnya. (Sumber: OpenStax, Contemporary Mathematics (2023), §1.4.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Selisih A \ B dan pelengkap relatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Selisih diperkenalkan sebagai "sisa setelah dibuang", dan pelengkap relatif diperlakukan sebagai penerapan selisih terhadap himpunan semesta; dengan satu contoh kerja berurutan, pembaca melihat ketiganya sebagai satu keluarga operasi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menuliskan selisih dua himpunan dan menghitung pelengkap relatif dalam himpunan semesta yang disepakati.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>elemen A yang bukan anggota B; langkah membuang elemen; pelengkap relatif sebagai kasus selisih terhadap himpunan semesta.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A \ B — selisih A dan B; Aᶜ — pelengkap relatif A terhadap himpunan semesta.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: daftar anggota A → coret setiap anggota yang juga ada di B → sisanya hasil selisih.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = (x + 1)/(x − 1) memberi f(2) = 3 dan tidak terdefinisi pada x = 1; latihan: dengan semesta ℤ, hitung {x ∈ ℤ | x ≤ 3} \ {x ∈ ℤ | x lebih dari 0} = {x ∈ ℤ | x ≤ 0}. Untuk pelengkap ℚ relatif terhadap ℝ, tulis ℝ \ ℚ sebagai himpunan irasional. Bandingkan dengan ℤ \ ℚ = ∅; karena ℚ bukan subhimpunan ℤ, sebut yang terakhir selisih himpunan, bukan pelengkap ℚ dalam konvensi A ⊆ U.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>himpunan semesta ditentukan per soal dan disebut eksplisit; pelengkap mutlak tanpa acuan tidak dipakai.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai ∅ dari Bab 3C sebagai hasil selisih yang kosong. Sumber: OpenStax, Prealgebra 2e (2020), §7.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Latihan: menulis himpunan dari ketentuan tertulis</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan latihan terjemahkan-membalik: dari kalimat ketentuan ke notasi himpunan dan sebaliknya, memakai seluruh simbol yang sudah diperkenalkan; hasilnya menjadi pemeriksaan apakah bahasa himpunan sudah lancar sebelum masuk ke pemetaan bilangan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menuliskan ulang ketentuan tertulis sebagai himpunan dan membaca kembali himpunan menjadi kalimat ketentuannya tanpa kehilangan arti.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>memilih antara daftar dan pembentukan sesuai ketentuan; memakai ∈, ∉, ∪, ∩, \, ⊂ sesuai kebutuhan; memeriksa hasil dengan menguji dua atau tiga anggota.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>seluruh simbol Bab 3 dipakai ulang tanpa simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca ketentuan → tentukan himpunan semesta → tulis notasi → uji ulang dengan beberapa anggota.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: frasa "dua kali bilangan k dikurangi 5" ditulis 2k − 5; pada k = 6 nilainya 7; latihan: tulis sebagai himpunan: "bilangan bulat yang habis dibagi 3 dan kurang dari 10", lalu tulis ulang {x ∈ ℤ | −1 ≤ x kurang dari 4} sebagai kalimat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>uji dengan beberapa anggota hanya pemeriksaan bantu, bukan pembuktian; ketentuan yang ambigu ditulis ulang lebih dulu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 3; Bab 4 memakai himpunan bilangan untuk dipetankan ke garis bilangan. Sumber: OpenStax, Contemporary Mathematics (2023), §1.3.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Garis bilangan dan urutan bilangan real</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan bilangan real ke garis tunggal dan memasang tanda urutan di atasnya, sehingga membandingkan dan menempatkan bilangan menjadi keterampilan visual sekaligus verbal. Seluruh contoh berupa penempatan dan perbandingan saja — penyelesaian pertidaksamaan tetap di Buku 04, dan jarak bernilai mutlak baru dibahas pada Bab 10.</p>
+
+  <details>
+  <summary><h3>A. Garis bilangan: memetakan tiap bilangan real</h3></summary>
+
+  <p><strong>Catatan:</strong> Garis bilangan diperkenalkan sebagai representasi ℝ yang setiap titiknya mewakili tepat satu bilangan; kebiasaan menarik titik dari pecahan dan desimal mematangkan hubungan antara bentuk tulisan bilangan dengan posisinya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menarik titik bilangan pada garis bilangan dengan skala yang sesuai dan menjelaskan arti tiap titik.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>setiap titik = satu bilangan real dan sebaliknya; memilih skala yang memadai; menarik pecahan dan desimal di antara bilangan bulat.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>garis bilangan — garis dengan arah positif, titik awal 0, dan satuan tetap; ujung kanan diberi panah penanda arah positif.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tentukan rentang yang perlu ditampilkan → bagi rata sesuai satuan → tarik titik → beri label bilangan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: −5 lebih kecil dari −2, sebab −5 terletak lebih kiri pada garis bilangan; latihan: tarik −2,5; 3/4; −4; dan 1,2 pada satu garis berskala satuan, lalu tuliskan dua bilangan yang posisinya di antara −1 dan 0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pemetaan hanya untuk bilangan yang bentuknya bisa digambar seketika; ketelitian gambar bukan pembuktian urutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai ℝ dari Bab 2D; berlanjut ke perbandingan pada Bab 4B. Sumber: OpenStax, Prealgebra 2e (2020), §3.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Membaca urutan &amp;lt;, &amp;gt;, ≤, ≥</h3></summary>
+
+  <p><strong>Catatan:</strong> Empat tanda urutan dibaca sebagai pernyataan yang bisa diverifikasi terhadap posisi garis bilangan, termasuk perbedaan tegas dan tidak tegas; pembiasaan membaca ulang pernyataan dengan kalimat sendiri menekan salah baca arah tanda.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membaca dan menuliskan ulang pernyataan urutan dengan tanda yang tepat serta membandingkan dua bilangan dengan benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>makna a kurang dari b sebagai "a di kiri b pada garis bilangan"; ≤ dan ≥ termasuk kemungkinan sama dengan; ≠ sebagai pelengkap urutan; membalik tanda hanya pada langkah tertentu — bukan saat membaca pernyataan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p> kurang dari lebih kecil, lebih dari lebih besar, ≤ lebih kecil atau sama dengan, ≥ lebih besar atau sama dengan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur bandingkan: tarik kedua bilangan (atau ubah ke bentuk yang mudah dibandingkan) → lihat siapa yang lebih kiri → tulis tanda yang sesuai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3/4 lebih besar dari 1/2, sebab 3/4 = 0,75 sedangkan 1/2 = 0,5; latihan: bandingkan −7 dengan −3, 5/6 dengan 0,8, dan 2,49 dengan 2,5; tulis ulang "b lebih kecil atau sama dengan −4" memakai simbol.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>membaca dan menulis pernyataan urutan diperbolehkan; manipulasi urutan dalam pertidaksamaan (misalnya mengalikan bilangan negatif) menjadi milik Buku 04.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bersandar pada urutan visual Bab 4A; dipakai saat membandingkan bentuk bilangan di Bab 4C. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap −7 lebih besar dari −3 karena 7 lebih besar dari 3; mengganti kurang dari menjadi lebih dari hanya karena kedua sisinya ditukar tanpa menimbang artinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membandingkan pecahan dan desimal dengan tepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab menangani situasi paling rawan salah urut — membandingkan bilangan yang tulisannya berbeda bentuk — dengan dua cara baku: membawa ke bentuk yang sama dan menimbang selisihnya; keduanya melatih keputusan memilih cara, bukan menghafal satu resep.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memilih dan menjalankan cara yang tepat untuk membandingkan dua pecahan atau desimal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>menyamakan bentuk (penyebut sama atau koma sejajar) sebagai cara pertama; menimbang selisih terhadap 0 sebagai cara kedua; memakai bilangan acuan sederhana untuk menyaring dulu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>bilangan acuan — misalnya 1/2 atau 1; pecahan tetap senilai bila pembilang dan penyebut dikalikan bilangan tak nol yang sama: a/b = (ak)/(bk), b ≠ 0, k ≠ 0. Alasan umum dibahas pada Bab 16D.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>gunakan penyebut positif; samakan penyebut dengan mengalikan pembilang dan penyebut dengan faktor tak nol yang sama, lalu bandingkan pembilang. Untuk desimal negatif, bandingkan besar nilai mutlak lalu balik urutannya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: −1,5 terletak di antara −2 dan −1 pada garis bilangan; latihan: bandingkan 5/8 dengan 0,62; 3,14 dengan 22/7; dan −2/5 dengan −0,5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penyamaan pecahan memakai faktor yang sama di atas dan di bawah dengan faktor tidak nol; tidak memakai pembilang dan penyebut beda.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>pengingat operasional pecahan sekolah, bukan ketergantungan pada Bab 7; pembahasan sistematis menyusul pada Bab 7 dan Bab 16D. Sumber: OpenStax, Prealgebra 2e (2020), §7.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menempatkan kasar sebelum menghitung</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembaca dilatih menaruh bilangan pada rentang kasar terlebih dahulu — lebih besar atau lebih kecil dari bilangan mudah — sebagai kebiasaan pra-perhitungan; cara ini menyiapkan pemeriksaan hasil di banyak bab berikutnya tanpa memerlukan hitungan teliti.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menempatkan sebuah bilangan pada rentang kasar yang benar sebelum menghitung nilainya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>bilangan acuan mudah (0, 1, 1/2, −1) sebagai pagar; memperkirakan letak pecahan yang belum dikenal bentuknya; mengecek apakah hasil hitung masuk akal terhadap perkiraan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>perkiraan kasar — penempatan pada rentang, bukan nilai tepat; penanda "antara" memakai kurang dari dua sisi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: pilih bilangan acuan → tentukan sisi mana bilangan berada → tulis sebagai rantai urutan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: −5 lebih kecil dari −2, sebab −5 terletak lebih kiri pada garis bilangan; latihan: tentukan bahwa 17/19 berada di antara 1/2 dan 1, dan bahwa −3,5 berada di antara −4 dan −3, tanpa membaginya sampai habis.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hasil berupa rentang kasar; ketepatan digit tidak dijanjikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>kebiasaan ini dipakai ulang sebagai pemeriksa pada Bab 9 dan Bab 13. (Sumber: OpenStax, Prealgebra 2e (2020), §3.1.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan membaca skala dan membandingkan posisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan latihan gabungan yang memakai skala bergaris — menarik, membaca, membandingkan, lalu menuliskan kembali sebagai rantai urutan — sehingga keterampilan visual dan verbal tersambung sebelum sifat operasi dibahas pada Bab 5.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membaca posisi titik pada skala yang diberikan dan menyusun beberapa bilangan sebagai rantai urutan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>membaca skala bersatuan pecahan; menulis ulang urutan sebagai rantai a kurang dari b kurang dari c; memeriksa konsistensi rantai dengan garis bilangan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>rantai urutan — penulisan berantai beberapa pernyataan urutan; simbol … untuk melanjutkan pola urutan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca nilai tiap titik → urutkan dari kiri ke kanan → tulis rantai → cocokkan kembali dengan gambar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3/4 lebih besar dari 1/2, sebab 3/4 = 0,75 sedangkan 1/2 = 0,5; latihan: dari lima titik berlabel pada satu skala, tulis lima bilangan dalam urutan menaik, lalu tentukan bilangan yang letaknya tepat di tengah dua titik bertetangga.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>titik tengah ditentukan secara visual atau dengan penjumlahan dua nilai dibagi dua; sifat titik tengah tidak dibuktikan di sini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 4; Bab 5 mulai membahas sifat yang berlaku atas operasi bilangan itu. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.8.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Sifat-sifat operasi di atas bilangan real</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memasang empat pilar — komutatif, asosiatif, distributif, dan peran unsur netral — yang menjadi alasan sah penyusunan ulang ekspresi pada seluruh sisa seri. Penekanan pada kapan sifat berlaku dan kapan tidak membuat pembaca membedakan alasan dari sekadar hafalan rumus.</p>
+
+  <details>
+  <summary><h3>A. Komutatif: urutan tak mengubah hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Sifat komutatif diperkenalkan pada penjumlahan dan perkalian sebagai jaminan bahwa urutan boleh ditukar, disertai contoh uji pada beberapa pasang bilangan; penegasan bahwa sifat ini khusus dua operasi menyiapkan peringatan pada Bab 5F.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyatakan sifat komutatif untuk penjumlahan dan perkalian serta menggunakannya menulis ulang ekspresi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>a + b = b + a dan a·b = b·a; alasan memakai sifat: menata suku agar lebih mudah dihitung; sifat tidak berlaku otomatis untuk operasi lain.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sifat komutatif — sifat yang tidak memperhatikan urutan kedua operan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a + b = b + a; a · b = b · a untuk semua a, b ∈ ℝ.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: −1,5 terletak di antara −2 dan −1 pada garis bilangan; latihan: tulis ulang 7 + (−3) sebagai −3 + 7 dan 4·(−6) sebagai −6·4, lalu hitung keduanya untuk memastikan hasil sama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>berlaku atas bilangan real; pengurangan dan pembagian tidak ikut dalam rumus ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menjadi dasar menyusun ulang suku pada Bab 15. Sumber: OpenStax, Prealgebra 2e (2020), §7.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Asosiatif: pengelompokan tak mengubah hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Pengelompokan dibedakan dari pertukaran urutan. Contoh mengilustrasikan sifat, bukan membuktikan keberlakuan umum; jika urutan ikut berubah, sebutkan bahwa komutatif juga dipakai.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menjelaskan asosiatif dan mengilustrasikan pengelompokan dengan contoh; keberlakuan umum diterima sebagai sifat penjumlahan dan perkalian pada ℝ.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>(a + b) + c = a + (b + c); (a·b)·c = a·(b·c); pengelompokan berguna saat salah satu gabungan menghasilkan bilangan bulat.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>asosiatif — sifat pengelompokan; kurung menandai pengelompokan yang dihitung lebih dulu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(a + b) + c = a + (b + c); (a·b)·c = a·(b·c). Bandingkan (8 + 7) + 2 dengan 8 + (7 + 2) tanpa menukar urutan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: −5 lebih kecil dari −2, sebab −5 terletak lebih kiri pada garis bilangan; latihan: bandingkan (4·5)·(1/4) dengan 4·(5·1/4). Bila memakai (4·1/4)·5, jelaskan tambahan penggunaan komutatif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>contoh bukan bukti umum (lihat Bab 5E); asosiatif tidak mengubah urutan faktor atau menjadikan pengurangan/pembagian asosiatif.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dipakai saat membuka tanda kurung berlapis pada Bab 14. Sumber: OpenStax, Prealgebra 2e (2020), §7.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Distributif: jembatan antara perkalian dan penjumlahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Sifat distributif diperkenalkan sebagai penghubung dua operasi yang berbeda tingkatnya, lengkap dengan bentuknya yang memuat pengurangan; kekuatannya sebagai alat utama membuka kurung dan menggabung suku disiapkan di sini secara bertahap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menerapkan sifat distributif pada penjumlahan dan pengurangan, termasuk pada faktor bertanda negatif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>a(b + c) = ab + ac; distributif untuk selisih; keluaran negatif yang menyebar ke seluruh suku di dalam kurung.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>faktor — bilangan yang mengalikan seluruh ekspresi di dalam kurung; sifat distributif — aturan menyebar faktor ke tiap suku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a(b + c) = ab + ac; a(b − c) = ab − ac; prosedur sebar: kalikan faktor ke setiap suku, bawa tanda suku masing-masing.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>buka 3(x + 5), −2(x − 4), dan 7(2x − 3), lalu periksa dengan memasukkan x = 1 ke kedua bentuk.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya sebar faktor ke penjumlahan/pengurangan; aturan perkalian dua binomial lengkap disusun ketika polinomial dibahas di Buku 05.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dipakai langsung pada Bab 14 dan Bab 15. (Sumber: OpenStax, Prealgebra 2e (2020), §7.4.)</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>mengalikan faktor hanya ke suku pertama; menyebar tanda negatif ke suku pertama tetapi tidak ke suku berikutnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Unsur netral dan invers: peran 0 dan 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Peran khusus 0 dan 1 diperjelas sebagai unsur yang tidak mengubah lawannya dan lawan yang membatalkan penjumlahan; pemisahan unsur netral penjumlahan dan perkalian mencegah salah tempat yang sering muncul pada penyederhanaan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenali peran 0 sebagai unsur netral penjumlahan dan 1 sebagai unsur netral perkalian, beserta inversnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>a + 0 = a dan a · 1 = a; a + (−a) = 0 sebagai invers penjumlahan; tidak ada invers perkalian untuk 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>unsur netral — elemen yang tidak mengubah elemen lain saat dioperasikan; invers — elemen yang menghasilkan unsur netral saat digabungkan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a + 0 = a; a · 1 = a; a + (−a) = 0; aturan tambahan: pembagian dengan 0 tidak terdefinisi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = 2x mempunyai invers f⁻¹(x) = x/2, sebab f⁻¹(6) = 3 dan f(3) = 6 kembali ke nilai awal; latihan: sederhanakan 12 + 0 dan 5·1·(−3), lalu jelaskan mengapa −(−a) kembali ke a sebagai invers dari invers.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya penjumlahan dan perkalian real yang dibahas; struktur grup penuh menjadi milik buku teori grup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dipakai pada penyederhanaan Bab 15 dan evaluasi Bab 18. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>memperlakukan 0 sebagai bilangan yang boleh jadi penyebut; menganggap 0 dan 1 saling berfungsi sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menguji sifat pada contoh bilangan konkret</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab melatih kebiasaan memeriksa klaim sifat dengan menguji pada beberapa bilangan termasuk bilangan negatif dan pecahan; penekanan pada "menguji menemukan pengecualian, bukan membuktikan keumuman" menumbuhkan kehati-hiatan berpikir ilmiah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menguji keberlakuan sebuah sifat pada kumpulan bilangan tertentu dan menyimpulkan dengan bahasa yang tepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>menguji dengan bilangan positif, negatif, nol, dan pecahan; satu pengecualian sudah cukup untuk menjatuhkan klaim; pengujian bukan pembuktian untuk kasus umum.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pengecualian — bilangan yang membuat sifat klaim tidak terpenuhi; klaim diuji pada himpunan yang disebut eksplisit.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: pilih tiga kasus berbeda sifat → hitung dua sisi klaim → cocokkan → simpulkan status klaim pada himpunan uji.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 2 + 5 = 5 + 2 = 7 menunjukkan komutatif penjumlahan, dan 8 + 0 = 8 menunjukkan netral 0; latihan: uji klaim "a + b selalu lebih besar dari a" pada pasang bilangan (2, 3), (2, −5), dan (2, 0), lalu tentukan apakah klaim bertahan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hasil pengujian hanya berlaku pada himpunan uji; kesimpulan umum butuh alasan lain yang tidak dikerjakan di sini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bekal berpikir kritis untuk subbab batas sifat berikutnya. Sumber: OpenStax, Prealgebra 2e (2020), §7.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Batas sifat: di mana sifat tidak berlaku</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan memetakan batas empat sifat: pengurangan tidak komutatif, pembagian tidak komutatif maupun asosiatif, dan penyebaran tidak berlaku untuk operasi di dalam pangkat yang belum dipelajari; dengan mengetahui batas ini, pembaca berhenti memakai sifat secara buta.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memberi contoh pengecualian tiap sifat dan menjelaskan mengapa penerapannya harus dibatasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>5 − 3 ≠ 3 − 5; 12: 4 ≠ 4: 12 dan penguatan dengan tiga bilangan; alasan distributif hanya menjembatani penjumlahan, bukan operasi lain di dalamnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>operasi tidak komutatif — operasi yang hasilnya bergantung urutan; tidak ada simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: ambil klaim sifat → pilih dua bilangan sederhana → hitung dua arah → bandingkan → simpulkan batasnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: {2, 4} adalah himpunan bagian dari {1, 2, 3, 4} sebab semua anggotanya tercantum di himpunan besar; latihan: tunjukkan (8 − 3) − 2 ≠ 8 − (3 − 2) untuk menolak asosiatifitas pengurangan, dan tulis satu contoh sendiri untuk pembagian.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>batas yang ditulis menyangkut operasi bilangan ini saja; sifat lanjutan atas struktur abstrak menjadi milik buku teori.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 5; Bab 6 mulai menangani operasi bertanda secara menyeluruh. Sumber: OpenStax, Prealgebra 2e (2020), §7.3.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Bilangan bulat dan operasi bertanda</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani bilangan bulat beserta dua operasi utamanya dengan penekanan pada tanda sebagai data yang harus dibawa sejak awal. Melalui penjumlahan bertanda dan pengurangan yang diubah menjadi penjumlahan lawan, pembaca memperoleh satu prosedur tunggal yang menggantikan banyak kebuncahan aturan terpisah.</p>
+
+  <details>
+  <summary><h3>A. Bilangan bulat: tanda sebagai bagian data</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab memposisikan tanda + atau − sebagai bagian yang melekat pada bilangan, bukan instruksi operasi yang mengambang; pemisahan ini menjadi dasar membaca ekspresi bertanda panjang tanpa salah tafsir di kemudian hari.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membedakan tanda bilangan dari tanda operasi dalam satu tulisan dan membacanya dengan benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>bilangan bulat terdiri atas bilangan negatif, nol, dan positif; menulis bilangan negatif: tanda − melekat pada bilangannya; +3 dan 3 dua tulisan untuk bilangan yang sama.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>tanda bilangan — bagian dari identitas bilangan; −7 dan −(7) sama nilainya; tanda + di depan bilangan positif boleh ditulis, biasanya dihilangkan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur membaca: cari tanda yang menempel paling dekat dengan bilangan/variabel → putuskan mana tanda bilangan → baru tentukan operasinya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3 adalah anggota {1, 3, 5} sebab 3 tercantum; {1, 3} dan {3, 5} beririsan {3}; latihan: sebutkan bagian mana yang tanda bilangan dan mana tanda operasi pada −5 − 3, −5 + 3, dan 5 − (−3).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>baru membaca tulisan; penghitungannya di dua subbab berikutnya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai ℤ dari Bab 2B dan tanda urutan dari Bab 4B. Sumber: OpenStax, Prealgebra 2e (2020), §3.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>membaca −5 − 3 sebagai "lima minus tiga" tanpa menghitung jarak di sisi negatif garis bilangan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penjumlahan bertanda pada garis bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Penjumlahan dua bilangan bulat dikerjakan dengan satu aturan visual — berjalan sesuai tanda kedua penjumlah — sehingga kasus positif-negatif, negatif-positif, dan negatif-negatif tidak memerlukan tiga hafalan terpisah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menambah dua bilangan bulat bertanda campuran dengan hasil yang benar beserta penjelasan langkahnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>penjumlahan sebagai langkah pada garis bilangan; dua tanda sama: jumlah mutlak bertanda sama; tanda beda: selisih mutlak bertanda bilangan yang mutlaknya lebih besar; posisi nol.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>mutlak bilangan dipakai sebagai panjang langkah; hasil bertanda disesuaikan dengan arah akhir.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus ringkas: (+) + (+) = +; (−) + (−) = − dengan nilai dijumlahkan; (+) + (−) atau (−) + (+): bandingkan mutlaknya, hasil mengikuti yang lebih besar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: frasa "setengah dari tabungan s" ditulis s/2; pada s = 80 nilainya 40; latihan: hitung −8 + 5, 7 + (−12), −9 + (−4), dan −6 + 0, masing-masing dengan satu kalimat langkah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya dua bilangan sekaligus; penjumlahan tiga atau lebih disusun bertahap memakai sifat asosiatif.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menjadi bekal membuka kurung bertanda pada Bab 14. (Sumber: OpenStax, Prealgebra 2e (2020), §3.3.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pengurangan sebagai penjumlahan lawan bilangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Pengurangan didefinisikan ulang menjadi penjumlahan lawan, lalu seluruh kasus dikerjakan dengan prosedur yang sudah ada; definisi ini sekaligus menjelaskan mengapa dua tanda berdempetan boleh disusun ulang dengan aman.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyelesaikan pengurangan bilangan bulat dengan mengubahnya menjadi penjumlahan lawan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>a − b = a + (−b); pengurangan bilangan negatif; menemukan lawan sebuah bilangan; pengurangan nol dan pengurangan dari nol.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>lawan bilangan — bilangan yang penjumlahannya menghasilkan nol; −(−a) = a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a − b = a + (−b); prosedur: tulis ulang sebagai penjumlahan → jalankan aturan Bab 6B.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: −4 + 9 = 5, sebab dari −4 bergerak 9 langkah ke kanan melewati 0; latihan: hitung 4 − 9, −3 − (−7), 0 − (−5), dan −6 − 6, lalu cek hasil tiap butir dengan menambahkan lawannya kembali.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>definisi berlaku atas bilangan bulat dan real; pengurangan dalam konteks selisih jarak dibahas pada Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai persis aturan penjumlahan Bab 6B. Sumber: OpenStax, Prealgebra 2e (2020), §3.4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menerapkan dua tanda sebagai tanda hasil tunggal tanpa menimbang mutlaknya — misalnya menulis −3 − (−7) = −10.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ekspresi bertanda dan urutan operasinya</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab menyatukan tanda dengan urutan operasi: ekspresi campuran seperti −3 + 8 − 5 dinilai dari kiri ke kanan sambil menjaga tanda tiap suku, membentuk kebiasaan langkah tertulis yang rapi sebelum ekspresi bertambah panjang pada bab-bab berikutnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi ekspresi bertanda yang memuat dua atau tiga langkah secara berurutan dan benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>urutan kiri ke kanan untuk penjumlahan dan pengurangan sejajar; menjaga tanda tiap suku selama bekerja; menulis ulang pengurangan beruntun sebagai penjumlahan lawan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>suku — bagian ekspresi yang dipisahkan tanda + atau − di depannya; tanda di depan suku ikut saat suku dipindah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tulis ulang pengurangan → kerjakan dari kiri satu langkah demi satu langkah → catat hasil tiap langkah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 2 + 3·4 = 2 + 12 = 14, sebab perkalian dikerjakan sebelum penjumlahan; latihan: hitung −3 + 8 − 5 + 2 dan 6 − 10 + 4 − (−2), lengkap dengan catatan langkah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>ekspresi hanya memuat penjumlahan dan pengurangan; perkalian masuk ketika distributif dibahas ulang di Bab 14.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bekal langsung untuk membuka tanda kurung pada Bab 14. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.3–1.4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kesalahan tanda yang paling sering muncul</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan mengumpulkan empat kesalahan tanda paling produktif — salah baca tanda di depan suku, salah menangani dua tanda berturut, salah pindah suku, dan salah membaca tanda bilangan dalam kalimat — beserta cara memeriksanya dengan substitusi angka sederhana.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenali empat kesalahan tanda umum, menjelaskan sebabnya, dan memeriksa ulang hasil dengan substitusi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>salah baca − a − b; −(a − b) yang salah dibuka menjadi −a − b; memindahkan suku tanpa mengganti tandanya; membaca "kurang tujuh" sebagai −7 tetapi melupakannya saat di dalam ekspresi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>tidak ada simbol baru; pengecekan memakai substitusi nilai sembarang ke dua bentuk tulisan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur pemeriksaan: ganti variabel (bila ada) dengan angka mudah → hitung dua bentuk → bila beda, salah satu pembukaan kurung bermasalah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>uji pembukaan 5 − (2 − x) dengan x = 3 pada kedua bentuk: 5 − (2 − x) dan 5 − 2 + x.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pemeriksaan dengan satu nilai menemukan kecocokan, bukan membuktikan identitas; pembuktian identitas ada pada bab penyederhanaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dirujuk kembali saat membuka kurung berlapis pada Bab 14. Sumber: OpenStax, Prealgebra 2e (2020), §3.2.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Bilangan rasional — operasi pecahan dan bentuk desimalnya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengolah ℚ secara operasional: empat operasi pecahan, sifat yang menopangnya, sampai hubungan pecahan dengan desimalnya. Pembagian besar kecil dikerjakan melalui alasan sifat pecahan, bukan sekadar "balik lalu kali", sehingga pemahaman bertahan ketika bentuk pecahan bertambah rumit.</p>
+
+  <details>
+  <summary><h3>A. Bilangan rasional sebagai hasil bagi p/q (q ≠ 0)</h3></summary>
+
+  <p><strong>Catatan:</strong> Definisi ℚ diulang secara operasional: setiap bilangan rasional bisa ditulis p/q dan setiap p/q (q ≠ 0) adalah bilangan rasional, lengkap dengan representasi bilangan bulat; ulangan ini menyiapkan alasan keempat operasi berikutnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menuliskan ulang sebuah bilangan rasional dalam bentuk p/q dan menyatakan operasi apa yang sah di atasnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>dua arah definisi: setiap rasional punya bentuk hasil bagi, dan setiap hasil bagi dengan penyebut tidak nol adalah rasional; bilangan bulat sebagai pecahan penyebut 1; larangan q = 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>p/q dengan p, q ∈ ℤ dan q ≠ 0; pembilang = p, penyebut = q.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur tulis ulang: ekspresikan bilangan sebagai pembilang/penyebut bulat → sederhanakan bila ada faktor bersama → pastikan penyebut positif bila disepakati begitu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = 4/x memberi f(2) = 2 dan tidak terdefinisi pada x = 0; latihan: tulis −6 sebagai pecahan berpenyebut 4, dan 2,75 sebagai pecahan senilai p/q.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penyederhanaan memakai identitas (a·k)/(b·k) dengan k ≠ 0 (Bab 16D), bukan algoritma faktorisasi khusus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melanjutkan ℚ dari Bab 2C menuju operasinya. (Sumber: OpenStax, Prealgebra 2e (2020), §4.2.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penjumlahan dan pengurangan pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Penjumlahan pecahan dibangun dari kebutuhan menyamakan satuan: penyebut sama langsung dijumlahkan pembilangnya, penyebut beda disamakan lebih dulu; pendekatan satuan ini menjelaskan alih-alih menghafal cara menyamakan penyebut.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menjumlah dan mengurangkan dua pecahan dengan penyebut sama maupun berbeda.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>penyebut sama: jumlahkan pembilangnya; penyebut beda: samakan penyebutnya lebih dulu; hasil selalu disederhanakan; pecahan bertanda negatif.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pecahan senilai — pecahan dengan nilai sama; penyamaan penyebut memakai pengalikan pembilang dan penyebut dengan bilangan yang sama tidak nol.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a/c + b/c = (a + b)/c; a/c + b/d = (ad + bc)/(cd) untuk c, d ≠ 0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = (x − 2)/(x + 3) memberi f(1) = −1/4 dan tidak terdefinisi pada x = −3; latihan: hitung 3/8 + 1/8, 2/3 − 3/5, dan −1/4 + 5/6.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>cara menyamakan memakai faktor bersama yang sederhana; mencari penyebut persekutuan terkecil secara sistematis menjadi wilayah Aritmatika.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai komutatif dan asosiatif Bab 5 untuk menyusun ulang pembilangnya. Sumber: OpenStax, Prealgebra 2e (2020), §4.4–4.5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menjumlahkan pembilang dan penyebut sekaligus (2/3 + 1/3 ≠ 3/6); mengubah penyebut tanpa mengubah pembilang dengan faktor yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Perkalian dan pembagian pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Perkalian diperkenalkan sebagai perkalian pembilang dengan pembilang; pembagian didefinisikan melalui perkalian dengan kebalikan, lengkap dengan alasan mengapa kebalikan itu ada — sehingga "balik lalu kali" menjadi akibat, bukan aturan yang dihafal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengalikan dan membagi dua pecahan beserta pecahan bertanda negatif dengan langkah yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>pembilang × pembilang dan penyebut × penyebut; kebalikan sebuah pecahan a/b adalah b/a dengan a ≠ 0; pembagian menjadi perkalian kebalikan; penyederhanaan sebelum menghitung.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>kebalikan — bilangan yang perkaliannya dengan asal menghasilkan 1; kebalikan a/b (a ≠ 0) adalah b/a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: (a/b)·(c/d) = ac/bd; a/b ÷ c/d = a/b · d/c dengan c ≠ 0, d ≠ 0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = (x + 1)/(x − 1) memberi f(2) = 3 dan tidak terdefinisi pada x = 1; latihan: hitung 2/3 · 9/4, 3/5 ÷ 2/7, dan (−4/9) ÷ (−2/3), menyederhanakan sebelum menghitung.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penyebut dan pembilang pembagi tidak boleh nol; pecahan aljabar dengan variabel baru dibahas pada Bab 16.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melengkapi empat operasi bersama subbab B. Sumber: OpenStax, Prealgebra 2e (2020), §5.2–5.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sifat distributif di atas operasi pecahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Sifat distributif diuji ulang di atas pecahan sebagai contoh sifat yang berlaku umum, sekaligus melatih dua arah kerja: menyebarkan faktor dan mengeluarkan faktor bersama, yang keduanya dipakai lagi pada penyederhanaan ekspresi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menerapkan distributif pada pecahan dan mengeluarkan faktor bersama dari dua suku pecahan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>(a/b)(c + d) disebarkan ke tiap suku; arah sebaliknya: ca + cb = c(a + b) dengan c berupa pecahan; faktor bersama dapat dikeluarkan untuk mempersingkat.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>faktor bersama — bilangan atau pecahan yang membagi habis kedua suku; tidak ada simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: (a/b)·(c + d) = ac/b + ad/b; ca + cb = c(a + b).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = 4/x memberi f(2) = 2 dan tidak terdefinisi pada x = 0; latihan: sebar 3/4 · (2/3 + 4/5), lalu keluarkan faktor 2/7 dari 6/35 + 4/7.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya penjumlahan dan pengurangan di dalam kurung; aturan bentuk lain menjadi milik Buku 05.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>langsung bersandar pada Bab 5C. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.5–1.7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Bentuk desimal: sempurna dan berulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Hubungan pecahan-desimal diperjelas: pembagian selalu menghasilkan desimal yang berakhir atau berulang, dan keduanya tetap bilangan rasional; subbab menutup salah tafsir klasik bahwa hanya desimal pendek yang rasional.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menuliskan pecahan sebagai desimal (dan sebaliknya bila berulang) serta mengklasifikasikan hasilnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>pembagian sebagai sumber desimal; desimal berakhir tepat bila pecahan sudah disederhanakan mempunyai penyebut positif 2^m5^n dengan m, n ≥ 0, termasuk penyebut 1; desimal berulang juga rasional; menulis ulang desimal berulang dengan cara pendek.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>desimal sempurna — berhenti setelah digit tertentu; desimal berulang — pola digit berulang tanpa henti, ditulis dengan titik di atas digit awal pola.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur desimal berakhir: sederhanakan pecahan → faktorkan penyebut → pastikan hanya memuat 2 dan 5 atau penyebutnya 1 → lakukan pembagian; prosedur desimal berulang: kenali pola → pisahkan bagian tidak berulang → susun pecahan senilai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3/8 = 0,375 karena 8 = 2³; 3/6 = 1/2 = 0,5 walaupun penyebut awal memuat faktor 3; 1/6 = 0,1666… berulang; 0,777… = 7/9; latihan: uji 7/40 dan 5/12, lalu tulis 0,272727… sebagai pecahan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pembuktian menyeluruh tentang sifat berulang berada di luar cakupan; cukup bekerja pada contoh yang diberikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memperkuat keanggotaan ℚ dari Bab 2C dan perbandingan bentuk dari Bab 4C. Sumber: OpenStax, Prealgebra 2e (2020), §5.3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap desimal berulang bukan bilangan; menganggap 0,999… ≠ 1 tanpa menimbang bahwa selisihnya harus lebih kecil dari 1/n untuk semua n.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Menyederhanakan pecahan dengan identitas (a·k)/(b·k)</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan identitas yang menyatukan seluruh penyederhanaan: mengalihkan pembilang dan penyebut dengan bilangan tidak nol yang sama tidak mengubah nilai; kehati-hatian pada k ≠ 0 dan pada pembatalan yang tidak sah menjadi penutup penting sebelum pecahan aljabar muncul di Bab 16.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyederhanakan pecahan dan menjelaskan identitas yang mendasarinya beserta syarat k tidak nol.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>a·k/(b·k) = a/b untuk k ≠ 0; membatalkan faktor yang sama di pembilang dan penyebut; pembatalan yang melibatkan penjumlahan tidak sah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pecahan paling sederhana — pembilang dan penyebutnya tidak lagi punya faktor bersama selain 1 dan −1; bilangan bulat boleh ditulis berpenyebut 1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a·k / (b·k) = a/b, k ≠ 0; prosedur: faktorkan dua sisi → batalkan pasangan faktor identik → tulis sisa.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = (x − 2)/(x + 3) memberi f(1) = −1/4 dan tidak terdefinisi pada x = −3; latihan: sederhanakan 12/18, −21/49, dan 45/60; tentukan apakah 5/(5 + x) boleh disederhanakan menjadi 1/(1 + x).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pembatalan hanya antara faktor perkalian, bukan antara suku penjumlahan; faktorisasi terperinci memakai pembagian bersisa menjadi wilayah Aritmatika.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dipakai lagi pada pecahan aljabar Bab 16D dan pada penyederhanaan ekspresi umum. (Sumber: OpenStax, Prealgebra 2e (2020), §4.4–4.5.)</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Bilangan irasional — mengenal, menempatkan, membandingkan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melengkapi peta bilangan dengan anggota ℝ yang tidak bisa ditulis sebagai hasil bagi: bilangan irasional. Fokusnya praktis — mengenali cirinya, menuliskan desimalnya, dan menempatkannya di antara bilangan rasional — karena pembuktian keirasionalan yang menyeluruh menjadi milik rumpun Teori Bilangan.</p>
+
+  <details>
+  <summary><h3>A. Ciri bilangan irasional dan contoh utamanya</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab mengumpulkan contoh irasional yang lazim dipakai — akar bilangan yang bukan kuadrat sempurna dan bilangan π — beserta cirinya sebagai bilangan yang tidak dapat ditulis p/q; penekanan pada pengenalan lewat ciri, bukan hafalan daftar.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyebut ciri bilangan irasional dan mengenali minimal tiga contoh utamanya dalam berbagai bentuk tulisan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>irasional = bilangan real yang bukan anggota ℚ; untuk n bilangan bulat positif bukan kuadrat sempurna, √n irasional; √2, √5, dan π sebagai contoh dengan hasil keirasionalan yang diterima di sini; perbedaan bentuk eksak dan pendekatan desimal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>kuadrat sempurna — kuadrat bilangan bulat, termasuk 0; irasional — bilangan real yang tidak dapat ditulis p/q dengan p, q bulat dan q ≠ 0; √ berarti akar kuadrat nonnegatif.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>bila tersedia representasi p/q dengan p, q bulat dan q ≠ 0, simpulkan rasional; simpulkan irasional hanya dari teorema yang dinyatakan atau bukti yang sah. Kegagalan menemukan p/q bukan bukti; kasus tanpa dasar yang cukup ditulis belum diputuskan di sini.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = (x + 1)/(x − 1) memberi f(2) = 3 dan tidak terdefinisi pada x = 1; latihan: kelompokkan √9, √5, √2, π, dan −2/7; nyatakan dasar tiap keputusan. Jelaskan mengapa beberapa digit desimal atau kegagalan mencari p/q tidak cukup untuk menyimpulkan irasional.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pengenalan tanpa pembuktian formal; keirasionalan √2, √5, dan π diterima sebagai hasil yang sudah dibuktikan, dengan pembuktian dirujuk ke Teori Bilangan. Tidak ada kesimpulan irasional hanya dari kegagalan mencari p/q.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melengkapi rantai keanggotaan Bab 2D. Sumber: OpenStax, Prealgebra 2e (2020), §7.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Desimal tak hingga yang tidak berulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Hubungan bilangan rasional dengan desimal berulang dari Bab 7E dibalik: bilangan dengan desimal tak hingga yang tidak berulang justru tidak pernah rasional; pernyataan dua arah ini menutup kebingungan paling umum soal "desimal panjang".</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membedakan desimal berulang dari desimal tak berulang dan menyimpulkan sifat rasional-irasionalnya dengan benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>rasional ⇔ desimal berakhir atau berulang; desimal tak hingga tak berulang = irasional; menulis potongan pola yang tidak pernah menjadi siklus.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pola tak berulang — susunan digit yang tidak pernah membentuk siklus tetap; titik di atas hanya dipakai untuk digit berulang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: periksa apakah pola siklus ada → bila ada, rasional; bila pola berubah tanpa siklus, tidak rasional.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = 4/x memberi f(2) = 2 dan tidak terdefinisi pada x = 0; latihan: tentukan sifat 0,333…, 0,123123123…, dan 0,101001000100001… beserta alasannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penilaian pola didasarkan pada bentuk yang ditulis/diberikan; bukti kelanjutan desimal pembagian tidak dikerjakan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai hasil Bab 7E sebagai lawan bicaranya. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap "terlalu panjang untuk dihitung" berarti pasti irasional — 1/3 ditulis 0,333… panjang tetapi tetap rasional.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menempatkan irasional di antara dua rasional</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembaca melatih menaruh bilangan irasional pada posisi yang pasti benar — di antara dua rasional yang mudah ditulis — memakai perbandingan bentuk dan estimasi akar; keterampilan ini dipakai saat menggambar titik irasional di garis bilangan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menentukan dua bilangan rasional yang mengapit sebuah irasional dan menyusunnya dalam urutan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>akar antara dua bilangan bulat berturut-turut; mempersempit apitan dengan desimal pendek; menyusun irasional dan rasional dalam satu rantai urutan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>apit — pasangan rasional yang lebih kecil dan lebih besar dari bilangan yang bersangkutan; rantai urutan memakai kurang dari dari Bab 4B.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: kuadratkan bilangan bulat di sekitar akar → tentukan dua bilangan yang mengapit → tulis rantai apitnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = (x − 2)/(x + 3) memberi f(1) = −1/4 dan tidak terdefinisi pada x = −3; latihan: apit √70 di antara dua bilangan bulat, lalu persempit ke dua desimal; susun urutan −√3, −1,4, −1,41.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>apitan cukup sampai kebutuhan soal; metode perbaikan tak hingga tidak disinggung.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai keterampilan Bab 4C dan Bab 4D. Sumber: OpenStax, Prealgebra 2e (2020), §5.7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Operasi campuran: hasil tidak selalu irasional</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab menahan kecenderungan menebak sifat hasil dari penampilan: √2 · √2 = 2 rasional, tetapi √2 + 1 tidak; contoh-contoh dikumpulkan untuk menunjukkan bahwa sifat hasil harus ditimbang per kasus.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menilai sifat rasional-irasional dari hasil operasi sederhana antara irasional dan rasional tanpa menebak.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>perkalian dua akar identik bisa menghasilkan bilangan bulat; penjumlahan irasional dengan rasional biasanya tetap bukan hasil bagi; sifat hasil ditimbang dari bentuk akhir, bukan dari penampilan suku awalnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>operasi campuran — penjumlahan/perkalian antara bilangan rasional dan irasional; tidak ada simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: kerjakan operasinya lebih dulu → cocokkan hasil dengan bentuk yang dikenali → baru simpulkan sifatnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = (x + 1)/(x − 1) memberi f(2) = 3 dan tidak terdefinisi pada x = 1; latihan: tentukan sifat hasil √2·√2, √2 + 1, dan √2·3 satu per satu dengan alasan singkat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya operasi yang hasilnya bisa disederhanakan dengan aturan pangkat yang sudah diketahui; aturan pangkat lanjut milik Buku 02.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>mengingatkan kembali rantai keanggotaan Bab 2D. Sumber: OpenStax, Prealgebra 2e (2020), §7.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap satu operasi dengan bahan irasional pasti menghasilkan irasional; menulis √2·√2 = √4 tanpa menyederhanakannya lebih lanjut.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Larangan menebak sifat bilangan dari bentuk tulisan</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan peringatan merangkum: sifat bilangan ditentukan definisi dan alasan, bukan tampilan tulisan; beberapa kasus jebakan dikumpulkan agar pembaca berlatih menahan diri sebelum menyimpulkan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menguji ulang tiga klaim penampilan palsu dan menggantinya dengan simpulan yang berdasar definisi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>desimal panjang ≠ irasional; akar ≠ selalu irasional; pecahan besar ≠ selalu lebih besar; penampilan seperti.000 di ekor bilangan tidak mengubah keanggotaan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>tidak ada simbol baru; definisi ℚ dan irasional dipakai ulang sebagai alat uji.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur uji klaim: baca ulang definisi → cari bukti atau pengecualian → tulis simpulan yang memakai definisi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = 4/x memberi f(2) = 2 dan tidak terdefinisi pada x = 0; latihan: nilai klaim "semua bilangan berawalan 0, pasti irasional" dan perbaiki dengan contoh yang tepat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>klaim dinilai pada bilangan yang terdefinisi jelas; kasus batas yang butuh pembuktian panjang tidak diambil.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 8; Bab 9 berpindah ke ketepatan hitungan. (Sumber: OpenStax, Elementary Algebra 2e (2020), §1.8.)</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Pembulatan dan estimasi — menjaga ketepatan hitungan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menanamkan dua kebiasaan penjaga mutu hitungan: memperkirakan sebelum menghitung dan menimbang ulang ketepatan setelahnya. Pembulatan diperlakukan sebagai keputusan yang membawa konsekuensi, bukan formalitas yang boleh dilakukan kapan saja di tengah perhitungan berantai.</p>
+
+  <details>
+  <summary><h3>A. Pembulatan dan konsekuensi kehilangan ketepatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab memperkenalkan pembulatan pada tempat kedudukannya — saat ketelitian tertentu disepakati — beserta konsekuensi bahwa setiap pembulatan menambah jarak antara angka tulis dengan angka aslinya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membulatkan bilangan ke tempat tertentu dengan aturan yang benar dan menyebut besaran ketepatan yang hilang.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>tempat pembulatan (satuan, desimal pertama); aturan naik bila digit penilai ≥ 5; pembulatan bilangan negatif: bulatkan mutlaknya lalu pasang kembali tandanya; jarak hasil bulat dari bilangan asli.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pembulatan — mengganti bilangan dengan bilangan terdekat pada tempat yang disepakati; "ke desimal ke-n" berarti menyisakan n digit di belakang koma.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tentukan tempat → lihat digit di sebelah kanannya → naikkan satu bila ≥ 5, biarkan bila kurang dari 5 → tulis ulang dengan tempat yang sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 1/4 = 0,25 (desimal berakhir), sedangkan 1/3 = 0,333… (desimal berulang); latihan: bulatkan 3,14159 ke desimal kedua dan ke satuan, lalu bulatkan −7,5 ke satuan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>memakai pembulatan standar (≥ 5 naik); aturan pembulatan khusus tiap bidang tidak dicampur di sini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bekal memeriksa hasil pada Bab 13 dan Bab 18. Sumber: OpenStax, Prealgebra 2e (2020), §5.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Estimasi sebelum menghitung sebagai pemeriksa</h3></summary>
+
+  <p><strong>Catatan:</strong> Estimasi diperkenalkan bukan sebagai jawaban, melainkan sebagai pagar bagi hasil yang akan datang: bila hasil hitung jauh di luar pagar, ada langkah yang salah; kebiasaan ini menjadi alat deteksi kesalahan mandiri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyusun perkiraan kasar hasil hitung sebelum mengerjakannya dan memakainya menolak hasil yang tidak masuk akal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>membulatkan setiap bilangan ke bilangan mudah lebih dulu; menentukan rentang hasil; menimbang tanda hasil sebagai bagian pagar.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>estimasi — perkiraan hasil tanpa tuntutan ketepatan digit; pagar estimasi — sepasang batas hasil.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: ganti tiap bilangan dengan bilangan mudah di sekitarnya → kerjakan hitungan kasar → catat sebagai rentang hasil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 4,6 dibulatkan ke satuan terdekat menjadi 5, dan 19,8 × 4,1 diperkirakan 20 × 4 = 80; latihan: perkirakan hasil 19,8 · 4,1 sebelum menghitung, lalu cocokkan hasil tepatnya dengan perkiraan itu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>estimasi hanya untuk pemeriksaan dan penyaringan; nilai tepat tetap dihitung ketika diminta.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai penempatan kasar Bab 4D. Sumber: OpenStax, Prealgebra 2e (2020), §5.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membaca ulang hasil dari ketepatan yang dipilih</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab melatih menafsirkan ulang sebuah angka hasil — berapa digit yang benar-benar dipercaya, ke mana ia membulat — supaya pembaca tidak membaca angka hasil hitung lebih teliti daripada ketelitian bahannya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menentukan digit yang dapat dipercaya pada sebuah hasil pembulatan dan menuliskan kembali hasil sesuai ketepatan yang dipakai.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>ketepatan mengikuti ketelitian bahan awal; menulis hasil dengan digit tempat yang disepakati; membaca hasil sebagai rentang, bukan titik tunggal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ketepatan hasil — jumlah digit yang diandalkan; hasil ditulis sesuai tempat pembulatan yang dipakai dalam perhitungannya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: teliti ketelitian tiap bilangan yang dipakai → tentukan tempat pembulatan yang wajar → tulis hasil pada tempat itu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3/8 = 0,375 (desimal berakhir), sedangkan 2/3 = 0,666… (desimal berulang); latihan: hasil pembulatan 42,67 menjadi 43 dibaca "sekitar 43"; tulis ulang hasil 2,718… pada desimal pertama dan kedua beserta maknanya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>analisis kesalahan baku (galat relatif) di luar cakupan; cukup membaca hasil pada tempat yang dipilih.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melanjutkan aturan Bab 9A. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan: hitung lalu cocokkan dengan estimasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Latihan padu memaksa dua kebiasaan berjalan berpasangan: estimasi ditulis lebih dulu, hasil hitung menyusul, lalu keduanya dibandingkan; setiap hasil yang jauh dari estimasi wajib dicari sebab langkahnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengerjakan hitungan bertahap yang disertai estimasi awal dan menilai kecocokan keduanya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>menulis estimasi sebelum langkah pertama; membandingkan hasil tepat dengan pagar estimasi; melacak langkah ketika hasil keluar pagar.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>tidak ada simbol baru; langkah hitung ditulis berurutan dengan hasil tiap langkah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: estimasi → hitung bertahap → cocokkan → bila tidak cocok, periksa ulang langkah dari atas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3,14159 dibulatkan ke dua desimal menjadi 3,14; latihan: kerjakan (19,8 · 4,1) − 2,7 dengan estimasi lebih dulu, lalu tulis catatan kecocokannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>soal dibatasi operasi yang sudah dibahas (jumlah, kurang, kali, bagi pecahan); persamaan dan pertidaksamaan tidak dipakai.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menggabungkan Bab 4D, 9A, dan 9B. (Sumber: OpenStax, Prealgebra 2e (2020), §5.1.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Batas penggunaan pembulatan dalam hitungan berantai</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan peringatan pembulatan di tengah jalan: setiap pembulatan dini menumpuk kesalahan, sehingga pembulatan hanya dilakukan di akhir kecuali memang diminta; contoh memperlihatkan selisih dua cara yang berbeda hasil.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menunjukkan mengapa membulatkan di setiap langkah menghasilkan hasil akhir yang lebih menjauh dari nilai benarnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>kesalahan pembulatan menumpuk antarlangkah; membulatkan hanya di akhir sebagai kebiasaan baku; pembulatan di tengah hanya bila memang diminta soal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pembulatan bertahap — membulatkan hasil tiap langkah; tidak ada simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: kerjakan dua versi — satu dibulatkan di awal, satu dibulatkan di akhir → bandingkan jarak keduanya ke hasil penuh.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3/4 lebih besar dari 1/2, sebab 3/4 = 0,75 sedangkan 1/2 = 0,5; latihan: bandingkan hasil mengerjakan 7,48 · 3,52 dengan membulatkan faktor lebih dulu versus membulatkan di akhir.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>perbandingan menunjukkan arah kesalahan, bukan nilai galat baku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 9; Bab 10 kembali ke alat notasi — nilai mutlak. Sumber: OpenStax, Prealgebra 2e (2020), §5.2.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Nilai mutlak sebagai notasi jarak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mendefinisikan nilai mutlak sebagai jarak dari nol beserta sifat dasarnya, lalu membawanya ke jarak antara dua titik. Seluruh manipulasi dibatasi pada penyederhanaan bertanda dan evaluasi — penyelesaian pertidaksamaan nilai mutlak tetap menjadi milik Buku 04 sesuai batas seri.</p>
+
+  <details>
+  <summary><h3>A. Nilai mutlak sebagai jarak dari titik nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Definisi nilai mutlak dibuka dari arti geometrisnya — seberapa jauh bilangan dari nol tanpa peduli arah — sehingga hasilnya tidak pernah negatif dan definisi per kasus tidak terasa sebagai hafalan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menjelaskan nilai mutlak sebagai jarak dan menuliskan nilai mutlak beberapa bilangan dengan benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>jarak dari 0 selalu nonnegatif; −4 dan 4 berjarak sama dari 0; membaca |baca| sebagai "jarak bilangan itu dari nol".</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|a| — nilai mutlak a, jarak a dari titik 0 pada garis bilangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>definisi per kasus: |a| = a bila a ≥ 0; |a| = −a bila a kurang dari 0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: |−6| = 6, sebab jarak −6 dari 0 adalah 6 satuan; latihan: hitung |−7|, |0|, |5|, dan |−2,5|, lalu sebutkan bilangan yang nilainya 3 bila dipakai nilai mutlak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>definisi berlaku atas bilangan real; penggunaan dalam pertidaksamaan dirujuk ke Buku 04.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai penempatan pada garis bilangan Bab 4A; sifat |a| ≥ 0 dijelaskan pada Bab 10B. Sumber: OpenStax, Prealgebra 2e (2020), §3.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Sifat dasar |a| ≥ 0, |ab| = |a|·|b|, dan |a|² = a²</h3></summary>
+
+  <p><strong>Catatan:</strong> Tiga sifat dasar dikumpulkan sebagai alat kerja: hasil tidak negatif, sifat perkalian, dan penyetaraan kuadrat dengan nilai mutlak kuadrat; ketiganya menjadi senjata utama menyederhanakan ekspresi bertanda pada bab-bab selanjutnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memakai tiga sifat dasar nilai mutlak untuk menyederhanakan dan mengevaluasi ekspresi sederhana.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>|a| ≥ 0 untuk semua a; |a·b| = |a|·|b|; |a|² = a² sehingga a² selalu nonnegatif; sifat berantai untuk dua atau tiga faktor.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sifat nilai mutlak — tiga identitas di atas; berlaku untuk seluruh bilangan real.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: |a| ≥ 0; |ab| = |a||b|; |a|² = a²; contoh prosedur: pecah faktor → ambil mutlak tiap faktor → kalikan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: |3 − 8| = |−5| = 5, yaitu jarak 3 dan 8; latihan: hitung |6·(−5)| dari sifat perkalian, dan tentukan nilai bila diketahui b² = 49.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>sifat |a + b| = |a| + |b| TIDAK dinyatakan berlaku umum — hanya benar pada kondisi tertentu yang tidak dibahas di sini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dipakai pada Bab 10F dan sebagai pemeriksa hasil kuadrat kapan pun. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap |a + b| = |a| + |b| selalu; menganggap a² = |a| padahal keduanya hanya bersamaan kuadratnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menyederhanakan −|a| dan −(−|a|)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab mengelola tanda minus yang menempel di luar simbol nilai mutlak: satu minus membalik hasil, dua minus mengembalikan; latihan menulis ulang bertahap mencegah salah baca yang paling sering terjadi di ekspresi campuran.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyederhanakan ekspresi bertanda nilai mutlak yang memuat minus di luar dan di dalam simbol.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>−|a| selalu nonpositif; −(−|a|) = |a|; minus di dalam: −|−a| vs |−a|; langkah menulis ulang dari dalam ke luar.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>−|a| — kebalikan bilangan |a|; penulisan berlapis dibaca dari simbol terdalam ke luar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: −(−|a|) = |a|; −|a| = −a bila a ≥ 0; prosedur: hitung mutlak lebih dulu → baru terapkan minus di luar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: |−2,5| = 2,5 dan |0| = 0; latihan: sederhanakan −|−8|, −(−|3|), dan −|−2| + |−5|.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya penyederhanaan tanda; pertidaksamaan tidak muncul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bekal membuka tanda kurung pada Bab 14. (Sumber: OpenStax, College Algebra 2e (2021), §2.7.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kasus a ≥ 0 dan a &amp;lt; 0 dalam satu aturan</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembaca diajak melihat definisi per kasus sebagai satu prosedur tunggal: tentukan tanda bilangan di dalamnya lebih dulu, baru pilih cabang aturannya; kebiasaan menentukan kasus ini persis yang akan dipakai ulang saat pertidaksamaan nilai mutlak nanti.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menentukan kasus tanda suatu bilangan lalu memilih definisi yang sesuai untuk menyederhanakan nilainya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>memeriksa tanda bilangan di dalam tanda mutlak; cabang a ≥ 0 memakai nilai langsung; cabang a kurang dari 0 memakai kebalikannya; kasus a = 0 masuk cabang pertama.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>cabang definisi — pilihan aturan berdasarkan tanda; tidak ada simbol baru di luar definisi Bab 10A.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tentukan tanda → tulis cabangnya → substitusi → sederhanakan hasil akhir.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: |−6| = 6, sebab jarak −6 dari 0 adalah 6 satuan; latihan: tentukan kasus dan nilainya untuk |3 − 8| dan |8 − 3|, lalu jelaskan mengapa hasilnya sama padahal isinya tertukar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>kasus ditentukan dari bilangan atau ekspresi yang nilainya sudah dapat diputuskan pada titik itu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>berpasangan dengan sifat Bab 10B. Sumber: OpenStax, Prealgebra 2e (2020), §3.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. |a − b| sebagai jarak antara dua titik</h3></summary>
+
+  <p><strong>Catatan:</strong> Notasi nilai mutlak dinaikkan satu tingkat: selisih di dalam mutlak dibaca sebagai jarak dua titik di garis bilangan; pembacaan geometris ini membuat sifat |a − b| = |b − a| terasa alami, bukan aturan tambahan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membaca |a − b| sebagai jarak dua bilangan dan menghitungnya dari posisi di garis bilangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>jarak tidak peduli arah sehingga |a − b| = |b − a|; jarak antara bilangan negatif dan positif; menghitung jarak dengan mengurangkan lalu mengambil mutlak.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|a − b| — jarak antara a dan b pada garis bilangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: jarak = |a − b| = |b − a|; prosedur: tulis selisih → ambil mutlak hasilnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: |3 − 8| = |−5| = 5, yaitu jarak 3 dan 8; latihan: hitung jarak antara −3 dan 4, antara −5 dan −1, lalu tulis pernyataan "jarak x dari −2" memakai notasi nilai mutlak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>interpretasi jarak hanya pada garis bilangan satu dimensi; jarak dua titik bidang dirujuk ke cabang Geometri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menyatukan Bab 4A (garis bilangan) dengan definisi Bab 10A. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Mengevaluasi |a| ketika a berupa ekspresi</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai mutlak diterapkan pada ekspresi, bukan lagi bilangan tunggal: pembaca mengevaluasi isi lebih dulu baru mengambil mutlaknya, atau menentukan kasusnya bila tandanya belum pasti; urutan ini menjaga agar tanda minus tidak tertukar dengan langkah mutlak.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi nilai mutlak suatu ekspresi dengan urutan langkah yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>evaluasi isi ekspresi lebih dulu; baru ambil nilai mutlak hasilnya; substitusi nilai negatif dengan tanda kurung; menentukan kasus ketika hasil isi belum pasti.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|ekspresi| — nilai mutlak diambil setelah ekspresi dinilai; substitusi memakai kurung sesuai Bab 18C.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: substitusi/sederhanakan isi → tentukan tanda hasil → terapkan definisi per kasus → tulis hasil nonnegatif.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>hitung |2 − 9|, |−3 − (−7)|, dan |4 − x| untuk x = −1 serta x = 6.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>bila kasus tidak dapat diputuskan dari nilai yang diberikan, ekspresi dibiarkan dalam bentuk bertanda mutlaknya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menggabungkan Bab 10D dengan keterampilan substitusi yang dirampungkan pada Bab 18. Sumber: OpenStax, College Algebra 2e (2021), §2.7.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Latihan campuran nilai mutlak dan jarak</h3></summary>
+
+  <p><strong>Catatan:</strong> Penutup bab menggabungkan evaluasi dan jarak tanpa menyelesaikan persamaan atau pertidaksamaan variabel.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi ekspresi nilai mutlak campuran dan menafsirkan jarak dua bilangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>urutan operasi di dalam mutlak; jarak dua titik yang diketahui; pembedaan |a − b| dan |a| − |b|.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|a − b| — jarak a dan b; gunakan definisi Bab 10A.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>hitung isi mutlak → ambil besar nonnegatif → selesaikan operasi di luar mutlak.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>hitung |−4 + 1| + |2 − 7| = 8; bandingkan |−2 − 3| = 5 dengan |−2| − |3| = −1; cari jarak −3 dan 4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya evaluasi bilangan; penyelesaian persamaan dan pertidaksamaan nilai mutlak dirujuk ke Buku 04 Bab 9–11.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai Bab 10A–10F; penutup sebelum anatomi ekspresi Bab 11. Sumber: OpenStax, Prealgebra 2e (2020), §3.1.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Anatomi ekspresi aljabar — suku, koefisien, variabel</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah ekspresi menjadi komponen bernama — variabel, konstanta, koefisien, suku, eksponen — agar instruksi penyederhanaan nanti dapat merujuk bagian yang tepat. Pembedaan antara ekspresi dan persamaan ikut ditegaskan di sini sebagai pagar tata bahasa yang menentukan jenis persoalan.</p>
+
+  <details>
+  <summary><h3>A. Variabel dan konstanta sebagai dua jenis bagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab memisahkan dua unsur dasar ekspresi: yang nilainya tetap dan yang nilainya dapat berganti; penamaan ini menjadi dasar membaca instruksi seperti "tentukan nilai ekspresi untuk x = …" yang muncul di seluruh seri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menunjuk variabel dan konstanta di dalam sebuah ekspresi serta menjelaskan perbedaan perannya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>konstanta: nilai sudah menetap; variabel: nilai mengganti sesuai situasi; satu ekspresi boleh memuat lebih dari satu variabel berbeda artinya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>variabel — huruf penyata nilai yang dapat berganti; konstanta — bilangan yang tertulis apa adanya; istilah tetap dipakai konsisten sepanjang seri.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca ekspresi per bagian → tandai huruf (variabel) dan angka (konstanta) → cocokkan dengan arti yang diberikan situasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: tunjuk bagian variabel dan konstanta pada 5 + 3n dan pada −2y + 7 − y, lalu sebutkan arti huruf yang dipakai.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>arti variabel ditentukan konteks soal; tidak ada kesepakatan arti huruf global di luar situasi yang menyebutnya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>mengulang dan memperinci peran variabel dari Bab 1C. Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Koefisien: bilangan di depan variabel</h3></summary>
+
+  <p><strong>Catatan:</strong> Koefisien diperkenalkan sebagai faktor bilangan yang menempel pada variabel, termasuk cara membaca koefisien tersirat dan koefisien bertanda; ketepatan membaca koefisien negatif mencegah kesalahan pada langkah gabung suku nanti.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyebut koefisien tiap suku dengan tandanya yang benar, termasuk pada penulisan tersirat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>koefisien = faktor bilangan di depan variabel; x berarti 1x; −x berarti −1x; koefisien ikut berubah saat suku disusun ulang.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>koefisien — bilangan pengali variabel pada suku itu; tanda koefisien termasuk bagian koefisien.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: identifikasi suku → pisahkan faktor bilangan dari variabel → baca beserta tandanya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: sebutkan koefisien pada 7a, −4b + b, dan 2x − 9 + 5x; tulis ulang −y dengan koefisien eksplisit.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>koefisien hanya dibaca pada suku perkalian bilangan × variabel; pecahan koefisien diperbolehkan dan dibaca apa adanya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dipakai langsung pada Bab 15E saat menghitung koefisien hasil gabung suku. (Sumber: OpenStax, Prealgebra 2e (2020), §2.2.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Suku dan penyusunan ekspresi majemuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Pengertian suku — bagian yang dipisahkan tanda + atau − di depannya — diperkenalkan lengkap dengan tanda yang melekat padanya; dengan bekal ini, pembaca dapat memecah ekspresi panjang menjadi bagian-bagian yang bisa ditangani satu per satu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memecah sebuah ekspresi menjadi suku-sukunya beserta tanda tiap suku dan menyusun kembali dari suku.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>pemisah suku: tanda + atau − di antaranya; tanda di depan suku ikut menyertai suku itu; ekspresi satu suku dan banyak suku; menyusun ulang suku dengan urutan berbeda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>suku — bagian ekspresi yang berdiri sendiri di antara tanda penambah; ekspresi majemuk — ekspresi dengan lebih dari satu suku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur memecah: tandai setiap tanda +/− di luar → potong di sana → bawa tandanya ke suku di kanannya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: pecah 4x − 7 + 2x² menjadi tiga sukunya beserta tandanya, lalu susun ulang menjadi 2x² + 4x − 7.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pemecahan berdasarkan tanda di tingkat luar; tanda di dalam kurung belum dihitung sebagai pemisah sebelum kurung dibuka (Bab 14).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bekal utama Bab 15 (gabung suku). Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Eksponen sebagai notasi singkat (aturan → Buku 02)</h3></summary>
+
+  <p><strong>Catatan:</strong> Eksponen hanya diperkenalkan sebagai cara menulis perkalian berulang dan sebagai penanda identitas suku; seluruh aturan manipulasi pangkat sengaja tidak dibahas di sini dan dirujuk ke Buku 02 sesuai pembagian cakupan seri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membaca notasi eksponen sebagai perkalian berulang dan memakainya sebagai penanda suku, tanpa menjalankan aturan pangkat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>aⁿ = a dikalikan n kali; pangkat 1 dan pangkat 0 sebagai konvensi tulisan; eksponen sebagai penanda bahwa dua suku berbeda jenis; pemisahan notasi dari aturan operasinya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>aⁿ — a pangkat n (a basis, n eksponen); huruf kecil sebagai pangkat ditulis di kanan atas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus baca: aⁿ = a·a·…·a (n faktor) untuk n bilangan bulat positif; prosedur: baca basis dan eksponen → tulis sebagai perkalian berulang bila diminta.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: tulis 2⁴ sebagai perkalian berulang dan hitung nilainya; sebutkan mengapa 3x dan 3x² bukan suku sejenis.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>aturan pangkat (mengalikan/membagi pangkat, pangkat pangkat, pangkat negatif, pecahan) seluruhnya menjadi milik Buku 02 — di sini hanya membaca tulisan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>dipakai ulang sebagai penanda pada Bab 15A; aturannya dibuka di Buku 02. Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Persamaan ≠ ekspresi: penanda pernyataan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab menegaskan perbedaan bentuk: ekspresi adalah tulisan bernilai, persamaan adalah pernyataan yang bisa benar atau salah tergantung isi variabelnya; perbedaan ini menentukan apakah yang diminta menyederhanakan atau menyelesaikan — kunci memilih prosedur yang tepat.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membedakan ekspresi dan persamaan dari penampilan dan tujuannya, lalu menentukan jenis yang diminta sebuah soal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>tanda = sebagai penanda persamaan; persamaan benar/salah tergantung substitusi; menyederhanakan ekspresi vs menyelesaikan persamaan; tanda urutan sebagai jenis pernyataan lain yang tetap di Buku 04.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>persamaan — pernyataan kesamaan nilai dengan variabel; sisi kiri dan sisi kanan persamaan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur memilih: ada tanda = atau tanda urutan dengan variabel → penyelesaian; tidak ada → penyederhanaan atau evaluasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>kelompokkan: 3x + 2, 3x + 2 = 11, 3x + 2 lebih dari 11, dan 3(2 + 4); tentukan permintaan tiap butir (sederhanakan, selesaikan, atau nilai).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penyelesaian persamaan sendiri tidak dikerjakan — seluruh materinya di Buku 03; pertidaksamaan di Buku 04.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>pagar ini berlaku sampai akhir seri; diulang dalam peta batas Bab 19E. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Membaca ekspresi majemuk dengan urutan yang benar</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan melatih membaca ekspresi majemuk panjang per bagian sesuai prioritas, bukan dari kiri ke kanan buta; keterampilan menyimak tulisan ini menjadi pemeriksaan siap sebelum ekspresi mulai disusun ulang pada bab-bab berikutnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membaca dan menyebutkan urutan bagian sebuah ekspresi majemuk dengan prioritas yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>membaca kurung lebih dulu; mengenali suku dan koefisiennya saat membaca; menyebutkan hasil baca sebagai kalimat; memeriksa tanda yang terlewat.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>prioritas baca — mengikuti aturan urutan operasi Bab 13; seluruh istilah memakai penamaan dari subbab sebelumnya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tandai kurung → tandai tanda antar suku → baca per suku → gabungkan sebagai kalimat utuh.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: baca 3 + 2(x − 5) sebagai kalimat berurutan, lalu sebutkan bagian mana yang dibaca lebih dulu dan mengapa.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>membaca dan menyebut urutan; mengevaluasi nilai ekspresi baru dikerjakan setelah substitusi di Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menggabungkan Bab 11C dengan aturan Bab 13. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Menerjemahkan bahasa sehari-hari menjadi ekspresi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerjemahkan kalimat situasi menjadi ekspresi aljabar dua arah tanpa melangkah ke penyelesaian, sehingga keterampilan memodelkan berdiri sendiri dan tidak tercampur dengan teknik menyelesaikan persamaan yang menjadi milik Buku 03.</p>
+
+  <details>
+  <summary><h3>A. Kata jumlah, selisih, hasil kali, hasil bagi → simbol</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab memetakan kata kerja dan kata benda hitung ke tanda operasi yang tepat, termasuk perbedaan penulisan yang mengubah arti seperti "selisih a dan b" versus "selisih b dan a"; peta kata ini menjadi kosakata dasar seluruh bab.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menerjemahkan kata kunci operasi ke simbol dan menyebutkan kasus yang urutannya berpengaruh.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>jumlah/lebih/ditambah → +; selisih/kurang/dikurangi → −; hasil kali/kali/dikali → ·; hasil bagi/dibagi →:; "dibandingkan" sebagai penanda pengurangan bila diikuti "lebih/kurang".</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>peta kata — kesepakatan penulisan antara kalimat dan simbol; kata "dari" dalam konteks hitung biasanya menandai perkalian.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: garisbawahi kata operasi → tentukan urutannya dalam kalimat → tulis simbol berurutan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: pada x² − 3x dengan x = 5, nilainya 25 − 15 = 10; latihan: ubah "hasil bagi 12 dengan bilangan itu" dan "selisih bilangan itu dengan 4" menjadi ekspresi dengan variabel n.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>situasi dibiarkan berupa ekspresi; persamaan ditulis hanya bila situasinya memang menyatakan kesetaraan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>kosakata ini dipakai pada seluruh subbab berikutnya. (Sumber: OpenStax, Prealgebra 2e (2020), §2.2.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Frasa "dua kali tiga ditambah empat" dan pentingnya kurung</h3></summary>
+
+  <p><strong>Catatan:</strong> Melalui frasa yang bisa dibaca dua cara, subbab memperlihatkan bahwa kurung bukan ornamen melainkan penentu arti; pembaca dilatih menempatkan kurung sesuai yang dimaksud kalimat, bukan sesuai kebiasaan membacanya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menempatkan kurung yang tepat pada frasa ambigu dan menjelaskan perbedaan hasil dua penulisan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>membaca frasa tanpa kurung mengikuti prioritas operasi; menambahkan kurung mengubah siapa yang dihitung lebih dulu; frasa yang eksplisit meminta pengelompokan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>frasa ambigu — kalimat yang menerima dua pembacaan valid; kurung sebagai penanda pembacaan yang dimaksud.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca frasa → identifikasi bagian yang dimaksud satu kesatuan → kelompokkan dengan kurung → uji dengan angka.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: pada 7 − 2y dengan y = 3, nilainya 7 − 6 = 1; latihan: tulis dua versi untuk "dua kali tiga ditambah empat", hitung keduanya dengan angka berbeda, lalu tentukan versi untuk kalimat "dua kali (tiga ditambah empat)".</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penentuan makna mengikuti kalimat yang diberikan; kalimat tanpa keterangan tambahan dibaca menurut konvensi urutan operasi Bab 13.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>berpasangan dengan Bab 13C. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. "Masing-masing" dan "bersama-sama" sebagai faktor</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab menangani dua penanda pengali paling sering: "masing-masing" yang menyebar ke tiap anggota dan "bersama-sama/digabungkan" yang mengelompokkan; keduanya dilatih langsung sebagai keputusan menaruh faktor di luar atau di dalam kurung.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menulis ekspresi untuk situasi "masing-masing" dan "bersama-sama" dengan penempatan faktor yang tepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>"masing-masing n dari dua kelompok" → n + n = 2n, satu suku setelah disederhanakan; "dua kantong berisi n dan 3" → n + 3, dua suku; faktor pengali menyatakan banyak kelompok yang sama.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>faktor bersama — bilangan yang dikalikan ke seluruh bagian; penanda bahasa "tiap/masing-masing" ≈ perkalian, "digabungkan" ≈ penjumlahan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tandai penanda → tulis tiap bagian sebagai suku → kelompokkan atau keluarkan faktor sesuai artinya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>dua kantong masing-masing berisi n apel dan satu kantong berisi 3 apel → 2n + 3; bandingkan dengan dua kantong berisi n dan 3 apel → n + 3. Uji keduanya untuk n = 4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>model berhenti pada penyusunan ekspresi; menentukan nilai n membutuhkan persamaan → Buku 03.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai distributif Bab 5C sebagai alat memeriksa. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.1.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>menganggap banyak kelompok selalu sama dengan banyak suku setelah penyederhanaan; n + n menjadi satu suku 2n, bukan n + 3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Situasi satu langkah: menulis ekspresinya</h3></summary>
+
+  <p><strong>Catatan:</strong> Situasi paling sederhana — satu kegiatan dengan satu operasi — dikerjakan sampai tuntas sebagai ekspresi, membangun keberanian sebelum situasi berlapis; penekanan tetap pada menulis, bukan menghitung jawaban.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menulis ekspresi aljabar untuk situasi hitung satu langkah yang diberikan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>memilih variabel untuk besaran yang belum diketahui; satu operasi untuk satu kegiatan; menulis tanpa menyelesaikan; hasil tetap berupa ekspresi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>variabel — huruf yang mewakili besaran yang dicari (lihat Bab 11A); situasi satu langkah — hanya satu operasi hitung.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tentukan yang dicari → pilih huruf → tulis operasinya → biarkan dalam bentuk ekspresi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: pada 4x + 3 dengan x = 2, nilainya 4·2 + 3 = 11; latihan: tulis ekspresi untuk "tiga kali berat paket itu ditambah 2 kilogram" dan untuk "setengah dari tabungan itu".</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>situasi tidak diminta nilainya; bila nilai diminta, itu pekerjaan mengevaluasi (Bab 18) atau persamaan (Buku 03).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melanjutkan peta kata Bab 12A. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Situasi berlapis: dua kegiatan dalam satu ekspresi</h3></summary>
+
+  <p><strong>Catatan:</strong> Situasi dengan dua kegiatan berurutan dilatih dengan kesadaran arah: kegiatan pertama membentuk suku pertama, kegiatan kedua menempel pada hasilnya — persis titik di mana kurung menentukan apakah hasilnya benar atau meleset.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menulis ekspresi dua langkah dari situasi berurutan dan memeriksa urutannya dengan substitusi angka.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>dua operasi berurutan memerlukan keputusan pengelompokan; memasukkan angka nyata untuk menguji apakah ekspresi mewakili situasinya; menulis langkah kegiatan satu per satu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>situasi berlapis — dua kegiatan yang hasil pertama menjadi bahan kedua; penanda urutan: "lalu", "kemudian", "setelah itu".</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tulis kegiatan pertama → tandai hasilnya → rangkai kegiatan kedua pada hasil itu → uji dengan angka.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>tulis ekspresi untuk "ambil uang n rupiah lalu belanja 15 ribu", lalu uji untuk n = 50 ribu apakah hasilnya masuk akal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>situasi memakai operasi yang sudah dibahas (jumlah, kurang, kali, bagi, pangkat sebagai notasi); model persis satu persamaan tidak dituju.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menjadi bahan diskusi keliru pada Bab 12F. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Dari ekspresi ke kalimat yang jelas</h3></summary>
+
+  <p><strong>Catatan:</strong> Arah dibalik: dari sebuah ekspresi, pembaca menuliskan situasi kalimat yang mewakilinya — latihan ini mendeteksi apakah ia benar-benar memahami makna simbol, bukan hanya bisa mengubah kalimat menjadi simbol.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyusun situasi berbahasa sehari-hari yang direpresentasikan oleh ekspresi yang diberikan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>membuat situasi dengan arti yang sama; menjaga tanda dan operasi tetap terbaca dalam cerita; menuliskan dua situasi berbeda untuk ekspresi yang sama sebagai bukti kebebasan tafsir.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>tidak ada simbol baru; kegiatan membalik peta Bab 12A.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: identifikasi tiap suku dan operasinya → bayangkan kegiatan yang cocok → tulis ceritanya → baca ulang dan cocokkan simbolnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: |−2,5| = 2,5 dan |0| = 0; latihan: tulis dua situasi berbeda yang keduanya ditulis 5x + 20, misalnya dengan konteks uang dan konteks jarak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>situasi cukup representatif, bukan satu-satunya tafsir; angka pada situasi harus persis tertulis dalam ekspresi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melengkapi dua arah terjemahan sebelum latihan padu. (Sumber: OpenStax, Elementary Algebra 2e (2020), §3.1.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Latihan: menerjemahkan situasi tanpa langsung menyelesaikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan latihan gabungan yang sengaja berhenti di tahap ekspresi: kebiasaan berhenti ini menjaga pemisahan peran antara buku ini dengan Buku 03, sekaligus memberi bahan siap pakai ketika penyelesaian persamaan dipelajari kemudian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menerjemahkan empat situasi menjadi ekspresi dan menahan diri dari menyelesaikannya, sambil menyebutkan ke mana penyelesaiannya harus dirujuk.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>empat situasi campuran (satu langkah, berlapis, masing-masing, pembanding); menulis ekspresi + catatan buku tujuan; memeriksa dengan substitusi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>seluruh kosakata dan simbol Bab 11–12 dipakai ulang tanpa simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca → tentukan variabel → tulis ekspresi → uji angka → tulis rujukan buku bila perlu penyelesaian.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: pada x² − 3x dengan x = 5, nilainya 25 − 15 = 10; latihan: empat situasi: belanja berpaket, diskon bertingkat sederhana, pembagian rata dua orang, dan pembanding dua kantong — tulis masing-masing sebagai ekspresi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>situasi tidak mengandung data yang memerlukan penyelesaian persamaan atau pertidaksamaan; bila ada, ekspresi dan penunjuk buku cukup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 12; Bab 13 menetapkan aturan membaca urutan operasi. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Urutan operasi dalam ekspresi aljabar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan konvensi tunggal pembacaan ekspresi: kelompok bertanda kurung lebih dulu, lalu operasi pada tingkat yang sama dari kiri ke kanan. Konvensi ini menjadi dasar mengevaluasi ekspresi di mana pun ia muncul sepanjang seri, termasuk saat hasilnya harus diperiksa kembali dengan estimasi.</p>
+
+  <details>
+  <summary><h3>A. Konvensi urutan operasi yang disepakati</h3></summary>
+
+  <p><strong>Catatan:</strong> Satu urutan baku diperkenalkan beserta alasannya — supaya satu ekspresi bernilai sama bagi siapa pun yang membacanya — dan dilatih pada ekspresi tanpa kurung lebih dulu agar sisanya tinggal menambahkan peran pengelompok.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi ekspresi bertingkat tanpa kurung dengan urutan konvensi yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>penjumlahan dan pengurangan sejajar dikerjakan kiri ke kanan; perkalian dan pembagian sejajar dikerjakan kiri ke kanan; perkalian/pembagian lebih dulu dari penjumlahan/pengurangan; peran pangkat hanya disinggung sebagai bagian konvensi, aturannya di Buku 02.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>konvensi urutan operasi — kesepakatan baca bersama; "tingkat operasi" — kelompok operasi yang diprioritaskan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus ringkas: (1) kelompok bertanda kurung → (2) perkalian/pembagian → (3) penjumlahan/pengurangan; dalam tingkat yang sama: kiri ke kanan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (2 + 3)·4 = 5·4 = 20, sebab kurung dikerjakan lebih dulu; latihan: hitung 6 + 4 · 3: 2 − 5 dan 12: 3 + 6 · 2 dengan menulis tiap langkahnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>ekspresi bebas kurung untuk tahap pertama; pangkat baru disentuh sebagai penanda bila muncul, bukan untuk latihan aturan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menindaklanjuti pemeriksaan urutan dari Bab 11F. Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Peran tanda kurung mengubah urutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Kurung diperkenalkan sebagai pemprioritas buatan: apa pun di dalamnya dihitung lebih dulu; latihan membandingkan ekspresi dengan dan tanpa kurung memperlihatkan langsung besaran pengaruhnya terhadap hasil.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi ekspresi yang memuat kurung dan menjelaskan perbedaan hasilnya dengan versi tanpa kurung.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>isi kurung dihitung lebih dulu; menghilangkan kurung tidak boleh dilakukan tanpa distributif yang benar; membandingkan dua versi untuk melihat peran kurung.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>kurung () mengelompokkan ekspresi menjadi satu kesatuan yang dinilai lebih dulu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: kerjakan isi tiap kurung → hasilkan ekspresi baru tanpa kurung → lanjutkan konvensi Bab 13A.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3(x + 2) pada x = 4 bernilai 3·6 = 18, sama dengan 3x + 6 = 12 + 6 = 18; latihan: hitung (5 + 3) · 2 dan 5 + 3 · 2, lalu hitung 4 · (7 − 3): 2 dan bandingkan dengan 4 · 7 − 3: 2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>isi kurung berupa ekspresi yang sudah bisa dinilai saat itu juga; nilai variabel baru diatur di Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bekal langsung untuk membuka kurung pada Bab 14. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ekspresi ambigu yang butuh penulisan ulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab menunjukkan bahwa sebagian tulisan matematis masih bisa menerima dua pembacaan jika penulisnya lalai, lalu melatih menuliskannya ulang menjadi satu-satunya pembacaan yang dimaksud — baik dengan konvensi maupun dengan menambah kurung.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenali ekspresi yang rawan salah baca dan menuliskannya ulang tanpa ambiguitas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>tulisan bertumpuk tanda tanpa konvensi yang jelas; kebutuhan kurung saat maksud penulis berbeda dari konvensi; mengecek dengan membayangkan dua pembacaan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ambiguitas — keadaan satu tulisan menerima dua pembacaan; penulisan ulang mempertahankan maksud asli penulis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca dengan konvensi → baca dengan tafsir penulis → bila beda → tambah kurung atau tulis bertahap.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 10 − 6/2 = 10 − 3 = 7, sebab pembagian mendahului pengurangan; latihan: tulis ulang "hasil kali 3 dan 5 ditambah 4" menjadi dua versi berbeda, lalu tentukan versi yang cocok untuk maksud "tiga kali hasil penjumlahan 5 dan 4".</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penulisan ulang mengikuti maksud yang dinyatakan; bila maksud tidak diketahui, kedua versi tetap dilaporkan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai diskusi ambigu dari Bab 12B. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Mengevaluasi bertahap dan mencatat tiap langkah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab menekankan disiplin menulis: satu baris satu langkah, hasil langkah sebelumnya disalin apa adanya; kebiasaan ini membuat kesalahan dapat ditelusuri dan diperbaiki di tempatnya, bukan ditebak ulang dari awal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi sebuah ekspresi dengan catatan langkah yang rapi dan hasil konsisten di tiap baris.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>satu langkah per baris; menyalin hasil langkah tanpa mengubahnya; mengerjakan bagian sejajar kiri ke kanan; menandai bagian yang sudah selesai.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>langkah evaluasi — satu operasi yang dikerjakan per baris; hasil antara — nilai setelah sebagian operasi selesai.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tulis ekspresi → kerjakan operasi prioritas tertinggi yang tersisa → tulis hasil baru → ulangi sampai satu angka.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (2 + 3)·4 = 5·4 = 20, sebab kurung dikerjakan lebih dulu, sedangkan 2 + 3·4 = 14; latihan: evaluasi 18 − 3 · 4 + 10: 2 dengan catatan langkah, lalu evaluasi ((6 + 2) · 3 − 4): 5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>seluruh bilangan dinyatakan; substitusi variabel baru masuk pada Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>disiplin ini dipakai pada Bab 15F dan Bab 18B. Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Memeriksa hasil dengan estimasi kasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan menyambung kembali ke Bab 9: setiap hasil evaluasi diperiksa terhadap estimasi awal; bila meleset, kesalahan dicari dari langkah yang dicatat — bukan dihitung ulang buta — sehingga prosedur perbaikan menjadi sistematis.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memeriksa hasil evaluasi dengan estimasi dan melacak langkah keliru dari catatan langkahnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>estimasi ditulis sebelum menghitung; membandingkan hasil tepat dengan pagar estimasi; melacak kesalahan dari langkah catatan; memperbaiki hanya langkah yang bermasalah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pagar estimasi dan langkah catatan memakai penamaan Bab 9B dan Bab 13D.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: estimasi → hitung bertahap → cocokkan → bila meleset → periksa baris langkah dari atas → perbaiki baris itu saja.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (2 + 3)·4 = 5·4 = 20, sebab kurung dikerjakan lebih dulu; latihan: kerjakan 9,9 · 3,1 − 7 dengan estimasi lebih dulu; bila hasilnya tidak masuk pagar, tunjukkan bagaimana melacak kesalahannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>estimasi hanya detektor, bukan pengganti hitung tepat; toleransi disesuaikan kasar-kira hasilnya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 13; Bab 14 mulai menangani kurung secara operasional. (Sumber: OpenStax, Prealgebra 2e (2020), §2.2.)</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Tanda kurung dan aturan membukanya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani kurung secara operasional: membuka, menyebar faktor, dan menjaga tanda melalui beberapa lapis sekaligus. Setiap langkah dirancang menghasilkan ekspresi tanpa kurung yang nilainya persis sama, sehingga seluruh teknik penyederhanaan berikutnya dapat bekerja tanpa halangan.</p>
+
+  <details>
+  <summary><h3>A. Tanda kurung sebagai pengelompok ekspresi</h3></summary>
+
+  <p><strong>Catatan:</strong> Pengulangan peran kurung dari sisi menulis: selama kurung belum dibuka, isinya diperlakukan satu kesatuan; subbab memantapkan keputusan "buka lebih dulu atau biarkan" sebelum teknik distributif dipegang pada subbab berikutnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memutuskan kapan ekspresi perlu kurung dibuka dan menuliskan kondisi sebelum dibuka dengan urutan yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>kurung menjaga isinya tetap satu blok; membuka kurung = mengganti blok dengan ekspresi setara tanpa kurung; satu kurung dengan faktor di depan, kurung tanpa faktor, dan beberapa kurung berurutan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>faktor depan kurung — bilangan atau tanda yang berdiri tepat sebelum kurung; hasil buka kurung — ekspresi setara tanpa tanda kurung luar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: identifikasi faktor depan → tentukan isi kurung → jalankan aturan Bab 14B atau 14C sesuai bentuk → tulis tanpa kurung luar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 2(x − 3) pada x = 5 bernilai 2·2 = 4, sama dengan 2x − 6 = 10 − 6 = 4; latihan: sebut faktor depan dan isi pada 3(x + 2), −(4 − x), dan 5(2x − 1) − 3(x + 4) tanpa mengerjakan pembukaannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>kurung yang dimaksud hanya kurung biasa (bukan pangkat atau akar); kurung berlapis dikerjakan bertahap di Bab 14D.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>melanjutkan Bab 13B dengan teknik penuh. Sumber: OpenStax, Prealgebra 2e (2020), §7.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Distributif untuk membuka kurung</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuka kurung dikerjakan dengan sifat distributif: faktor depan dikalikan ke tiap suku di dalam, lengkap dengan tanda masing-masing; latihan dimulai dari faktor positif tunggal sebelum bertemu tanda minus.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membuka kurung dengan faktor bilangan positif menghasilkan ekspresi setara yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>faktor dikalikan ke setiap suku di dalam; tanda suku di dalam ikut terbawa; hasil tanpa kurung luar; memeriksa dengan substitusi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>buka kurung — mengganti a(b + c) menjadi bentuk tanpa kurung memakai sifat distributif.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a(b + c) = ab + ac dan a(b − c) = ab − ac; prosedur: kalikan faktor ke tiap suku → tulis hasil dengan tanda suku masing-masing.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>buka 4(x + 3), 2(5 − y), dan 7(2x − 3) − 4, lalu periksa salah satunya dengan x = 2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>faktor berupa bilangan (boleh pecahan); perkalian dua faktor variabel di dalam kurung dibatasi cakupan Buku 05.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>bersandar pada Bab 5C; dilanjutkan ke kasus tanda minus. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Tanda minus di depan kurung</h3></summary>
+
+  <p><strong>Catatan:</strong> Kasus khusus paling rawan ditangani sendiri: minus di depan kurung berarti −1 memutarbalikkan tanda seluruh isinya; latihan memfaktorkan −1 lebih dulu memperlihatkan bahwa tidak ada aturan baru, hanya penerapan aturan yang sama.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membuka kurung bertanda minus dengan seluruh tanda isinya terbalik dengan benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>−(a + b) = −a − b; −(a − b) = −a + b; memperlakukan − di depan sebagai faktor −1; menulis −1 eksplisit bila ragu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>faktor −1 — penulisan eksplisit untuk mempermudah melihat rotasi tanda; rotasi tanda — mengganti + menjadi − dan sebaliknya untuk tiap suku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: −(a + b) = −a − b; −(a − b) = −a + b; prosedur: tulis −1(…) → sebar → sederhanakan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: −(x − 7) pada x = 2 bernilai −(−5) = 5, sama dengan −x + 7 = 5; latihan: buka −(x − 7), −(3x + 5), dan −(−2x + 4), lalu uji dengan substitusi ke dua bentuk.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>berlaku untuk kurung satu lapis; lapisan ganda dikerjakan berurutan di Bab 14D.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>mengulang temuan Bab 6E secara sistematis. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kurung berlapis: buka satu lapis demi satu lapis</h3></summary>
+
+  <p><strong>Catatan:</strong> Kurung bertingkat ditangani dengan strategi dari dalam ke luar: satu lapis dibuka, hasilnya menjadi bentuk baru, baru lapis berikutnya; pendekatan berurutan ini menghilangkan godaan mengerjakan dua lapis sekaligus yang paling sering menimbulkan salah tanda.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membuka dua lapis kurung secara berurutan dengan hasil yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>urutan dalam ke luar; menyederhanakan isi lapis dalam lebih dulu; menyalin ulang ekspresi antar lapis; memeriksa tiap lapis dengan substitusi kecil.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>lapis dalam — kurung terdalam; lapis luar — kurung yang memuat hasil lapis dalam; tidak ada simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: buka lapis terdalam → sederhanakan hasilnya → ulangi ke lapis berikutnya → berhenti bila sudah tanpa kurung.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3(x + 2) pada x = 4 bernilai 3·6 = 18, sama dengan 3x + 6 = 12 + 6 = 18; latihan: buka 3(2x − (x + 4)) dan 5 − 2(3 − (2x − 1)), lengkap dengan catatan langkah tiap lapis.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>isi setiap lapis berupa ekspresi linear dalam satu variabel; bentuk campuran lain mengikuti aturan yang sama tetapi latihan dibatasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menggabungkan Bab 14B dan 14C. (Sumber: OpenStax, Prealgebra 2e (2020), §7.3.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kurung di atas pecahan bertanda</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembukaan kurung diterapkan pada ekspresi yang memuat pecahan dan tanda negatif: tanda disebar persis sama, hanya bilangannya berupa pecahan; subbab memastikan teknik yang sudah ada tidak berubah hanya karena muncul garis miring.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca membuka kurung yang memuat pecahan dan tanda negatif dengan hasil yang benar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>faktor pecahan menyebar ke tiap suku; menyederhanakan tiap suku hasil sebaran; tanda negatif pada faktor maupun pada suku di dalam; menjaga penyebut tetap pada sukunya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ekspresi berpecahan — ekspresi yang memuat pembagian tertulis; penyederhanaan tiap suku mengidentitas (a·k)/(b·k) dari Bab 7F.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: (a/b)(c + d) = (a/b)c + (a/b)d; prosedur: sebar → tulis tiap suku sebagai pecahan → sederhanakan per suku.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 2(x − 3) pada x = 5 bernilai 2·2 = 4, sama dengan 2x − 6 = 10 − 6 = 4; latihan: buka (3/4)(2x + 4) dan −(x/2 − 5), lalu sederhanakan hasilnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penyebut variabel baru masuk cakupan Bab 16 dan Buku 05; di sini penyebut berupa bilangan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menyatukan Bab 14B/C dengan operasi pecahan Bab 7. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan audit tanda pada pembukaan kurung</h3></summary>
+
+  <p><strong>Catatan:</strong> Latihan lokal memeriksa perubahan tanda saat kurung dibuka; daftar periksa lintas bab berada pada Bab 19C.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenali tiga kegagalan tanda saat kurung dibuka dan memeriksanya dengan substitusi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>tanda di suku terakhir yang lupa disebarkan; − yang tertukar menjadi − pada kedua suku; membuka kurung tetapi melupakan suku di luar; pemeriksaan dengan angka mudah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>tidak ada simbol baru; pemeriksaan memakai cara Bab 6E dan Bab 14B.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: buka dengan hati-hati → substitusi angka ke bentuk sebelum dan sesudah → bila beda → telusuri baris sebaran yang bermasalah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>uji pembukaan 6 − 2(x − 3) dengan x = 0 pada kedua bentuk; tentukan langkah mana yang bila dilewat membuat hasilnya meleset.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya diagnosis distribusi tanda pada kurung, tanpa katalog kesalahan bilangan Bab 6E atau daftar lintas bab Bab 19C; satu nilai substitusi dapat menyangkal kesetaraan, bukan membuktikannya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 14; Bab 15 mulai menggabungkan suku hasil pembukaan. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.4.</p>
+
+  </details>
+
+</details>
+
 <details>
-<summary><strong>A. Ketepatan bahasa sehari-hari yang hilang saat dihitung</strong></summary>
-
-**Catatan:** Pembuka menunjukkan dengan satu dua situasi bahwa kalimat sehari-hari sering menafsirkan dua arah, sehingga matematika memerlukan tulisan yang satu arti; dari sinilah kebutuhan simbol muncul sebagai kesepakatan pembacaan.
-
-**Brief:**
-- **Tujuan:** Pembaca menyebut minimal dua sumber salah tafsir pada kalimat hitung sehari-hari dan menjelaskan mengapa tulisan simbolik dibutuhkan.
-- **Poin bahasan:** kalimat ambigu seperti "tambah dua lalu kali tiga" yang bisa dibaca dua cara; peran simbol sebagai kesepakatan pembacaan; aljabar sebagai bahasa ringkas untuk situasi berulang.
-- **Definisi & notasi:** aljabar — sistem tanda dan aturan yang menyatakan besaran serta hubungannya; belum ada simbol baru diperkenalkan di subbab ini.
-- **Rumus & prosedur:** prosedur: baca situasi → tunjuk bagian yang pasti artinya → tunjuk bagian yang bisa ditafsirkan → catat tafsir yang berbeda.
-- **Contoh & latihan:** bandingkan dua kalimat: "tiga kali n, lalu ditambah empat" → 3n + 4 dan "tiga kali jumlah n dan empat" → 3(n + 4); untuk n = 5 hasilnya 19 dan 27, sehingga tanda kurung harus mengikuti makna kalimat.
-- **Batas & asumsi:** baru meninjau cara menulis, belum menyelesaikan hitungan apa pun; pendekatan situasi konkret bukan model matematis yang lengkap.
-- **Keterkaitan:** pembuka buku ini; kesinambungan langsung ke simbol pada Bab 2.
-- **Kesalahan umum:** menganggap kalimat yang terdengar jelas pasti tertulis jelas — kesalahan tafsir baru muncul justru setelah ekspresi disusun sembarangan.
+<summary><h2>Bab 15: Gabung suku sejenis dan penyederhanaan ekspresi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini adalah puncak manipulasi ekspresi: membuka kurung (bila perlu), lalu menggabungkan suku yang benar-benar sejenis berdasarkan penanda identitasnya. Kriteria "sejenis" ditegaskan tegas agar tidak ada suku yang digabung secara keliru hanya karena tampak mirip.</p>
+
+  <details>
+  <summary><h3>A. Suku sejenis: variabel dan pangkatnya sama</h3></summary>
+
+  <p><strong>Catatan:</strong> Kriteria suku sejenis diperkenalkan memakai penanda identitas dari Bab 11D — variabel dan eksponennya sama — sehingga 3x dan 5x sejenis, sedangkan 3x dan 3x² tidak; kriteria ini menjadi uji tunggal yang dipakai sepanjang bab.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menentukan sepasang suku sejenis atau tidak sejenis berdasarkan penanda identitasnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>penanda sejenis: variabel sama dan eksponen sama; konstanta dengan konstanta; peran eksponen sebagai pemisah jenis; menghitung mutlak penanda (4a dan −4a tetap sejenis).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>suku sejenis — suku dengan variabel dan pangkat identik; penanda identitas — pasangan variabel-pangkat pada suku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca variabel tiap suku → baca pangkatnya → cocokkan pasangannya → kelompokkan yang sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: kelompokkan suku sejenis dari 5x, 5x², −3x, 7, dan 4x²; sebutkan pasangan yang boleh digabung.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>pangkat dinilai dari penulisannya saja; menyamakan pangkat dengan aturan pangkat bukan bagian subbab ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai eksponen sebagai notasi dari Bab 11D. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menambah dan mengurangkan suku sejenis</h3></summary>
+
+  <p><strong>Catatan:</strong> Penggabungan dikerjakan dengan menambahkan koefisiennya saja — variabelnya ditulis kembali apa adanya — dan alasan aturan ini diperjelas lewat distributif: mengeluarkan variabel yang sama dari dua suku; dengan begitu aturan menjadi akibat, bukan mantra.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menjumlahkan dan mengurangkan suku sejenis dengan mengoperasikan koefisiennya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>menjaga variabel, mengoper koefisien; mengeluarkan faktor bersama sebagai alasan aturan; suku tanpa variabel dengan suku tanpa variabel; hasil koefisien nol menghapus suku.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>jumlah koefisien — penjumlahan bagian bilangan dari dua suku sejenis; hasil penggabungan tetap satu suku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: ax + bx = (a + b)x; prosedur: pastikan sejenis → tulis jumlah koefisien dalam kurung → buka kembali → sederhanakan konstanta hasil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: sederhanakan 7x + 2x, 9y − 4y − 7y, dan 6 + 3 − 2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya penjumlahan/pengurangan antar suku; perkalian suku dengan suku masuk cakupan Buku 05.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>berakar pada distributif Bab 5C dan koefisien Bab 11B. Sumber: OpenStax, Prealgebra 2e (2020), §7.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menyusun ulang suku dengan sifat komutatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Suku disusun ulang di dalam satu ekspresi dengan komutatif dan asosiatif penjumlahan. Tanda minus melekat pada suku sebagai penjumlahan lawannya; tidak ada perpindahan melintasi tanda sama dengan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca memindahkan suku dalam ekspresi dan menyusunnya ke dalam kelompok sejenis sebelum digabung.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>ubah pengurangan menjadi penjumlahan lawan; pindahkan satu suku beserta tandanya; dekatkan suku sejenis dan konstanta sebelum digabung.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>penyusunan ulang — komutatif dan asosiatif dalam satu ekspresi; suku bertanda — suku beserta tanda positif atau negatifnya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: a + b = b + a; a − b = a + (−b); prosedur: kelompokkan sejenis → susun dekat-dekat → gabung.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: susun 3 + 5x − 2 + x menjadi 5x + x + 3 − 2, lalu menjadi 6x + 1. Untuk x = 2, kedua bentuk bernilai 13; jelaskan kesetaraan umum dengan sifat penjumlahan, bukan satu substitusi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>hanya ekspresi; operasi pada kedua sisi persamaan dibahas pada Buku 03.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>kembali ke sifat Bab 5A dan 5B. (Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.)</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ekspresi yang tidak boleh digabungkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab membalik sisi latihan: memperlihatkan pasangan yang TIDAK sejenis dan alasan mencampurnya akan mengubah makna; deret kasus jebakan dikumpulkan agar uji identitas dipraktikkan sebagai kebiasaan, bukan formalitas.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menolak penggabungan yang salah dan menjelaskan alasan penolakannya dengan uji identitas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>3x + 3x² tidak sejenis; 4x + 4y beda variabel; 2 + 2x tidak menjadi 4x; penyebutan "tampak mirip" bukan kriteria; cara tetap menulis tanpa menggabung.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>uji identitas — pemeriksaan variabel dan pangkat sesuai Bab 15A; tidak ada simbol baru.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: jalankan uji identitas → bila gagal → tulis ulang urutkan tanpa menggabung → bila lolos → kerjakan Bab 15B.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>nilai benar/salah pada empat pernyataan penggabungan, termasuk 2x + 3x² = 5x² dan 7 + y = 7y, beserta pembetulannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>penolakannya bersyarat identitas; bila variabelnya bisa disamakan lewat aturan lain, itu pekerjaan bab/buku berbeda.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menjadi penjaga sebelum langkah lanjut pada 15F. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membaca koefisien hasil penjumlahan suku</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab melatih membaca hasil penggabungan sebagai satu suku utuh: berapa koefisiennya, variabel apa, dan apa artinya bila koefisien itu nol atau negatif; kemampuan membaca hasil ini dipakai saat hasil akhir perlu ditafsirkan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyebut koefisien dan variabel dari hasil gabungan serta menafsirkan koefisien nol dan negatif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>hasil penggabungan berupa satu suku berkoefisien gabungan; koefisien nol berarti suku hilang; koefisien negatif mengubah arah pengaruh variabel; membaca hasil dari bentuk termudah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>hasil tersederhana — bentuk tanpa suku sejenis yang tertinggal; koefisien hasil = jumlah koefisien sebelumnya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: gabung suku sejenis → tulis hasil berkoefisien tunggal → sebutkan koefisien beserta tandanya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: dari 4x − 9 + 6x − 11, sederhanakan lalu sebutkan koefisien hasil dan konstanta hasilnya; apa arti hasil 5x − 5 ketika hasilnya nol pada x tertentu (penunjuk arah ke Buku 03).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>makna "hasil nol" hanya ditandai sebagai persoalan persamaan → dirujuk ke Buku 03.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai membaca koefisien Bab 11B. Sumber: OpenStax, Prealgebra 2e (2020), §7.3.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Langkah rapi menyederhanakan ekspresi campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Seluruh teknik digabung dalam satu urutan baku: buka semua kurung lebih dulu, baru gabungkan suku sejenis; urutan ini menjadi prosedur standar yang dipakai ulang pada buku-buku berikutnya setiap kali ekspresi perlu diringkas.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyederhanakan ekspresi campuran (berkurung dan bersuku majemuk) dengan urutan langkah yang baku.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>urutan: buka kurung → kelompokkan sejenis → gabungkan → susun hasil rapi (suku turun menurut pangkat bila diinginkan); satu langkah per baris; pemeriksaan substitusi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>penyederhanaan baku — urutan dua tahap di atas; penulisan rapi: konstanta di akhir atau di awal secara konsisten.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur dua tahap: (1) buka semua kurung memakai Bab 14 → (2) gabung semua suku sejenis memakai Bab 15B → (3) cek dengan substitusi satu nilai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: sederhanakan 3(2x + 1) − 4(x − 2) dan 2(x + 3) − (5x − 1), lengkap dengan catatan tahap dan pemeriksaan akhir.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>seluruh bentuk linear dalam satu variabel; bentuk pecahan diselesaikan bila penyebutnya sudah bilangan (Bab 16).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>memakai Bab 14A–D dan Bab 15A–C sebagai alatnya. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Ekspresi dengan kurung dan suku sejenis sekaligus</h3></summary>
+
+  <p><strong>Catatan:</strong> Bab ditutup dengan latihan integratif berlapis: beberapa kurung, tanda minus, dan suku campuran dalam satu tulisan; penyelesaiannya menuntut seluruh disiplin langkah yang dibangun Bab 13–15 dan menjadi pemeriksaan kesiapan menuju substansi buku lain.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca menyelesaikan ekspresi dua lapis berkurung yang juga memuat suku sejenis tersebar, sampai bentuk paling ringkas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>beberapa kurung dibuka berurutan; suku dari hasil buka berbagai kurung digabung; konstanta tersebar digabung; langkah ditulis rapi dan hasil diperiksa substitusi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>seluruh simbol dari Bab 11–15; tidak ada istilah baru pada subbab penutup ini.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur baku Bab 15F dijalankan dua putaran bila perlu: buka → gabung → cek.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>sederhanakan 5 − 2(3 − (2x − 1)) + 4(x + 2) dan 3(x − 2) − 2(1 − x) + 7, dengan catatan langkah dan cek substitusi x = 1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>tidak ada persamaan yang diselesaikan; hasil berupa ekspresi tersederhana. Persamaan, pertidaksamaan, polinomial, dan fungsi masing-masing ada di Buku 03–06.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup Bab 15; Bab 16 menangani pecahan aljabar sebagai bentuk ekspresi lanjutan. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
+
+  </details>
 
 </details>
 
 <details>
-<summary><strong>B. Simbol sebagai jalan pintas yang disepakati bersama</strong></summary>
-
-**Catatan:** Subbab ini mengklarifikasi bahwa setiap simbol aljabar bernilai tetap artinya karena disepakati, sehingga membaca tulisan orang lain maupun menulis sendiri memakai kaidah yang sama; penekanan pada sifat kesepakatan inilah yang membuat notasi dapat diandalkan lintas buku.
-
-**Brief:**
-- **Tujuan:** Pembaca menjelaskan fungsi simbol sebagai kesepakatan dan menyebut tiga simbol yang sudah dikenalnya beserta arti baku.
-- **Poin bahasan:** kesepakatan di balik simbol (+, −, =, ≥); kesepakatan sebagai alasan notasi seragam antar penulis; membaca simbol dari kiri ke kanan sesuai urutan operasi yang disepakati nanti.
-- **Definisi & notasi:** notasi — cara menulis gagasan memakai simbol yang artinya disepakati; tanda = menyatakan kedua sisi bernilai sama.
-- **Rumus & prosedur:** prosedur membaca: kenali tanda → tentukan sisi kiri dan kanan → susun kalimat ulang dengan kata-kata sendiri.
-- **Contoh & latihan:** ubah "7 + 5 = 12" menjadi kalimat lisan, lalu tulis ulang kalimat "jumlah dua bilangan itu sama dengan sepuluh" memakai simbol.
-- **Batas & asumsi:** hanya mengenalkan makna baca simbol; aturan operasi lanjutan menjadi milik Bab 5.
-- **Keterkaitan:** melanjutkan gagasan Bab 1A; menjadi bekal membaca himpunan pada Bab 3.
+<summary><h2>Bab 16: Pecahan aljabar dan larangan penyebut nol</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini memperlakukan pecahan yang memuat variabel sebagai ekspresi sah dengan syarat ketat: penyebutnya tidak boleh nol. Dari pembacaan tanda sampai identitas penyederhanaan, seluruh materi dibatasi pada apa yang dibutuhkan untuk menulis dan merapikan — operasi polinomial penuh menjadi milik Buku 05.</p>
 
-<details>
-<summary><strong>C. Variabel sebagai wadah nilai</strong></summary>
-
-**Catatan:** Variabel diperkenalkan sebagai tempat yang boleh diisi berbagai bilangan, bukan sebagai benda yang harus ditebak; dengan begitu pembaca memahami bahwa satu ekspresi aljabar mewakili banyak perhitungan sekaligus.
-
-**Brief:**
-- **Tujuan:** Pembaca menyatakan perbedaan variabel dan bilangan tetap, lalu memakai huruf sebagai wadah nilai dengan tepat.
-- **Poin bahasan:** huruf berperan sebagai wadah yang boleh berganti isi; membedakan variabel dari bilangan yang sudah tetap; kebiasaan menulis variabel secara konsisten sepanjang satu situasi.
-- **Definisi & notasi:** variabel — huruf yang menyatakan bilangan yang dapat berganti; konstanta — bilangan yang nilainya tetap; contoh baku: x, y, a, n.
-- **Rumus & prosedur:** prosedur: tetapkan arti tiap huruf sekali → ganti huruf dengan nilai saat diminta → hitung sesuai urutan yang disepakati.
-- **Contoh & latihan:** nyatakan "bilangan apa pun" sebagai n, lalu tulis bilangan itu ditambah 7 sebagai n + 7, dan hitung untuk n = 3 serta n = −3.
-- **Batas & asumsi:** huruf boleh menggantikan bilangan apa pun yang diperbolehkan situasi; belum membahas himpunan nilai yang sah (domain formal di Buku 06).
-- **Keterkaitan:** menyiapkan bahan utama ekspresi pada Bab 11.
-- **Kesalahan umum:** menganggap satu huruf harus selalu berarti bilangan yang sama di seluruh halaman buku tanpa menyebut artinya kembali; dan mengira variabel selalu positif.
+  <details>
+  <summary><h3>A. Pecahan aljabar a/b dengan penyebut tidak nol</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Definisi pecahan aljabar dibuka dari aturan dasar pembagian: penyebut nol tidak pernah diperbolehkan, sekarang bahkan isinya memuat variabel; larangan ini ditegaskan sebagai syarat identitas, bukan sekadar peringatan tambahan.</p>
 
-<details>
-<summary><strong>D. Ekspresi sebagai kesatuan yang dibaca utuh</strong></summary>
-
-**Catatan:** Ekspresi aljabar diperkenalkan sebagai satu kesatuan yang dibaca menurut urutan simbolnya, bukan kumpulan simbol lepas; pembedaan ini penting agar pembaca tidak memutus-mutus tulisan saat menyederhanakan nanti.
-
-**Brief:**
-- **Tujuan:** Pembaca mendefinisikan ekspresi aljabar dan membacanya sebagai kesatuan beserta bagian-bagiannya.
-- **Poin bahasan:** pengertian ekspresi; bagian yang boleh berupa bilangan, variabel, atau gabungannya; contoh ekspresi sederhana dan non-ekspresi (persamaan, kalimat biasa).
-- **Definisi & notasi:** ekspresi aljabar — tulisan yang dibentuk dari bilangan, variabel, dan simbol operasi tanpa tanda pernyataan =, <, >; contoh: 3x + 5, a − b.
-- **Rumus & prosedur:** prosedur membaca: mulai dari dalam ke luar dan dari kiri ke kanan, tandai setiap tanda operasi sebelum menafsirkannya.
-- **Contoh & latihan:** kelompokkan mana yang ekspresi dan mana yang bukan dari daftar: 2x + 1, x + 2 = 5, 7, "x lebih besar 3".
-- **Batas & asumsi:** ekspresi belum diperbolehkan berisi tanda pernyataan; aturan penyusunan lanjutan mengikuti Bab 13 dan Bab 15.
-- **Keterkaitan:** mengikuti pengenalan variabel; dipakai ulang pada seluruh sisa buku.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca menyatakan syarat keberlakuan pecahan aljabar dan menuliskan pecahan aljabar dari situasi pembagian.</p>
 
-<details>
-<summary><strong>E. Membaca dan menulis ulang ekspresi ke dalam kalimat</strong></summary>
-
-**Catatan:** Subbab melatih dua arah terjemahan — dari simbol ke kalimat dan dari kalimat ke simbol — supaya pemahaman tidak terjebak pada hafalan tulisan; latihan dua arah ini menjadi pemeriksaan baku sebelum masuk ke penerjemahan situasi lengkap pada Bab 12.
-
-**Brief:**
-- **Tujuan:** Pembaca menuliskan ulang sebuah ekspresi sebagai kalimat matematika yang jelas dan sebaliknya tanpa kehilangan arti.
-- **Poin bahasan:** membaca ekspresi menjadi kalimat berurutan; menjaga urutan operasi saat menulis kalimat; memeriksa hasil terjemahan dengan membacanya kembali.
-- **Definisi & notasi:** kalimat matematika — pernyataan tertulis yang memuat istilah dan angka; penulisan ulang tidak mengubah nilai ekspresi.
-- **Rumus & prosedur:** prosedur: baca ekspresi per bagian → tulis kalimat → baca ulang → cocokkan urutan tanda dengan tulisan awal.
-- **Contoh & latihan:** tulis kalimat untuk (x − 4)/2 dan tulis simbol untuk "setengah dari selisih bilangan itu dengan empat".
-- **Batas & asumsi:** kalimat hanya menyampaikan makna ekspresi; belum diminta menyelesaikan nilai apa pun.
-- **Keterkaitan:** menjadi jembatan ke penerjemahan situasi nyata pada Bab 12.
+  <h4>Poin bahasan</h4>
+  <p>penyebut tidak boleh nol bahkan saat memuat variabel; menuliskan situasi sebagai a/b; membaca pecahan aljabar sebagai satu ekspresi utuh; menandai larangan penyebut.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>pecahan aljabar — pecahan yang pembilang dan/atau penyebutnya memuat ekspresi aljabar; syarat b ≠ 0 selalu disertakan saat penyebut bervariabel.</p>
 
-<details>
-<summary><strong>F. Peta penggunaan bahasa aljabar di seluruh seri Aljabar</strong></summary>
-
-**Catatan:** Penutup bab memetakan bahwa bahasa yang dipelajari di sini dipakai ulang utuh oleh Buku 02 sampai 06 dengan pembagian tugas yang jelas; dengan menyebut batas tiap buku, pembaca tahu ke mana ia harus mencari ketika materi berikutnya belum dikenalnya.
-
-**Brief:**
-- **Tujuan:** Pembaca menyebut perbedaan tugas Buku 01 dengan Buku 02 sampai 06 dan menempatkan materi yang baru dipelajarinya.
-- **Poin bahasan:** cakupan buku ini: notasi, sifat operasi, manipulasi ekspresi; arah ke Buku 02 (pangkat dan eksponen), 03 (persamaan), 04 (pertidaksamaan), 05 (polinomial), 06 (fungsi aljabar); penggunaan silang lintas cabang untuk geometri sekolah dan trigonometri.
-- **Definisi & notasi:** istilah buku dan rumpun — satuan seri dengan cakupan sendiri; seluruh istilah teknis memakai ejaan baku seri (misalnya bilangan rasional, bukan campuran sinonim).
-- **Rumus & prosedur:** prosedur memilih buku: baca judul → cocokkan dengan jenis persoalan → baca label Batas & asumsi pada brief terkait.
-- **Contoh & latihan:** tentukan buku tujuan untuk empat persoalan: menyederhanakan 3(x+2), menyelesaikan 3x+2=11, menentukan akar polinomial, menggambar grafik y = x² − 1.
-- **Batas & asumsi:** peta ini bersifat penunjuk arah, bukan materi buku lain; detail isi buku lain tidak dibahas di sini.
-- **Keterkaitan:** menutup Bab 1 dan membuka Bab 2 pada himpunan bilangan sebagai bahan baku seri.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tulis sebagai pembilang/penyebut → catat syarat penyebut ≠ 0 → baru kerjakan operasi.</p>
 
-</details>
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (6x)/(3x) = 2 untuk setiap x bukan 0; latihan: tulis "x dibagi 5" dan "5 dibagi (x − 3)" sebagai pecahan aljabar lengkap dengan syaratnya; mengapa (x − 3) di penyebut menuntut x ≠ 3.</p>
 
-<details>
-<summary><strong>Bab 2: Himpunan bilangan — ℕ, ℤ, ℚ, dan ℝ</strong></summary>
+  <h4>Batas Cakupan</h4>
+  <p>larangan penyebut nol dipakai sebagai syarat, belum untuk menyelesaikan pertidaksamaan domain — domain formal ada di Buku 06.</p>
 
-**Catatan:** Bab ini membangun empat himpunan bilangan yang menjadi panggung seluruh seri: bilangan cacah, bulat, rasional, dan real, beserta rantai keanggotaannya. Penekanan pada arti keanggotaan dan bukan-keanggotaan menyiapkan pembaca agar tepat saat bekerja dengan notasi himpunan pada Bab 3 dan pemetaan bilangan pada Bab 4.
+  <h4>Keterkaitan</h4>
+  <p>melanjutkan syarat q ≠ 0 dari Bab 7A. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.1.</p>
 
-<details>
-<summary><strong>A. Himpunan: kumpulan dengan keanggotaan yang jelas</strong></summary>
-
-**Catatan:** Himpunan diperkenalkan melalui syarat keanggotaan yang tegas — sebuah bilangan pasti anggota atau pasti bukan anggota — sehingga seluruh diskusi bilangan berikutnya memakai satu cara menentukan posisi yang sama.
-
-**Brief:**
-- **Tujuan:** Pembaca mendefinisikan himpunan lewat keanggotaan dan menilai keanggotaan sebuah bilangan terhadap himpunan yang diberikan.
-- **Poin bahasan:** himpunan sebagai kumpulan objek dengan syarat jelas; anggota vs bukan anggota; menulis himpunan dari syarat keanggotaan.
-- **Definisi & notasi:** himpunan — kumpulan objek yang dibedakan dengan jelas; ∈ artinya "adalah anggota", ∉ artinya "bukan anggota"; himpunan sering disusun kurung kurawal { }.
-- **Rumus & prosedur:** prosedur menilai: ambil objeknya → cocokkan dengan syarat keanggotaan → tulis hasil dengan ∈ atau ∉.
-- **Contoh & latihan:** dengan syarat "bilangan kurang dari 5", tentukan keanggotaan 4, 5, dan −2 terhadap himpunan itu.
-- **Batas & asumsi:** himpunan dibatasi pada kumpulan bilangan dulu; operasi himpunan penuh ada di Bab 3.
-- **Keterkaitan:** dasar langsung untuk empat himpunan bilangan berikutnya.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>B. Tanda pada pembilang, penyebut, dan fraksi utuh</h3></summary>
 
-<details>
-<summary><strong>B. Bilangan cacah dan bilangan bulat (ℕ dan ℤ)</strong></summary>
-
-**Catatan:** Subbab menetapkan isi ℕ dan ℤ beserta titik perdebatannya: apakah nol termasuk bilangan cacah dan mengapa bilangan negatif menyusul setelah bilangan positif; kejelasan ini mencegah salah klasifikasi saat bekerja dengan tanda.
-
-**Brief:**
-- **Tujuan:** Pembaca menyebut anggota ℕ dan ℤ secara tepat, termasuk posisi nol dan bilangan negatif.
-- **Poin bahasan:** bilangan cacah sebagai bilangan hitungan; bilangan bulat menambahkan nol dan lawan negatif; posisi nol di kedua himpunan.
-- **Definisi & notasi:** ℕ = {1, 2, 3, …} memakai konvensi seri tanpa nol; ℤ = {…, −2, −1, 0, 1, 2, …}; tanda … untuk lanjutan yang berpola.
-- **Rumus & prosedur:** prosedur klasifikasi: tanyakan apakah perlu dihitung (→ ℕ), apakah bisa negatif atau nol (→ ℤ, keluar dari ℕ).
-- **Contoh & latihan:** kelompokkan −7, 0, 3, 12 ke himpunan yang tepat, lalu tulis dua anggota ℤ yang bukan anggota ℕ.
-- **Batas & asumsi:** konvensi seri memakai ℕ tanpa nol; bila sumber lain memakai nol, anggap beda kesepakatan, bukan kesalahan hitung.
-- **Keterkaitan:** dibaca ulang sebagai bagian rantai pada Bab 2D.
-- **Kesalahan umum:** menganggap nol bilangan positif; menganggap bilangan negatif "lebih kecil nilainya" sehingga boleh dilepas tanda saat menulis urutan.
+  <p><strong>Catatan:</strong> Tiga tempat penempatan tanda negatif dibedakan dengan tegas: di pembilang, di penyebut, atau di depan garis — ketiganya menyatakan bilangan yang sama dan boleh dipindahkan di antara tempat itu; latihan memindahkan tanda mencegah salah baca pada operasi berikutnya.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>C. Bilangan rasional ℚ sebagai hasil bagi</strong></summary>
-
-**Catatan:** ℚ diperkenalkan lewat sifat dasarnya sebagai hasil bagi dua bilangan bulat dengan penyebut tidak nol, disertai contoh pecahan yang sudah biasa dipakai; fokus pada syarat penyebut menyiapkan kewaspadaan yang dipakai lagi pada Bab 16.
-
-**Brief:**
-- **Tujuan:** Pembaca menentukan apakah sebuah bilangan tergolong ℚ berdasarkan bentuk hasil baginya.
-- **Poin bahasan:** syarat penyebut tidak nol; bilangan bulat sebagai pecahan dengan penyebut 1; posisi bilangan bulat di dalam ℚ.
-- **Definisi & notasi:** ℚ = {p/q : p, q ∈ ℤ, q ≠ 0}; pembacaan "p dibagi q".
-- **Rumus & prosedur:** prosedur: tulis bilangan sebagai p/q dengan p, q bulat → periksa q ≠ 0 → simpulkan keanggotaan.
-- **Contoh & latihan:** tunjukkan 5, −3/4, dan 0,25 = 1/4 semuanya anggota ℚ, sedangkan bentuk dengan penyebut 0 tidak mendefinisikan bilangan apa pun.
-- **Batas & asumsi:** belum membahas bentuk desimal berulang atau penyederhanaan; operasi pecahan lanjut di Bab 7.
-- **Keterkaitan:** melengkapi rantai keanggotaan di Bab 2D.
+  <h4>Tujuan</h4>
+  <p>Pembaca menempatkan dan memindahkan tanda negatif pada pecahan aljabar dengan makna yang tetap.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>−(a/b) = (−a)/b = a/(−b); tanda di depan fraksi vs tanda pada salah satu sisi; menyamakan penyebut positif sebagai kebiasaan penulisan; fraksi utuh bertanda.</p>
 
-<details>
-<summary><strong>D. Bilangan real ℝ dan rantai keanggotaan</strong></summary>
-
-**Catatan:** Seluruh himpunan disatukan dalam satu rantai keanggotaan ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ beserta alasan tiap penyertaan, sehingga pembaca dapat memposisikan setiap bilangan yang dihadapinya pada tingkat yang paling sempit benarnya.
-
-**Brief:**
-- **Tujuan:** Pembaca menempatkan sebuah bilangan pada himpunan terkecil yang memuatnya serta menjelaskan alasan rantai keanggotaan.
-- **Poin bahasan:** rantai ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ; alasan tiap bilangan asli sekaligus bulat, rasional, dan real; bilangan real sebagai isi garis bilangan.
-- **Definisi & notasi:** ℝ — bilangan real, seluruh titik pada garis bilangan; ⊂ — himpunan bagian sejati; ∈ untuk anggota, ⊂ untuk himpunan.
-- **Rumus & prosedur:** prosedur penempatan: mulai dari ℕ → ℤ → ℚ → ℝ, berhenti di tingkat pertama yang mampu memuatnya.
-- **Contoh & latihan:** tempatkan −7, 0, 3/4, 0,3 berulang, √5, dan π pada rantai keanggotaannya masing-masing.
-- **Batas & asumsi:** pembuktian formal sifat irasional tidak dikerjakan di sini; daftar irasional ada di Bab 8.
-- **Keterkaitan:** dirujuk kembali pada Bab 4 saat memetankan bilangan ke garis bilangan.
-- **Kesalahan umum:** menganggap ℚ dan ℝ himpunan yang sama sehingga √2 dikira rasional; menyebut rantai secara terbalik menjadi ℝ ⊂ ℚ.
+  <h4>Definisi &amp; notasi</h4>
+  <p>fraksi utuh — pecahan yang nilainya bilangan bulat; tanda fraksi dibawa ke pembilang bila disepakati begitu.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: −(a/b) = (−a)/b = a/(−b) dengan b ≠ 0; prosedur: pindahkan tanda ke pembilang → baru bandingkan/operasikan.</p>
 
-<details>
-<summary><strong>E. Latihan diagnosis keanggotaan bilangan</strong></summary>
-
-**Catatan:** Latihan ini menguji alasan keanggotaan yang telah dipelajari, bukan mengulang definisi himpunan. Pembaca mengoreksi pernyataan dengan menyebut syarat dan konvensi ℕ yang dipakai.
-
-**Brief:**
-- **Tujuan:** Pembaca mengenali dan memperbaiki minimal tiga salah klasifikasi bilangan dengan menimbang ulang syarat keanggotaan.
-- **Poin bahasan:** diagnosis nol sebagai bilangan cacah dan bulat; −7/1 sebagai bilangan bulat dan rasional; pecahan negatif yang bukan bulat; bedakan contoh anggota dan contoh penyangkal.
-- **Definisi & notasi:** klasifikasi bertingkat — memilih himpunan terkecil yang benar; tidak ada himpunan baru diperkenalkan.
-- **Rumus & prosedur:** prosedur perbaikan: baca ulang syarat keanggotaan → uji satu per satu → tulis simpulan pada tingkat terkecil yang terbukti.
-- **Contoh & latihan:** audit tiga pernyataan: "0 bukan cacah", "−3 adalah cacah", "5/1 bukan bulat". Tulis koreksi dan syarat keanggotaannya; untuk 0 ∈ ℕ, nyatakan dahulu konvensi ℕ pada Bab 2A.
-- **Batas & asumsi:** tidak mengulang daftar definisi Bab 2A–2D; seluruh butir berupa diagnosis dengan alasan.
-- **Keterkaitan:** menutup Bab 2; Bab 3 memakai himpunan yang sama untuk bekerja dengan notasi.
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (10x)/(5x) = 2 untuk setiap x bukan 0; latihan: tulis ulang −(2x − 1)/4 menjadi dua bentuk lain, lalu bandingkan −3/7 dengan 3/(−7).</p>
 
-</details>
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>pemindahan tanda hanya di antara tiga tempat itu; tanda di dalam ekspresi pembilang tetap mengikuti aturan Bab 14.</p>
 
-<details>
-<summary><strong>Bab 3: Notasi himpunan dan simbol-simbol pembacanya</strong></summary>
+  <h4>Keterkaitan</h4>
+  <p>memakai aturan tanda Bab 6 dan Bab 14C. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.1.)</p>
 
-**Catatan:** Bab ini membekali simbol baca himpunan: cara menulis, menggabung, memotong, dan menyusun himpunan dari ketentuan tertulis. Seluruh contoh memakai himpunan bilangan agar fokus tetap pada notasi, sekaligus memperkuat Bab 2; operasi himpunan atas objek non-bilangan tidak disinggung karena tidak menjadi cakupan buku.
+  </details>
 
-<details>
-<summary><strong>A. Simbol ∈ dan cara menetapkan anggota sebuah himpunan</strong></summary>
-
-**Catatan:** Simbol ∈ dipakai ulang secara formal di sini: satu pernyataan ∈ atau ∉ selalu dibuktikan dengan menunjukkan syarat keanggotaan yang dipenuhi, sehingga kebiasaan beralasan sebelum menulis simpulan terbentuk sejak awal.
-
-**Brief:**
-- **Tujuan:** Pembaca menulis pernyataan keanggotaan yang benar beserta alasannya berdasarkan syarat himpunannya.
-- **Poin bahasan:** bentuk pernyataan a ∈ A dan a ∉ A; membuktikan keanggotaan dengan menunjukkan syarat; pernyataan keanggotaan yang salah hanya karena syarat tidak terpenuhi sepenuhnya.
-- **Definisi & notasi:** ∈ (adalah anggota), ∉ (bukan anggota); a menyatakan elemen, A menyatakan himpunan.
-- **Rumus & prosedur:** prosedur: tulis syarat A → uji elemen terhadap seluruh syarat → simpulkan ∈ atau ∉.
-- **Contoh & latihan:** buktikan keanggotaan 4 ∈ {bilangan kurang dari 5} dan −3 ∉ {bilangan prima}, masing-masing dengan satu kalimat alasan.
-- **Batas & asumsi:** syarat himpunan selalu diberikan lengkap; tidak ada penafsiran tambahan di luar tulisan.
-- **Keterkaitan:** memakai simbol yang sama dengan Bab 2A; menjadi pembuka rangkaian notasi bab ini.
+  <details>
+  <summary><h3>C. Menulis pecahan berlapis tanpa ambigu</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Pecahan dalam pecahan diperkenalkan sebagai notasi bertingkat yang pembacaannya harus eksplisit: garis miring panjang memisahkan pembilang dan penyebut utuh; subbab memastikan tulisan seperti 1/2x terbaca tanpa salah tempat sebelum manipulasi apa pun dimulai.</p>
 
-<details>
-<summary><strong>B. Dua cara menulis himpunan: daftar dan pembentukan</strong></summary>
-
-**Catatan:** Pembaca diperkenalkan pada dua cara menulis himpunan — mendaftar langsung dan membangun dari ketentuan — beserta kapan masing-masing dipakai, sehingga ia tidak kehilangan makna saat berganti bentuk tulisan.
-
-**Brief:**
-- **Tujuan:** Pembaca menulis himpunan dalam bentuk daftar maupun bentuk pembentukan dan menjelaskan pilihan bentuknya.
-- **Poin bahasan:** notasi daftar {a, b, c}; notasi pembentukan {x | syarat x}; batas pemakaian titik tiga pada daftar tak hingga; penerapan kedua bentuk pada himpunan bilangan.
-- **Definisi & notasi:** {x | P(x)} dibaca "himpunan semua x yang memenuhi P"; tanda | dipisahkan dari syarat.
-- **Rumus & prosedur:** prosedur: baca syarat → sebutkan anggota satu per satu bila jumlahnya terbatas → tulis dengan titik tiga bila berpola tak hingga.
-- **Contoh & latihan:** tulis {bilangan bulat antara −2 dan 3} sebagai daftar, lalu tulis daftar {2, 4, 6, 8} dalam bentuk pembentukan.
-- **Batas & asumsi:** himpunan yang dibentuk dibatasi himpunan bilangan; himpunan yang keanggotaannya tidak terdefinisi tegas tidak ditulis.
-- **Keterkaitan:** memakai syarat keanggotaan Bab 2.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca menulis dan membaca pecahan berlapis dengan penanda pemisah yang jelas.</p>
 
-<details>
-<summary><strong>C. Himpunan kosong dan himpunan semesta yang disepakati</strong></summary>
-
-**Catatan:** Dua kasus khusus — himpunan tanpa anggota dan himpunan acuan yang selalu ditulis melingkupi — diperkenalkan agar penyusunan himpunan lain tetap memiliki dasar perbandingan dan tidak kehilangan arti saat ternyata kosong.
-
-**Brief:**
-- **Tujuan:** Pembaca menjelaskan arti himpunan kosong dan memakai himpunan semesta dengan tepat pada situasi yang memerlukan.
-- **Poin bahasan:** himpunan kosong sebagai hasil ketika tidak ada bilangan yang memenuhi syarat; kesepakatan himpunan semesta saat bekerja dengan bilangan; membedakan ∅ dari {0}.
-- **Definisi & notasi:** ∅ — himpunan kosong, tidak berisi elemen; U atau himpunan semesta — acuan yang ditentukan per situasi.
-- **Rumus & prosedur:** prosedur: uji syarat terhadap seluruh kandidat → bila tak ada yang lolos → hasilnya ∅, bukan himpunan yang ditulis lengkap tanpa anggota.
-- **Contoh & latihan:** tulis himpunan bilangan bulat yang lebih besar dari 10 sekaligus lebih kecil dari 5, lalu jelaskan mengapa hasilnya ∅.
-- **Batas & asumsi:** himpunan semesta hanya dipakai saat operasi pelengkap dibahas; tidak ada perhitungan lain di subbab ini.
-- **Keterkaitan:** menyiapkan pelengkap pada Bab 3F.
-- **Kesalahan umum:** menganggap {0} sama dengan ∅; menganggap himpunan yang belum ditulis anggotanya pasti kosong.
+  <h4>Poin bahasan</h4>
+  <p>garis fraksi sebagai pemisah utuh; membaca 1/(2x) vs (1/2)x; kebutuhan kurung pada pembilang atau penyebut majemuk; menulis ulang pecahan berlapis menjadi perkalian kebalikan.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>pecahan berlapis — pecahan yang isinya memuat pecahan; pemisah utuh ditulis dengan garis mendatar atau garis miring berpasangan.</p>
 
-<details>
-<summary><strong>D. Himpunan bagian ⊂ dan hubungannya dengan ∈</strong></summary>
-
-**Catatan:** Simbol ⊂ dipisahkan tegas dari ∈: yang satu membandingkan dua himpunan, yang satu lagi memasukkan satu elemen ke himpunan; pemisahan ini mencegah salah baca yang paling sering muncul pada notasi himpunan.
-
-**Brief:**
-- **Tujuan:** Pembaca menulis hubungan himpunan bagian dengan benar dan membedakan pembacaan ⊂ dari ∈.
-- **Poin bahasan:** setiap anggota A juga anggota B sebagai arti A ⊂ B; hubungan ⊂ yang berantai; memeriksa himpunan bagian lewat keanggotaan elemennya.
-- **Definisi & notasi:** A ⊂ B dibaca "A himpunan bagian dari B"; ⊆ untuk bagian atau sama dengan; ∈ untuk satu elemen terhadap himpunan.
-- **Rumus & prosedur:** prosedur pemeriksaan: ambil sembarang elemen A → tunjukkan elemen itu juga anggota B → simpulkan A ⊂ B.
-- **Contoh & latihan:** periksa apakah {1, 3} ⊂ ℚ, apakah −2 ∈ {1, 3}, lalu tulis perbedaan membaca kedua pernyataan itu.
-- **Batas & asumsi:** pemeriksaan pada himpunan beranggota jelas atau berpola sederhana; pembuktian himpunan tak hingga tidak diminta.
-- **Keterkaitan:** rantai keanggotaan Bab 2D kini bisa ditulis ulang dengan ⊂.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca dari pemisah utuh → kelilingi masing-masing sisi dengan kurung bila majemuk → tulis ulang bila perlu.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (x²)/(x) = x untuk setiap x bukan 0; latihan: tulis ulang 3 ÷ (2/5) menjadi pecahan berlapis, lalu ubah menjadi perkalian; bedakan penulisan 1/2x yang rawan jadi dua tafsir dan perbaikinya.</p>
 
-<details>
-<summary><strong>E. Gabungan ∪ dan irisan ∩ di atas himpunan bilangan</strong></summary>
-
-**Catatan:** Dua operasi utama diperkenalkan beserta cara membacanya pada himpunan bilangan konkret; penekanan pada perbedaan "atau" dan "dan" di balik simbol membuat pembaca tidak tertukar saat menyusun hasilnya.
-
-**Brief:**
-- **Tujuan:** Pembaca menghitung gabungan dan irisan dua himpunan bilangan serta menuliskannya dengan notasi yang benar.
-- **Poin bahasan:** ∪ sebagai penggabungan seluruh anggota; ∪ sebagai penyatuan semua anggota; irisan hanya mengambil anggota yang dimiliki bersama; sifat hasil tetap himpunan, anggota tidak ditulis ganda.
-- **Definisi & notasi:** A ∪ B — gabungan; A ∩ B — irisan; dibaca "gabungan A dan B", "irisan A dan B".
-- **Rumus & prosedur:** prosedur: daftar anggota A → daftar anggota B → gabungkan lalu buang ganda (untuk ∪) atau ambil yang muncul di kedua daftar (untuk ∩).
-- **Contoh & latihan:** hitung A = {1, 2, 3, 4} dan B = {3, 4, 5} dalam A ∪ B dan A ∩ B, lalu ulangi dengan A = ℤ dan B = himpunan bilangan positif.
-- **Batas & asumsi:** operasi hanya dibaca pada himpunan yang sudah didefinisikan; sifat aljabar ∪ dan ∩ tidak dirumuskan.
-- **Keterkaitan:** berpasangan dengan selisih pada subbab berikutnya.
+  <h4>Batas Cakupan</h4>
+  <p>baru penulisan dan pembacaan; operasi bagi pecahan aljabar penuh mengikuti Bab 7C dengan syarat masing-masing penyebut tidak nol.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>bersandar pada kejelasan tulisan dari Bab 13C. Sumber: OpenStax, Prealgebra 2e (2020), §4.2.</p>
 
-<details>
-<summary><strong>F. Selisih A \ B dan pelengkap relatif</strong></summary>
-
-**Catatan:** Selisih diperkenalkan sebagai "sisa setelah dibuang", dan pelengkap relatif diperlakukan sebagai penerapan selisih terhadap himpunan semesta; dengan satu contoh kerja berurutan, pembaca melihat ketiganya sebagai satu keluarga operasi.
-
-**Brief:**
-- **Tujuan:** Pembaca menuliskan selisih dua himpunan dan menghitung pelengkap relatif dalam himpunan semesta yang disepakati.
-- **Poin bahasan:** elemen A yang bukan anggota B; langkah membuang elemen; pelengkap relatif sebagai kasus selisih terhadap himpunan semesta.
-- **Definisi & notasi:** A \ B — selisih A dan B; Aᶜ — pelengkap relatif A terhadap himpunan semesta.
-- **Rumus & prosedur:** prosedur: daftar anggota A → coret setiap anggota yang juga ada di B → sisanya hasil selisih.
-- **Contoh & latihan:** dengan semesta ℤ, hitung {x ∈ ℤ | x ≤ 3} \ {x ∈ ℤ | x > 0} = {x ∈ ℤ | x ≤ 0}. Untuk pelengkap ℚ relatif terhadap ℝ, tulis ℝ \ ℚ sebagai himpunan irasional. Bandingkan dengan ℤ \ ℚ = ∅; karena ℚ bukan subhimpunan ℤ, sebut yang terakhir selisih himpunan, bukan pelengkap ℚ dalam konvensi A ⊆ U.
-- **Batas & asumsi:** himpunan semesta ditentukan per soal dan disebut eksplisit; pelengkap mutlak tanpa acuan tidak dipakai.
-- **Keterkaitan:** memakai ∅ dari Bab 3C sebagai hasil selisih yang kosong.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>D. Identitas (a·k)/(b·k) dengan k ≠ 0</h3></summary>
 
-<details>
-<summary><strong>G. Latihan: menulis himpunan dari ketentuan tertulis</strong></summary>
-
-**Catatan:** Bab ditutup dengan latihan terjemahkan-membalik: dari kalimat ketentuan ke notasi himpunan dan sebaliknya, memakai seluruh simbol yang sudah diperkenalkan; hasilnya menjadi pemeriksaan apakah bahasa himpunan sudah lancar sebelum masuk ke pemetaan bilangan.
-
-**Brief:**
-- **Tujuan:** Pembaca menuliskan ulang ketentuan tertulis sebagai himpunan dan membaca kembali himpunan menjadi kalimat ketentuannya tanpa kehilangan arti.
-- **Poin bahasan:** memilih antara daftar dan pembentukan sesuai ketentuan; memakai ∈, ∉, ∪, ∩, \, ⊂ sesuai kebutuhan; memeriksa hasil dengan menguji dua atau tiga anggota.
-- **Definisi & notasi:** seluruh simbol Bab 3 dipakai ulang tanpa simbol baru.
-- **Rumus & prosedur:** prosedur: baca ketentuan → tentukan himpunan semesta → tulis notasi → uji ulang dengan beberapa anggota.
-- **Contoh & latihan:** tulis sebagai himpunan: "bilangan bulat yang habis dibagi 3 dan kurang dari 10", lalu tulis ulang {x ∈ ℤ | −1 ≤ x < 4} sebagai kalimat.
-- **Batas & asumsi:** uji dengan beberapa anggota hanya pemeriksaan bantu, bukan pembuktian; ketentuan yang ambigu ditulis ulang lebih dulu.
-- **Keterkaitan:** menutup Bab 3; Bab 4 memakai himpunan bilangan untuk dipetankan ke garis bilangan.
+  <p><strong>Catatan:</strong> Identitas penyederhanaan dari Bab 7F dibawa ke pecahan aljabar: pembatalan hanya sah antara faktor perkalian, bukan antara suku penjumlahan; contoh penyebaran dan penarikan faktor dipakai membedakan dua situasi yang sekilas serupa.</p>
 
-</details>
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>Bab 4: Garis bilangan dan urutan bilangan real</strong></summary>
+  <h4>Tujuan</h4>
+  <p>Pembaca menyederhanakan pecahan aljabar dengan membatalkan faktor identik dan menolak pembatalan yang tidak sah.</p>
 
-**Catatan:** Bab ini memetakan bilangan real ke garis tunggal dan memasang tanda urutan di atasnya, sehingga membandingkan dan menempatkan bilangan menjadi keterampilan visual sekaligus verbal. Seluruh contoh berupa penempatan dan perbandingan saja — penyelesaian pertidaksamaan tetap di Buku 04, dan jarak bernilai mutlak baru dibahas pada Bab 10.
+  <h4>Poin bahasan</h4>
+  <p>pembatalan antara faktor perkalian; pembatalan tidak sah antara suku (a + k)/(b + k) ≠ a/b; menarik faktor dari pembilang dan penyebut sebelum membatalkan; syarat k ≠ 0 atau faktor yang dibatalkan tidak nol.</p>
 
-<details>
-<summary><strong>A. Garis bilangan: memetakan tiap bilangan real</strong></summary>
-
-**Catatan:** Garis bilangan diperkenalkan sebagai representasi ℝ yang setiap titiknya mewakili tepat satu bilangan; kebiasaan menarik titik dari pecahan dan desimal mematangkan hubungan antara bentuk tulisan bilangan dengan posisinya.
-
-**Brief:**
-- **Tujuan:** Pembaca menarik titik bilangan pada garis bilangan dengan skala yang sesuai dan menjelaskan arti tiap titik.
-- **Poin bahasan:** setiap titik = satu bilangan real dan sebaliknya; memilih skala yang memadai; menarik pecahan dan desimal di antara bilangan bulat.
-- **Definisi & notasi:** garis bilangan — garis dengan arah positif, titik awal 0, dan satuan tetap; ujung kanan diberi panah penanda arah positif.
-- **Rumus & prosedur:** prosedur: tentukan rentang yang perlu ditampilkan → bagi rata sesuai satuan → tarik titik → beri label bilangan.
-- **Contoh & latihan:** tarik −2,5; 3/4; −4; dan 1,2 pada satu garis berskala satuan, lalu tuliskan dua bilangan yang posisinya di antara −1 dan 0.
-- **Batas & asumsi:** pemetaan hanya untuk bilangan yang bentuknya bisa digambar seketika; ketelitian gambar bukan pembuktian urutan.
-- **Keterkaitan:** memakai ℝ dari Bab 2D; berlanjut ke perbandingan pada Bab 4B.
+  <h4>Definisi &amp; notasi</h4>
+  <p>faktor vs suku — bagian hasil perkalian vs hasil penjumlahan; identitas berlaku hanya untuk faktor.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus: (a·k)/(b·k) = a/b, k ≠ 0; prosedur: faktorkan dua sisi → batalkan pasangan identik → sederhanakan.</p>
 
-<details>
-<summary><strong>B. Membaca urutan &lt;, &gt;, ≤, ≥</strong></summary>
-
-**Catatan:** Empat tanda urutan dibaca sebagai pernyataan yang bisa diverifikasi terhadap posisi garis bilangan, termasuk perbedaan tegas dan tidak tegas; pembiasaan membaca ulang pernyataan dengan kalimat sendiri menekan salah baca arah tanda.
-
-**Brief:**
-- **Tujuan:** Pembaca membaca dan menuliskan ulang pernyataan urutan dengan tanda yang tepat serta membandingkan dua bilangan dengan benar.
-- **Poin bahasan:** makna a < b sebagai "a di kiri b pada garis bilangan"; ≤ dan ≥ termasuk kemungkinan sama dengan; ≠ sebagai pelengkap urutan; membalik tanda hanya pada langkah tertentu — bukan saat membaca pernyataan.
-- **Definisi & notasi:** < lebih kecil, > lebih besar, ≤ lebih kecil atau sama dengan, ≥ lebih besar atau sama dengan.
-- **Rumus & prosedur:** prosedur bandingkan: tarik kedua bilangan (atau ubah ke bentuk yang mudah dibandingkan) → lihat siapa yang lebih kiri → tulis tanda yang sesuai.
-- **Contoh & latihan:** bandingkan −7 dengan −3, 5/6 dengan 0,8, dan 2,49 dengan 2,5; tulis ulang "b lebih kecil atau sama dengan −4" memakai simbol.
-- **Batas & asumsi:** membaca dan menulis pernyataan urutan diperbolehkan; manipulasi urutan dalam pertidaksamaan (misalnya mengalikan bilangan negatif) menjadi milik Buku 04.
-- **Keterkaitan:** bersandar pada urutan visual Bab 4A; dipakai saat membandingkan bentuk bilangan di Bab 4C.
-- **Kesalahan umum:** menganggap −7 lebih besar dari −3 karena 7 lebih besar dari 3; mengganti < menjadi > hanya karena kedua sisinya ditukar tanpa menimbang artinya.
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: (6x)/(3x) = 2 untuk setiap x bukan 0; latihan: sederhanakan (6x)/(9x²) bila x ≠ 0, dan nilai apakah (x + 2)/(x + 2) selalu sama dengan 1 — dengan syarat apa.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>faktorisasi memakai pemisahan faktor sederhana; faktorisasi polinomial sistematis menjadi milik Buku 05 dan Buku 38.</p>
 
-<details>
-<summary><strong>C. Membandingkan pecahan dan desimal dengan tepat</strong></summary>
-
-**Catatan:** Subbab menangani situasi paling rawan salah urut — membandingkan bilangan yang tulisannya berbeda bentuk — dengan dua cara baku: membawa ke bentuk yang sama dan menimbang selisihnya; keduanya melatih keputusan memilih cara, bukan menghafal satu resep.
-
-**Brief:**
-- **Tujuan:** Pembaca memilih dan menjalankan cara yang tepat untuk membandingkan dua pecahan atau desimal.
-- **Poin bahasan:** menyamakan bentuk (penyebut sama atau koma sejajar) sebagai cara pertama; menimbang selisih terhadap 0 sebagai cara kedua; memakai bilangan acuan sederhana untuk menyaring dulu.
-- **Definisi & notasi:** bilangan acuan — misalnya 1/2 atau 1; pecahan tetap senilai bila pembilang dan penyebut dikalikan bilangan tak nol yang sama: a/b = (ak)/(bk), b ≠ 0, k ≠ 0. Alasan umum dibahas pada Bab 16D.
-- **Rumus & prosedur:** gunakan penyebut positif; samakan penyebut dengan mengalikan pembilang dan penyebut dengan faktor tak nol yang sama, lalu bandingkan pembilang. Untuk desimal negatif, bandingkan besar nilai mutlak lalu balik urutannya.
-- **Contoh & latihan:** bandingkan 5/8 dengan 0,62; 3,14 dengan 22/7; dan −2/5 dengan −0,5.
-- **Batas & asumsi:** penyamaan pecahan memakai faktor yang sama di atas dan di bawah dengan faktor tidak nol; tidak memakai pembilang dan penyebut beda.
-- **Keterkaitan:** pengingat operasional pecahan sekolah, bukan ketergantungan pada Bab 7; pembahasan sistematis menyusul pada Bab 7 dan Bab 16D.
+  <h4>Keterkaitan</h4>
+  <p>mengangkat Bab 7F ke bentuk bervariabel. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.1.</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>D. Menempatkan kasar sebelum menghitung</strong></summary>
-
-**Catatan:** Pembaca dilatih menaruh bilangan pada rentang kasar terlebih dahulu — lebih besar atau lebih kecil dari bilangan mudah — sebagai kebiasaan pra-perhitungan; cara ini menyiapkan pemeriksaan hasil di banyak bab berikutnya tanpa memerlukan hitungan teliti.
-
-**Brief:**
-- **Tujuan:** Pembaca menempatkan sebuah bilangan pada rentang kasar yang benar sebelum menghitung nilainya.
-- **Poin bahasan:** bilangan acuan mudah (0, 1, 1/2, −1) sebagai pagar; memperkirakan letak pecahan yang belum dikenal bentuknya; mengecek apakah hasil hitung masuk akal terhadap perkiraan.
-- **Definisi & notasi:** perkiraan kasar — penempatan pada rentang, bukan nilai tepat; penanda "antara" memakai < dua sisi.
-- **Rumus & prosedur:** prosedur: pilih bilangan acuan → tentukan sisi mana bilangan berada → tulis sebagai rantai urutan.
-- **Contoh & latihan:** tentukan bahwa 17/19 berada di antara 1/2 dan 1, dan bahwa −3,5 berada di antara −4 dan −3, tanpa membaginya sampai habis.
-- **Batas & asumsi:** hasil berupa rentang kasar; ketepatan digit tidak dijanjikan.
-- **Keterkaitan:** kebiasaan ini dipakai ulang sebagai pemeriksa pada Bab 9 dan Bab 13.
+  <details>
+  <summary><h3>E. Latihan pecahan aljabar dengan syarat penyebut</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Latihan memadukan penyederhanaan faktor tunggal dan pemeliharaan syarat bentuk asal.</p>
 
-<details>
-<summary><strong>E. Latihan membaca skala dan membandingkan posisi</strong></summary>
-
-**Catatan:** Bab ditutup dengan latihan gabungan yang memakai skala bergaris — menarik, membaca, membandingkan, lalu menuliskan kembali sebagai rantai urutan — sehingga keterampilan visual dan verbal tersambung sebelum sifat operasi dibahas pada Bab 5.
-
-**Brief:**
-- **Tujuan:** Pembaca membaca posisi titik pada skala yang diberikan dan menyusun beberapa bilangan sebagai rantai urutan.
-- **Poin bahasan:** membaca skala bersatuan pecahan; menulis ulang urutan sebagai rantai a < b < c; memeriksa konsistensi rantai dengan garis bilangan.
-- **Definisi & notasi:** rantai urutan — penulisan berantai beberapa pernyataan urutan; simbol … untuk melanjutkan pola urutan.
-- **Rumus & prosedur:** prosedur: baca nilai tiap titik → urutkan dari kiri ke kanan → tulis rantai → cocokkan kembali dengan gambar.
-- **Contoh & latihan:** dari lima titik berlabel pada satu skala, tulis lima bilangan dalam urutan menaik, lalu tentukan bilangan yang letaknya tepat di tengah dua titik bertetangga.
-- **Batas & asumsi:** titik tengah ditentukan secara visual atau dengan penjumlahan dua nilai dibagi dua; sifat titik tengah tidak dibuktikan di sini.
-- **Keterkaitan:** menutup Bab 4; Bab 5 mulai membahas sifat yang berlaku atas operasi bilangan itu.
+  <p><strong>Brief:</strong></p>
 
-</details>
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca menyederhanakan pecahan dengan faktor yang tampak dan tetap mencatat larangan penyebut asal.</p>
 
-<details>
-<summary><strong>Bab 5: Sifat-sifat operasi di atas bilangan real</strong></summary>
+  <h4>Poin bahasan</h4>
+  <p>faktor bukan suku; pencoretan tidak memulihkan nilai yang dilarang; pemeriksaan substitusi yang sah.</p>
 
-**Catatan:** Bab ini memasang empat pilar — komutatif, asosiatif, distributif, dan peran unsur netral — yang menjadi alasan sah penyusunan ulang ekspresi pada seluruh sisa seri. Penekanan pada kapan sifat berlaku dan kapan tidak membuat pembaca membedakan alasan dari sekadar hafalan rumus.
+  <h4>Definisi &amp; notasi</h4>
+  <p>pecahan aljabar; syarat penyebut tidak nol.</p>
 
-<details>
-<summary><strong>A. Komutatif: urutan tak mengubah hasil</strong></summary>
-
-**Catatan:** Sifat komutatif diperkenalkan pada penjumlahan dan perkalian sebagai jaminan bahwa urutan boleh ditukar, disertai contoh uji pada beberapa pasang bilangan; penegasan bahwa sifat ini khusus dua operasi menyiapkan peringatan pada Bab 5F.
-
-**Brief:**
-- **Tujuan:** Pembaca menyatakan sifat komutatif untuk penjumlahan dan perkalian serta menggunakannya menulis ulang ekspresi.
-- **Poin bahasan:** a + b = b + a dan a·b = b·a; alasan memakai sifat: menata suku agar lebih mudah dihitung; sifat tidak berlaku otomatis untuk operasi lain.
-- **Definisi & notasi:** sifat komutatif — sifat yang tidak memperhatikan urutan kedua operan.
-- **Rumus & prosedur:** rumus: a + b = b + a; a · b = b · a untuk semua a, b ∈ ℝ.
-- **Contoh & latihan:** tulis ulang 7 + (−3) sebagai −3 + 7 dan 4·(−6) sebagai −6·4, lalu hitung keduanya untuk memastikan hasil sama.
-- **Batas & asumsi:** berlaku atas bilangan real; pengurangan dan pembagian tidak ikut dalam rumus ini.
-- **Keterkaitan:** menjadi dasar menyusun ulang suku pada Bab 15.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>catat larangan → coret faktor bersama yang tak nol → uji satu nilai yang sah.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>sederhanakan 4x/(6x²) = 2/(3x), x ≠ 0; 3(x + 1)/(6(x + 1)) = 1/2, x ≠ −1; jelaskan mengapa nilai terlarang tetap dikeluarkan.</p>
 
-<details>
-<summary><strong>B. Asosiatif: pengelompokan tak mengubah hasil</strong></summary>
-
-**Catatan:** Pengelompokan dibedakan dari pertukaran urutan. Contoh mengilustrasikan sifat, bukan membuktikan keberlakuan umum; jika urutan ikut berubah, sebutkan bahwa komutatif juga dipakai.
-
-**Brief:**
-- **Tujuan:** Pembaca menjelaskan asosiatif dan mengilustrasikan pengelompokan dengan contoh; keberlakuan umum diterima sebagai sifat penjumlahan dan perkalian pada ℝ.
-- **Poin bahasan:** (a + b) + c = a + (b + c); (a·b)·c = a·(b·c); pengelompokan berguna saat salah satu gabungan menghasilkan bilangan bulat.
-- **Definisi & notasi:** asosiatif — sifat pengelompokan; kurung menandai pengelompokan yang dihitung lebih dulu.
-- **Rumus & prosedur:** (a + b) + c = a + (b + c); (a·b)·c = a·(b·c). Bandingkan (8 + 7) + 2 dengan 8 + (7 + 2) tanpa menukar urutan.
-- **Contoh & latihan:** bandingkan (4·5)·(1/4) dengan 4·(5·1/4). Bila memakai (4·1/4)·5, jelaskan tambahan penggunaan komutatif.
-- **Batas & asumsi:** contoh bukan bukti umum (lihat Bab 5E); asosiatif tidak mengubah urutan faktor atau menjadikan pengurangan/pembagian asosiatif.
-- **Keterkaitan:** dipakai saat membuka tanda kurung berlapis pada Bab 14.
+  <h4>Batas Cakupan</h4>
+  <p>faktor sudah tampak; tanpa faktorisasi polinomial umum atau operasi antarpecahan, yang dibahas pada Buku 05.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>memakai Bab 16A–16D; bukan prosedur penyelesaian persamaan Buku 03. Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.1.</p>
 
-<details>
-<summary><strong>C. Distributif: jembatan antara perkalian dan penjumlahan</strong></summary>
-
-**Catatan:** Sifat distributif diperkenalkan sebagai penghubung dua operasi yang berbeda tingkatnya, lengkap dengan bentuknya yang memuat pengurangan; kekuatannya sebagai alat utama membuka kurung dan menggabung suku disiapkan di sini secara bertahap.
-
-**Brief:**
-- **Tujuan:** Pembaca menerapkan sifat distributif pada penjumlahan dan pengurangan, termasuk pada faktor bertanda negatif.
-- **Poin bahasan:** a(b + c) = ab + ac; distributif untuk selisih; keluaran negatif yang menyebar ke seluruh suku di dalam kurung.
-- **Definisi & notasi:** faktor — bilangan yang mengalikan seluruh ekspresi di dalam kurung; sifat distributif — aturan menyebar faktor ke tiap suku.
-- **Rumus & prosedur:** rumus: a(b + c) = ab + ac; a(b − c) = ab − ac; prosedur sebar: kalikan faktor ke setiap suku, bawa tanda suku masing-masing.
-- **Contoh & latihan:** buka 3(x + 5), −2(x − 4), dan 7(2x − 3), lalu periksa dengan memasukkan x = 1 ke kedua bentuk.
-- **Batas & asumsi:** hanya sebar faktor ke penjumlahan/pengurangan; aturan perkalian dua binomial lengkap disusun ketika polinomial dibahas di Buku 05.
-- **Keterkaitan:** dipakai langsung pada Bab 14 dan Bab 15.
-- **Kesalahan umum:** mengalikan faktor hanya ke suku pertama; menyebar tanda negatif ke suku pertama tetapi tidak ke suku berikutnya.
+  </details>
 
 </details>
 
 <details>
-<summary><strong>D. Unsur netral dan invers: peran 0 dan 1</strong></summary>
-
-**Catatan:** Peran khusus 0 dan 1 diperjelas sebagai unsur yang tidak mengubah lawannya dan lawan yang membatalkan penjumlahan; pemisahan unsur netral penjumlahan dan perkalian mencegah salah tempat yang sering muncul pada penyederhanaan.
-
-**Brief:**
-- **Tujuan:** Pembaca mengenali peran 0 sebagai unsur netral penjumlahan dan 1 sebagai unsur netral perkalian, beserta inversnya.
-- **Poin bahasan:** a + 0 = a dan a · 1 = a; a + (−a) = 0 sebagai invers penjumlahan; tidak ada invers perkalian untuk 0.
-- **Definisi & notasi:** unsur netral — elemen yang tidak mengubah elemen lain saat dioperasikan; invers — elemen yang menghasilkan unsur netral saat digabungkan.
-- **Rumus & prosedur:** rumus: a + 0 = a; a · 1 = a; a + (−a) = 0; aturan tambahan: pembagian dengan 0 tidak terdefinisi.
-- **Contoh & latihan:** sederhanakan 12 + 0 dan 5·1·(−3), lalu jelaskan mengapa −(−a) kembali ke a sebagai invers dari invers.
-- **Batas & asumsi:** hanya penjumlahan dan perkalian real yang dibahas; struktur grup penuh menjadi milik buku teori grup.
-- **Keterkaitan:** dipakai pada penyederhanaan Bab 15 dan evaluasi Bab 18.
-- **Kesalahan umum:** memperlakukan 0 sebagai bilangan yang boleh jadi penyebut; menganggap 0 dan 1 saling berfungsi sama.
+<summary><h2>Bab 17: Notasi ilmiah untuk bilangan besar dan kecil</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini mengajarkan satu cara penulisan standar untuk besaran yang sangat besar atau sangat kecil: notasi ilmiah. Seluruh latihan dibatasi pada menulis, membaca, dan membandingkan — manipulasi eksponen yang sesungguhnya baru dibuka di Buku 02 sesuai pembagian cakupan.</p>
 
-<details>
-<summary><strong>E. Menguji sifat pada contoh bilangan konkret</strong></summary>
-
-**Catatan:** Subbab melatih kebiasaan memeriksa klaim sifat dengan menguji pada beberapa bilangan termasuk bilangan negatif dan pecahan; penekanan pada "menguji menemukan pengecualian, bukan membuktikan keumuman" menumbuhkan kehati-hiatan berpikir ilmiah.
-
-**Brief:**
-- **Tujuan:** Pembaca menguji keberlakuan sebuah sifat pada kumpulan bilangan tertentu dan menyimpulkan dengan bahasa yang tepat.
-- **Poin bahasan:** menguji dengan bilangan positif, negatif, nol, dan pecahan; satu pengecualian sudah cukup untuk menjatuhkan klaim; pengujian bukan pembuktian untuk kasus umum.
-- **Definisi & notasi:** pengecualian — bilangan yang membuat sifat klaim tidak terpenuhi; klaim diuji pada himpunan yang disebut eksplisit.
-- **Rumus & prosedur:** prosedur: pilih tiga kasus berbeda sifat → hitung dua sisi klaim → cocokkan → simpulkan status klaim pada himpunan uji.
-- **Contoh & latihan:** uji klaim "a + b selalu lebih besar dari a" pada pasang bilangan (2, 3), (2, −5), dan (2, 0), lalu tentukan apakah klaim bertahan.
-- **Batas & asumsi:** hasil pengujian hanya berlaku pada himpunan uji; kesimpulan umum butuh alasan lain yang tidak dikerjakan di sini.
-- **Keterkaitan:** bekal berpikir kritis untuk subbab batas sifat berikutnya.
+  <details>
+  <summary><h3>A. Notasi ilmiah a × 10ⁿ dan cara membacanya</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Bentuk a × 10ⁿ diperkenalkan sebagai kesepakatan penulisan: satu bilangan di antara 1 dan 10 dikalikan pangkat sepuluh yang sesuai; cara membaca eksponennya — berapa digit pergeseran — dilatih tanpa menjalankan aturan pangkat.</p>
 
-<details>
-<summary><strong>F. Batas sifat: di mana sifat tidak berlaku</strong></summary>
-
-**Catatan:** Bab ditutup dengan memetakan batas empat sifat: pengurangan tidak komutatif, pembagian tidak komutatif maupun asosiatif, dan penyebaran tidak berlaku untuk operasi di dalam pangkat yang belum dipelajari; dengan mengetahui batas ini, pembaca berhenti memakai sifat secara buta.
-
-**Brief:**
-- **Tujuan:** Pembaca memberi contoh pengecualian tiap sifat dan menjelaskan mengapa penerapannya harus dibatasi.
-- **Poin bahasan:** 5 − 3 ≠ 3 − 5; 12 : 4 ≠ 4 : 12 dan penguatan dengan tiga bilangan; alasan distributif hanya menjembatani penjumlahan, bukan operasi lain di dalamnya.
-- **Definisi & notasi:** operasi tidak komutatif — operasi yang hasilnya bergantung urutan; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur: ambil klaim sifat → pilih dua bilangan sederhana → hitung dua arah → bandingkan → simpulkan batasnya.
-- **Contoh & latihan:** tunjukkan (8 − 3) − 2 ≠ 8 − (3 − 2) untuk menolak asosiatifitas pengurangan, dan tulis satu contoh sendiri untuk pembagian.
-- **Batas & asumsi:** batas yang ditulis menyangkut operasi bilangan ini saja; sifat lanjutan atas struktur abstrak menjadi milik buku teori.
-- **Keterkaitan:** menutup Bab 5; Bab 6 mulai menangani operasi bertanda secara menyeluruh.
+  <p><strong>Brief:</strong></p>
 
-</details>
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca membaca dan menulis notasi ilmiah dengan faktor a yang sah dan eksponen yang tepat.</p>
 
-<details>
-<summary><strong>Bab 6: Bilangan bulat dan operasi bertanda</strong></summary>
+  <h4>Poin bahasan</h4>
+  <p>syarat 1 ≤ |a| kurang dari 10; makna eksponen positif (pergeseran koma ke kiri) dan negatif (ke kanan); membaca "dikali sepuluh pangkat n".</p>
 
-**Catatan:** Bab ini menangani bilangan bulat beserta dua operasi utamanya dengan penekanan pada tanda sebagai data yang harus dibawa sejak awal. Melalui penjumlahan bertanda dan pengurangan yang diubah menjadi penjumlahan lawan, pembaca memperoleh satu prosedur tunggal yang menggantikan banyak kebuncahan aturan terpisah.
+  <h4>Definisi &amp; notasi</h4>
+  <p>notasi ilmiah — bentuk a × 10ⁿ dengan 1 ≤ |a| kurang dari 10 dan n bilangan bulat; × boleh ditulis · atau disingkat.</p>
 
-<details>
-<summary><strong>A. Bilangan bulat: tanda sebagai bagian data</strong></summary>
-
-**Catatan:** Subbab memposisikan tanda + atau − sebagai bagian yang melekat pada bilangan, bukan instruksi operasi yang mengambang; pemisahan ini menjadi dasar membaca ekspresi bertanda panjang tanpa salah tafsir di kemudian hari.
-
-**Brief:**
-- **Tujuan:** Pembaca membedakan tanda bilangan dari tanda operasi dalam satu tulisan dan membacanya dengan benar.
-- **Poin bahasan:** bilangan bulat terdiri atas bilangan negatif, nol, dan positif; menulis bilangan negatif: tanda − melekat pada bilangannya; +3 dan 3 dua tulisan untuk bilangan yang sama.
-- **Definisi & notasi:** tanda bilangan — bagian dari identitas bilangan; −7 dan −(7) sama nilainya; tanda + di depan bilangan positif boleh ditulis, biasanya dihilangkan.
-- **Rumus & prosedur:** prosedur membaca: cari tanda yang menempel paling dekat dengan bilangan/variabel → putuskan mana tanda bilangan → baru tentukan operasinya.
-- **Contoh & latihan:** sebutkan bagian mana yang tanda bilangan dan mana tanda operasi pada −5 − 3, −5 + 3, dan 5 − (−3).
-- **Batas & asumsi:** baru membaca tulisan; penghitungannya di dua subbab berikutnya.
-- **Keterkaitan:** memakai ℤ dari Bab 2B dan tanda urutan dari Bab 4B.
-- **Kesalahan umum:** membaca −5 − 3 sebagai "lima minus tiga" tanpa menghitung jarak di sisi negatif garis bilangan.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>rumus bentuk: a × 10ⁿ; prosedur baca: ambil digit pertama sebagai a → hitung pergeseran koma → tulis sebagai eksponen.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3 × 10³ = 3.000 dan 4 × 10⁻² = 0,04; latihan: tulis 45 000 dan 0,0032 dalam notasi ilmiah, lalu baca ulang 6,02 × 10²³ menjadi bentuk biasa secara verbal.</p>
 
-<details>
-<summary><strong>B. Penjumlahan bertanda pada garis bilangan</strong></summary>
-
-**Catatan:** Penjumlahan dua bilangan bulat dikerjakan dengan satu aturan visual — berjalan sesuai tanda kedua penjumlah — sehingga kasus positif-negatif, negatif-positif, dan negatif-negatif tidak memerlukan tiga hafalan terpisah.
-
-**Brief:**
-- **Tujuan:** Pembaca menambah dua bilangan bulat bertanda campuran dengan hasil yang benar beserta penjelasan langkahnya.
-- **Poin bahasan:** penjumlahan sebagai langkah pada garis bilangan; dua tanda sama: jumlah mutlak bertanda sama; tanda beda: selisih mutlak bertanda bilangan yang mutlaknya lebih besar; posisi nol.
-- **Definisi & notasi:** mutlak bilangan dipakai sebagai panjang langkah; hasil bertanda disesuaikan dengan arah akhir.
-- **Rumus & prosedur:** rumus ringkas: (+) + (+) = +; (−) + (−) = − dengan nilai dijumlahkan; (+) + (−) atau (−) + (+): bandingkan mutlaknya, hasil mengikuti yang lebih besar.
-- **Contoh & latihan:** hitung −8 + 5, 7 + (−12), −9 + (−4), dan −6 + 0, masing-masing dengan satu kalimat langkah.
-- **Batas & asumsi:** hanya dua bilangan sekaligus; penjumlahan tiga atau lebih disusun bertahap memakai sifat asosiatif.
-- **Keterkaitan:** menjadi bekal membuka kurung bertanda pada Bab 14.
+  <h4>Batas Cakupan</h4>
+  <p>pembacaan dan penulisan saja; perhitungan perkalian/pembagian notasi ilmiah dirujuk ke Buku 02.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>memakai eksponen sebagai notasi dari Bab 11D. (Sumber: OpenStax, Elementary Algebra 2e (2020), §6.7.)</p>
 
-<details>
-<summary><strong>C. Pengurangan sebagai penjumlahan lawan bilangan</strong></summary>
-
-**Catatan:** Pengurangan didefinisikan ulang menjadi penjumlahan lawan, lalu seluruh kasus dikerjakan dengan prosedur yang sudah ada; definisi ini sekaligus menjelaskan mengapa dua tanda berdempetan boleh disusun ulang dengan aman.
-
-**Brief:**
-- **Tujuan:** Pembaca menyelesaikan pengurangan bilangan bulat dengan mengubahnya menjadi penjumlahan lawan.
-- **Poin bahasan:** a − b = a + (−b); pengurangan bilangan negatif; menemukan lawan sebuah bilangan; pengurangan nol dan pengurangan dari nol.
-- **Definisi & notasi:** lawan bilangan — bilangan yang penjumlahannya menghasilkan nol; −(−a) = a.
-- **Rumus & prosedur:** rumus: a − b = a + (−b); prosedur: tulis ulang sebagai penjumlahan → jalankan aturan Bab 6B.
-- **Contoh & latihan:** hitung 4 − 9, −3 − (−7), 0 − (−5), dan −6 − 6, lalu cek hasil tiap butir dengan menambahkan lawannya kembali.
-- **Batas & asumsi:** definisi berlaku atas bilangan bulat dan real; pengurangan dalam konteks selisih jarak dibahas pada Bab 10.
-- **Keterkaitan:** memakai persis aturan penjumlahan Bab 6B.
-- **Kesalahan umum:** menerapkan dua tanda sebagai tanda hasil tunggal tanpa menimbang mutlaknya — misalnya menulis −3 − (−7) = −10.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>B. Menulis ulang: bentuk standar ↔ notasi ilmiah</h3></summary>
 
-<details>
-<summary><strong>D. Ekspresi bertanda dan urutan operasinya</strong></summary>
-
-**Catatan:** Bab menyatukan tanda dengan urutan operasi: ekspresi campuran seperti −3 + 8 − 5 dinilai dari kiri ke kanan sambil menjaga tanda tiap suku, membentuk kebiasaan langkah tertulis yang rapi sebelum ekspresi bertambah panjang pada bab-bab berikutnya.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi ekspresi bertanda yang memuat dua atau tiga langkah secara berurutan dan benar.
-- **Poin bahasan:** urutan kiri ke kanan untuk penjumlahan dan pengurangan sejajar; menjaga tanda tiap suku selama bekerja; menulis ulang pengurangan beruntun sebagai penjumlahan lawan.
-- **Definisi & notasi:** suku — bagian ekspresi yang dipisahkan tanda + atau − di depannya; tanda di depan suku ikut saat suku dipindah.
-- **Rumus & prosedur:** prosedur: tulis ulang pengurangan → kerjakan dari kiri satu langkah demi satu langkah → catat hasil tiap langkah.
-- **Contoh & latihan:** hitung −3 + 8 − 5 + 2 dan 6 − 10 + 4 − (−2), lengkap dengan catatan langkah.
-- **Batas & asumsi:** ekspresi hanya memuat penjumlahan dan pengurangan; perkalian masuk ketika distributif dibahas ulang di Bab 14.
-- **Keterkaitan:** bekal langsung untuk membuka tanda kurung pada Bab 14.
+  <p><strong>Catatan:</strong> Dua arah konversi dilatih berulang sampai menjadi kebiasaan: memperpendek bilangan besar dan memanjangkan bilangan kecil, lengkap dengan pemeriksaan bahwa nilai awal dan akhir sebenarnya tetap sama.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>E. Kesalahan tanda yang paling sering muncul</strong></summary>
-
-**Catatan:** Bab ditutup dengan mengumpulkan empat kesalahan tanda paling produktif — salah baca tanda di depan suku, salah menangani dua tanda berturut, salah pindah suku, dan salah membaca tanda bilangan dalam kalimat — beserta cara memeriksanya dengan substitusi angka sederhana.
-
-**Brief:**
-- **Tujuan:** Pembaca mengenali empat kesalahan tanda umum, menjelaskan sebabnya, dan memeriksa ulang hasil dengan substitusi.
-- **Poin bahasan:** salah baca − a − b; −(a − b) yang salah dibuka menjadi −a − b; memindahkan suku tanpa mengganti tandanya; membaca "kurang tujuh" sebagai −7 tetapi melupakannya saat di dalam ekspresi.
-- **Definisi & notasi:** tidak ada simbol baru; pengecekan memakai substitusi nilai sembarang ke dua bentuk tulisan.
-- **Rumus & prosedur:** prosedur pemeriksaan: ganti variabel (bila ada) dengan angka mudah → hitung dua bentuk → bila beda, salah satu pembukaan kurung bermasalah.
-- **Contoh & latihan:** uji pembukaan 5 − (2 − x) dengan x = 3 pada kedua bentuk: 5 − (2 − x) dan 5 − 2 + x.
-- **Batas & asumsi:** pemeriksaan dengan satu nilai menemukan kecocokan, bukan membuktikan identitas; pembuktian identitas ada pada bab penyederhanaan.
-- **Keterkaitan:** dirujuk kembali saat membuka kurung berlapis pada Bab 14.
+  <h4>Tujuan</h4>
+  <p>Pembaca mengonversi bilangan antara bentuk standar dan notasi ilmiah pada dua arah dengan hasil benar.</p>
 
-</details>
-</details>
+  <h4>Poin bahasan</h4>
+  <p>memindahkan koma dan menyesuaikan tanda eksponen; bilangan negatif tetap memakai tanda di depan a; memeriksa konversi dengan membandingkan urutan besaran.</p>
 
-<details>
-<summary><strong>Bab 7: Bilangan rasional — operasi pecahan dan bentuk desimalnya</strong></summary>
+  <h4>Definisi &amp; notasi</h4>
+  <p>bentuk standar — penulisan biasa tanpa pangkat; konversi dua arah memakai aturan yang sama terbalik.</p>
 
-**Catatan:** Bab ini mengolah ℚ secara operasional: empat operasi pecahan, sifat yang menopangnya, sampai hubungan pecahan dengan desimalnya. Pembagian besar kecil dikerjakan melalui alasan sifat pecahan, bukan sekadar "balik lalu kali", sehingga pemahaman bertahan ketika bentuk pecahan bertambah rumit.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur maju: pindahkan koma → hitung langkah → tulis a × 10ⁿ; prosedur mundur: baca eksponen → pindahkan koma sejauh itu.</p>
 
-<details>
-<summary><strong>A. Bilangan rasional sebagai hasil bagi p/q (q ≠ 0)</strong></summary>
-
-**Catatan:** Definisi ℚ diulang secara operasional: setiap bilangan rasional bisa ditulis p/q dan setiap p/q (q ≠ 0) adalah bilangan rasional, lengkap dengan representasi bilangan bulat; ulangan ini menyiapkan alasan keempat operasi berikutnya.
-
-**Brief:**
-- **Tujuan:** Pembaca menuliskan ulang sebuah bilangan rasional dalam bentuk p/q dan menyatakan operasi apa yang sah di atasnya.
-- **Poin bahasan:** dua arah definisi: setiap rasional punya bentuk hasil bagi, dan setiap hasil bagi dengan penyebut tidak nol adalah rasional; bilangan bulat sebagai pecahan penyebut 1; larangan q = 0.
-- **Definisi & notasi:** p/q dengan p, q ∈ ℤ dan q ≠ 0; pembilang = p, penyebut = q.
-- **Rumus & prosedur:** prosedur tulis ulang: ekspresikan bilangan sebagai pembilang/penyebut bulat → sederhanakan bila ada faktor bersama → pastikan penyebut positif bila disepakati begitu.
-- **Contoh & latihan:** tulis −6 sebagai pecahan berpenyebut 4, dan 2,75 sebagai pecahan senilai p/q.
-- **Batas & asumsi:** penyederhanaan memakai identitas (a·k)/(b·k) dengan k ≠ 0 (Bab 16D), bukan algoritma faktorisasi khusus.
-- **Keterkaitan:** melanjutkan ℚ dari Bab 2C menuju operasinya.
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 5 × 10⁴ = 50.000 dan 7 × 10⁻¹ = 0,7; latihan: konversi 780 000 → notasi ilmiah, dan 4,5 × 10⁻⁴ → bentuk standar; cek dengan membandingkan dengan bilangan sekitarnya.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>pembulatan digit tidak dilakukan di sini; penulisan digit dibiarkan lengkap sesuai sumber angkanya.</p>
 
-<details>
-<summary><strong>B. Penjumlahan dan pengurangan pecahan</strong></summary>
-
-**Catatan:** Penjumlahan pecahan dibangun dari kebutuhan menyamakan satuan: penyebut sama langsung dijumlahkan pembilangnya, penyebut beda disamakan lebih dulu; pendekatan satuan ini menjelaskan alih-alih menghafal cara menyamakan penyebut.
-
-**Brief:**
-- **Tujuan:** Pembaca menjumlah dan mengurangkan dua pecahan dengan penyebut sama maupun berbeda.
-- **Poin bahasan:** penyebut sama: jumlahkan pembilangnya; penyebut beda: samakan penyebutnya lebih dulu; hasil selalu disederhanakan; pecahan bertanda negatif.
-- **Definisi & notasi:** pecahan senilai — pecahan dengan nilai sama; penyamaan penyebut memakai pengalikan pembilang dan penyebut dengan bilangan yang sama tidak nol.
-- **Rumus & prosedur:** rumus: a/c + b/c = (a + b)/c; a/c + b/d = (ad + bc)/(cd) untuk c, d ≠ 0.
-- **Contoh & latihan:** hitung 3/8 + 1/8, 2/3 − 3/5, dan −1/4 + 5/6.
-- **Batas & asumsi:** cara menyamakan memakai faktor bersama yang sederhana; mencari penyebut persekutuan terkecil secara sistematis menjadi wilayah Aritmatika.
-- **Keterkaitan:** memakai komutatif dan asosiatif Bab 5 untuk menyusun ulang pembilangnya.
-- **Kesalahan umum:** menjumlahkan pembilang dan penyebut sekaligus (2/3 + 1/3 ≠ 3/6); mengubah penyebut tanpa mengubah pembilang dengan faktor yang sama.
+  <h4>Keterkaitan</h4>
+  <p>menindaklanjuti aturan pembacaan Bab 17A. Sumber: OpenStax, Prealgebra 2e (2020), §10.5.</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>C. Perkalian dan pembagian pecahan</strong></summary>
-
-**Catatan:** Perkalian diperkenalkan sebagai perkalian pembilang dengan pembilang; pembagian didefinisikan melalui perkalian dengan kebalikan, lengkap dengan alasan mengapa kebalikan itu ada — sehingga "balik lalu kali" menjadi akibat, bukan aturan yang dihafal.
-
-**Brief:**
-- **Tujuan:** Pembaca mengalikan dan membagi dua pecahan beserta pecahan bertanda negatif dengan langkah yang benar.
-- **Poin bahasan:** pembilang × pembilang dan penyebut × penyebut; kebalikan sebuah pecahan a/b adalah b/a dengan a ≠ 0; pembagian menjadi perkalian kebalikan; penyederhanaan sebelum menghitung.
-- **Definisi & notasi:** kebalikan — bilangan yang perkaliannya dengan asal menghasilkan 1; kebalikan a/b (a ≠ 0) adalah b/a.
-- **Rumus & prosedur:** rumus: (a/b)·(c/d) = ac/bd; a/b ÷ c/d = a/b · d/c dengan c ≠ 0, d ≠ 0.
-- **Contoh & latihan:** hitung 2/3 · 9/4, 3/5 ÷ 2/7, dan (−4/9) ÷ (−2/3), menyederhanakan sebelum menghitung.
-- **Batas & asumsi:** penyebut dan pembilang pembagi tidak boleh nol; pecahan aljabar dengan variabel baru dibahas pada Bab 16.
-- **Keterkaitan:** melengkapi empat operasi bersama subbab B.
+  <details>
+  <summary><h3>C. Membandingkan dua besaran dari eksponennya</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Notasi ilmiah ternyata memudahkan perbandingan: eksponen lebih dulu sudah menentukan urutan besaran, baru faktor a di depan yang memutuskan kasus dekat; strategi dua tahap ini menghemat penulisan panjang saat membandingkan angka astronomis.</p>
 
-<details>
-<summary><strong>D. Sifat distributif di atas operasi pecahan</strong></summary>
-
-**Catatan:** Sifat distributif diuji ulang di atas pecahan sebagai contoh sifat yang berlaku umum, sekaligus melatih dua arah kerja: menyebarkan faktor dan mengeluarkan faktor bersama, yang keduanya dipakai lagi pada penyederhanaan ekspresi.
-
-**Brief:**
-- **Tujuan:** Pembaca menerapkan distributif pada pecahan dan mengeluarkan faktor bersama dari dua suku pecahan.
-- **Poin bahasan:** (a/b)(c + d) disebarkan ke tiap suku; arah sebaliknya: ca + cb = c(a + b) dengan c berupa pecahan; faktor bersama dapat dikeluarkan untuk mempersingkat.
-- **Definisi & notasi:** faktor bersama — bilangan atau pecahan yang membagi habis kedua suku; tidak ada simbol baru.
-- **Rumus & prosedur:** rumus: (a/b)·(c + d) = ac/b + ad/b; ca + cb = c(a + b).
-- **Contoh & latihan:** sebar 3/4 · (2/3 + 4/5), lalu keluarkan faktor 2/7 dari 6/35 + 4/7.
-- **Batas & asumsi:** hanya penjumlahan dan pengurangan di dalam kurung; aturan bentuk lain menjadi milik Buku 05.
-- **Keterkaitan:** langsung bersandar pada Bab 5C.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca membandingkan dua bilangan dalam notasi ilmiah dengan urutan langkah yang efisien.</p>
 
-<details>
-<summary><strong>E. Bentuk desimal: sempurna dan berulang</strong></summary>
-
-**Catatan:** Hubungan pecahan-desimal diperjelas: pembagian selalu menghasilkan desimal yang berakhir atau berulang, dan keduanya tetap bilangan rasional; subbab menutup salah tafsir klasik bahwa hanya desimal pendek yang rasional.
-
-**Brief:**
-- **Tujuan:** Pembaca menuliskan pecahan sebagai desimal (dan sebaliknya bila berulang) serta mengklasifikasikan hasilnya.
-- **Poin bahasan:** pembagian sebagai sumber desimal; desimal berakhir = pecahan berpenyebut faktor 2 dan 5; desimal berulang = pecahan rasional; menulis ulang desimal berulang dengan cara pendek.
-- **Definisi & notasi:** desimal sempurna — berhenti setelah digit tertentu; desimal berulang — pola digit berulang tanpa henti, ditulis dengan titik di atas digit awal pola.
-- **Rumus & prosedur:** prosedur menulis desimal berulang: kenali pola → pisahkan bagian tidak berulang → susun pecahan senilainya.
-- **Contoh & latihan:** ubah 3/8 menjadi desimal, tulis 0,777… sebagai pecahan, dan tunjukkan 1/6 = 0,1666… berulang.
-- **Batas & asumsi:** pembuktian menyeluruh tentang sifat berulang berada di luar cakupan; cukup bekerja pada contoh yang diberikan.
-- **Keterkaitan:** memperkuat keanggotaan ℚ dari Bab 2C dan perbandingan bentuk dari Bab 4C.
-- **Kesalahan umum:** menganggap desimal berulang bukan bilangan; menganggap 0,999… ≠ 1 tanpa menimbang bahwa selisihnya harus lebih kecil dari 1/n untuk semua n.
+  <h4>Poin bahasan</h4>
+  <p>eksponen berbeda: yang eksponennya lebih besar lebih besar (untuk a positif); eksponen sama: bandingkan faktor a; bilangan negatif memakai aturan urutan Bab 4B.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>pembanding dua tahap — banding eksponen dulu, faktor kemudian; tidak ada simbol baru.</p>
 
-<details>
-<summary><strong>F. Menyederhanakan pecahan dengan identitas (a·k)/(b·k)</strong></summary>
-
-**Catatan:** Bab ditutup dengan identitas yang menyatukan seluruh penyederhanaan: mengalihkan pembilang dan penyebut dengan bilangan tidak nol yang sama tidak mengubah nilai; kehati-hatian pada k ≠ 0 dan pada pembatalan yang tidak sah menjadi penutup penting sebelum pecahan aljabar muncul di Bab 16.
-
-**Brief:**
-- **Tujuan:** Pembaca menyederhanakan pecahan dan menjelaskan identitas yang mendasarinya beserta syarat k tidak nol.
-- **Poin bahasan:** a·k/(b·k) = a/b untuk k ≠ 0; membatalkan faktor yang sama di pembilang dan penyebut; pembatalan yang melibatkan penjumlahan tidak sah.
-- **Definisi & notasi:** pecahan paling sederhana — pembilang dan penyebutnya tidak lagi punya faktor bersama selain 1 dan −1; bilangan bulat boleh ditulis berpenyebut 1.
-- **Rumus & prosedur:** rumus: a·k / (b·k) = a/b, k ≠ 0; prosedur: faktorkan dua sisi → batalkan pasangan faktor identik → tulis sisa.
-- **Contoh & latihan:** sederhanakan 12/18, −21/49, dan 45/60; tentukan apakah 5/(5 + x) boleh disederhanakan menjadi 1/(1 + x).
-- **Batas & asumsi:** pembatalan hanya antara faktor perkalian, bukan antara suku penjumlahan; faktorisasi terperinci memakai pembagian bersisa menjadi wilayah Aritmatika.
-- **Keterkaitan:** dipakai lagi pada pecahan aljabar Bab 16D dan pada penyederhanaan ekspresi umum.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: pastikan bentuk ilmiah → banding n → bila sama, banding a → bila perlu, konversi ke bentuk standar untuk memastikan.</p>
 
-</details>
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 2,5 × 10² = 250 dan 6 × 10⁻³ = 0,006; latihan: bandingkan 3,2 × 10⁵ dengan 7,1 × 10⁴; bandingkan 4,8 × 10⁻³ dengan 2,5 × 10⁻⁴.</p>
 
-<details>
-<summary><strong>Bab 8: Bilangan irasional — mengenal, menempatkan, membandingkan</strong></summary>
+  <h4>Batas Cakupan</h4>
+  <p>pembanding hanya pada besaran dengan faktor a bertanda sama; kasus campuran tanda mengikuti aturan urutan biasa.</p>
 
-**Catatan:** Bab ini melengkapi peta bilangan dengan anggota ℝ yang tidak bisa ditulis sebagai hasil bagi: bilangan irasional. Fokusnya praktis — mengenali cirinya, menuliskan desimalnya, dan menempatkannya di antara bilangan rasional — karena pembuktian keirasionalan yang menyeluruh menjadi milik rumpun Teori Bilangan.
+  <h4>Keterkaitan</h4>
+  <p>memakai keterampilan Bab 4C dan Bab 17A. Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.2.</p>
 
-<details>
-<summary><strong>A. Ciri bilangan irasional dan contoh utamanya</strong></summary>
-
-**Catatan:** Subbab mengumpulkan contoh irasional yang lazim dipakai — akar bilangan yang bukan kuadrat sempurna dan bilangan π — beserta cirinya sebagai bilangan yang tidak dapat ditulis p/q; penekanan pada pengenalan lewat ciri, bukan hafalan daftar.
-
-**Brief:**
-- **Tujuan:** Pembaca menyebut ciri bilangan irasional dan mengenali minimal tiga contoh utamanya dalam berbagai bentuk tulisan.
-- **Poin bahasan:** irasional = bilangan real yang bukan anggota ℚ; untuk n bilangan bulat positif bukan kuadrat sempurna, √n irasional; √2, √5, dan π sebagai contoh dengan hasil keirasionalan yang diterima di sini; perbedaan bentuk eksak dan pendekatan desimal.
-- **Definisi & notasi:** kuadrat sempurna — kuadrat bilangan bulat, termasuk 0; irasional — bilangan real yang tidak dapat ditulis p/q dengan p, q bulat dan q ≠ 0; √ berarti akar kuadrat nonnegatif.
-- **Rumus & prosedur:** bila tersedia representasi p/q dengan p, q bulat dan q ≠ 0, simpulkan rasional; simpulkan irasional hanya dari teorema yang dinyatakan atau bukti yang sah. Kegagalan menemukan p/q bukan bukti; kasus tanpa dasar yang cukup ditulis belum diputuskan di sini.
-- **Contoh & latihan:** kelompokkan √9, √5, √2, π, dan −2/7; nyatakan dasar tiap keputusan. Jelaskan mengapa beberapa digit desimal atau kegagalan mencari p/q tidak cukup untuk menyimpulkan irasional.
-- **Batas & asumsi:** pengenalan tanpa pembuktian formal; keirasionalan √2, √5, dan π diterima sebagai hasil yang sudah dibuktikan, dengan pembuktian dirujuk ke Teori Bilangan. Tidak ada kesimpulan irasional hanya dari kegagalan mencari p/q.
-- **Keterkaitan:** melengkapi rantai keanggotaan Bab 2D.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>D. Kesalahan eksponen negatif dan tanda kurung</h3></summary>
 
-<details>
-<summary><strong>B. Desimal tak hingga yang tidak berulang</strong></summary>
-
-**Catatan:** Hubungan bilangan rasional dengan desimal berulang dari Bab 7E dibalik: bilangan dengan desimal tak hingga yang tidak berulang justru tidak pernah rasional; pernyataan dua arah ini menutup kebingungan paling umum soal "desimal panjang".
-
-**Brief:**
-- **Tujuan:** Pembaca membedakan desimal berulang dari desimal tak berulang dan menyimpulkan sifat rasional-irasionalnya dengan benar.
-- **Poin bahasan:** rasional ⇔ desimal berakhir atau berulang; desimal tak hingga tak berulang = irasional; menulis potongan pola yang tidak pernah menjadi siklus.
-- **Definisi & notasi:** pola tak berulang — susunan digit yang tidak pernah membentuk siklus tetap; titik di atas hanya dipakai untuk digit berulang.
-- **Rumus & prosedur:** prosedur: periksa apakah pola siklus ada → bila ada, rasional; bila pola berubah tanpa siklus, tidak rasional.
-- **Contoh & latihan:** tentukan sifat 0,333…, 0,123123123…, dan 0,101001000100001… beserta alasannya.
-- **Batas & asumsi:** penilaian pola didasarkan pada bentuk yang ditulis/diberikan; bukti kelanjutan desimal pembagian tidak dikerjakan.
-- **Keterkaitan:** memakai hasil Bab 7E sebagai lawan bicaranya.
-- **Kesalahan umum:** menganggap "terlalu panjang untuk dihitung" berarti pasti irasional — 1/3 ditulis 0,333… panjang tetapi tetap rasional.
+  <p><strong>Catatan:</strong> Subbab mengumpulkan kekeliruan khas notasi ilmiah: tanda minus pada eksponen yang tertukar dengan tanda bilangan, dan −4 × 10ⁿ yang salah dibaca sebagai eksponen negatif seluruhnya; keduanya dilatih diperbaiki dengan membaca ulang struktur tulisan.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>C. Menempatkan irasional di antara dua rasional</strong></summary>
-
-**Catatan:** Pembaca melatih menaruh bilangan irasional pada posisi yang pasti benar — di antara dua rasional yang mudah ditulis — memakai perbandingan bentuk dan estimasi akar; keterampilan ini dipakai saat menggambar titik irasional di garis bilangan.
-
-**Brief:**
-- **Tujuan:** Pembaca menentukan dua bilangan rasional yang mengapit sebuah irasional dan menyusunnya dalam urutan.
-- **Poin bahasan:** akar antara dua bilangan bulat berturut-turut; mempersempit apitan dengan desimal pendek; menyusun irasional dan rasional dalam satu rantai urutan.
-- **Definisi & notasi:** apit — pasangan rasional yang lebih kecil dan lebih besar dari bilangan yang bersangkutan; rantai urutan memakai < dari Bab 4B.
-- **Rumus & prosedur:** prosedur: kuadratkan bilangan bulat di sekitar akar → tentukan dua bilangan yang mengapit → tulis rantai apitnya.
-- **Contoh & latihan:** apit √70 di antara dua bilangan bulat, lalu persempit ke dua desimal; susun urutan −√3, −1,4, −1,41.
-- **Batas & asumsi:** apitan cukup sampai kebutuhan soal; metode perbaikan tak hingga tidak disinggung.
-- **Keterkaitan:** memakai keterampilan Bab 4C dan Bab 4D.
+  <h4>Tujuan</h4>
+  <p>Pembaca mengenali dan memperbaiki dua kesalahan baca notasi ilmiah yang paling sering terjadi.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>10⁻⁴ ≠ 10⁴ dengan tanda minus; −(5,6 × 10³) ≠ −5,6 × 10⁻³; memisahkan tanda bilangan dari eksponen; membaca ulang per bagian.</p>
 
-<details>
-<summary><strong>D. Operasi campuran: hasil tidak selalu irasional</strong></summary>
-
-**Catatan:** Subbab menahan kecenderungan menebak sifat hasil dari penampilan: √2 · √2 = 2 rasional, tetapi √2 + 1 tidak; contoh-contoh dikumpulkan untuk menunjukkan bahwa sifat hasil harus ditimbang per kasus.
-
-**Brief:**
-- **Tujuan:** Pembaca menilai sifat rasional-irasional dari hasil operasi sederhana antara irasional dan rasional tanpa menebak.
-- **Poin bahasan:** perkalian dua akar identik bisa menghasilkan bilangan bulat; penjumlahan irasional dengan rasional biasanya tetap bukan hasil bagi; sifat hasil ditimbang dari bentuk akhir, bukan dari penampilan suku awalnya.
-- **Definisi & notasi:** operasi campuran — penjumlahan/perkalian antara bilangan rasional dan irasional; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur: kerjakan operasinya lebih dulu → cocokkan hasil dengan bentuk yang dikenali → baru simpulkan sifatnya.
-- **Contoh & latihan:** tentukan sifat hasil √2·√2, √2 + 1, dan √2·3 satu per satu dengan alasan singkat.
-- **Batas & asumsi:** hanya operasi yang hasilnya bisa disederhanakan dengan aturan pangkat yang sudah diketahui; aturan pangkat lanjut milik Buku 02.
-- **Keterkaitan:** mengingatkan kembali rantai keanggotaan Bab 2D.
-- **Kesalahan umum:** menganggap satu operasi dengan bahan irasional pasti menghasilkan irasional; menulis √2·√2 = √4 tanpa menyederhanakannya lebih lanjut.
+  <h4>Definisi &amp; notasi</h4>
+  <p>eksponen negatif — pergeseran koma ke kanan, bukan bilangan negatif; tanda bilangan berada di depan faktor a.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur baca ulang: tandai tanda bilangan → tandai faktor a → tandai eksponen → baca terpisah lalu gabungkan.</p>
 
-<details>
-<summary><strong>E. Larangan menebak sifat bilangan dari bentuk tulisan</strong></summary>
-
-**Catatan:** Bab ditutup dengan peringatan merangkum: sifat bilangan ditentukan definisi dan alasan, bukan tampilan tulisan; beberapa kasus jebakan dikumpulkan agar pembaca berlatih menahan diri sebelum menyimpulkan.
-
-**Brief:**
-- **Tujuan:** Pembaca menguji ulang tiga klaim penampilan palsu dan menggantinya dengan simpulan yang berdasar definisi.
-- **Poin bahasan:** desimal panjang ≠ irasional; akar ≠ selalu irasional; pecahan besar ≠ selalu lebih besar; penampilan seperti .000 di ekor bilangan tidak mengubah keanggotaan.
-- **Definisi & notasi:** tidak ada simbol baru; definisi ℚ dan irasional dipakai ulang sebagai alat uji.
-- **Rumus & prosedur:** prosedur uji klaim: baca ulang definisi → cari bukti atau pengecualian → tulis simpulan yang memakai definisi.
-- **Contoh & latihan:** nilai klaim "semua bilangan berawalan 0, pasti irasional" dan perbaiki dengan contoh yang tepat.
-- **Batas & asumsi:** klaim dinilai pada bilangan yang terdefinisi jelas; kasus batas yang butuh pembuktian panjang tidak diambil.
-- **Keterkaitan:** menutup Bab 8; Bab 9 berpindah ke ketepatan hitungan.
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 3 × 10³ = 3.000 dan 4 × 10⁻² = 0,04; latihan: perbaiki pembacaan −2,3 × 10⁻⁵ dan (−7) × 10², lalu tulis ulang −0,00008 dalam notasi ilmiah yang benar.</p>
 
-</details>
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>kesalahan dinilai dari pembacaan tulisan; perhitungan tetap masuk Buku 02.</p>
 
+  <h4>Keterkaitan</h4>
+  <p>mengingatkan pemisahan tanda dari Bab 6A dan Bab 16B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.7.</p>
 
-<details>
-<summary><strong>Bab 9: Pembulatan dan estimasi — menjaga ketepatan hitungan</strong></summary>
+  </details>
 
-**Catatan:** Bab ini menanamkan dua kebiasaan penjaga mutu hitungan: memperkirakan sebelum menghitung dan menimbang ulang ketepatan setelahnya. Pembulatan diperlakukan sebagai keputusan yang membawa konsekuensi, bukan formalitas yang boleh dilakukan kapan saja di tengah perhitungan berantai.
+  <details>
+  <summary><h3>E. Membandingkan notasi ilmiah dan bentuk desimal</h3></summary>
 
-<details>
-<summary><strong>A. Pembulatan dan konsekuensi kehilangan ketepatan</strong></summary>
-
-**Catatan:** Subbab memperkenalkan pembulatan pada tempat kedudukannya — saat ketelitian tertentu disepakati — beserta konsekuensi bahwa setiap pembulatan menambah jarak antara angka tulis dengan angka aslinya.
-
-**Brief:**
-- **Tujuan:** Pembaca membulatkan bilangan ke tempat tertentu dengan aturan yang benar dan menyebut besaran ketepatan yang hilang.
-- **Poin bahasan:** tempat pembulatan (satuan, desimal pertama); aturan naik bila digit penilai ≥ 5; pembulatan bilangan negatif: bulatkan mutlaknya lalu pasang kembali tandanya; jarak hasil bulat dari bilangan asli.
-- **Definisi & notasi:** pembulatan — mengganti bilangan dengan bilangan terdekat pada tempat yang disepakati; "ke desimal ke-n" berarti menyisakan n digit di belakang koma.
-- **Rumus & prosedur:** prosedur: tentukan tempat → lihat digit di sebelah kanannya → naikkan satu bila ≥ 5, biarkan bila < 5 → tulis ulang dengan tempat yang sama.
-- **Contoh & latihan:** bulatkan 3,14159 ke desimal kedua dan ke satuan, lalu bulatkan −7,5 ke satuan.
-- **Batas & asumsi:** memakai pembulatan standar (≥ 5 naik); aturan pembulatan khusus tiap bidang tidak dicampur di sini.
-- **Keterkaitan:** bekal memeriksa hasil pada Bab 13 dan Bab 18.
+  <p><strong>Catatan:</strong> Dua representasi bilangan dipakai untuk membandingkan besar tanpa operasi perkalian pangkat.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>B. Estimasi sebelum menghitung sebagai pemeriksa</strong></summary>
-
-**Catatan:** Estimasi diperkenalkan bukan sebagai jawaban, melainkan sebagai pagar bagi hasil yang akan datang: bila hasil hitung jauh di luar pagar, ada langkah yang salah; kebiasaan ini menjadi alat deteksi kesalahan mandiri.
-
-**Brief:**
-- **Tujuan:** Pembaca menyusun perkiraan kasar hasil hitung sebelum mengerjakannya dan memakainya menolak hasil yang tidak masuk akal.
-- **Poin bahasan:** membulatkan setiap bilangan ke bilangan mudah lebih dulu; menentukan rentang hasil; menimbang tanda hasil sebagai bagian pagar.
-- **Definisi & notasi:** estimasi — perkiraan hasil tanpa tuntutan ketepatan digit; pagar estimasi — sepasang batas hasil.
-- **Rumus & prosedur:** prosedur: ganti tiap bilangan dengan bilangan mudah di sekitarnya → kerjakan hitungan kasar → catat sebagai rentang hasil.
-- **Contoh & latihan:** perkirakan hasil 19,8 · 4,1 sebelum menghitung, lalu cocokkan hasil tepatnya dengan perkiraan itu.
-- **Batas & asumsi:** estimasi hanya untuk pemeriksaan dan penyaringan; nilai tepat tetap dihitung ketika diminta.
-- **Keterkaitan:** memakai penempatan kasar Bab 4D.
+  <h4>Tujuan</h4>
+  <p>Pembaca membandingkan bilangan positif dalam notasi ilmiah dan desimal serta menjelaskan alasannya.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>normalisasi 1 ≤ a kurang dari 10; bandingkan eksponen dahulu lalu koefisien; pemindahan koma.</p>
 
-<details>
-<summary><strong>C. Membaca ulang hasil dari ketepatan yang dipilih</strong></summary>
-
-**Catatan:** Subbab melatih menafsirkan ulang sebuah angka hasil — berapa digit yang benar-benar dipercaya, ke mana ia membulat — supaya pembaca tidak membaca angka hasil hitung lebih teliti daripada ketelitian bahannya.
-
-**Brief:**
-- **Tujuan:** Pembaca menentukan digit yang dapat dipercaya pada sebuah hasil pembulatan dan menuliskan kembali hasil sesuai ketepatan yang dipakai.
-- **Poin bahasan:** ketepatan mengikuti ketelitian bahan awal; menulis hasil dengan digit tempat yang disepakati; membaca hasil sebagai rentang, bukan titik tunggal.
-- **Definisi & notasi:** ketepatan hasil — jumlah digit yang diandalkan; hasil ditulis sesuai tempat pembulatan yang dipakai dalam perhitungannya.
-- **Rumus & prosedur:** prosedur: teliti ketelitian tiap bilangan yang dipakai → tentukan tempat pembulatan yang wajar → tulis hasil pada tempat itu.
-- **Contoh & latihan:** hasil pembulatan 42,67 menjadi 43 dibaca "sekitar 43"; tulis ulang hasil 2,718… pada desimal pertama dan kedua beserta maknanya.
-- **Batas & asumsi:** analisis kesalahan baku (galat relatif) di luar cakupan; cukup membaca hasil pada tempat yang dipilih.
-- **Keterkaitan:** melanjutkan aturan Bab 9A.
+  <h4>Definisi &amp; notasi</h4>
+  <p>a × 10^n untuk a positif dan n bulat.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>normalkan → bandingkan eksponen → bila sama bandingkan koefisien → periksa bentuk desimal.</p>
 
-<details>
-<summary><strong>D. Latihan: hitung lalu cocokkan dengan estimasi</strong></summary>
-
-**Catatan:** Latihan padu memaksa dua kebiasaan berjalan berpasangan: estimasi ditulis lebih dulu, hasil hitung menyusul, lalu keduanya dibandingkan; setiap hasil yang jauh dari estimasi wajib dicari sebab langkahnya.
-
-**Brief:**
-- **Tujuan:** Pembaca mengerjakan hitungan bertahap yang disertai estimasi awal dan menilai kecocokan keduanya.
-- **Poin bahasan:** menulis estimasi sebelum langkah pertama; membandingkan hasil tepat dengan pagar estimasi; melacak langkah ketika hasil keluar pagar.
-- **Definisi & notasi:** tidak ada simbol baru; langkah hitung ditulis berurutan dengan hasil tiap langkah.
-- **Rumus & prosedur:** prosedur: estimasi → hitung bertahap → cocokkan → bila tidak cocok, periksa ulang langkah dari atas.
-- **Contoh & latihan:** kerjakan (19,8 · 4,1) − 2,7 dengan estimasi lebih dulu, lalu tulis catatan kecocokannya.
-- **Batas & asumsi:** soal dibatasi operasi yang sudah dibahas (jumlah, kurang, kali, bagi pecahan); persamaan dan pertidaksamaan tidak dipakai.
-- **Keterkaitan:** menggabungkan Bab 4D, 9A, dan 9B.
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 5 × 10⁴ = 50.000 dan 7 × 10⁻¹ = 0,7; latihan: urutkan 4,5 × 10⁻⁴, 0,00052, dan 3,9 × 10⁻³; tulis semuanya sebagai desimal untuk verifikasi.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>hanya bilangan positif dan representasi; operasi pangkat terpusat pada Buku 02.</p>
 
-<details>
-<summary><strong>E. Batas penggunaan pembulatan dalam hitungan berantai</strong></summary>
-
-**Catatan:** Bab ditutup dengan peringatan pembulatan di tengah jalan: setiap pembulatan dini menumpuk kesalahan, sehingga pembulatan hanya dilakukan di akhir kecuali memang diminta; contoh memperlihatkan selisih dua cara yang berbeda hasil.
-
-**Brief:**
-- **Tujuan:** Pembaca menunjukkan mengapa membulatkan di setiap langkah menghasilkan hasil akhir yang lebih menjauh dari nilai benarnya.
-- **Poin bahasan:** kesalahan pembulatan menumpuk antarlangkah; membulatkan hanya di akhir sebagai kebiasaan baku; pembulatan di tengah hanya bila memang diminta soal.
-- **Definisi & notasi:** pembulatan bertahap — membulatkan hasil tiap langkah; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur: kerjakan dua versi — satu dibulatkan di awal, satu dibulatkan di akhir → bandingkan jarak keduanya ke hasil penuh.
-- **Contoh & latihan:** bandingkan hasil mengerjakan 7,48 · 3,52 dengan membulatkan faktor lebih dulu versus membulatkan di akhir.
-- **Batas & asumsi:** perbandingan menunjukkan arah kesalahan, bukan nilai galat baku.
-- **Keterkaitan:** menutup Bab 9; Bab 10 kembali ke alat notasi — nilai mutlak.
+  <h4>Keterkaitan</h4>
+  <p>memakai Bab 17A–17D; dilanjutkan evaluasi ekspresi pada Bab 18. Sumber: OpenStax, Prealgebra 2e (2020), §10.5.</p>
 
-</details>
+  </details>
+
 </details>
 
 <details>
-<summary><strong>Bab 10: Nilai mutlak sebagai notasi jarak</strong></summary>
+<summary><h2>Bab 18: Substitusi nilai dan evaluasi ekspresi</h2></summary>
 
-**Catatan:** Bab ini mendefinisikan nilai mutlak sebagai jarak dari nol beserta sifat dasarnya, lalu membawanya ke jarak antara dua titik. Seluruh manipulasi dibatasi pada penyederhanaan bertanda dan evaluasi — penyelesaian pertidaksamaan nilai mutlak tetap menjadi milik Buku 04 sesuai batas seri.
+<p><strong>Catatan:</strong> Bab ini menggabungkan dua keterampilan terdahulu — membaca ekspresi dan menghargai urutan operasi — dengan memasukkan nilai ke variabelnya. Seluruh perhatian diarahkan pada urutan langkah dan penanganan tanda, sementara pertanyaan "nilai-nilai apa yang sah dimasukkan" secara sengaja diserahkan kepada teori fungsi di Buku 06.</p>
 
-<details>
-<summary><strong>A. Nilai mutlak sebagai jarak dari titik nol</strong></summary>
-
-**Catatan:** Definisi nilai mutlak dibuka dari arti geometrisnya — seberapa jauh bilangan dari nol tanpa peduli arah — sehingga hasilnya tidak pernah negatif dan definisi per kasus tidak terasa sebagai hafalan.
-
-**Brief:**
-- **Tujuan:** Pembaca menjelaskan nilai mutlak sebagai jarak dan menuliskan nilai mutlak beberapa bilangan dengan benar.
-- **Poin bahasan:** jarak dari 0 selalu nonnegatif; −4 dan 4 berjarak sama dari 0; membaca |baca| sebagai "jarak bilangan itu dari nol".
-- **Definisi & notasi:** |a| — nilai mutlak a, jarak a dari titik 0 pada garis bilangan.
-- **Rumus & prosedur:** definisi per kasus: |a| = a bila a ≥ 0; |a| = −a bila a < 0.
-- **Contoh & latihan:** hitung |−7|, |0|, |5|, dan |−2,5|, lalu sebutkan bilangan yang nilainya 3 bila dipakai nilai mutlak.
-- **Batas & asumsi:** definisi berlaku atas bilangan real; penggunaan dalam pertidaksamaan dirujuk ke Buku 04.
-- **Keterkaitan:** memakai penempatan pada garis bilangan Bab 4A; sifat |a| ≥ 0 dijelaskan pada Bab 10B.
+  <details>
+  <summary><h3>A. Substitusi: memasukkan nilai ke tempat variabel</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Substitusi diperkenalkan sebagai penukaran tertulis — setiap kemunculan variabel diganti dengan nilai yang sama — bukan menghapus variabelnya; kebiasaan mengganti memakai kurung menjaga tanda dan urutan tetap utuh sebelum langkah perhitungan dijalankan.</p>
 
-<details>
-<summary><strong>B. Sifat dasar |a| ≥ 0, |ab| = |a|·|b|, dan |a|² = a²</strong></summary>
-
-**Catatan:** Tiga sifat dasar dikumpulkan sebagai alat kerja: hasil tidak negatif, sifat perkalian, dan penyetaraan kuadrat dengan nilai mutlak kuadrat; ketiganya menjadi senjata utama menyederhanakan ekspresi bertanda pada bab-bab selanjutnya.
-
-**Brief:**
-- **Tujuan:** Pembaca memakai tiga sifat dasar nilai mutlak untuk menyederhanakan dan mengevaluasi ekspresi sederhana.
-- **Poin bahasan:** |a| ≥ 0 untuk semua a; |a·b| = |a|·|b|; |a|² = a² sehingga a² selalu nonnegatif; sifat berantai untuk dua atau tiga faktor.
-- **Definisi & notasi:** sifat nilai mutlak — tiga identitas di atas; berlaku untuk seluruh bilangan real.
-- **Rumus & prosedur:** rumus: |a| ≥ 0; |ab| = |a||b|; |a|² = a²; contoh prosedur: pecah faktor → ambil mutlak tiap faktor → kalikan.
-- **Contoh & latihan:** hitung |6·(−5)| dari sifat perkalian, dan tentukan nilai bila diketahui b² = 49.
-- **Batas & asumsi:** sifat |a + b| = |a| + |b| TIDAK dinyatakan berlaku umum — hanya benar pada kondisi tertentu yang tidak dibahas di sini.
-- **Keterkaitan:** dipakai pada Bab 10F dan sebagai pemeriksa hasil kuadrat kapan pun.
-- **Kesalahan umum:** menganggap |a + b| = |a| + |b| selalu; menganggap a² = |a| padahal keduanya hanya bersamaan kuadratnya.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca menuliskan ulang sebuah ekspresi setelah substitusi dengan penggantian yang konsisten di seluruh kemunculan variabelnya.</p>
 
-<details>
-<summary><strong>C. Menyederhanakan −|a| dan −(−|a|)</strong></summary>
-
-**Catatan:** Subbab mengelola tanda minus yang menempel di luar simbol nilai mutlak: satu minus membalik hasil, dua minus mengembalikan; latihan menulis ulang bertahap mencegah salah baca yang paling sering terjadi di ekspresi campuran.
-
-**Brief:**
-- **Tujuan:** Pembaca menyederhanakan ekspresi bertanda nilai mutlak yang memuat minus di luar dan di dalam simbol.
-- **Poin bahasan:** −|a| selalu nonpositif; −(−|a|) = |a|; minus di dalam: −|−a| vs |−a|; langkah menulis ulang dari dalam ke luar.
-- **Definisi & notasi:** −|a| — kebalikan bilangan |a|; penulisan berlapis dibaca dari simbol terdalam ke luar.
-- **Rumus & prosedur:** rumus: −(−|a|) = |a|; −|a| = −a bila a ≥ 0; prosedur: hitung mutlak lebih dulu → baru terapkan minus di luar.
-- **Contoh & latihan:** sederhanakan −|−8|, −(−|3|), dan −|−2| + |−5|.
-- **Batas & asumsi:** hanya penyederhanaan tanda; pertidaksamaan tidak muncul.
-- **Keterkaitan:** bekal membuka tanda kurung pada Bab 14.
+  <h4>Poin bahasan</h4>
+  <p>mengganti SEMUA kemunculan variabel yang sama; memakai kurung saat mengganti; hasil substitusi masih berupa ekspresi bilangan sebelum dihitung; satu variabel satu nilai pada satu waktu.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>substitusi — mengganti variabel dengan bilangan tertulis; ekspresi bernilai — ekspresi setelah seluruh variabel terganti.</p>
 
-<details>
-<summary><strong>D. Kasus a ≥ 0 dan a &lt; 0 dalam satu aturan</strong></summary>
-
-**Catatan:** Pembaca diajak melihat definisi per kasus sebagai satu prosedur tunggal: tentukan tanda bilangan di dalamnya lebih dulu, baru pilih cabang aturannya; kebiasaan menentukan kasus ini persis yang akan dipakai ulang saat pertidaksamaan nilai mutlak nanti.
-
-**Brief:**
-- **Tujuan:** Pembaca menentukan kasus tanda suatu bilangan lalu memilih definisi yang sesuai untuk menyederhanakan nilainya.
-- **Poin bahasan:** memeriksa tanda bilangan di dalam tanda mutlak; cabang a ≥ 0 memakai nilai langsung; cabang a < 0 memakai kebalikannya; kasus a = 0 masuk cabang pertama.
-- **Definisi & notasi:** cabang definisi — pilihan aturan berdasarkan tanda; tidak ada simbol baru di luar definisi Bab 10A.
-- **Rumus & prosedur:** prosedur: tentukan tanda → tulis cabangnya → substitusi → sederhanakan hasil akhir.
-- **Contoh & latihan:** tentukan kasus dan nilainya untuk |3 − 8| dan |8 − 3|, lalu jelaskan mengapa hasilnya sama padahal isinya tertukar.
-- **Batas & asumsi:** kasus ditentukan dari bilangan atau ekspresi yang nilainya sudah dapat diputuskan pada titik itu.
-- **Keterkaitan:** berpasangan dengan sifat Bab 10B.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: tulis ulang ekspresi → tempatkan kurung di setiap nilai yang disisipkan → pastikan tak ada variabel tersisa → lanjut ke evaluasi.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>substitusikan x = 4 ke 3x + 2 dan y = −2 ke 5 − y², tulis dulu bentuknya sebelum dihitung.</p>
 
-<details>
-<summary><strong>E. |a − b| sebagai jarak antara dua titik</strong></summary>
-
-**Catatan:** Notasi nilai mutlak dinaikkan satu tingkat: selisih di dalam mutlak dibaca sebagai jarak dua titik di garis bilangan; pembacaan geometris ini membuat sifat |a − b| = |b − a| terasa alami, bukan aturan tambahan.
-
-**Brief:**
-- **Tujuan:** Pembaca membaca |a − b| sebagai jarak dua bilangan dan menghitungnya dari posisi di garis bilangan.
-- **Poin bahasan:** jarak tidak peduli arah sehingga |a − b| = |b − a|; jarak antara bilangan negatif dan positif; menghitung jarak dengan mengurangkan lalu mengambil mutlak.
-- **Definisi & notasi:** |a − b| — jarak antara a dan b pada garis bilangan.
-- **Rumus & prosedur:** rumus: jarak = |a − b| = |b − a|; prosedur: tulis selisih → ambil mutlak hasilnya.
-- **Contoh & latihan:** hitung jarak antara −3 dan 4, antara −5 dan −1, lalu tulis pernyataan "jarak x dari −2" memakai notasi nilai mutlak.
-- **Batas & asumsi:** interpretasi jarak hanya pada garis bilangan satu dimensi; jarak dua titik bidang dirujuk ke cabang Geometri.
-- **Keterkaitan:** menyatukan Bab 4A (garis bilangan) dengan definisi Bab 10A.
+  <h4>Batas Cakupan</h4>
+  <p>nilai yang dimasukkan bebas dipilih soal; menentukan himpunan nilai yang sah (domain) adalah materi Buku 06.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>memakai variabel Bab 11A dan urutan Bab 13. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
 
-<details>
-<summary><strong>F. Mengevaluasi |a| ketika a berupa ekspresi</strong></summary>
-
-**Catatan:** Nilai mutlak diterapkan pada ekspresi, bukan lagi bilangan tunggal: pembaca mengevaluasi isi lebih dulu baru mengambil mutlaknya, atau menentukan kasusnya bila tandanya belum pasti; urutan ini menjaga agar tanda minus tidak tertukar dengan langkah mutlak.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi nilai mutlak suatu ekspresi dengan urutan langkah yang benar.
-- **Poin bahasan:** evaluasi isi ekspresi lebih dulu; baru ambil nilai mutlak hasilnya; substitusi nilai negatif dengan tanda kurung; menentukan kasus ketika hasil isi belum pasti.
-- **Definisi & notasi:** |ekspresi| — nilai mutlak diambil setelah ekspresi dinilai; substitusi memakai kurung sesuai Bab 18C.
-- **Rumus & prosedur:** prosedur: substitusi/sederhanakan isi → tentukan tanda hasil → terapkan definisi per kasus → tulis hasil nonnegatif.
-- **Contoh & latihan:** hitung |2 − 9|, |−3 − (−7)|, dan |4 − x| untuk x = −1 serta x = 6.
-- **Batas & asumsi:** bila kasus tidak dapat diputuskan dari nilai yang diberikan, ekspresi dibiarkan dalam bentuk bertanda mutlaknya.
-- **Keterkaitan:** menggabungkan Bab 10D dengan keterampilan substitusi yang dirampungkan pada Bab 18.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>B. Evaluasi bertahap setelah substitusi</h3></summary>
 
-<details>
-<summary><strong>G. Latihan campuran nilai mutlak dan jarak</strong></summary>
-
-**Catatan:** Penutup bab menggabungkan evaluasi dan jarak tanpa menyelesaikan persamaan atau pertidaksamaan variabel.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi ekspresi nilai mutlak campuran dan menafsirkan jarak dua bilangan.
-- **Poin bahasan:** urutan operasi di dalam mutlak; jarak dua titik yang diketahui; pembedaan |a − b| dan |a| − |b|.
-- **Definisi & notasi:** |a − b| — jarak a dan b; gunakan definisi Bab 10A.
-- **Rumus & prosedur:** hitung isi mutlak → ambil besar nonnegatif → selesaikan operasi di luar mutlak.
-- **Contoh & latihan:** hitung |−4 + 1| + |2 − 7| = 8; bandingkan |−2 − 3| = 5 dengan |−2| − |3| = −1; cari jarak −3 dan 4.
-- **Batas & asumsi:** hanya evaluasi bilangan; penyelesaian persamaan dan pertidaksamaan nilai mutlak dirujuk ke Buku 04 Bab 9–11.
-- **Keterkaitan:** memakai Bab 10A–10F; penutup sebelum anatomi ekspresi Bab 11.
+  <p><strong>Catatan:</strong> Setelah substitusi, pekerjaan kembali ke konvensi urutan operasi: langkah demi langkah dengan hasil antara yang dicatat; subbab mempertegas bahwa substitusi tidak membatalkan aturan prioritas yang sudah dipakai sejak Bab 13.</p>
 
-</details>
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>Bab 11: Anatomi ekspresi aljabar — suku, koefisien, variabel</strong></summary>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi ekspresi hasil substitusi dengan langkah berurutan dan hasil antara yang tercatat.</p>
 
-**Catatan:** Bab ini membedah ekspresi menjadi komponen bernama — variabel, konstanta, koefisien, suku, eksponen — agar instruksi penyederhanaan nanti dapat merujuk bagian yang tepat. Pembedaan antara ekspresi dan persamaan ikut ditegaskan di sini sebagai pagar tata bahasa yang menentukan jenis persoalan.
+  <h4>Poin bahasan</h4>
+  <p>prioritas operasi tetap berlaku setelah substitusi; mencatat hasil tiap langkah; mengerjakan pangkat sebelum perkalian bila muncul (sebagai langkah bawaan, bukan latihan aturan pangkat); pemeriksaan dengan estimasi.</p>
 
-<details>
-<summary><strong>A. Variabel dan konstanta sebagai dua jenis bagian</strong></summary>
-
-**Catatan:** Subbab memisahkan dua unsur dasar ekspresi: yang nilainya tetap dan yang nilainya dapat berganti; penamaan ini menjadi dasar membaca instruksi seperti "tentukan nilai ekspresi untuk x = …" yang muncul di seluruh seri.
-
-**Brief:**
-- **Tujuan:** Pembaca menunjuk variabel dan konstanta di dalam sebuah ekspresi serta menjelaskan perbedaan perannya.
-- **Poin bahasan:** konstanta: nilai sudah menetap; variabel: nilai mengganti sesuai situasi; satu ekspresi boleh memuat lebih dari satu variabel berbeda artinya.
-- **Definisi & notasi:** variabel — huruf penyata nilai yang dapat berganti; konstanta — bilangan yang tertulis apa adanya; istilah tetap dipakai konsisten sepanjang seri.
-- **Rumus & prosedur:** prosedur: baca ekspresi per bagian → tandai huruf (variabel) dan angka (konstanta) → cocokkan dengan arti yang diberikan situasi.
-- **Contoh & latihan:** tunjuk bagian variabel dan konstanta pada 5 + 3n dan pada −2y + 7 − y, lalu sebutkan arti huruf yang dipakai.
-- **Batas & asumsi:** arti variabel ditentukan konteks soal; tidak ada kesepakatan arti huruf global di luar situasi yang menyebutnya.
-- **Keterkaitan:** mengulang dan memperinci peran variabel dari Bab 1C.
+  <h4>Definisi &amp; notasi</h4>
+  <p>nilai ekspresi — hasil akhir evaluasi; hasil antara — nilai sementara antar langkah.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: substitusi → tandai kurung → kerjakan prioritas tertinggi → turun bertahap → satu angka akhir.</p>
 
-<details>
-<summary><strong>B. Koefisien: bilangan di depan variabel</strong></summary>
-
-**Catatan:** Koefisien diperkenalkan sebagai faktor bilangan yang menempel pada variabel, termasuk cara membaca koefisien tersirat dan koefisien bertanda; ketepatan membaca koefisien negatif mencegah kesalahan pada langkah gabung suku nanti.
-
-**Brief:**
-- **Tujuan:** Pembaca menyebut koefisien tiap suku dengan tandanya yang benar, termasuk pada penulisan tersirat.
-- **Poin bahasan:** koefisien = faktor bilangan di depan variabel; x berarti 1x; −x berarti −1x; koefisien ikut berubah saat suku disusun ulang.
-- **Definisi & notasi:** koefisien — bilangan pengali variabel pada suku itu; tanda koefisien termasuk bagian koefisien.
-- **Rumus & prosedur:** prosedur: identifikasi suku → pisahkan faktor bilangan dari variabel → baca beserta tandanya.
-- **Contoh & latihan:** sebutkan koefisien pada 7a, −4b + b, dan 2x − 9 + 5x; tulis ulang −y dengan koefisien eksplisit.
-- **Batas & asumsi:** koefisien hanya dibaca pada suku perkalian bilangan × variabel; pecahan koefisien diperbolehkan dan dibaca apa adanya.
-- **Keterkaitan:** dipakai langsung pada Bab 15E saat menghitung koefisien hasil gabung suku.
+  <h4>Contoh &amp; latihan</h4>
+  <p>hitung nilai 2x² − 3x + 1 untuk x = 5 dan nilai (6 + 2a): (a + 2) untuk a = −4, dengan catatan langkah.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>seluruh pembagian pada soal dijamin penyebutnya tidak nol oleh nilai yang diberikan.</p>
 
-<details>
-<summary><strong>C. Suku dan penyusunan ekspresi majemuk</strong></summary>
-
-**Catatan:** Pengertian suku — bagian yang dipisahkan tanda + atau − di depannya — diperkenalkan lengkap dengan tanda yang melekat padanya; dengan bekal ini, pembaca dapat memecah ekspresi panjang menjadi bagian-bagian yang bisa ditangani satu per satu.
-
-**Brief:**
-- **Tujuan:** Pembaca memecah sebuah ekspresi menjadi suku-sukunya beserta tanda tiap suku dan menyusun kembali dari suku.
-- **Poin bahasan:** pemisah suku: tanda + atau − di antaranya; tanda di depan suku ikut menyertai suku itu; ekspresi satu suku dan banyak suku; menyusun ulang suku dengan urutan berbeda.
-- **Definisi & notasi:** suku — bagian ekspresi yang berdiri sendiri di antara tanda penambah; ekspresi majemuk — ekspresi dengan lebih dari satu suku.
-- **Rumus & prosedur:** prosedur memecah: tandai setiap tanda +/− di luar → potong di sana → bawa tandanya ke suku di kanannya.
-- **Contoh & latihan:** pecah 4x − 7 + 2x² menjadi tiga sukunya beserta tandanya, lalu susun ulang menjadi 2x² + 4x − 7.
-- **Batas & asumsi:** pemecahan berdasarkan tanda di tingkat luar; tanda di dalam kurung belum dihitung sebagai pemisah sebelum kurung dibuka (Bab 14).
-- **Keterkaitan:** bekal utama Bab 15 (gabung suku).
+  <h4>Keterkaitan</h4>
+  <p>memakai disiplin langkah Bab 13D dan pemeriksaan Bab 13E. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>D. Eksponen sebagai notasi singkat (aturan → Buku 02)</strong></summary>
-
-**Catatan:** Eksponen hanya diperkenalkan sebagai cara menulis perkalian berulang dan sebagai penanda identitas suku; seluruh aturan manipulasi pangkat sengaja tidak dibahas di sini dan dirujuk ke Buku 02 sesuai pembagian cakupan seri.
-
-**Brief:**
-- **Tujuan:** Pembaca membaca notasi eksponen sebagai perkalian berulang dan memakainya sebagai penanda suku, tanpa menjalankan aturan pangkat.
-- **Poin bahasan:** aⁿ = a dikalikan n kali; pangkat 1 dan pangkat 0 sebagai konvensi tulisan; eksponen sebagai penanda bahwa dua suku berbeda jenis; pemisahan notasi dari aturan operasinya.
-- **Definisi & notasi:** aⁿ — a pangkat n (a basis, n eksponen); huruf kecil sebagai pangkat ditulis di kanan atas.
-- **Rumus & prosedur:** rumus baca: aⁿ = a·a·…·a (n faktor) untuk n bilangan bulat positif; prosedur: baca basis dan eksponen → tulis sebagai perkalian berulang bila diminta.
-- **Contoh & latihan:** tulis 2⁴ sebagai perkalian berulang dan hitung nilainya; sebutkan mengapa 3x dan 3x² bukan suku sejenis.
-- **Batas & asumsi:** aturan pangkat (mengalikan/membagi pangkat, pangkat pangkat, pangkat negatif, pecahan) seluruhnya menjadi milik Buku 02 — di sini hanya membaca tulisan.
-- **Keterkaitan:** dipakai ulang sebagai penanda pada Bab 15A; aturannya dibuka di Buku 02.
+  <details>
+  <summary><h3>C. Substitusi nilai negatif: tanda kurung wajib</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Kasus nilai negatif ditangani sendiri karena paling banyak menelan kesalahan: tanpa kurung, tanda negatif menempel sebagian dan hasilnya meleset; latihan membandingkan penulisan dengan dan tanpa kurung memperlihatkan bedanya secara nyata.</p>
 
-<details>
-<summary><strong>E. Persamaan ≠ ekspresi: penanda pernyataan</strong></summary>
-
-**Catatan:** Subbab menegaskan perbedaan bentuk: ekspresi adalah tulisan bernilai, persamaan adalah pernyataan yang bisa benar atau salah tergantung isi variabelnya; perbedaan ini menentukan apakah yang diminta menyederhanakan atau menyelesaikan — kunci memilih prosedur yang tepat.
-
-**Brief:**
-- **Tujuan:** Pembaca membedakan ekspresi dan persamaan dari penampilan dan tujuannya, lalu menentukan jenis yang diminta sebuah soal.
-- **Poin bahasan:** tanda = sebagai penanda persamaan; persamaan benar/salah tergantung substitusi; menyederhanakan ekspresi vs menyelesaikan persamaan; tanda urutan sebagai jenis pernyataan lain yang tetap di Buku 04.
-- **Definisi & notasi:** persamaan — pernyataan kesamaan nilai dengan variabel; sisi kiri dan sisi kanan persamaan.
-- **Rumus & prosedur:** prosedur memilih: ada tanda = atau tanda urutan dengan variabel → penyelesaian; tidak ada → penyederhanaan atau evaluasi.
-- **Contoh & latihan:** kelompokkan: 3x + 2, 3x + 2 = 11, 3x + 2 > 11, dan 3(2 + 4); tentukan permintaan tiap butir (sederhanakan, selesaikan, atau nilai).
-- **Batas & asumsi:** penyelesaian persamaan sendiri tidak dikerjakan — seluruh materinya di Buku 03; pertidaksamaan di Buku 04.
-- **Keterkaitan:** pagar ini berlaku sampai akhir seri; diulang dalam peta batas Bab 19E.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mensubstitusikan nilai negatif dengan penulisan kurung yang benar dan menjelaskan akibat tanpa kurung.</p>
 
-<details>
-<summary><strong>F. Membaca ekspresi majemuk dengan urutan yang benar</strong></summary>
-
-**Catatan:** Bab ditutup dengan melatih membaca ekspresi majemuk panjang per bagian sesuai prioritas, bukan dari kiri ke kanan buta; keterampilan menyimak tulisan ini menjadi pemeriksaan siap sebelum ekspresi mulai disusun ulang pada bab-bab berikutnya.
-
-**Brief:**
-- **Tujuan:** Pembaca membaca dan menyebutkan urutan bagian sebuah ekspresi majemuk dengan prioritas yang benar.
-- **Poin bahasan:** membaca kurung lebih dulu; mengenali suku dan koefisiennya saat membaca; menyebutkan hasil baca sebagai kalimat; memeriksa tanda yang terlewat.
-- **Definisi & notasi:** prioritas baca — mengikuti aturan urutan operasi Bab 13; seluruh istilah memakai penamaan dari subbab sebelumnya.
-- **Rumus & prosedur:** prosedur: tandai kurung → tandai tanda antar suku → baca per suku → gabungkan sebagai kalimat utuh.
-- **Contoh & latihan:** baca 3 + 2(x − 5) sebagai kalimat berurutan, lalu sebutkan bagian mana yang dibaca lebih dulu dan mengapa.
-- **Batas & asumsi:** membaca dan menyebut urutan; mengevaluasi nilai ekspresi baru dikerjakan setelah substitusi di Bab 18.
-- **Keterkaitan:** menggabungkan Bab 11C dengan aturan Bab 13.
+  <h4>Poin bahasan</h4>
+  <p>−x untuk x = −3 menjadi −(−3) = 3; tanpa kurung menjadi −3 − 3; keharusan kurung pada eksponen dan operasi majemuk; memeriksa dengan membaca ulang langkah.</p>
 
-</details>
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>kurung substitusi — tanda kurung penampung nilai negatif; bukan operasi perkalian dua.</p>
 
-<details>
-<summary><strong>Bab 12: Menerjemahkan bahasa sehari-hari menjadi ekspresi</strong></summary>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: ganti x dengan (nilai) → buka mengikuti aturan kurung → evaluasi. Contoh pola: f(x) = x − 7 dengan x = −2 ditulis (−2) − 7.</p>
 
-**Catatan:** Bab ini menerjemahkan kalimat situasi menjadi ekspresi aljabar dua arah tanpa melangkah ke penyelesaian, sehingga keterampilan memodelkan berdiri sendiri dan tidak tercampur dengan teknik menyelesaikan persamaan yang menjadi milik Buku 03.
+  <h4>Contoh &amp; latihan</h4>
+  <p>hitung 4 − x untuk x = −6 dan untuk x = 6; hitung x² + x untuk x = −3, lalu bandingkan bila kurung ditulis tanpa tanda.</p>
 
-<details>
-<summary><strong>A. Kata jumlah, selisih, hasil kali, hasil bagi → simbol</strong></summary>
-
-**Catatan:** Subbab memetakan kata kerja dan kata benda hitung ke tanda operasi yang tepat, termasuk perbedaan penulisan yang mengubah arti seperti "selisih a dan b" versus "selisih b dan a"; peta kata ini menjadi kosakata dasar seluruh bab.
-
-**Brief:**
-- **Tujuan:** Pembaca menerjemahkan kata kunci operasi ke simbol dan menyebutkan kasus yang urutannya berpengaruh.
-- **Poin bahasan:** jumlah/lebih/ditambah → +; selisih/kurang/dikurangi → −; hasil kali/kali/dikali → ·; hasil bagi/dibagi → :; "dibandingkan" sebagai penanda pengurangan bila diikuti "lebih/kurang".
-- **Definisi & notasi:** peta kata — kesepakatan penulisan antara kalimat dan simbol; kata "dari" dalam konteks hitung biasanya menandai perkalian.
-- **Rumus & prosedur:** prosedur: garisbawahi kata operasi → tentukan urutannya dalam kalimat → tulis simbol berurutan.
-- **Contoh & latihan:** ubah "hasil bagi 12 dengan bilangan itu" dan "selisih bilangan itu dengan 4" menjadi ekspresi dengan variabel n.
-- **Batas & asumsi:** situasi dibiarkan berupa ekspresi; persamaan ditulis hanya bila situasinya memang menyatakan kesetaraan.
-- **Keterkaitan:** kosakata ini dipakai pada seluruh subbab berikutnya.
+  <h4>Batas Cakupan</h4>
+  <p>fokus pada penulisan; pemahaman fungsi tetap ditunda ke Buku 06.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>mengingatkan kembali Bab 6A dan Bab 14C. Sumber: OpenStax, Prealgebra 2e (2020), §2.3.</p>
 
-<details>
-<summary><strong>B. Frasa "dua kali tiga ditambah empat" dan pentingnya kurung</strong></summary>
-
-**Catatan:** Melalui frasa yang bisa dibaca dua cara, subbab memperlihatkan bahwa kurung bukan ornamen melainkan penentu arti; pembaca dilatih menempatkan kurung sesuai yang dimaksud kalimat, bukan sesuai kebiasaan membacanya.
-
-**Brief:**
-- **Tujuan:** Pembaca menempatkan kurung yang tepat pada frasa ambigu dan menjelaskan perbedaan hasil dua penulisan.
-- **Poin bahasan:** membaca frasa tanpa kurung mengikuti prioritas operasi; menambahkan kurung mengubah siapa yang dihitung lebih dulu; frasa yang eksplisit meminta pengelompokan.
-- **Definisi & notasi:** frasa ambigu — kalimat yang menerima dua pembacaan valid; kurung sebagai penanda pembacaan yang dimaksud.
-- **Rumus & prosedur:** prosedur: baca frasa → identifikasi bagian yang dimaksud satu kesatuan → kelompokkan dengan kurung → uji dengan angka.
-- **Contoh & latihan:** tulis dua versi untuk "dua kali tiga ditambah empat", hitung keduanya dengan angka berbeda, lalu tentukan versi untuk kalimat "dua kali (tiga ditambah empat)".
-- **Batas & asumsi:** penentuan makna mengikuti kalimat yang diberikan; kalimat tanpa keterangan tambahan dibaca menurut konvensi urutan operasi Bab 13.
-- **Keterkaitan:** berpasangan dengan Bab 13C.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>D. Substitusi ke dalam pecahan dan nilai mutlak</h3></summary>
 
-<details>
-<summary><strong>C. "Masing-masing" dan "bersama-sama" sebagai faktor</strong></summary>
-
-**Catatan:** Subbab menangani dua penanda pengali paling sering: "masing-masing" yang menyebar ke tiap anggota dan "bersama-sama/digabungkan" yang mengelompokkan; keduanya dilatih langsung sebagai keputusan menaruh faktor di luar atau di dalam kurung.
-
-**Brief:**
-- **Tujuan:** Pembaca menulis ekspresi untuk situasi "masing-masing" dan "bersama-sama" dengan penempatan faktor yang tepat.
-- **Poin bahasan:** "masing-masing n dari dua kelompok" → n + n = 2n, satu suku setelah disederhanakan; "dua kantong berisi n dan 3" → n + 3, dua suku; faktor pengali menyatakan banyak kelompok yang sama.
-- **Definisi & notasi:** faktor bersama — bilangan yang dikalikan ke seluruh bagian; penanda bahasa "tiap/masing-masing" ≈ perkalian, "digabungkan" ≈ penjumlahan.
-- **Rumus & prosedur:** prosedur: tandai penanda → tulis tiap bagian sebagai suku → kelompokkan atau keluarkan faktor sesuai artinya.
-- **Contoh & latihan:** dua kantong masing-masing berisi n apel dan satu kantong berisi 3 apel → 2n + 3; bandingkan dengan dua kantong berisi n dan 3 apel → n + 3. Uji keduanya untuk n = 4.
-- **Batas & asumsi:** model berhenti pada penyusunan ekspresi; menentukan nilai n membutuhkan persamaan → Buku 03.
-- **Keterkaitan:** memakai distributif Bab 5C sebagai alat memeriksa.
-- **Kesalahan umum:** menganggap banyak kelompok selalu sama dengan banyak suku setelah penyederhanaan; n + n menjadi satu suku 2n, bukan n + 3.
+  <p><strong>Catatan:</strong> Substitusi dibawa ke dua bentuk khusus: pecahan aljabar dan nilai mutlak; di pecahan, syarat penyebut tidak nol diperiksa lebih dulu, sedangkan di nilai mutlak, kasus tanda baru ditentukan setelah isi dinilai — dua kebiasaan pencegah yang sudah dipersiapkan bab masing-masing.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>D. Situasi satu langkah: menulis ekspresinya</strong></summary>
-
-**Catatan:** Situasi paling sederhana — satu kegiatan dengan satu operasi — dikerjakan sampai tuntas sebagai ekspresi, membangun keberanian sebelum situasi berlapis; penekanan tetap pada menulis, bukan menghitung jawaban.
-
-**Brief:**
-- **Tujuan:** Pembaca menulis ekspresi aljabar untuk situasi hitung satu langkah yang diberikan.
-- **Poin bahasan:** memilih variabel untuk besaran yang belum diketahui; satu operasi untuk satu kegiatan; menulis tanpa menyelesaikan; hasil tetap berupa ekspresi.
-- **Definisi & notasi:** variabel — huruf yang mewakili besaran yang dicari (lihat Bab 11A); situasi satu langkah — hanya satu operasi hitung.
-- **Rumus & prosedur:** prosedur: tentukan yang dicari → pilih huruf → tulis operasinya → biarkan dalam bentuk ekspresi.
-- **Contoh & latihan:** tulis ekspresi untuk "tiga kali berat paket itu ditambah 2 kilogram" dan untuk "setengah dari tabungan itu".
-- **Batas & asumsi:** situasi tidak diminta nilainya; bila nilai diminta, itu pekerjaan mengevaluasi (Bab 18) atau persamaan (Buku 03).
-- **Keterkaitan:** melanjutkan peta kata Bab 12A.
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi pecahan aljabar dan nilai mutlak hasil substitusi dengan memeriksa syarat dan kasus yang tepat.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>memeriksa penyebut ≠ 0 sebelum menghitung pecahan; menilai isi mutlak dulu baru mengambil mutlaknya; langkah bertahap pada ekspresi campuran dua bentuk ini.</p>
 
-<details>
-<summary><strong>E. Situasi berlapis: dua kegiatan dalam satu ekspresi</strong></summary>
-
-**Catatan:** Situasi dengan dua kegiatan berurutan dilatih dengan kesadaran arah: kegiatan pertama membentuk suku pertama, kegiatan kedua menempel pada hasilnya — persis titik di mana kurung menentukan apakah hasilnya benar atau meleset.
-
-**Brief:**
-- **Tujuan:** Pembaca menulis ekspresi dua langkah dari situasi berurutan dan memeriksa urutannya dengan substitusi angka.
-- **Poin bahasan:** dua operasi berurutan memerlukan keputusan pengelompokan; memasukkan angka nyata untuk menguji apakah ekspresi mewakili situasinya; menulis langkah kegiatan satu per satu.
-- **Definisi & notasi:** situasi berlapis — dua kegiatan yang hasil pertama menjadi bahan kedua; penanda urutan: "lalu", "kemudian", "setelah itu".
-- **Rumus & prosedur:** prosedur: tulis kegiatan pertama → tandai hasilnya → rangkai kegiatan kedua pada hasil itu → uji dengan angka.
-- **Contoh & latihan:** tulis ekspresi untuk "ambil uang n rupiah lalu belanja 15 ribu", lalu uji untuk n = 50 ribu apakah hasilnya masuk akal.
-- **Batas & asumsi:** situasi memakai operasi yang sudah dibahas (jumlah, kurang, kali, bagi, pangkat sebagai notasi); model persis satu persamaan tidak dituju.
-- **Keterkaitan:** menjadi bahan diskusi keliru pada Bab 12F.
+  <h4>Definisi &amp; notasi</h4>
+  <p>syarat keberlakuan pecahan dari Bab 16A; kasus mutlak dari Bab 10D.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: substitusi → periksa penyebut (bila pecahan) → evaluasi isi → terapkan definisi mutlak (bila ada) → simpulkan.</p>
 
-<details>
-<summary><strong>F. Dari ekspresi ke kalimat yang jelas</strong></summary>
-
-**Catatan:** Arah dibalik: dari sebuah ekspresi, pembaca menuliskan situasi kalimat yang mewakilinya — latihan ini mendeteksi apakah ia benar-benar memahami makna simbol, bukan hanya bisa mengubah kalimat menjadi simbol.
-
-**Brief:**
-- **Tujuan:** Pembaca menyusun situasi berbahasa sehari-hari yang direpresentasikan oleh ekspresi yang diberikan.
-- **Poin bahasan:** membuat situasi dengan arti yang sama; menjaga tanda dan operasi tetap terbaca dalam cerita; menuliskan dua situasi berbeda untuk ekspresi yang sama sebagai bukti kebebasan tafsir.
-- **Definisi & notasi:** tidak ada simbol baru; kegiatan membalik peta Bab 12A.
-- **Rumus & prosedur:** prosedur: identifikasi tiap suku dan operasinya → bayangkan kegiatan yang cocok → tulis ceritanya → baca ulang dan cocokkan simbolnya.
-- **Contoh & latihan:** tulis dua situasi berbeda yang keduanya ditulis 5x + 20, misalnya dengan konteks uang dan konteks jarak.
-- **Batas & asumsi:** situasi cukup representatif, bukan satu-satunya tafsir; angka pada situasi harus persis tertulis dalam ekspresi.
-- **Keterkaitan:** melengkapi dua arah terjemahan sebelum latihan padu.
+  <h4>Contoh &amp; latihan</h4>
+  <p>hitung (2x + 1)/(x − 4) untuk x = 1 dan tentukan nilai yang dilarang; hitung |3x − 7| untuk x = 5 dan x = 1.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>nilai terlarang cukup disebut, bukan diselesaikan menjadi pertidaksamaan (Buku 04 dan Buku 06).</p>
 
-<details>
-<summary><strong>G. Latihan: menerjemahkan situasi tanpa langsung menyelesaikan</strong></summary>
-
-**Catatan:** Bab ditutup dengan latihan gabungan yang sengaja berhenti di tahap ekspresi: kebiasaan berhenti ini menjaga pemisahan peran antara buku ini dengan Buku 03, sekaligus memberi bahan siap pakai ketika penyelesaian persamaan dipelajari kemudian.
-
-**Brief:**
-- **Tujuan:** Pembaca menerjemahkan empat situasi menjadi ekspresi dan menahan diri dari menyelesaikannya, sambil menyebutkan ke mana penyelesaiannya harus dirujuk.
-- **Poin bahasan:** empat situasi campuran (satu langkah, berlapis, masing-masing, pembanding); menulis ekspresi + catatan buku tujuan; memeriksa dengan substitusi.
-- **Definisi & notasi:** seluruh kosakata dan simbol Bab 11–12 dipakai ulang tanpa simbol baru.
-- **Rumus & prosedur:** prosedur: baca → tentukan variabel → tulis ekspresi → uji angka → tulis rujukan buku bila perlu penyelesaian.
-- **Contoh & latihan:** empat situasi: belanja berpaket, diskon bertingkat sederhana, pembagian rata dua orang, dan pembanding dua kantong — tulis masing-masing sebagai ekspresi.
-- **Batas & asumsi:** situasi tidak mengandung data yang memerlukan penyelesaian persamaan atau pertidaksamaan; bila ada, ekspresi dan penunjuk buku cukup.
-- **Keterkaitan:** menutup Bab 12; Bab 13 menetapkan aturan membaca urutan operasi.
+  <h4>Keterkaitan</h4>
+  <p>menggabungkan Bab 10, 16, dan 18A. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
 
-</details>
-</details>
+  </details>
 
-<details>
-<summary><strong>Bab 13: Urutan operasi dalam ekspresi aljabar</strong></summary>
+  <details>
+  <summary><h3>E. Satu ekspresi, beberapa nilai percobaan</h3></summary>
 
-**Catatan:** Bab ini menetapkan konvensi tunggal pembacaan ekspresi: kelompok bertanda kurung lebih dulu, lalu operasi pada tingkat yang sama dari kiri ke kanan. Konvensi ini menjadi dasar mengevaluasi ekspresi di mana pun ia muncul sepanjang seri, termasuk saat hasilnya harus diperiksa kembali dengan estimasi.
+  <p><strong>Catatan:</strong> Subbab memperlihatkan kekuatan aljabar yang sesungguhnya: satu tulisan melayani banyak perhitungan, dan membandingkan hasil beberapa nilai percobaan sering membentuk pola yang membantu menebak perilaku ekspresi sebelum ilmu fungsi dipelajari.</p>
 
-<details>
-<summary><strong>A. Konvensi urutan operasi yang disepakati</strong></summary>
-
-**Catatan:** Satu urutan baku diperkenalkan beserta alasannya — supaya satu ekspresi bernilai sama bagi siapa pun yang membacanya — dan dilatih pada ekspresi tanpa kurung lebih dulu agar sisanya tinggal menambahkan peran pengelompok.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi ekspresi bertingkat tanpa kurung dengan urutan konvensi yang benar.
-- **Poin bahasan:** penjumlahan dan pengurangan sejajar dikerjakan kiri ke kanan; perkalian dan pembagian sejajar dikerjakan kiri ke kanan; perkalian/pembagian lebih dulu dari penjumlahan/pengurangan; peran pangkat hanya disinggung sebagai bagian konvensi, aturannya di Buku 02.
-- **Definisi & notasi:** konvensi urutan operasi — kesepakatan baca bersama; "tingkat operasi" — kelompok operasi yang diprioritaskan.
-- **Rumus & prosedur:** rumus ringkas: (1) kelompok bertanda kurung → (2) perkalian/pembagian → (3) penjumlahan/pengurangan; dalam tingkat yang sama: kiri ke kanan.
-- **Contoh & latihan:** hitung 6 + 4 · 3 : 2 − 5 dan 12 : 3 + 6 · 2 dengan menulis tiap langkahnya.
-- **Batas & asumsi:** ekspresi bebas kurung untuk tahap pertama; pangkat baru disentuh sebagai penanda bila muncul, bukan untuk latihan aturan.
-- **Keterkaitan:** menindaklanjuti pemeriksaan urutan dari Bab 11F.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi satu ekspresi untuk beberapa nilai berbeda dan menyusun hasilnya dalam senarai singkat.</p>
 
-<details>
-<summary><strong>B. Peran tanda kurung mengubah urutan</strong></summary>
-
-**Catatan:** Kurung diperkenalkan sebagai pemprioritas buatan: apa pun di dalamnya dihitung lebih dulu; latihan membandingkan ekspresi dengan dan tanpa kurung memperlihatkan langsung besaran pengaruhnya terhadap hasil.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi ekspresi yang memuat kurung dan menjelaskan perbedaan hasilnya dengan versi tanpa kurung.
-- **Poin bahasan:** isi kurung dihitung lebih dulu; menghilangkan kurung tidak boleh dilakukan tanpa distributif yang benar; membandingkan dua versi untuk melihat peran kurung.
-- **Definisi & notasi:** kurung () mengelompokkan ekspresi menjadi satu kesatuan yang dinilai lebih dulu.
-- **Rumus & prosedur:** prosedur: kerjakan isi tiap kurung → hasilkan ekspresi baru tanpa kurung → lanjutkan konvensi Bab 13A.
-- **Contoh & latihan:** hitung (5 + 3) · 2 dan 5 + 3 · 2, lalu hitung 4 · (7 − 3) : 2 dan bandingkan dengan 4 · 7 − 3 : 2.
-- **Batas & asumsi:** isi kurung berupa ekspresi yang sudah bisa dinilai saat itu juga; nilai variabel baru diatur di Bab 18.
-- **Keterkaitan:** bekal langsung untuk membuka kurung pada Bab 14.
+  <h4>Poin bahasan</h4>
+  <p>satu ekspresi melayani banyak nilai; menyusun senarai pasangan masukan–hasil; mengenali pola naik/turun kasar dari senarai; menguji nilai khusus seperti 0 dan 1.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>senarai pasangan masukan–hasil — daftar pasangan nilai ekspresi dan hasil evaluasinya; memakai notasi ekspresi apa adanya.</p>
 
-<details>
-<summary><strong>C. Ekspresi ambigu yang butuh penulisan ulang</strong></summary>
-
-**Catatan:** Subbab menunjukkan bahwa sebagian tulisan matematis masih bisa menerima dua pembacaan jika penulisnya lalai, lalu melatih menuliskannya ulang menjadi satu-satunya pembacaan yang dimaksud — baik dengan konvensi maupun dengan menambah kurung.
-
-**Brief:**
-- **Tujuan:** Pembaca mengenali ekspresi yang rawan salah baca dan menuliskannya ulang tanpa ambiguitas.
-- **Poin bahasan:** tulisan bertumpuk tanda tanpa konvensi yang jelas; kebutuhan kurung saat maksud penulis berbeda dari konvensi; mengecek dengan membayangkan dua pembacaan.
-- **Definisi & notasi:** ambiguitas — keadaan satu tulisan menerima dua pembacaan; penulisan ulang mempertahankan maksud asli penulis.
-- **Rumus & prosedur:** prosedur: baca dengan konvensi → baca dengan tafsir penulis → bila beda → tambah kurung atau tulis bertahap.
-- **Contoh & latihan:** tulis ulang "hasil kali 3 dan 5 ditambah 4" menjadi dua versi berbeda, lalu tentukan versi yang cocok untuk maksud "tiga kali hasil penjumlahan 5 dan 4".
-- **Batas & asumsi:** penulisan ulang mengikuti maksud yang dinyatakan; bila maksud tidak diketahui, kedua versi tetap dilaporkan.
-- **Keterkaitan:** memakai diskusi ambigu dari Bab 12B.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: pilih tiga nilai → substitusi dan evaluasi satu per satu → susun senarai → bandingkan hasil.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>buat senarai pasangan masukan–hasil untuk 2x − 5 pada x = −2, 0, 3, lalu tentukan pada nilai mana hasilnya menjadi nol (penanda arah ke persamaan Buku 03).</p>
 
-<details>
-<summary><strong>D. Mengevaluasi bertahap dan mencatat tiap langkah</strong></summary>
-
-**Catatan:** Subbab menekankan disiplin menulis: satu baris satu langkah, hasil langkah sebelumnya disalin apa adanya; kebiasaan ini membuat kesalahan dapat ditelusuri dan diperbaiki di tempatnya, bukan ditebak ulang dari awal.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi sebuah ekspresi dengan catatan langkah yang rapi dan hasil konsisten di tiap baris.
-- **Poin bahasan:** satu langkah per baris; menyalin hasil langkah tanpa mengubahnya; mengerjakan bagian sejajar kiri ke kanan; menandai bagian yang sudah selesai.
-- **Definisi & notasi:** langkah evaluasi — satu operasi yang dikerjakan per baris; hasil antara — nilai setelah sebagian operasi selesai.
-- **Rumus & prosedur:** prosedur: tulis ekspresi → kerjakan operasi prioritas tertinggi yang tersisa → tulis hasil baru → ulangi sampai satu angka.
-- **Contoh & latihan:** evaluasi 18 − 3 · 4 + 10 : 2 dengan catatan langkah, lalu evaluasi ((6 + 2) · 3 − 4) : 5.
-- **Batas & asumsi:** seluruh bilangan dinyatakan; substitusi variabel baru masuk pada Bab 18.
-- **Keterkaitan:** disiplin ini dipakai pada Bab 15F dan Bab 18B.
+  <h4>Batas Cakupan</h4>
+  <p>pengamatan pola hanya deskriptif; sifat fungsi (naik, turun, titik potong) baru dibahas tuntas di Buku 06.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>menjadi jembatan natural ke Buku 06. (Sumber: OpenStax, Elementary Algebra 2e (2020), §1.2.)</p>
 
-<details>
-<summary><strong>E. Memeriksa hasil dengan estimasi kasar</strong></summary>
-
-**Catatan:** Bab ditutup dengan menyambung kembali ke Bab 9: setiap hasil evaluasi diperiksa terhadap estimasi awal; bila meleset, kesalahan dicari dari langkah yang dicatat — bukan dihitung ulang buta — sehingga prosedur perbaikan menjadi sistematis.
-
-**Brief:**
-- **Tujuan:** Pembaca memeriksa hasil evaluasi dengan estimasi dan melacak langkah keliru dari catatan langkahnya.
-- **Poin bahasan:** estimasi ditulis sebelum menghitung; membandingkan hasil tepat dengan pagar estimasi; melacak kesalahan dari langkah catatan; memperbaiki hanya langkah yang bermasalah.
-- **Definisi & notasi:** pagar estimasi dan langkah catatan memakai penamaan Bab 9B dan Bab 13D.
-- **Rumus & prosedur:** prosedur: estimasi → hitung bertahap → cocokkan → bila meleset → periksa baris langkah dari atas → perbaiki baris itu saja.
-- **Contoh & latihan:** kerjakan 9,9 · 3,1 − 7 dengan estimasi lebih dulu; bila hasilnya tidak masuk pagar, tunjukkan bagaimana melacak kesalahannya.
-- **Batas & asumsi:** estimasi hanya detektor, bukan pengganti hitung tepat; toleransi disesuaikan kasar-kira hasilnya.
-- **Keterkaitan:** menutup Bab 13; Bab 14 mulai menangani kurung secara operasional.
+  </details>
 
-</details>
-</details>
+  <details>
+  <summary><h3>F. Evaluasi ekspresi dua variabel</h3></summary>
 
-<details>
-<summary><strong>Bab 14: Tanda kurung dan aturan membukanya</strong></summary>
+  <p><strong>Catatan:</strong> Dua nilai masukan disubstitusikan serentak untuk memperkuat pembacaan perkalian dan pangkat.</p>
 
-**Catatan:** Bab ini menangani kurung secara operasional: membuka, menyebar faktor, dan menjaga tanda melalui beberapa lapis sekaligus. Setiap langkah dirancang menghasilkan ekspresi tanpa kurung yang nilainya persis sama, sehingga seluruh teknik penyederhanaan berikutnya dapat bekerja tanpa halangan.
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>A. Tanda kurung sebagai pengelompok ekspresi</strong></summary>
-
-**Catatan:** Pengulangan peran kurung dari sisi menulis: selama kurung belum dibuka, isinya diperlakukan satu kesatuan; subbab memantapkan keputusan "buka lebih dulu atau biarkan" sebelum teknik distributif dipegang pada subbab berikutnya.
-
-**Brief:**
-- **Tujuan:** Pembaca memutuskan kapan ekspresi perlu kurung dibuka dan menuliskan kondisi sebelum dibuka dengan urutan yang benar.
-- **Poin bahasan:** kurung menjaga isinya tetap satu blok; membuka kurung = mengganti blok dengan ekspresi setara tanpa kurung; satu kurung dengan faktor di depan, kurung tanpa faktor, dan beberapa kurung berurutan.
-- **Definisi & notasi:** faktor depan kurung — bilangan atau tanda yang berdiri tepat sebelum kurung; hasil buka kurung — ekspresi setara tanpa tanda kurung luar.
-- **Rumus & prosedur:** prosedur: identifikasi faktor depan → tentukan isi kurung → jalankan aturan Bab 14B atau 14C sesuai bentuk → tulis tanpa kurung luar.
-- **Contoh & latihan:** sebut faktor depan dan isi pada 3(x + 2), −(4 − x), dan 5(2x − 1) − 3(x + 4) tanpa mengerjakan pembukaannya.
-- **Batas & asumsi:** kurung yang dimaksud hanya kurung biasa (bukan pangkat atau akar); kurung berlapis dikerjakan bertahap di Bab 14D.
-- **Keterkaitan:** melanjutkan Bab 13B dengan teknik penuh.
+  <h4>Tujuan</h4>
+  <p>Pembaca mengevaluasi ekspresi dua variabel dengan substitusi bertanda yang benar.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>pasangan nilai berurutan; perkalian xy; pangkat pada satu variabel; pemeriksaan penyebut.</p>
 
-<details>
-<summary><strong>B. Distributif untuk membuka kurung</strong></summary>
-
-**Catatan:** Membuka kurung dikerjakan dengan sifat distributif: faktor depan dikalikan ke tiap suku di dalam, lengkap dengan tanda masing-masing; latihan dimulai dari faktor positif tunggal sebelum bertemu tanda minus.
-
-**Brief:**
-- **Tujuan:** Pembaca membuka kurung dengan faktor bilangan positif menghasilkan ekspresi setara yang benar.
-- **Poin bahasan:** faktor dikalikan ke setiap suku di dalam; tanda suku di dalam ikut terbawa; hasil tanpa kurung luar; memeriksa dengan substitusi.
-- **Definisi & notasi:** buka kurung — mengganti a(b + c) menjadi bentuk tanpa kurung memakai sifat distributif.
-- **Rumus & prosedur:** rumus: a(b + c) = ab + ac dan a(b − c) = ab − ac; prosedur: kalikan faktor ke tiap suku → tulis hasil dengan tanda suku masing-masing.
-- **Contoh & latihan:** buka 4(x + 3), 2(5 − y), dan 7(2x − 3) − 4, lalu periksa salah satunya dengan x = 2.
-- **Batas & asumsi:** faktor berupa bilangan (boleh pecahan); perkalian dua faktor variabel di dalam kurung dibatasi cakupan Buku 05.
-- **Keterkaitan:** bersandar pada Bab 5C; dilanjutkan ke kasus tanda minus.
+  <h4>Definisi &amp; notasi</h4>
+  <p>(x, y) — nilai x dan y pada urutan tersebut, bukan hasil kali.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>catat x dan y → periksa penyebut → ganti tiap huruf dengan bilangan dalam kurung → hitung.</p>
 
-<details>
-<summary><strong>C. Tanda minus di depan kurung</strong></summary>
-
-**Catatan:** Kasus khusus paling rawan ditangani sendiri: minus di depan kurung berarti −1 memutarbalikkan tanda seluruh isinya; latihan memfaktorkan −1 lebih dulu memperlihatkan bahwa tidak ada aturan baru, hanya penerapan aturan yang sama.
-
-**Brief:**
-- **Tujuan:** Pembaca membuka kurung bertanda minus dengan seluruh tanda isinya terbalik dengan benar.
-- **Poin bahasan:** −(a + b) = −a − b; −(a − b) = −a + b; memperlakukan − di depan sebagai faktor −1; menulis −1 eksplisit bila ragu.
-- **Definisi & notasi:** faktor −1 — penulisan eksplisit untuk mempermudah melihat rotasi tanda; rotasi tanda — mengganti + menjadi − dan sebaliknya untuk tiap suku.
-- **Rumus & prosedur:** rumus: −(a + b) = −a − b; −(a − b) = −a + b; prosedur: tulis −1(…) → sebar → sederhanakan.
-- **Contoh & latihan:** buka −(x − 7), −(3x + 5), dan −(−2x + 4), lalu uji dengan substitusi ke dua bentuk.
-- **Batas & asumsi:** berlaku untuk kurung satu lapis; lapisan ganda dikerjakan berurutan di Bab 14D.
-- **Keterkaitan:** mengulang temuan Bab 6E secara sistematis.
+  <h4>Contoh &amp; latihan</h4>
+  <p>untuk x = −2, y = 3 hitung 2x + 3y = 5 dan x² − xy = 10; evaluasi (x + y)/(x − y) = −1/5, lalu jelaskan mengapa x = y tidak sah.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>hanya evaluasi pada pasangan tertentu; bukan sistem persamaan; domain dan fungsi formal pada Buku 06.</p>
 
-<details>
-<summary><strong>D. Kurung berlapis: buka satu lapis demi satu lapis</strong></summary>
-
-**Catatan:** Kurung bertingkat ditangani dengan strategi dari dalam ke luar: satu lapis dibuka, hasilnya menjadi bentuk baru, baru lapis berikutnya; pendekatan berurutan ini menghilangkan godaan mengerjakan dua lapis sekaligus yang paling sering menimbulkan salah tanda.
-
-**Brief:**
-- **Tujuan:** Pembaca membuka dua lapis kurung secara berurutan dengan hasil yang benar.
-- **Poin bahasan:** urutan dalam ke luar; menyederhanakan isi lapis dalam lebih dulu; menyalin ulang ekspresi antar lapis; memeriksa tiap lapis dengan substitusi kecil.
-- **Definisi & notasi:** lapis dalam — kurung terdalam; lapis luar — kurung yang memuat hasil lapis dalam; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur: buka lapis terdalam → sederhanakan hasilnya → ulangi ke lapis berikutnya → berhenti bila sudah tanpa kurung.
-- **Contoh & latihan:** buka 3(2x − (x + 4)) dan 5 − 2(3 − (2x − 1)), lengkap dengan catatan langkah tiap lapis.
-- **Batas & asumsi:** isi setiap lapis berupa ekspresi linear dalam satu variabel; bentuk campuran lain mengikuti aturan yang sama tetapi latihan dibatasi.
-- **Keterkaitan:** menggabungkan Bab 14B dan 14C.
+  <h4>Keterkaitan</h4>
+  <p>menggabungkan Bab 18A–18E dan syarat penyebut Bab 16. Sumber: OpenStax, Prealgebra 2e (2020), §2.3.</p>
+
+  </details>
 
 </details>
 
 <details>
-<summary><strong>E. Kurung di atas pecahan bertanda</strong></summary>
-
-**Catatan:** Pembukaan kurung diterapkan pada ekspresi yang memuat pecahan dan tanda negatif: tanda disebar persis sama, hanya bilangannya berupa pecahan; subbab memastikan teknik yang sudah ada tidak berubah hanya karena muncul garis miring.
-
-**Brief:**
-- **Tujuan:** Pembaca membuka kurung yang memuat pecahan dan tanda negatif dengan hasil yang benar.
-- **Poin bahasan:** faktor pecahan menyebar ke tiap suku; menyederhanakan tiap suku hasil sebaran; tanda negatif pada faktor maupun pada suku di dalam; menjaga penyebut tetap pada sukunya.
-- **Definisi & notasi:** ekspresi berpecahan — ekspresi yang memuat pembagian tertulis; penyederhanaan tiap suku mengidentitas (a·k)/(b·k) dari Bab 7F.
-- **Rumus & prosedur:** rumus: (a/b)(c + d) = (a/b)c + (a/b)d; prosedur: sebar → tulis tiap suku sebagai pecahan → sederhanakan per suku.
-- **Contoh & latihan:** buka (3/4)(2x + 4) dan −(x/2 − 5), lalu sederhanakan hasilnya.
-- **Batas & asumsi:** penyebut variabel baru masuk cakupan Bab 16 dan Buku 05; di sini penyebut berupa bilangan.
-- **Keterkaitan:** menyatukan Bab 14B/C dengan operasi pecahan Bab 7.
+<summary><h2>Bab 19: Disiplin notasi, kesalahan umum, dan jembatan ke buku berikutnya</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab penutup mengambil jarak dari hitungan dan menimbang kualitas tulisan: kerapian menyimak, konsistensi istilah, serta peta batas seluruh buku dalam seri Aljabar. Selain itu, satu latihan integratif menguji apakah seluruh bahasa aljabar dari Bab 1–18 sudah dapat dipakai bersama dalam satu situasi utuh.</p>
 
-<details>
-<summary><strong>F. Latihan audit tanda pada pembukaan kurung</strong></summary>
-
-**Catatan:** Latihan lokal memeriksa perubahan tanda saat kurung dibuka; daftar periksa lintas bab berada pada Bab 19C.
-
-**Brief:**
-- **Tujuan:** Pembaca mengenali tiga kegagalan tanda saat kurung dibuka dan memeriksanya dengan substitusi.
-- **Poin bahasan:** tanda di suku terakhir yang lupa disebarkan; − yang tertukar menjadi − pada kedua suku; membuka kurung tetapi melupakan suku di luar; pemeriksaan dengan angka mudah.
-- **Definisi & notasi:** tidak ada simbol baru; pemeriksaan memakai cara Bab 6E dan Bab 14B.
-- **Rumus & prosedur:** prosedur: buka dengan hati-hati → substitusi angka ke bentuk sebelum dan sesudah → bila beda → telusuri baris sebaran yang bermasalah.
-- **Contoh & latihan:** uji pembukaan 6 − 2(x − 3) dengan x = 0 pada kedua bentuk; tentukan langkah mana yang bila dilewat membuat hasilnya meleset.
-- **Batas & asumsi:** hanya diagnosis distribusi tanda pada kurung, tanpa katalog kesalahan bilangan Bab 6E atau daftar lintas bab Bab 19C; satu nilai substitusi dapat menyangkal kesetaraan, bukan membuktikannya.
-- **Keterkaitan:** menutup Bab 14; Bab 15 mulai menggabungkan suku hasil pembukaan.
+  <details>
+  <summary><h3>A. Menulis simbol rapi: tanda, kurung, dan garis miring</h3></summary>
 
-</details>
-</details>
+  <p><strong>Catatan:</strong> Subbab menetapkan standar tulisan minimum agar hasil kerja terbaca orang lain: tanda yang tidak tertukar, kurung yang berpasangan, dan garis miring yang memisahkan pembilang dengan jelas; kerapian diperlakukan sebagai bagian ketepatan, bukan estetika semata.</p>
 
-<details>
-<summary><strong>Bab 15: Gabung suku sejenis dan penyederhanaan ekspresi</strong></summary>
+  <p><strong>Brief:</strong></p>
 
-**Catatan:** Bab ini adalah puncak manipulasi ekspresi: membuka kurung (bila perlu), lalu menggabungkan suku yang benar-benar sejenis berdasarkan penanda identitasnya. Kriteria "sejenis" ditegaskan tegas agar tidak ada suku yang digabung secara keliru hanya karena tampak mirip.
+  <h4>Tujuan</h4>
+  <p>Pembaca memeriksa tulisannya sendiri terhadap tiga standar kerapian dan memperbaiki ketidakrapian yang ditemukan.</p>
 
-<details>
-<summary><strong>A. Suku sejenis: variabel dan pangkatnya sama</strong></summary>
-
-**Catatan:** Kriteria suku sejenis diperkenalkan memakai penanda identitas dari Bab 11D — variabel dan eksponennya sama — sehingga 3x dan 5x sejenis, sedangkan 3x dan 3x² tidak; kriteria ini menjadi uji tunggal yang dipakai sepanjang bab.
-
-**Brief:**
-- **Tujuan:** Pembaca menentukan sepasang suku sejenis atau tidak sejenis berdasarkan penanda identitasnya.
-- **Poin bahasan:** penanda sejenis: variabel sama dan eksponen sama; konstanta dengan konstanta; peran eksponen sebagai pemisah jenis; menghitung mutlak penanda (4a dan −4a tetap sejenis).
-- **Definisi & notasi:** suku sejenis — suku dengan variabel dan pangkat identik; penanda identitas — pasangan variabel-pangkat pada suku.
-- **Rumus & prosedur:** prosedur: baca variabel tiap suku → baca pangkatnya → cocokkan pasangannya → kelompokkan yang sama.
-- **Contoh & latihan:** kelompokkan suku sejenis dari 5x, 5x², −3x, 7, dan 4x²; sebutkan pasangan yang boleh digabung.
-- **Batas & asumsi:** pangkat dinilai dari penulisannya saja; menyamakan pangkat dengan aturan pangkat bukan bagian subbab ini.
-- **Keterkaitan:** memakai eksponen sebagai notasi dari Bab 11D.
+  <h4>Poin bahasan</h4>
+  <p>membedakan tanda − dan kurung; memastikan semua kurung berpasangan; menulis garis fraksi pada tempatnya; menulis langkah satu baris satu langkah; simbol ≠ vs =.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>tiga standar: tanda, kurung, pemisah; kesesuaian dengan konvensi tulisan yang dipakai sepanjang buku.</p>
 
-<details>
-<summary><strong>B. Menambah dan mengurangkan suku sejenis</strong></summary>
-
-**Catatan:** Penggabungan dikerjakan dengan menambahkan koefisiennya saja — variabelnya ditulis kembali apa adanya — dan alasan aturan ini diperjelas lewat distributif: mengeluarkan variabel yang sama dari dua suku; dengan begitu aturan menjadi akibat, bukan mantra.
-
-**Brief:**
-- **Tujuan:** Pembaca menjumlahkan dan mengurangkan suku sejenis dengan mengoperasikan koefisiennya.
-- **Poin bahasan:** menjaga variabel, mengoper koefisien; mengeluarkan faktor bersama sebagai alasan aturan; suku tanpa variabel dengan suku tanpa variabel; hasil koefisien nol menghapus suku.
-- **Definisi & notasi:** jumlah koefisien — penjumlahan bagian bilangan dari dua suku sejenis; hasil penggabungan tetap satu suku.
-- **Rumus & prosedur:** rumus: ax + bx = (a + b)x; prosedur: pastikan sejenis → tulis jumlah koefisien dalam kurung → buka kembali → sederhanakan konstanta hasil.
-- **Contoh & latihan:** sederhanakan 7x + 2x, 9y − 4y − 7y, dan 6 + 3 − 2.
-- **Batas & asumsi:** hanya penjumlahan/pengurangan antar suku; perkalian suku dengan suku masuk cakupan Buku 05.
-- **Keterkaitan:** berakar pada distributif Bab 5C dan koefisien Bab 11B.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur periksa: baca ulang tulisan → tandai pasangan kurung → cek tiap tanda → pastikan fraksi terbaca dua sisi → perbaiki sebelum menyerahkan hasil.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 4 bukan anggota {1, 3, 5} sebab tidak tercantum; gabungannya dengan {4} menjadi {1, 3, 4, 5}; latihan: perbaiki tulisan rawan: "x-3/2" yang bisa dua tafsir, "((a+b)" yang kehilangan satu pasangan, dan "a/b+c" yang belum jelas sisi bagiannya.</p>
 
-<details>
-<summary><strong>C. Menyusun ulang suku dengan sifat komutatif</strong></summary>
-
-**Catatan:** Suku disusun ulang di dalam satu ekspresi dengan komutatif dan asosiatif penjumlahan. Tanda minus melekat pada suku sebagai penjumlahan lawannya; tidak ada perpindahan melintasi tanda sama dengan.
-
-**Brief:**
-- **Tujuan:** Pembaca memindahkan suku dalam ekspresi dan menyusunnya ke dalam kelompok sejenis sebelum digabung.
-- **Poin bahasan:** ubah pengurangan menjadi penjumlahan lawan; pindahkan satu suku beserta tandanya; dekatkan suku sejenis dan konstanta sebelum digabung.
-- **Definisi & notasi:** penyusunan ulang — komutatif dan asosiatif dalam satu ekspresi; suku bertanda — suku beserta tanda positif atau negatifnya.
-- **Rumus & prosedur:** rumus: a + b = b + a; a − b = a + (−b); prosedur: kelompokkan sejenis → susun dekat-dekat → gabung.
-- **Contoh & latihan:** susun 3 + 5x − 2 + x menjadi 5x + x + 3 − 2, lalu menjadi 6x + 1. Untuk x = 2, kedua bentuk bernilai 13; jelaskan kesetaraan umum dengan sifat penjumlahan, bukan satu substitusi.
-- **Batas & asumsi:** hanya ekspresi; operasi pada kedua sisi persamaan dibahas pada Buku 03.
-- **Keterkaitan:** kembali ke sifat Bab 5A dan 5B.
+  <h4>Batas Cakupan</h4>
+  <p>standar menulis tidak menggantikan kebenaran hitungan; tulisan rapi tetap perlu diperiksa langkahnya.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>memakai seluruh konvensi Bab 1–18. Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
 
-<details>
-<summary><strong>D. Ekspresi yang tidak boleh digabungkan</strong></summary>
-
-**Catatan:** Subbab membalik sisi latihan: memperlihatkan pasangan yang TIDAK sejenis dan alasan mencampurnya akan mengubah makna; deret kasus jebakan dikumpulkan agar uji identitas dipraktikkan sebagai kebiasaan, bukan formalitas.
-
-**Brief:**
-- **Tujuan:** Pembaca menolak penggabungan yang salah dan menjelaskan alasan penolakannya dengan uji identitas.
-- **Poin bahasan:** 3x + 3x² tidak sejenis; 4x + 4y beda variabel; 2 + 2x tidak menjadi 4x; penyebutan "tampak mirip" bukan kriteria; cara tetap menulis tanpa menggabung.
-- **Definisi & notasi:** uji identitas — pemeriksaan variabel dan pangkat sesuai Bab 15A; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur: jalankan uji identitas → bila gagal → tulis ulang urutkan tanpa menggabung → bila lolos → kerjakan Bab 15B.
-- **Contoh & latihan:** nilai benar/salah pada empat pernyataan penggabungan, termasuk 2x + 3x² = 5x² dan 7 + y = 7y, beserta pembetulannya.
-- **Batas & asumsi:** penolakannya bersyarat identitas; bila variabelnya bisa disamakan lewat aturan lain, itu pekerjaan bab/buku berbeda.
-- **Keterkaitan:** menjadi penjaga sebelum langkah lanjut pada 15F.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>B. Membaca ulang tulisan orang lain tanpa salah tafsir</h3></summary>
 
-<details>
-<summary><strong>E. Membaca koefisien hasil penjumlahan suku</strong></summary>
-
-**Catatan:** Subbab melatih membaca hasil penggabungan sebagai satu suku utuh: berapa koefisiennya, variabel apa, dan apa artinya bila koefisien itu nol atau negatif; kemampuan membaca hasil ini dipakai saat hasil akhir perlu ditafsirkan.
-
-**Brief:**
-- **Tujuan:** Pembaca menyebut koefisien dan variabel dari hasil gabungan serta menafsirkan koefisien nol dan negatif.
-- **Poin bahasan:** hasil penggabungan berupa satu suku berkoefisien gabungan; koefisien nol berarti suku hilang; koefisien negatif mengubah arah pengaruh variabel; membaca hasil dari bentuk termudah.
-- **Definisi & notasi:** hasil tersederhana — bentuk tanpa suku sejenis yang tertinggal; koefisien hasil = jumlah koefisien sebelumnya.
-- **Rumus & prosedur:** prosedur: gabung suku sejenis → tulis hasil berkoefisien tunggal → sebutkan koefisien beserta tandanya.
-- **Contoh & latihan:** dari 4x − 9 + 6x − 11, sederhanakan lalu sebutkan koefisien hasil dan konstanta hasilnya; apa arti hasil 5x − 5 ketika hasilnya nol pada x tertentu (penunjuk arah ke Buku 03).
-- **Batas & asumsi:** makna "hasil nol" hanya ditandai sebagai persoalan persamaan → dirujuk ke Buku 03.
-- **Keterkaitan:** memakai membaca koefisien Bab 11B.
+  <p><strong>Catatan:</strong> Arah baca dilatih: dari tulisan ekspresi orang lain, menyusun kembali apa yang dimaksudkan, termasuk saat tulisannya kurang rapi; bila dua tafsir masih mungkin, subbab menetapkan kewajiban menanyakan maksud, bukan menebak sendiri.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>F. Langkah rapi menyederhanakan ekspresi campuran</strong></summary>
-
-**Catatan:** Seluruh teknik digabung dalam satu urutan baku: buka semua kurung lebih dulu, baru gabungkan suku sejenis; urutan ini menjadi prosedur standar yang dipakai ulang pada buku-buku berikutnya setiap kali ekspresi perlu diringkas.
-
-**Brief:**
-- **Tujuan:** Pembaca menyederhanakan ekspresi campuran (berkurung dan bersuku majemuk) dengan urutan langkah yang baku.
-- **Poin bahasan:** urutan: buka kurung → kelompokkan sejenis → gabungkan → susun hasil rapi (suku turun menurut pangkat bila diinginkan); satu langkah per baris; pemeriksaan substitusi.
-- **Definisi & notasi:** penyederhanaan baku — urutan dua tahap di atas; penulisan rapi: konstanta di akhir atau di awal secara konsisten.
-- **Rumus & prosedur:** prosedur dua tahap: (1) buka semua kurung memakai Bab 14 → (2) gabung semua suku sejenis memakai Bab 15B → (3) cek dengan substitusi satu nilai.
-- **Contoh & latihan:** sederhanakan 3(2x + 1) − 4(x − 2) dan 2(x + 3) − (5x − 1), lengkap dengan catatan tahap dan pemeriksaan akhir.
-- **Batas & asumsi:** seluruh bentuk linear dalam satu variabel; bentuk pecahan diselesaikan bila penyebutnya sudah bilangan (Bab 16).
-- **Keterkaitan:** memakai Bab 14A–D dan Bab 15A–C sebagai alatnya.
+  <h4>Tujuan</h4>
+  <p>Pembaca membaca ulang ekspresi tulisan orang lain menjadi kalimat maksudnya dan mengenali kapan tulisan itu perlu dikonfirmasi.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>membaca per bagian sesuai konvensi; mengajukan pertanyaan klarifikasi pada tulisan ambigu; menulis ulang tulisan orang ke bentuk yang tidak ambigu sebelum dihitung.</p>
 
-<details>
-<summary><strong>G. Ekspresi dengan kurung dan suku sejenis sekaligus</strong></summary>
-
-**Catatan:** Bab ditutup dengan latihan integratif berlapis: beberapa kurung, tanda minus, dan suku campuran dalam satu tulisan; penyelesaiannya menuntut seluruh disiplin langkah yang dibangun Bab 13–15 dan menjadi pemeriksaan kesiapan menuju substansi buku lain.
-
-**Brief:**
-- **Tujuan:** Pembaca menyelesaikan ekspresi dua lapis berkurung yang juga memuat suku sejenis tersebar, sampai bentuk paling ringkas.
-- **Poin bahasan:** beberapa kurung dibuka berurutan; suku dari hasil buka berbagai kurung digabung; konstanta tersebar digabung; langkah ditulis rapi dan hasil diperiksa substitusi.
-- **Definisi & notasi:** seluruh simbol dari Bab 11–15; tidak ada istilah baru pada subbab penutup ini.
-- **Rumus & prosedur:** prosedur baku Bab 15F dijalankan dua putaran bila perlu: buka → gabung → cek.
-- **Contoh & latihan:** sederhanakan 5 − 2(3 − (2x − 1)) + 4(x + 2) dan 3(x − 2) − 2(1 − x) + 7, dengan catatan langkah dan cek substitusi x = 1.
-- **Batas & asumsi:** tidak ada persamaan yang diselesaikan; hasil berupa ekspresi tersederhana. Persamaan, pertidaksamaan, polinomial, dan fungsi masing-masing ada di Buku 03–06.
-- **Keterkaitan:** menutup Bab 15; Bab 16 menangani pecahan aljabar sebagai bentuk ekspresi lanjutan.
+  <h4>Definisi &amp; notasi</h4>
+  <p>konfirmasi maksud — menanyakan pembacaan sebelum menindak; penulisan ulang eksplisit memakai kurung.</p>
 
-</details>
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: baca dengan konvensi → tulis ulang secara eksplisit → bandingkan dua tafsir mungkin → bila masih dua, konfirmasi.</p>
 
-<details>
-<summary><strong>Bab 16: Pecahan aljabar dan larangan penyebut nol</strong></summary>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: memeriksa x = 5 pada x + 4 = 9 memberi 5 + 4 = 9 (benar), sedangkan x = 4 memberi 8 (salah); latihan: dari tulisan "1/2x", tulis dua tafsir yang mungkin, tentukan mana yang butuh klarifikasi, lalu tulis ulang versi eksplisitnya.</p>
 
-**Catatan:** Bab ini memperlakukan pecahan yang memuat variabel sebagai ekspresi sah dengan syarat ketat: penyebutnya tidak boleh nol. Dari pembacaan tanda sampai identitas penyederhanaan, seluruh materi dibatasi pada apa yang dibutuhkan untuk menulis dan merapikan — operasi polinomial penuh menjadi milik Buku 05.
+  <h4>Batas Cakupan</h4>
+  <p>membaca mengikuti konvensi yang diajarkan di buku ini; konvensi bidang lain tidak dicampur.</p>
 
-<details>
-<summary><strong>A. Pecahan aljabar a/b dengan penyebut tidak nol</strong></summary>
-
-**Catatan:** Definisi pecahan aljabar dibuka dari aturan dasar pembagian: penyebut nol tidak pernah diperbolehkan, sekarang bahkan isinya memuat variabel; larangan ini ditegaskan sebagai syarat identitas, bukan sekadar peringatan tambahan.
-
-**Brief:**
-- **Tujuan:** Pembaca menyatakan syarat keberlakuan pecahan aljabar dan menuliskan pecahan aljabar dari situasi pembagian.
-- **Poin bahasan:** penyebut tidak boleh nol bahkan saat memuat variabel; menuliskan situasi sebagai a/b; membaca pecahan aljabar sebagai satu ekspresi utuh; menandai larangan penyebut.
-- **Definisi & notasi:** pecahan aljabar — pecahan yang pembilang dan/atau penyebutnya memuat ekspresi aljabar; syarat b ≠ 0 selalu disertakan saat penyebut bervariabel.
-- **Rumus & prosedur:** prosedur: tulis sebagai pembilang/penyebut → catat syarat penyebut ≠ 0 → baru kerjakan operasi.
-- **Contoh & latihan:** tulis "x dibagi 5" dan "5 dibagi (x − 3)" sebagai pecahan aljabar lengkap dengan syaratnya; mengapa (x − 3) di penyebut menuntut x ≠ 3.
-- **Batas & asumsi:** larangan penyebut nol dipakai sebagai syarat, belum untuk menyelesaikan pertidaksamaan domain — domain formal ada di Buku 06.
-- **Keterkaitan:** melanjutkan syarat q ≠ 0 dari Bab 7A.
+  <h4>Keterkaitan</h4>
+  <p>melanjutkan Bab 13C ke situasi komunikasi nyata. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>B. Tanda pada pembilang, penyebut, dan fraksi utuh</strong></summary>
-
-**Catatan:** Tiga tempat penempatan tanda negatif dibedakan dengan tegas: di pembilang, di penyebut, atau di depan garis — ketiganya menyatakan bilangan yang sama dan boleh dipindahkan di antara tempat itu; latihan memindahkan tanda mencegah salah baca pada operasi berikutnya.
-
-**Brief:**
-- **Tujuan:** Pembaca menempatkan dan memindahkan tanda negatif pada pecahan aljabar dengan makna yang tetap.
-- **Poin bahasan:** −(a/b) = (−a)/b = a/(−b); tanda di depan fraksi vs tanda pada salah satu sisi; menyamakan penyebut positif sebagai kebiasaan penulisan; fraksi utuh bertanda.
-- **Definisi & notasi:** fraksi utuh — pecahan yang nilainya bilangan bulat; tanda fraksi dibawa ke pembilang bila disepakati begitu.
-- **Rumus & prosedur:** rumus: −(a/b) = (−a)/b = a/(−b) dengan b ≠ 0; prosedur: pindahkan tanda ke pembilang → baru bandingkan/operasikan.
-- **Contoh & latihan:** tulis ulang −(2x − 1)/4 menjadi dua bentuk lain, lalu bandingkan −3/7 dengan 3/(−7).
-- **Batas & asumsi:** pemindahan tanda hanya di antara tiga tempat itu; tanda di dalam ekspresi pembilang tetap mengikuti aturan Bab 14.
-- **Keterkaitan:** memakai aturan tanda Bab 6 dan Bab 14C.
+  <details>
+  <summary><h3>C. Kesalahan penulisan paling umum dan cara menghindarinya</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Katalog kesalahan sepanjang buku — tanda, kurung, urutan operasi, gabung suku, dan substitusi — dikumpulkan menjadi satu daftar periksa mundur; tiap butir disertai satu kalimat cara mencegah, sehingga daftar ini bisa dipakai meninjau hasil kerja sendiri.</p>
 
-<details>
-<summary><strong>C. Menulis pecahan berlapis tanpa ambigu</strong></summary>
-
-**Catatan:** Pecahan dalam pecahan diperkenalkan sebagai notasi bertingkat yang pembacaannya harus eksplisit: garis miring panjang memisahkan pembilang dan penyebut utuh; subbab memastikan tulisan seperti 1/2x terbaca tanpa salah tempat sebelum manipulasi apa pun dimulai.
-
-**Brief:**
-- **Tujuan:** Pembaca menulis dan membaca pecahan berlapis dengan penanda pemisah yang jelas.
-- **Poin bahasan:** garis fraksi sebagai pemisah utuh; membaca 1/(2x) vs (1/2)x; kebutuhan kurung pada pembilang atau penyebut majemuk; menulis ulang pecahan berlapis menjadi perkalian kebalikan.
-- **Definisi & notasi:** pecahan berlapis — pecahan yang isinya memuat pecahan; pemisah utuh ditulis dengan garis mendatar atau garis miring berpasangan.
-- **Rumus & prosedur:** prosedur: baca dari pemisah utuh → kelilingi masing-masing sisi dengan kurung bila majemuk → tulis ulang bila perlu.
-- **Contoh & latihan:** tulis ulang 3 ÷ (2/5) menjadi pecahan berlapis, lalu ubah menjadi perkalian; bedakan penulisan 1/2x yang rawan jadi dua tafsir dan perbaikinya.
-- **Batas & asumsi:** baru penulisan dan pembacaan; operasi bagi pecahan aljabar penuh mengikuti Bab 7C dengan syarat masing-masing penyebut tidak nol.
-- **Keterkaitan:** bersandar pada kejelasan tulisan dari Bab 13C.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca memakai daftar lima kategori kesalahan buku ini untuk meninjau dan memperbaiki hasil kerjanya sendiri.</p>
 
-<details>
-<summary><strong>D. Identitas (a·k)/(b·k) dengan k ≠ 0</strong></summary>
-
-**Catatan:** Identitas penyederhanaan dari Bab 7F dibawa ke pecahan aljabar: pembatalan hanya sah antara faktor perkalian, bukan antara suku penjumlahan; contoh penyebaran dan penarikan faktor dipakai membedakan dua situasi yang sekilas serupa.
-
-**Brief:**
-- **Tujuan:** Pembaca menyederhanakan pecahan aljabar dengan membatalkan faktor identik dan menolak pembatalan yang tidak sah.
-- **Poin bahasan:** pembatalan antara faktor perkalian; pembatalan tidak sah antara suku (a + k)/(b + k) ≠ a/b; menarik faktor dari pembilang dan penyebut sebelum membatalkan; syarat k ≠ 0 atau faktor yang dibatalkan tidak nol.
-- **Definisi & notasi:** faktor vs suku — bagian hasil perkalian vs hasil penjumlahan; identitas berlaku hanya untuk faktor.
-- **Rumus & prosedur:** rumus: (a·k)/(b·k) = a/b, k ≠ 0; prosedur: faktorkan dua sisi → batalkan pasangan identik → sederhanakan.
-- **Contoh & latihan:** sederhanakan (6x)/(9x²) bila x ≠ 0, dan nilai apakah (x + 2)/(x + 2) selalu sama dengan 1 — dengan syarat apa.
-- **Batas & asumsi:** faktorisasi memakai pemisahan faktor sederhana; faktorisasi polinomial sistematis menjadi milik Buku 05 dan Buku 38.
-- **Keterkaitan:** mengangkat Bab 7F ke bentuk bervariabel.
+  <h4>Poin bahasan</h4>
+  <p>lima kategori: salah tanda, salah buka kurung, salah urutan operasi, salah gabung suku, salah substitusi; tiap kategori satu pencegahan utama; meninjau dari atas ke bawah.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>daftar periksa mundur — peninjauan hasil dari langkah terakhir ke awal; seluruh istilah memakai penamaan bab masing-masing.</p>
 
-<details>
-<summary><strong>E. Latihan pecahan aljabar dengan syarat penyebut</strong></summary>
-
-**Catatan:** Latihan memadukan penyederhanaan faktor tunggal dan pemeliharaan syarat bentuk asal.
-
-**Brief:**
-- **Tujuan:** Pembaca menyederhanakan pecahan dengan faktor yang tampak dan tetap mencatat larangan penyebut asal.
-- **Poin bahasan:** faktor bukan suku; pencoretan tidak memulihkan nilai yang dilarang; pemeriksaan substitusi yang sah.
-- **Definisi & notasi:** pecahan aljabar; syarat penyebut tidak nol.
-- **Rumus & prosedur:** catat larangan → coret faktor bersama yang tak nol → uji satu nilai yang sah.
-- **Contoh & latihan:** sederhanakan 4x/(6x²) = 2/(3x), x ≠ 0; 3(x + 1)/(6(x + 1)) = 1/2, x ≠ −1; jelaskan mengapa nilai terlarang tetap dikeluarkan.
-- **Batas & asumsi:** faktor sudah tampak; tanpa faktorisasi polinomial umum atau operasi antarpecahan, yang dibahas pada Buku 05.
-- **Keterkaitan:** memakai Bab 16A–16D; bukan prosedur penyelesaian persamaan Buku 03.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: kerjakan → tinjau lima kategori satu per satu → perbaiki yang terdeteksi → ulangi pemeriksaan substitusi akhir.</p>
 
-</details>
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: memeriksa x = 4 pada 3x = 12 memberi 12 (benar), sedangkan x = 3 memberi 9 (salah); latihan: berikan hasil kerja yang sengaja memuat satu kesalahan tiap kategori; temukan dan perbaiki semuanya.</p>
 
-<details>
-<summary><strong>Bab 17: Notasi ilmiah untuk bilangan besar dan kecil</strong></summary>
+  <h4>Batas Cakupan</h4>
+  <p>kesalahan yang diperiksa hanya dalam lingkup buku ini; kesalahan substansi konsep dilaporkan dan dirujuk sesuai babnya.</p>
 
-**Catatan:** Bab ini mengajarkan satu cara penulisan standar untuk besaran yang sangat besar atau sangat kecil: notasi ilmiah. Seluruh latihan dibatasi pada menulis, membaca, dan membandingkan — manipulasi eksponen yang sesungguhnya baru dibuka di Buku 02 sesuai pembagian cakupan.
+  <h4>Keterkaitan</h4>
+  <p>menggabungkan Bab 6E, 14F, 15D, 18C ke dalam satu alat. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.</p>
 
-<details>
-<summary><strong>A. Notasi ilmiah a × 10ⁿ dan cara membacanya</strong></summary>
-
-**Catatan:** Bentuk a × 10ⁿ diperkenalkan sebagai kesepakatan penulisan: satu bilangan di antara 1 dan 10 dikalikan pangkat sepuluh yang sesuai; cara membaca eksponennya — berapa digit pergeseran — dilatih tanpa menjalankan aturan pangkat.
-
-**Brief:**
-- **Tujuan:** Pembaca membaca dan menulis notasi ilmiah dengan faktor a yang sah dan eksponen yang tepat.
-- **Poin bahasan:** syarat 1 ≤ |a| < 10; makna eksponen positif (pergeseran koma ke kiri) dan negatif (ke kanan); membaca "dikali sepuluh pangkat n".
-- **Definisi & notasi:** notasi ilmiah — bentuk a × 10ⁿ dengan 1 ≤ |a| < 10 dan n bilangan bulat; × boleh ditulis · atau disingkat.
-- **Rumus & prosedur:** rumus bentuk: a × 10ⁿ; prosedur baca: ambil digit pertama sebagai a → hitung pergeseran koma → tulis sebagai eksponen.
-- **Contoh & latihan:** tulis 45 000 dan 0,0032 dalam notasi ilmiah, lalu baca ulang 6,02 × 10²³ menjadi bentuk biasa secara verbal.
-- **Batas & asumsi:** pembacaan dan penulisan saja; perhitungan perkalian/pembagian notasi ilmiah dirujuk ke Buku 02.
-- **Keterkaitan:** memakai eksponen sebagai notasi dari Bab 11D.
+  </details>
 
-</details>
+  <details>
+  <summary><h3>D. Konsistensi istilah baku sepanjang seri</h3></summary>
 
-<details>
-<summary><strong>B. Menulis ulang: bentuk standar ↔ notasi ilmiah</strong></summary>
-
-**Catatan:** Dua arah konversi dilatih berulang sampai menjadi kebiasaan: memperpendek bilangan besar dan memanjangkan bilangan kecil, lengkap dengan pemeriksaan bahwa nilai awal dan akhir sebenarnya tetap sama.
-
-**Brief:**
-- **Tujuan:** Pembaca mengonversi bilangan antara bentuk standar dan notasi ilmiah pada dua arah dengan hasil benar.
-- **Poin bahasan:** memindahkan koma dan menyesuaikan tanda eksponen; bilangan negatif tetap memakai tanda di depan a; memeriksa konversi dengan membandingkan urutan besaran.
-- **Definisi & notasi:** bentuk standar — penulisan biasa tanpa pangkat; konversi dua arah memakai aturan yang sama terbalik.
-- **Rumus & prosedur:** prosedur maju: pindahkan koma → hitung langkah → tulis a × 10ⁿ; prosedur mundur: baca eksponen → pindahkan koma sejauh itu.
-- **Contoh & latihan:** konversi 780 000 → notasi ilmiah, dan 4,5 × 10⁻⁴ → bentuk standar; cek dengan membandingkan dengan bilangan sekitarnya.
-- **Batas & asumsi:** pembulatan digit tidak dilakukan di sini; penulisan digit dibiarkan lengkap sesuai sumber angkanya.
-- **Keterkaitan:** menindaklanjuti aturan pembacaan Bab 17A.
+  <p><strong>Catatan:</strong> Subbab menegaskan bahwa seri memakai satu pilihan istilah — bukan sinonim bergantian — dan menunjukkan cara mengeceknya: memakai istilah yang sama dengan bab sebelumnya dan buku sebelumnya; konsistensi ini yang menjaga naskah lintas buku terasa satu suara.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>C. Membandingkan dua besaran dari eksponennya</strong></summary>
-
-**Catatan:** Notasi ilmiah ternyata memudahkan perbandingan: eksponen lebih dulu sudah menentukan urutan besaran, baru faktor a di depan yang memutuskan kasus dekat; strategi dua tahap ini menghemat penulisan panjang saat membandingkan angka astronomis.
-
-**Brief:**
-- **Tujuan:** Pembaca membandingkan dua bilangan dalam notasi ilmiah dengan urutan langkah yang efisien.
-- **Poin bahasan:** eksponen berbeda: yang eksponennya lebih besar lebih besar (untuk a positif); eksponen sama: bandingkan faktor a; bilangan negatif memakai aturan urutan Bab 4B.
-- **Definisi & notasi:** pembanding dua tahap — banding eksponen dulu, faktor kemudian; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur: pastikan bentuk ilmiah → banding n → bila sama, banding a → bila perlu, konversi ke bentuk standar untuk memastikan.
-- **Contoh & latihan:** bandingkan 3,2 × 10⁵ dengan 7,1 × 10⁴; bandingkan 4,8 × 10⁻³ dengan 2,5 × 10⁻⁴.
-- **Batas & asumsi:** pembanding hanya pada besaran dengan faktor a bertanda sama; kasus campuran tanda mengikuti aturan urutan biasa.
-- **Keterkaitan:** memakai keterampilan Bab 4C dan Bab 17A.
+  <h4>Tujuan</h4>
+  <p>Pembaca memilih istilah baku untuk pasangan sinonim yang beredar dan menjaga pemakaiannya konsisten dalam tulisannya.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>pilihan konsisten: pecahan aljabar (bukan berganti-ganti pecahan aljabar), nilai mutlak (bukan berganti absolut), kebalikan bilangan untuk 1/a dan invers fungsi untuk f⁻¹; istilah kuadrat sempurna dan selisih kuadrat dibedakan sesuai objek.</p>
 
-<details>
-<summary><strong>D. Kesalahan eksponen negatif dan tanda kurung</strong></summary>
-
-**Catatan:** Subbab mengumpulkan kekeliruan khas notasi ilmiah: tanda minus pada eksponen yang tertukar dengan tanda bilangan, dan −4 × 10ⁿ yang salah dibaca sebagai eksponen negatif seluruhnya; keduanya dilatih diperbaiki dengan membaca ulang struktur tulisan.
-
-**Brief:**
-- **Tujuan:** Pembaca mengenali dan memperbaiki dua kesalahan baca notasi ilmiah yang paling sering terjadi.
-- **Poin bahasan:** 10⁻⁴ ≠ 10⁴ dengan tanda minus; −(5,6 × 10³) ≠ −5,6 × 10⁻³; memisahkan tanda bilangan dari eksponen; membaca ulang per bagian.
-- **Definisi & notasi:** eksponen negatif — pergeseran koma ke kanan, bukan bilangan negatif; tanda bilangan berada di depan faktor a.
-- **Rumus & prosedur:** prosedur baca ulang: tandai tanda bilangan → tandai faktor a → tandai eksponen → baca terpisah lalu gabungkan.
-- **Contoh & latihan:** perbaiki pembacaan −2,3 × 10⁻⁵ dan (−7) × 10², lalu tulis ulang −0,00008 dalam notasi ilmiah yang benar.
-- **Batas & asumsi:** kesalahan dinilai dari pembacaan tulisan; perhitungan tetap masuk Buku 02.
-- **Keterkaitan:** mengingatkan pemisahan tanda dari Bab 6A dan Bab 16B.
+  <h4>Definisi &amp; notasi</h4>
+  <p>istilah tetap: bilangan asli, bilangan cacah, bilangan bulat, bilangan rasional, bilangan irasional, variabel, koefisien, konstanta, suku sejenis, nilai mutlak, pecahan aljabar, kuadrat sempurna, selisih kuadrat, kebalikan bilangan, invers fungsi.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: temukan sinonim → pilih yang dipakai di bab/buku sebelumnya → pakai tetap → tandai pilihan agar tidak berubah di tengah tulisan.</p>
 
-<details>
-<summary><strong>E. Membandingkan notasi ilmiah dan bentuk desimal</strong></summary>
-
-**Catatan:** Dua representasi bilangan dipakai untuk membandingkan besar tanpa operasi perkalian pangkat.
-
-**Brief:**
-- **Tujuan:** Pembaca membandingkan bilangan positif dalam notasi ilmiah dan desimal serta menjelaskan alasannya.
-- **Poin bahasan:** normalisasi 1 ≤ a < 10; bandingkan eksponen dahulu lalu koefisien; pemindahan koma.
-- **Definisi & notasi:** a × 10^n untuk a positif dan n bulat.
-- **Rumus & prosedur:** normalkan → bandingkan eksponen → bila sama bandingkan koefisien → periksa bentuk desimal.
-- **Contoh & latihan:** urutkan 4,5 × 10⁻⁴, 0,00052, dan 3,9 × 10⁻³; tulis semuanya sebagai desimal untuk verifikasi.
-- **Batas & asumsi:** hanya bilangan positif dan representasi; operasi pangkat terpusat pada Buku 02.
-- **Keterkaitan:** memakai Bab 17A–17D; dilanjutkan evaluasi ekspresi pada Bab 18.
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: f(x) = 3x mempunyai invers f⁻¹(x) = x/3, sebab f⁻¹(12) = 4 dan f(4) = 12; latihan: sunting kalimat yang mencampur pecahan/fraksi, mutlak/absolut, dan kebalikan/invers; tulis ulang dengan istilah tetap dan jelaskan mengapa invers fungsi tidak sama dengan 1/f(x).</p>
 
-</details>
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>pilihan istilah mengikuti keputusan seri dan kosakata yang sudah muncul di buku ini; revisi istilah resmi dikerjakan di tingkat seri.</p>
 
-<details>
-<summary><strong>Bab 18: Substitusi nilai dan evaluasi ekspresi</strong></summary>
+  <h4>Keterkaitan</h4>
+  <p>daftar istilah tertulis di subbab ini menjadi acuan pembaca; tidak memerlukan berkas riset internal. (Sumber: OpenStax, Prealgebra 2e (2020), §2.1.)</p>
 
-**Catatan:** Bab ini menggabungkan dua keterampilan terdahulu — membaca ekspresi dan menghargai urutan operasi — dengan memasukkan nilai ke variabelnya. Seluruh perhatian diarahkan pada urutan langkah dan penanganan tanda, sementara pertanyaan "nilai-nilai apa yang sah dimasukkan" secara sengaja diserahkan kepada teori fungsi di Buku 06.
+  </details>
 
-<details>
-<summary><strong>A. Substitusi: memasukkan nilai ke tempat variabel</strong></summary>
-
-**Catatan:** Substitusi diperkenalkan sebagai penukaran tertulis — setiap kemunculan variabel diganti dengan nilai yang sama — bukan menghapus variabelnya; kebiasaan mengganti memakai kurung menjaga tanda dan urutan tetap utuh sebelum langkah perhitungan dijalankan.
-
-**Brief:**
-- **Tujuan:** Pembaca menuliskan ulang sebuah ekspresi setelah substitusi dengan penggantian yang konsisten di seluruh kemunculan variabelnya.
-- **Poin bahasan:** mengganti SEMUA kemunculan variabel yang sama; memakai kurung saat mengganti; hasil substitusi masih berupa ekspresi bilangan sebelum dihitung; satu variabel satu nilai pada satu waktu.
-- **Definisi & notasi:** substitusi — mengganti variabel dengan bilangan tertulis; ekspresi bernilai — ekspresi setelah seluruh variabel terganti.
-- **Rumus & prosedur:** prosedur: tulis ulang ekspresi → tempatkan kurung di setiap nilai yang disisipkan → pastikan tak ada variabel tersisa → lanjut ke evaluasi.
-- **Contoh & latihan:** substitusikan x = 4 ke 3x + 2 dan y = −2 ke 5 − y², tulis dulu bentuknya sebelum dihitung.
-- **Batas & asumsi:** nilai yang dimasukkan bebas dipilih soal; menentukan himpunan nilai yang sah (domain) adalah materi Buku 06.
-- **Keterkaitan:** memakai variabel Bab 11A dan urutan Bab 13.
+  <details>
+  <summary><h3>E. Peta batas: apa yang diambil Buku 02 sampai 06</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Peta batas dari Bab 1F diperinci per buku berdasarkan substansinya: mana yang benar-benar sudah tuntas di buku ini dan persis materi apa yang menanti di tiap buku lanjutan rumpun Aljabar Elementer, termasuk rujukan lintas cabang untuk geometri sekolah dan trigonometri.</p>
 
-<details>
-<summary><strong>B. Evaluasi bertahap setelah substitusi</strong></summary>
-
-**Catatan:** Setelah substitusi, pekerjaan kembali ke konvensi urutan operasi: langkah demi langkah dengan hasil antara yang dicatat; subbab mempertegas bahwa substitusi tidak membatalkan aturan prioritas yang sudah dipakai sejak Bab 13.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi ekspresi hasil substitusi dengan langkah berurutan dan hasil antara yang tercatat.
-- **Poin bahasan:** prioritas operasi tetap berlaku setelah substitusi; mencatat hasil tiap langkah; mengerjakan pangkat sebelum perkalian bila muncul (sebagai langkah bawaan, bukan latihan aturan pangkat); pemeriksaan dengan estimasi.
-- **Definisi & notasi:** nilai ekspresi — hasil akhir evaluasi; hasil antara — nilai sementara antar langkah.
-- **Rumus & prosedur:** prosedur: substitusi → tandai kurung → kerjakan prioritas tertinggi → turun bertahap → satu angka akhir.
-- **Contoh & latihan:** hitung nilai 2x² − 3x + 1 untuk x = 5 dan nilai (6 + 2a) : (a + 2) untuk a = −4, dengan catatan langkah.
-- **Batas & asumsi:** seluruh pembagian pada soal dijamin penyebutnya tidak nol oleh nilai yang diberikan.
-- **Keterkaitan:** memakai disiplin langkah Bab 13D dan pemeriksaan Bab 13E.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca menjelaskan cakupan tiap buku 02–06 dalam satu kalimat masing-masing dan menempatkan materi yang baru dipelajarinya.</p>
 
-<details>
-<summary><strong>C. Substitusi nilai negatif: tanda kurung wajib</strong></summary>
-
-**Catatan:** Kasus nilai negatif ditangani sendiri karena paling banyak menelan kesalahan: tanpa kurung, tanda negatif menempel sebagian dan hasilnya meleset; latihan membandingkan penulisan dengan dan tanpa kurung memperlihatkan bedanya secara nyata.
-
-**Brief:**
-- **Tujuan:** Pembaca mensubstitusikan nilai negatif dengan penulisan kurung yang benar dan menjelaskan akibat tanpa kurung.
-- **Poin bahasan:** −x untuk x = −3 menjadi −(−3) = 3; tanpa kurung menjadi −3 − 3; keharusan kurung pada eksponen dan operasi majemuk; memeriksa dengan membaca ulang langkah.
-- **Definisi & notasi:** kurung substitusi — tanda kurung penampung nilai negatif; bukan operasi perkalian dua.
-- **Rumus & prosedur:** prosedur: ganti x dengan (nilai) → buka mengikuti aturan kurung → evaluasi. Contoh pola: f(x) = x − 7 dengan x = −2 ditulis (−2) − 7.
-- **Contoh & latihan:** hitung 4 − x untuk x = −6 dan untuk x = 6; hitung x² + x untuk x = −3, lalu bandingkan bila kurung ditulis tanpa tanda.
-- **Batas & asumsi:** fokus pada penulisan; pemahaman fungsi tetap ditunda ke Buku 06.
-- **Keterkaitan:** mengingatkan kembali Bab 6A dan Bab 14C.
+  <h4>Poin bahasan</h4>
+  <p>Buku 02 pangkat, akar, identitas khas; Buku 03 persamaan linear-kuadrat-pangkat-n; Buku 04 pertidaksamaan; Buku 05 polinomial sebagai objek; Buku 06 fungsi aljabar; geometri sekolah → cabang Geometri; trigonometri → cabang Trigonometri.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>rumpun — kelompok buku dengan wilayah materi saling bersambung; batas antar buku dibaca dari label Batas &amp; asumsi brief terkait.</p>
 
-<details>
-<summary><strong>D. Substitusi ke dalam pecahan dan nilai mutlak</strong></summary>
-
-**Catatan:** Substitusi dibawa ke dua bentuk khusus: pecahan aljabar dan nilai mutlak; di pecahan, syarat penyebut tidak nol diperiksa lebih dulu, sedangkan di nilai mutlak, kasus tanda baru ditentukan setelah isi dinilai — dua kebiasaan pencegah yang sudah dipersiapkan bab masing-masing.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi pecahan aljabar dan nilai mutlak hasil substitusi dengan memeriksa syarat dan kasus yang tepat.
-- **Poin bahasan:** memeriksa penyebut ≠ 0 sebelum menghitung pecahan; menilai isi mutlak dulu baru mengambil mutlaknya; langkah bertahap pada ekspresi campuran dua bentuk ini.
-- **Definisi & notasi:** syarat keberlakuan pecahan dari Bab 16A; kasus mutlak dari Bab 10D.
-- **Rumus & prosedur:** prosedur: substitusi → periksa penyebut (bila pecahan) → evaluasi isi → terapkan definisi mutlak (bila ada) → simpulkan.
-- **Contoh & latihan:** hitung (2x + 1)/(x − 4) untuk x = 1 dan tentukan nilai yang dilarang; hitung |3x − 7| untuk x = 5 dan x = 1.
-- **Batas & asumsi:** nilai terlarang cukup disebut, bukan diselesaikan menjadi pertidaksamaan (Buku 04 dan Buku 06).
-- **Keterkaitan:** menggabungkan Bab 10, 16, dan 18A.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur memilih buku: kenali jenis persoalan → cocokkan peta → konfirmasi dengan judul bab target.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: memeriksa x = 2 pada x² = 9 memberi 4 (salah); penyelesaian yang benar x = 3 atau x = −3; latihan: petakan enam persoalan campuran ke buku tujuannya, termasuk dua yang harus dirujuk ke cabang lain.</p>
 
-<details>
-<summary><strong>E. Satu ekspresi, beberapa nilai percobaan</strong></summary>
-
-**Catatan:** Subbab memperlihatkan kekuatan aljabar yang sesungguhnya: satu tulisan melayani banyak perhitungan, dan membandingkan hasil beberapa nilai percobaan sering membentuk pola yang membantu menebak perilaku ekspresi sebelum ilmu fungsi dipelajari.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi satu ekspresi untuk beberapa nilai berbeda dan menyusun hasilnya dalam senarai singkat.
-- **Poin bahasan:** satu ekspresi melayani banyak nilai; menyusun senarai pasangan masukan–hasil; mengenali pola naik/turun kasar dari senarai; menguji nilai khusus seperti 0 dan 1.
-- **Definisi & notasi:** senarai pasangan masukan–hasil — daftar pasangan nilai ekspresi dan hasil evaluasinya; memakai notasi ekspresi apa adanya.
-- **Rumus & prosedur:** prosedur: pilih tiga nilai → substitusi dan evaluasi satu per satu → susun senarai → bandingkan hasil.
-- **Contoh & latihan:** buat senarai pasangan masukan–hasil untuk 2x − 5 pada x = −2, 0, 3, lalu tentukan pada nilai mana hasilnya menjadi nol (penanda arah ke persamaan Buku 03).
-- **Batas & asumsi:** pengamatan pola hanya deskriptif; sifat fungsi (naik, turun, titik potong) baru dibahas tuntas di Buku 06.
-- **Keterkaitan:** menjadi jembatan natural ke Buku 06.
+  <h4>Batas Cakupan</h4>
+  <p>peta bersifat penunjuk; detail materi buku lain tidak dibahas — baca di bukunya.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>memperluas Bab 1F dengan penunjuk per buku. Sumber: OpenStax, Prealgebra 2e (2020), §2.2.</p>
 
-<details>
-<summary><strong>F. Evaluasi ekspresi dua variabel</strong></summary>
-
-**Catatan:** Dua nilai masukan disubstitusikan serentak untuk memperkuat pembacaan perkalian dan pangkat.
-
-**Brief:**
-- **Tujuan:** Pembaca mengevaluasi ekspresi dua variabel dengan substitusi bertanda yang benar.
-- **Poin bahasan:** pasangan nilai berurutan; perkalian xy; pangkat pada satu variabel; pemeriksaan penyebut.
-- **Definisi & notasi:** (x, y) — nilai x dan y pada urutan tersebut, bukan hasil kali.
-- **Rumus & prosedur:** catat x dan y → periksa penyebut → ganti tiap huruf dengan bilangan dalam kurung → hitung.
-- **Contoh & latihan:** untuk x = −2, y = 3 hitung 2x + 3y = 5 dan x² − xy = 10; evaluasi (x + y)/(x − y) = −1/5, lalu jelaskan mengapa x = y tidak sah.
-- **Batas & asumsi:** hanya evaluasi pada pasangan tertentu; bukan sistem persamaan; domain dan fungsi formal pada Buku 06.
-- **Keterkaitan:** menggabungkan Bab 18A–18E dan syarat penyebut Bab 16.
+  </details>
 
-</details>
-</details>
+  <details>
+  <summary><h3>F. Daftar periksa kecil sebelum lanjut ke Buku 02</h3></summary>
 
-<details>
-<summary><strong>Bab 19: Disiplin notasi, kesalahan umum, dan jembatan ke buku berikutnya</strong></summary>
+  <p><strong>Catatan:</strong> Subbab memberi empat posisi periksa ringkas yang mencakup seluruh buku: membaca dan menulis notasi, operasi bilangan, manipulasi ekspresi, dan menahan diri di luar cakupan; siapa pun yang lolos empat posisi ini dinilai siap memakai buku ini sebagai bekal Buku 02.</p>
 
-**Catatan:** Bab penutup mengambil jarak dari hitungan dan menimbang kualitas tulisan: kerapian menyimak, konsistensi istilah, serta peta batas seluruh buku dalam seri Aljabar. Selain itu, satu latihan integratif menguji apakah seluruh bahasa aljabar dari Bab 1–18 sudah dapat dipakai bersama dalam satu situasi utuh.
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>A. Menulis simbol rapi: tanda, kurung, dan garis miring</strong></summary>
-
-**Catatan:** Subbab menetapkan standar tulisan minimum agar hasil kerja terbaca orang lain: tanda yang tidak tertukar, kurung yang berpasangan, dan garis miring yang memisahkan pembilang dengan jelas; kerapian diperlakukan sebagai bagian ketepatan, bukan estetika semata.
-
-**Brief:**
-- **Tujuan:** Pembaca memeriksa tulisannya sendiri terhadap tiga standar kerapian dan memperbaiki ketidakrapian yang ditemukan.
-- **Poin bahasan:** membedakan tanda − dan kurung; memastikan semua kurung berpasangan; menulis garis fraksi pada tempatnya; menulis langkah satu baris satu langkah; simbol ≠ vs =.
-- **Definisi & notasi:** tiga standar: tanda, kurung, pemisah; kesesuaian dengan konvensi tulisan yang dipakai sepanjang buku.
-- **Rumus & prosedur:** prosedur periksa: baca ulang tulisan → tandai pasangan kurung → cek tiap tanda → pastikan fraksi terbaca dua sisi → perbaiki sebelum menyerahkan hasil.
-- **Contoh & latihan:** perbaiki tulisan rawan: "x-3/2" yang bisa dua tafsir, "((a+b)" yang kehilangan satu pasangan, dan "a/b+c" yang belum jelas sisi bagiannya.
-- **Batas & asumsi:** standar menulis tidak menggantikan kebenaran hitungan; tulisan rapi tetap perlu diperiksa langkahnya.
-- **Keterkaitan:** memakai seluruh konvensi Bab 1–18.
+  <h4>Tujuan</h4>
+  <p>Pembaca menilai kesiapannya sendiri pada empat posisi periksa dan menandai butir yang masih perlu diulang.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>posisi 1: baca-tulis simbol dan himpunan; posisi 2: operasi bertanda dan pecahan; posisi 3: buka kurung dan gabung suku; posisi 4: menghafal batas cakupan dan berhenti pada rujukan yang tepat.</p>
 
-<details>
-<summary><strong>B. Membaca ulang tulisan orang lain tanpa salah tafsir</strong></summary>
-
-**Catatan:** Arah baca dilatih: dari tulisan ekspresi orang lain, menyusun kembali apa yang dimaksudkan, termasuk saat tulisannya kurang rapi; bila dua tafsir masih mungkin, subbab menetapkan kewajiban menanyakan maksud, bukan menebak sendiri.
-
-**Brief:**
-- **Tujuan:** Pembaca membaca ulang ekspresi tulisan orang lain menjadi kalimat maksudnya dan mengenali kapan tulisan itu perlu dikonfirmasi.
-- **Poin bahasan:** membaca per bagian sesuai konvensi; mengajukan pertanyaan klarifikasi pada tulisan ambigu; menulis ulang tulisan orang ke bentuk yang tidak ambigu sebelum dihitung.
-- **Definisi & notasi:** konfirmasi maksud — menanyakan pembacaan sebelum menindak; penulisan ulang eksplisit memakai kurung.
-- **Rumus & prosedur:** prosedur: baca dengan konvensi → tulis ulang secara eksplisit → bandingkan dua tafsir mungkin → bila masih dua, konfirmasi.
-- **Contoh & latihan:** dari tulisan "1/2x", tulis dua tafsir yang mungkin, tentukan mana yang butuh klarifikasi, lalu tulis ulang versi eksplisitnya.
-- **Batas & asumsi:** membaca mengikuti konvensi yang diajarkan di buku ini; konvensi bidang lain tidak dicampur.
-- **Keterkaitan:** melanjutkan Bab 13C ke situasi komunikasi nyata.
+  <h4>Definisi &amp; notasi</h4>
+  <p>daftar periksa — empat posisi penilaian mandiri; tiap posisi diuji dengan satu latihan singkat.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur: kerjakan satu latihan per posisi → nilai benar/salah → ulangi bab terkait bila ada yang gagal → lanjut bila seluruh posisi lulus.</p>
 
-<details>
-<summary><strong>C. Kesalahan penulisan paling umum dan cara menghindarinya</strong></summary>
-
-**Catatan:** Katalog kesalahan sepanjang buku — tanda, kurung, urutan operasi, gabung suku, dan substitusi — dikumpulkan menjadi satu daftar periksa mundur; tiap butir disertai satu kalimat cara mencegah, sehingga daftar ini bisa dipakai meninjau hasil kerja sendiri.
-
-**Brief:**
-- **Tujuan:** Pembaca memakai daftar lima kategori kesalahan buku ini untuk meninjau dan memperbaiki hasil kerjanya sendiri.
-- **Poin bahasan:** lima kategori: salah tanda, salah buka kurung, salah urutan operasi, salah gabung suku, salah substitusi; tiap kategori satu pencegahan utama; meninjau dari atas ke bawah.
-- **Definisi & notasi:** daftar periksa mundur — peninjauan hasil dari langkah terakhir ke awal; seluruh istilah memakai penamaan bab masing-masing.
-- **Rumus & prosedur:** prosedur: kerjakan → tinjau lima kategori satu per satu → perbaiki yang terdeteksi → ulangi pemeriksaan substitusi akhir.
-- **Contoh & latihan:** berikan hasil kerja yang sengaja memuat satu kesalahan tiap kategori; temukan dan perbaiki semuanya.
-- **Batas & asumsi:** kesalahan yang diperiksa hanya dalam lingkup buku ini; kesalahan substansi konsep dilaporkan dan dirujuk sesuai babnya.
-- **Keterkaitan:** menggabungkan Bab 6E, 14F, 15D, 18C ke dalam satu alat.
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: 4x + 3x − 2x = 5x, sebab koefisiennya 4 + 3 − 2 = 5; latihan: empat latihan singkat: tulis himpunan bilangan bulat negatif, hitung −5 − (−8), sederhanakan 3(2x − 1) − 4x, dan sebutkan dua persoalan yang harus dirujuk ke Buku 03.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>penilaian mandiri bukan pengganti audit; bila dua butir berturut-turut gagal, ulangi bab yang bersangkutan.</p>
 
-<details>
-<summary><strong>D. Konsistensi istilah baku sepanjang seri</strong></summary>
-
-**Catatan:** Subbab menegaskan bahwa seri memakai satu pilihan istilah — bukan sinonim bergantian — dan menunjukkan cara mengeceknya: memakai istilah yang sama dengan bab sebelumnya dan buku sebelumnya; konsistensi ini yang menjaga naskah lintas buku terasa satu suara.
-
-**Brief:**
-- **Tujuan:** Pembaca memilih istilah baku untuk pasangan sinonim yang beredar dan menjaga pemakaiannya konsisten dalam tulisannya.
-- **Poin bahasan:** pilihan konsisten: pecahan aljabar (bukan berganti-ganti pecahan aljabar), nilai mutlak (bukan berganti absolut), kebalikan bilangan untuk 1/a dan invers fungsi untuk f⁻¹; istilah kuadrat sempurna dan selisih kuadrat dibedakan sesuai objek.
-- **Definisi & notasi:** istilah tetap: bilangan asli, bilangan cacah, bilangan bulat, bilangan rasional, bilangan irasional, variabel, koefisien, konstanta, suku sejenis, nilai mutlak, pecahan aljabar, kuadrat sempurna, selisih kuadrat, kebalikan bilangan, invers fungsi.
-- **Rumus & prosedur:** prosedur: temukan sinonim → pilih yang dipakai di bab/buku sebelumnya → pakai tetap → tandai pilihan agar tidak berubah di tengah tulisan.
-- **Contoh & latihan:** sunting kalimat yang mencampur pecahan/fraksi, mutlak/absolut, dan kebalikan/invers; tulis ulang dengan istilah tetap dan jelaskan mengapa invers fungsi tidak sama dengan 1/f(x).
-- **Batas & asumsi:** pilihan istilah mengikuti keputusan seri dan kosakata yang sudah muncul di buku ini; revisi istilah resmi dikerjakan di tingkat seri.
-- **Keterkaitan:** daftar istilah tertulis di subbab ini menjadi acuan pembaca; tidak memerlukan berkas riset internal.
+  <h4>Keterkaitan</h4>
+  <p>merangkum Bab 2–18 menjadi pemeriksaan tunggal. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>E. Peta batas: apa yang diambil Buku 02 sampai 06</strong></summary>
-
-**Catatan:** Peta batas dari Bab 1F diperinci per buku berdasarkan substansinya: mana yang benar-benar sudah tuntas di buku ini dan persis materi apa yang menanti di tiap buku lanjutan rumpun Aljabar Elementer, termasuk rujukan lintas cabang untuk geometri sekolah dan trigonometri.
-
-**Brief:**
-- **Tujuan:** Pembaca menjelaskan cakupan tiap buku 02–06 dalam satu kalimat masing-masing dan menempatkan materi yang baru dipelajarinya.
-- **Poin bahasan:** Buku 02 pangkat, akar, identitas khas; Buku 03 persamaan linear-kuadrat-pangkat-n; Buku 04 pertidaksamaan; Buku 05 polinomial sebagai objek; Buku 06 fungsi aljabar; geometri sekolah → cabang Geometri; trigonometri → cabang Trigonometri.
-- **Definisi & notasi:** rumpun — kelompok buku dengan wilayah materi saling bersambung; batas antar buku dibaca dari label Batas & asumsi brief terkait.
-- **Rumus & prosedur:** prosedur memilih buku: kenali jenis persoalan → cocokkan peta → konfirmasi dengan judul bab target.
-- **Contoh & latihan:** petakan enam persoalan campuran ke buku tujuannya, termasuk dua yang harus dirujuk ke cabang lain.
-- **Batas & asumsi:** peta bersifat penunjuk; detail materi buku lain tidak dibahas — baca di bukunya.
-- **Keterkaitan:** memperluas Bab 1F dengan penunjuk per buku.
+  <details>
+  <summary><h3>G. Latihan akhir: satu situasi, banyak simbol</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Buku ditutup dengan satu situasi nyata yang meminta seluruh rangkaian: menulis beberapa ekspresi dari ketentuan yang sama, menyederhanakan, mensubstitusikan beberapa nilai, memeriksa dengan estimasi, lalu menyebutkan bagian yang harus menunggu buku lain — kompetensi puncak bahasa aljabar sebelum pembaca berpangkat ke Buku 02.</p>
 
-<details>
-<summary><strong>F. Daftar periksa kecil sebelum lanjut ke Buku 02</strong></summary>
-
-**Catatan:** Subbab memberi empat posisi periksa ringkas yang mencakup seluruh buku: membaca dan menulis notasi, operasi bilangan, manipulasi ekspresi, dan menahan diri di luar cakupan; siapa pun yang lolos empat posisi ini dinilai siap memakai buku ini sebagai bekal Buku 02.
-
-**Brief:**
-- **Tujuan:** Pembaca menilai kesiapannya sendiri pada empat posisi periksa dan menandai butir yang masih perlu diulang.
-- **Poin bahasan:** posisi 1: baca-tulis simbol dan himpunan; posisi 2: operasi bertanda dan pecahan; posisi 3: buka kurung dan gabung suku; posisi 4: menghafal batas cakupan dan berhenti pada rujukan yang tepat.
-- **Definisi & notasi:** daftar periksa — empat posisi penilaian mandiri; tiap posisi diuji dengan satu latihan singkat.
-- **Rumus & prosedur:** prosedur: kerjakan satu latihan per posisi → nilai benar/salah → ulangi bab terkait bila ada yang gagal → lanjut bila seluruh posisi lulus.
-- **Contoh & latihan:** empat latihan singkat: tulis himpunan bilangan bulat negatif, hitung −5 − (−8), sederhanakan 3(2x − 1) − 4x, dan sebutkan dua persoalan yang harus dirujuk ke Buku 03.
-- **Batas & asumsi:** penilaian mandiri bukan pengganti audit; bila dua butir berturut-turut gagal, ulangi bab yang bersangkutan.
-- **Keterkaitan:** merangkum Bab 2–18 menjadi pemeriksaan tunggal.
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca menuntaskan satu situasi gabungan dari penulisan sampai pengecekan, termasuk membatasi diri pada cakupan buku ini.</p>
 
-<details>
-<summary><strong>G. Latihan akhir: satu situasi, banyak simbol</strong></summary>
-
-**Catatan:** Buku ditutup dengan satu situasi nyata yang meminta seluruh rangkaian: menulis beberapa ekspresi dari ketentuan yang sama, menyederhanakan, mensubstitusikan beberapa nilai, memeriksa dengan estimasi, lalu menyebutkan bagian yang harus menunggu buku lain — kompetensi puncak bahasa aljabar sebelum pembaca berpangkat ke Buku 02.
-
-**Brief:**
-- **Tujuan:** Pembaca menuntaskan satu situasi gabungan dari penulisan sampai pengecekan, termasuk membatasi diri pada cakupan buku ini.
-- **Poin bahasan:** menulis beberapa ekspresi dari satu ketentuan; membuka kurung dan menggabungkan suku; substitusi dua nilai berbeda termasuk nilai negatif; pemeriksaan estimasi; menyebutkan langkah yang dirujuk ke buku lain.
-- **Definisi & notasi:** seluruh simbol dan istilah buku dipakai ulang; tidak ada istilah baru pada latihan penutup.
-- **Rumus & prosedur:** prosedur situasi: petakan ketentuan → tulis ekspresi → sederhanakan → substitusi & evaluasi → cek estimasi → catat rujukan bila ada bagian di luar cakupan.
-- **Contoh & latihan:** satu situasi kas (penerimaan, pengeluaran, dan sisa dengan ketentuan majemuk): tulis ekspresi sisa uang, sederhanakan, evaluasi untuk dua saldo awal berbeda (satu positif, satu negatif), lalu daftarkan bagian yang butuh Buku 03 bila diminta menemukan saldo yang membuat sisa nol.
-- **Batas & asumsi:** situasi diselesaikan sampai batas yang bisa ditulis dan dievaluasi; penemuan nilai khusus dirujuk ke persamaan Buku 03.
-- **Keterkaitan:** menutup buku; bekal langsung ke Buku 02 (pangkat dan eksponen) dan Buku 03 (persamaan).
+  <h4>Poin bahasan</h4>
+  <p>menulis beberapa ekspresi dari satu ketentuan; membuka kurung dan menggabungkan suku; substitusi dua nilai berbeda termasuk nilai negatif; pemeriksaan estimasi; menyebutkan langkah yang dirujuk ke buku lain.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>seluruh simbol dan istilah buku dipakai ulang; tidak ada istilah baru pada latihan penutup.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>prosedur situasi: petakan ketentuan → tulis ekspresi → sederhanakan → substitusi &amp; evaluasi → cek estimasi → catat rujukan bila ada bagian di luar cakupan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: untuk P(x) = x² − 5x + 6, nilai P(2) = 4 − 10 + 6 = 0, jadi (x − 2) faktor dari P; latihan: satu situasi kas (penerimaan, pengeluaran, dan sisa dengan ketentuan majemuk): tulis ekspresi sisa uang, sederhanakan, evaluasi untuk dua saldo awal berbeda (satu positif, satu negatif), lalu daftarkan bagian yang butuh Buku 03 bila diminta menemukan saldo yang membuat sisa nol.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>situasi diselesaikan sampai batas yang bisa ditulis dan dievaluasi; penemuan nilai khusus dirujuk ke persamaan Buku 03.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menutup buku; bekal langsung ke Buku 02 (pangkat dan eksponen) dan Buku 03 (persamaan). Sumber: OpenStax, Prealgebra 2e (2020), §2.1.</p>
+
+  </details>
+
 </details>
