@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Arti desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui tanda koma; Persepuluhan; Perseratusan; Contoh pada uang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui tanda koma; Persepuluhan; Perseratusan; Contoh pada uang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tanda koma</h3></summary>
@@ -15,43 +15,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda koma secara tepat dalam rangkaian arti desimal. Pada akhir subbab, pembaca sanggup membedakan tanda koma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti desimal.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil tanda koma tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tanda koma dalam arti desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti arti desimal yang menjadi perhatian di sini ialah tanda koma</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,5" sampai memperoleh kunci 6 + 5/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tanda koma sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — tanda koma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam penulisan desimal Indonesia, koma memisahkan bagian satuan dari persepuluhan, perseratusan, dan seterusnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 9,1 berarti 9 satuan ditambah 1 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tanda koma diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tanda koma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada tanda koma dapat dibaca dari contoh: pertama 5,48 = 5 + 4/10 + 8/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tanda koma dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada tanda koma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tanda koma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tanda koma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada 2,35 koma memisahkan bagian bulat 2 dari bagian pecahan 35/100: 2,35 = 2 + 3/10 + 5/100. Latihan: Uraikan 1,4. Kunci: 1 + 4/10. Wujud lain persoalan yang sama dialami Lala di lapangan kampung: uraikan 3,25 menurut nilai tempat. Pengerjaan: 3,25 = 3 + 2/10 + 5/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang tanda koma tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti desimal. Ruang subbab berikutnya ("Persepuluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada tanda koma; pokok "Persepuluhan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tanda koma meletakkan bekal bagi seluruh rangkaian arti desimal. Ke depan, hasilnya diteruskan ke "Persepuluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tanda koma sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Persepuluhan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tanda koma rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat tanda koma ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 2,35 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -61,40 +46,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persepuluhan secara tepat dalam rangkaian arti desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok persepuluhan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa persepuluhan dengan tepat, sebagai bagian dari penguasaan arti desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok persepuluhan dalam arti desimal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti arti desimal yang menjadi perhatian di sini ialah persepuluhan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 9,3" sampai memperoleh kunci 9 + 3/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti persepuluhan sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — persepuluhan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada persepuluhan: Ilustrasinya, 3,9 berarti 3 satuan ditambah 9 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur persepuluhan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi persepuluhan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada persepuluhan dapat dibaca dari contoh: pertama 8,86 = 8 + 8/10 + 6/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus persepuluhan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada persepuluhan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data persepuluhan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang persepuluhan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Hitung 0,7 = 7/10. Latihan: Nyatakan 0,3 sebagai pecahan. Kunci: 3/10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tanda koma") dan subbab berikutnya ("Perseratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya persepuluhan. Materi "Perseratusan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda koma" sebagai bekal masuk; tanpa bekal itu, persepuluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perseratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil persepuluhan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Tanda koma" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Perseratusan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -104,40 +75,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perseratusan secara tepat dalam rangkaian arti desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perseratusan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat perseratusan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perseratusan dalam arti desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama arti desimal dibedah dari sisi perseratusan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,5" sampai memperoleh kunci 3 + 5/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perseratusan sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — perseratusan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Dalam subbab ini pengertian tersebut difokuskan pada perseratusan: Ilustrasinya, 7,1 berarti 7 satuan ditambah 1 persepuluhan. Catatan pembeda subbab ini: 2,1 berarti 2 satuan ditambah 1 persepuluhan; gambaran itu menegaskan sisi perseratusan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perseratusan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perseratusan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur perseratusan mengikuti alur pengerjaan contohnya sendiri: mula-mula 2,82 = 2 + 8/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perseratusan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada perseratusan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perseratusan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perseratusan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,82 menurut nilai tempat. Pengerjaan: 2,82 = 2 + 8/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,5. Kunci: 3 + 5/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Persepuluhan") dan subbab berikutnya ("Contoh pada uang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya perseratusan. Materi "Contoh pada uang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Persepuluhan" sebagai bekal masuk; tanpa bekal itu, perseratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pada uang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perseratusan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Persepuluhan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh pada uang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -147,40 +104,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pada uang secara tepat dalam rangkaian arti desimal. Pada akhir subbab, pembaca sanggup membedakan contoh pada uang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti desimal.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh pada uang sebagai bekal menguasai arti desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pada uang dalam arti desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok arti desimal ditinjau khusus lewat contoh pada uang</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 13500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pada uang dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (contoh pada uang) diurai lebih dulu, sebab kekeliruan pada arti desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Dalam subbab ini pengertian tersebut difokuskan pada contoh pada uang: Ilustrasinya, 5,7 berarti 5 satuan ditambah 7 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pada uang bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pada uang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur contoh pada uang mengikuti alur pengerjaan contohnya sendiri: mula-mula ribuan dipisahkan titik dan tidak ada sen, tertulis Rp18.000,00 yang titik-ribuannya menandai kelompok tiga digit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti desimal diambil kasus yang memuat contoh pada uang, lalu contoh pada uang dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pada uang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pada uang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 18000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp18.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 13500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp13.500,00 dibaca 13500 rupiah. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti desimal. Ruang subbab sebelumnya ("Perseratusan") dan subbab berikutnya ("Membaca bilangan desimal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh pada uang; kelanjutannya pada "Membaca bilangan desimal" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perseratusan" sebagai bekal masuk; tanpa bekal itu, contoh pada uang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca bilangan desimal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti desimal dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Perseratusan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca bilangan desimal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -190,43 +133,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca bilangan desimal secara tepat dalam rangkaian arti desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca bilangan desimal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa membaca bilangan desimal dengan tepat, sebagai bagian dari penguasaan arti desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca bilangan desimal dalam arti desimal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama arti desimal dibedah dari sisi membaca bilangan desimal</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,4" sampai memperoleh kunci 3 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca bilangan desimal sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membaca bilangan desimal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada membaca bilangan desimal: Ilustrasinya, 6,7 berarti 6 satuan ditambah 7 persepuluhan. Satu gambaran yang hanya dibahas di sini: 9,6 berarti 9 satuan ditambah 6 persepuluhan. Dari gambaran itu pembaca melihat wujud nyata membaca bilangan desimal dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca bilangan desimal diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca bilangan desimal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan membaca bilangan desimal berjalan runtut: diawali 2,12 = 2 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca bilangan desimal dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada membaca bilangan desimal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca bilangan desimal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca bilangan desimal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,12 menurut nilai tempat. Pengerjaan: 2,12 = 2 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,4. Kunci: 3 + 4/10. Angka 5 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di taman dekat rumah, Sinta menjumpai persoalan berikut: uraikan 8,62 menurut nilai tempat. Pengerjaan: 8,62 = 8 + 6/10 + 2/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti desimal. Ruang subbab sebelumnya ("Contoh pada uang") dan subbab berikutnya ("penerapan Tanda koma pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca bilangan desimal; pokok "penerapan Tanda koma pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pada uang" sebagai bekal masuk; tanpa bekal itu, membaca bilangan desimal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Tanda koma pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca bilangan desimal sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Contoh pada uang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Tanda koma pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca bilangan desimal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat membaca bilangan desimal karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 2,12 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -236,43 +164,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Tanda koma pada soal sehari-hari secara tepat dalam rangkaian arti desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Tanda koma pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Tanda koma pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Tanda koma pada soal sehari-hari dalam arti desimal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti arti desimal yang menjadi perhatian di sini ialah penerapan Tanda koma pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 8,1" sampai memperoleh kunci 8 + 1/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Tanda koma pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — penerapan Tanda koma pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Tanda koma pada soal sehari-hari, pengertian pokok arti desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 9,5 berarti 9 satuan ditambah 5 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Tanda koma pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Tanda koma pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Tanda koma pada soal sehari-hari dapat dibaca dari contoh: pertama 7,35 = 7 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Tanda koma pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada penerapan Tanda koma pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Tanda koma pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Tanda koma pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 7,35 menurut nilai tempat. Pengerjaan: 7,35 = 7 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,1. Kunci: 8 + 1/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti desimal. Ruang subbab sebelumnya ("Membaca bilangan desimal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Tanda koma pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Nilai tempat desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca bilangan desimal" sebagai bekal masuk; tanpa bekal itu, penerapan Tanda koma pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arti desimal untuk dipakai pada bab berikutnya, "Nilai tempat desimal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Tanda koma pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Membaca bilangan desimal" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Nilai tempat desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Tanda koma pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Tanda koma pada soal sehari-hari adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7,35 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -281,7 +194,7 @@
 <details>
 <summary><h2>Bab 2: Nilai tempat desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui persepuluhan; Perseratusan; Perseribuan; Nol di belakang koma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui persepuluhan; Perseratusan; Perseribuan; Nol di belakang koma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Persepuluhan</h3></summary>
@@ -289,40 +202,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan persepuluhan secara tepat dalam rangkaian nilai tempat desimal. Pada akhir subbab, pembaca sanggup membedakan persepuluhan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai tempat desimal.</p>
-
+  <p>Pembaca diharapkan bisa persepuluhan dengan tepat, sebagai bagian dari penguasaan nilai tempat desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok persepuluhan dalam nilai tempat desimal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama nilai tempat desimal dibedah dari sisi persepuluhan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,2" sampai memperoleh kunci 6 + 2/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: persepuluhan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — persepuluhan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai tempat desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami persepuluhan, pengertian pokok nilai tempat desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 2,8 berarti 2 satuan ditambah 8 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada persepuluhan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal persepuluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur persepuluhan mengikuti alur pengerjaan contohnya sendiri: mula-mula 5,35 = 5 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai tempat desimal diambil kasus yang memuat persepuluhan, lalu persepuluhan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data persepuluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga persepuluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 5,35 menurut nilai tempat. Pengerjaan: 5,35 = 5 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,2. Kunci: 6 + 2/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai tempat desimal. Ruang subbab berikutnya ("Perseratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas persepuluhan; kelanjutannya pada "Perseratusan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, persepuluhan meletakkan bekal bagi seluruh rangkaian nilai tempat desimal. Ke depan, hasilnya diteruskan ke "Perseratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan nilai tempat desimal dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Perseratusan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -332,40 +231,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perseratusan secara tepat dalam rangkaian nilai tempat desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perseratusan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil perseratusan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perseratusan dalam nilai tempat desimal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok nilai tempat desimal ditinjau khusus lewat perseratusan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 8,7" sampai memperoleh kunci 8 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perseratusan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (perseratusan) diurai lebih dulu, sebab kekeliruan pada nilai tempat desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada perseratusan: Ilustrasinya, 8,3 berarti 8 satuan ditambah 3 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 7,4 berarti 7 satuan ditambah 4 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perseratusan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perseratusan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan perseratusan berjalan runtut: diawali 7,85 = 7 + 8/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai tempat desimal yang memuat perseratusan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada perseratusan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perseratusan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perseratusan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 7,85 menurut nilai tempat. Pengerjaan: 7,85 = 7 + 8/10 + 5/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,7. Kunci: 8 + 7/10. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Putri di lapangan kampung: uraikan 5,72 menurut nilai tempat. Pengerjaan: 5,72 = 5 + 7/10 + 2/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang perseratusan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Persepuluhan") dan subbab berikutnya ("Perseribuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya perseratusan. Materi "Perseribuan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Persepuluhan" sebagai bekal masuk; tanpa bekal itu, perseratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perseribuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Persepuluhan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Perseribuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -375,43 +260,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perseribuan secara tepat dalam rangkaian nilai tempat desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perseribuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat perseribuan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perseribuan dalam nilai tempat desimal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok nilai tempat desimal ditinjau khusus lewat perseribuan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,3" sampai memperoleh kunci 6 + 3/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perseribuan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — perseribuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai tempat desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada perseribuan: Ilustrasinya, 6,2 berarti 6 satuan ditambah 2 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perseribuan diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perseribuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada perseribuan dapat dibaca dari contoh: pertama 5,55 = 5 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perseribuan dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada perseribuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perseribuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perseribuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 5,55 menurut nilai tempat. Pengerjaan: 5,55 = 5 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,3. Kunci: 6 + 3/10. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai tempat desimal. Ruang subbab sebelumnya ("Perseratusan") dan subbab berikutnya ("Nol di belakang koma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya perseribuan. Materi "Nol di belakang koma" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perseratusan" sebagai bekal masuk; tanpa bekal itu, perseribuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nol di belakang koma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perseribuan sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Perseratusan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Nol di belakang koma". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perseribuan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai tempat desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab perseribuan adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5,55 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -421,40 +291,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol di belakang koma secara tepat dalam rangkaian nilai tempat desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nol di belakang koma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat nol di belakang koma secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol di belakang koma dalam nilai tempat desimal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok nilai tempat desimal ditinjau khusus lewat nol di belakang koma</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,7" sampai memperoleh kunci 6 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nol di belakang koma sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — nol di belakang koma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai tempat desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nol di belakang koma adalah nol yang ditulis sesudah digit terakhir di kanan koma, seperti pada 0,7 yang ditulis 0,70. Nol itu tidak mengubah nilai, tetapi menyamakan banyak tempat desimal ketika membandingkan atau menjumlahkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nol di belakang koma diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nol di belakang koma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menyamakan tempat, tambahkan nol di belakang koma sampai banyak digit kedua bilangan sama, lalu bandingkan atau jumlahkan seperti biasa; untuk menyingkat, nol itu boleh dibuang tanpa mengubah nilai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nol di belakang koma dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada nol di belakang koma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nol di belakang koma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nol di belakang koma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: samakan tempat 0,7 dan 0,75. Pengerjaan: 0,7 ditulis 0,70 sehingga tampak 70 perseratus melawan 75 perseratus; 0,75 lebih besar. Latihan: tulis 1,4 dengan dua tempat desimal. Kunci: 1,40.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai tempat desimal. Ruang subbab sebelumnya ("Perseribuan") dan subbab berikutnya ("Membandingkan dua desimal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada nol di belakang koma; pokok "Membandingkan dua desimal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perseribuan" sebagai bekal masuk; tanpa bekal itu, nol di belakang koma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua desimal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nol di belakang koma sebagai bahan mentahnya.</p>
+  <p>Sesudah "Perseribuan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dua desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -464,43 +320,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua desimal secara tepat dalam rangkaian nilai tempat desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan dua desimal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua desimal tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua desimal dalam nilai tempat desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti nilai tempat desimal yang menjadi perhatian di sini ialah membandingkan dua desimal</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 8,6 dan 8,8 dari yang kecil" sampai memperoleh kunci 8,6 lebih dulu, baru 8,8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan dua desimal sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — membandingkan dua desimal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai tempat desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan dua desimal: Ilustrasinya, 9,8 berarti 9 satuan ditambah 8 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan dua desimal diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan dua desimal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur membandingkan dua desimal mengikuti alur pengerjaan contohnya sendiri: mula-mula bagian bulat dan persepuluhannya sama; sesudah itu pada perseratusan, 8,8 memuat 0 sedangkan 8,74 memuat 4, jadi 8,8 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan dua desimal dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada membandingkan dua desimal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan dua desimal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan dua desimal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 8,8 dan 8,74. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 8,8 memuat 0 sedangkan 8,74 memuat 4, jadi 8,8 lebih besar. Latihan: urutkan 8,6 dan 8,8 dari yang kecil. Kunci: 8,6 lebih dulu, baru 8,8. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai tempat desimal. Ruang subbab sebelumnya ("Nol di belakang koma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan dua desimal; sambungan materinya diteruskan pada bab berikutnya, "Membaca dan menulis desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol di belakang koma" sebagai bekal masuk; tanpa bekal itu, membandingkan dua desimal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai tempat desimal untuk dipakai pada bab berikutnya, "Membaca dan menulis desimal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan dua desimal sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Nol di belakang koma" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca dan menulis desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan dua desimal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai tempat desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua desimal ialah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Karena itu hasil pengerjaan 8,8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -509,7 +350,7 @@
 <details>
 <summary><h2>Bab 3: Membaca dan menulis desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menulis dari ucapan; Mengubah dari pecahan; Mengubah ke pecahan; Nol di depan koma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca dan menulis desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menulis dari ucapan; Mengubah dari pecahan; Mengubah ke pecahan; Nol di depan koma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca dan menulis desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis dari ucapan</h3></summary>
@@ -517,40 +358,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis dari ucapan secara tepat dalam rangkaian membaca dan menulis desimal. Pada akhir subbab, pembaca sanggup membedakan menulis dari ucapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca dan menulis desimal.</p>
-
+  <p>Pembaca diharapkan bisa menulis dari ucapan dengan tepat, sebagai bagian dari penguasaan membaca dan menulis desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis dari ucapan dalam membaca dan menulis desimal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama membaca dan menulis desimal dibedah dari sisi menulis dari ucapan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 5,4" sampai memperoleh kunci 5 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis dari ucapan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menulis dari ucapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca dan menulis desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada menulis dari ucapan: Ilustrasinya, 3,8 berarti 3 satuan ditambah 8 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis dari ucapan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis dari ucapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis dari ucapan, langkah yang dilatih ialah: 4,68 = 4 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis dari ucapan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menulis dari ucapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis dari ucapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis dari ucapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 4,68 menurut nilai tempat. Pengerjaan: 4,68 = 4 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,4. Kunci: 5 + 4/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca dan menulis desimal. Ruang subbab berikutnya ("Mengubah dari pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis dari ucapan; kelanjutannya pada "Mengubah dari pecahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menulis dari ucapan meletakkan bekal bagi seluruh rangkaian membaca dan menulis desimal. Ke depan, hasilnya diteruskan ke "Mengubah dari pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis dari ucapan sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengubah dari pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -560,43 +387,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah dari pecahan secara tepat dalam rangkaian membaca dan menulis desimal. Pada akhir subbab, pembaca sanggup membedakan mengubah dari pecahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca dan menulis desimal.</p>
-
+  <p>Pembaca diharapkan bisa mengubah dari pecahan dengan tepat, sebagai bagian dari penguasaan membaca dan menulis desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah dari pecahan dalam membaca dan menulis desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok membaca dan menulis desimal ditinjau khusus lewat mengubah dari pecahan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 9,1" sampai memperoleh kunci 9 + 1/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengubah dari pecahan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — mengubah dari pecahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca dan menulis desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada mengubah dari pecahan: Ilustrasinya, 9,6 berarti 9 satuan ditambah 6 persepuluhan. Pembeda nyatanya terletak pada keadaan berikut: 7,8 berarti 7 satuan ditambah 8 persepuluhan. Keadaan itu dipakai untuk menunjukkan maksud mengubah dari pecahan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengubah dari pecahan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengubah dari pecahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan mengubah dari pecahan berjalan runtut: diawali 8,47 = 8 + 4/10 + 7/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca dan menulis desimal diambil kasus yang memuat mengubah dari pecahan, lalu mengubah dari pecahan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengubah dari pecahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengubah dari pecahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 8,47 menurut nilai tempat. Pengerjaan: 8,47 = 8 + 4/10 + 7/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,1. Kunci: 9 + 1/10. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Lala di pasar pagi: uraikan 4,93 menurut nilai tempat. Pengerjaan: 4,93 = 4 + 9/10 + 3/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mengubah dari pecahan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca dan menulis desimal. Ruang subbab sebelumnya ("Menulis dari ucapan") dan subbab berikutnya ("Mengubah ke pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengubah dari pecahan; pokok "Mengubah ke pecahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis dari ucapan" sebagai bekal masuk; tanpa bekal itu, mengubah dari pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah ke pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca dan menulis desimal dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menulis dari ucapan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengubah ke pecahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengubah dari pecahan, kekeliruan khas pembaca adalah tertukar antara mengubah dari pecahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab mengubah dari pecahan adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 8,47 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -606,43 +418,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah ke pecahan secara tepat dalam rangkaian membaca dan menulis desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengubah ke pecahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mengubah ke pecahan dengan tepat, sebagai bagian dari penguasaan membaca dan menulis desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah ke pecahan dalam membaca dan menulis desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membaca dan menulis desimal yang menjadi perhatian di sini ialah mengubah ke pecahan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 4,7" sampai memperoleh kunci 4 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengubah ke pecahan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — mengubah ke pecahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca dan menulis desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami mengubah ke pecahan, pengertian pokok membaca dan menulis desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 8,6 berarti 8 satuan ditambah 6 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengubah ke pecahan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengubah ke pecahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan mengubah ke pecahan berjalan runtut: diawali 3,23 = 3 + 2/10 + 3/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengubah ke pecahan dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada mengubah ke pecahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengubah ke pecahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengubah ke pecahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 3,23 menurut nilai tempat. Pengerjaan: 3,23 = 3 + 2/10 + 3/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan. Latihan: uraikan 4,7. Kunci: 4 + 7/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca dan menulis desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengubah dari pecahan") dan subbab berikutnya ("Nol di depan koma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengubah ke pecahan. Materi "Nol di depan koma" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah dari pecahan" sebagai bekal masuk; tanpa bekal itu, mengubah ke pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nol di depan koma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengubah ke pecahan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Mengubah dari pecahan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Nol di depan koma". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengubah ke pecahan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca dan menulis desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat mengubah ke pecahan karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 3,23 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -652,40 +449,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol di depan koma secara tepat dalam rangkaian membaca dan menulis desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nol di depan koma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu nol di depan koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol di depan koma dalam membaca dan menulis desimal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok membaca dan menulis desimal ditinjau khusus lewat nol di depan koma</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 10,9" sampai memperoleh kunci 10 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nol di depan koma sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — nol di depan koma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca dan menulis desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada nol di depan koma: Ilustrasinya, 2,9 berarti 2 satuan ditambah 9 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nol di depan koma diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nol di depan koma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan nol di depan koma berjalan runtut: diawali 9,62 = 9 + 6/10 + 2/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nol di depan koma dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada nol di depan koma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nol di depan koma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nol di depan koma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 9,62 menurut nilai tempat. Pengerjaan: 9,62 = 9 + 6/10 + 2/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,9. Kunci: 10 + 9/10. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca dan menulis desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengubah ke pecahan") dan subbab berikutnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas nol di depan koma; kelanjutannya pada "Kesalahan lazim" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah ke pecahan" sebagai bekal masuk; tanpa bekal itu, nol di depan koma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan lazim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nol di depan koma sebagai bahan mentahnya.</p>
+  <p>Sesudah "Mengubah ke pecahan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Kesalahan lazim". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -695,40 +478,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan lazim secara tepat dalam rangkaian membaca dan menulis desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan lazim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup kesalahan lazim sebagai bekal menguasai membaca dan menulis desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan lazim dalam membaca dan menulis desimal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama membaca dan menulis desimal dibedah dari sisi kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 9,2" sampai memperoleh kunci 9 + 2/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan lazim dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — kesalahan lazim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca dan menulis desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada kesalahan lazim: Ilustrasinya, 3,1 berarti 3 satuan ditambah 1 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan lazim bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan lazim dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur kesalahan lazim mengikuti alur pengerjaan contohnya sendiri: mula-mula 8,56 = 8 + 5/10 + 6/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca dan menulis desimal diambil kasus yang memuat kesalahan lazim, lalu kesalahan lazim dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan lazim dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan lazim harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 8,56 menurut nilai tempat. Pengerjaan: 8,56 = 8 + 5/10 + 6/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,2. Kunci: 9 + 2/10. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca dan menulis desimal. Ruang subbab sebelumnya ("Nol di depan koma") dan subbab berikutnya ("penerapan Menulis dari ucapan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kesalahan lazim. Materi "penerapan Menulis dari ucapan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol di depan koma" sebagai bekal masuk; tanpa bekal itu, kesalahan lazim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menulis dari ucapan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca dan menulis desimal dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Nol di depan koma" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Menulis dari ucapan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -738,43 +507,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menulis dari ucapan pada soal sehari-hari secara tepat dalam rangkaian membaca dan menulis desimal. Pada akhir subbab, pembaca sanggup membedakan penerapan Menulis dari ucapan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca dan menulis desimal.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menulis dari ucapan pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menulis dari ucapan pada soal sehari-hari dalam membaca dan menulis desimal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti membaca dan menulis desimal yang menjadi perhatian di sini ialah penerapan Menulis dari ucapan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,9" sampai memperoleh kunci 3 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menulis dari ucapan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menulis dari ucapan pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca dan menulis desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Menulis dari ucapan pada soal sehari-hari, pengertian pokok membaca dan menulis desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 7,7 berarti 7 satuan ditambah 7 persepuluhan. Catatan pembeda subbab ini: 4,4 berarti 4 satuan ditambah 4 persepuluhan; gambaran itu menegaskan sisi penerapan Menulis dari ucapan pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menulis dari ucapan pada soal sehari-hari diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menulis dari ucapan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Menulis dari ucapan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menulis dari ucapan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada penerapan Menulis dari ucapan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menulis dari ucapan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menulis dari ucapan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,66 menurut nilai tempat. Pengerjaan: 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,9. Kunci: 3 + 9/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji. Di taman dekat rumah, Putri menjumpai persoalan berikut: uraikan 2,57 menurut nilai tempat. Pengerjaan: 2,57 = 2 + 5/10 + 7/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca dan menulis desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kesalahan lazim") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menulis dari ucapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Menulis dari ucapan pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Menulis dari ucapan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan lazim" sebagai bekal masuk; tanpa bekal itu, penerapan Menulis dari ucapan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menulis dari ucapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menulis dari ucapan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menulis dari ucapan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menulis dari ucapan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca dan menulis desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Menulis dari ucapan pada soal sehari-hari adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,66 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -784,40 +538,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menulis dari ucapan secara tepat dalam rangkaian membaca dan menulis desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Menulis dari ucapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Menulis dari ucapan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menulis dari ucapan dalam membaca dan menulis desimal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama membaca dan menulis desimal dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menulis dari ucapan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 10,8" sampai memperoleh kunci 10 + 8/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Menulis dari ucapan sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Menulis dari ucapan) diurai lebih dulu, sebab kekeliruan pada membaca dan menulis desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Menulis dari ucapan: Ilustrasinya, 5,4 berarti 5 satuan ditambah 4 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Menulis dari ucapan diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Menulis dari ucapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Menulis dari ucapan mengikuti alur pengerjaan contohnya sendiri: mula-mula 9,38 = 9 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Menulis dari ucapan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada pemeriksaan hasil pekerjaan tentang Menulis dari ucapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Menulis dari ucapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Menulis dari ucapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 9,38 menurut nilai tempat. Pengerjaan: 9,38 = 9 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,8. Kunci: 10 + 8/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca dan menulis desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Menulis dari ucapan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menulis dari ucapan; sambungan materinya diteruskan pada bab berikutnya, "Desimal pada garis bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menulis dari ucapan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menulis dari ucapan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca dan menulis desimal untuk dipakai pada bab berikutnya, "Desimal pada garis bilangan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Menulis dari ucapan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "penerapan Menulis dari ucapan pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal pada garis bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -826,7 +566,7 @@
 <details>
 <summary><h2>Bab 4: Desimal pada garis bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menempatkan desimal; Jarak antar desimal; Desimal di antara dua bilangan; Membandingkan posisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada garis bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menempatkan desimal; Jarak antar desimal; Desimal di antara dua bilangan; Membandingkan posisi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada garis bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menempatkan desimal</h3></summary>
@@ -834,40 +574,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menempatkan desimal secara tepat dalam rangkaian desimal pada garis bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menempatkan desimal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menempatkan desimal sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menempatkan desimal dalam desimal pada garis bilangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti desimal pada garis bilangan yang menjadi perhatian di sini ialah menempatkan desimal</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menempatkan desimal dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menempatkan desimal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam desimal pada garis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam rangkaian desimal pada garis bilangan, subbab menempatkan desimal bertumpu pada pengertian berikut. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Wujudnya terlihat ketika 0,7 terletak 7 persepuluhan dari titik nol; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menempatkan desimal bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menempatkan desimal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menempatkan desimal berjalan runtut: diawali ruas 0 sampai 1 dibagi sepuluh bagian sama besar; diteruskan 0,4 berhenti 4 langkah dari nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi desimal pada garis bilangan diambil kasus yang memuat menempatkan desimal, lalu menempatkan desimal dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menempatkan desimal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menempatkan desimal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Bagas tengah beraktivitas di warung ibu ketika muncul soal tempatkan 0,5 pada garis bilangan. Ia menulis langkahnya dengan teliti: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,5 berhenti 5 langkah dari nol. Latihan penutup untuknya berbunyi desimal apa yang terletak 6 langkah dari nol pada pembagian yang sama? Kunci: 0,6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada garis bilangan. Ruang subbab berikutnya ("Jarak antar desimal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menempatkan desimal; pokok "Jarak antar desimal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menempatkan desimal meletakkan bekal bagi seluruh rangkaian desimal pada garis bilangan. Ke depan, hasilnya diteruskan ke "Jarak antar desimal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan desimal pada garis bilangan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Jarak antar desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -877,43 +603,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak antar desimal secara tepat dalam rangkaian desimal pada garis bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jarak antar desimal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup jarak antar desimal sebagai bekal menguasai desimal pada garis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak antar desimal dalam desimal pada garis bilangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama desimal pada garis bilangan dibedah dari sisi jarak antar desimal</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak antar desimal dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — jarak antar desimal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam desimal pada garis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami jarak antar desimal, pengertian pokok desimal pada garis bilangan perlu ditegaskan lebih dulu. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Ilustrasinya, 0,4 terletak 4 persepuluhan dari titik nol. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 0,6 terletak 6 persepuluhan dari titik nol, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak antar desimal bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jarak antar desimal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada jarak antar desimal dapat dibaca dari contoh: pertama ruas 0 sampai 1 dibagi sepuluh bagian sama besar; berikutnya 0,7 berhenti 7 langkah dari nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi desimal pada garis bilangan diambil kasus yang memuat jarak antar desimal, lalu jarak antar desimal dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak antar desimal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak antar desimal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tempatkan 0,7 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,7 berhenti 7 langkah dari nol. Latihan: desimal apa yang terletak 8 langkah dari nol pada pembagian yang sama? Kunci: 0,8. Latihan memakai bilangan lain, antara lain 8 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal pada garis bilangan. Ruang subbab sebelumnya ("Menempatkan desimal") dan subbab berikutnya ("Desimal di antara dua bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya jarak antar desimal. Materi "Desimal di antara dua bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menempatkan desimal" sebagai bekal masuk; tanpa bekal itu, jarak antar desimal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Desimal di antara dua bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan desimal pada garis bilangan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menempatkan desimal" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Desimal di antara dua bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jarak antar desimal, kekeliruan khas pembaca adalah tertukar antara jarak antar desimal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat jarak antar desimal ialah menaruh 0,85 lebih dekat ke nol padahal sudah jauh melewati setengah. Karena itu hasil pengerjaan 0,7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -923,40 +634,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desimal di antara dua bilangan secara tepat dalam rangkaian desimal pada garis bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil desimal di antara dua bilangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat desimal di antara dua bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok desimal di antara dua bilangan dalam desimal pada garis bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti desimal pada garis bilangan yang menjadi perhatian di sini ialah desimal di antara dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desimal di antara dua bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (desimal di antara dua bilangan) diurai lebih dulu, sebab kekeliruan pada desimal pada garis bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Tekanan subbab ini ada pada desimal di antara dua bilangan: Ilustrasinya, 0,4 terletak 4 persepuluhan dari titik nol. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 0,3 terletak 3 persepuluhan dari titik nol, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 0,2 terletak 2 persepuluhan dari titik nol; keadaan tersebut menjadi ciri desimal di antara dua bilangan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desimal di antara dua bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desimal di antara dua bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur desimal di antara dua bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula ruas 0 sampai 1 dibagi sepuluh bagian sama besar; sesudah itu 0,9 berhenti 9 langkah dari nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang desimal pada garis bilangan yang memuat desimal di antara dua bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada desimal di antara dua bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desimal di antara dua bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desimal di antara dua bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tempatkan 0,9 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,9 berhenti 9 langkah dari nol. Latihan: desimal apa yang terletak 9 langkah dari nol pada pembagian yang sama? Kunci: 0,9. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Eko di halaman sekolah menghadapi keadaan ini: tempatkan 0,9 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,9 berhenti 9 langkah dari nol. Keadaan keseharian semacam itu sengaja dipilih agar desimal di antara dua bilangan terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari taman dekat rumah yang melibatkan Putri: tempatkan 0,9 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,9 berhenti 9 langkah dari nol. Keadaan tambahan ini memperlihatkan bahwa desimal di antara dua bilangan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal pada garis bilangan. Ruang subbab sebelumnya ("Jarak antar desimal") dan subbab berikutnya ("Membandingkan posisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada desimal di antara dua bilangan; pokok "Membandingkan posisi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak antar desimal" sebagai bekal masuk; tanpa bekal itu, desimal di antara dua bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan posisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Jarak antar desimal" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan posisi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -966,43 +663,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan posisi secara tepat dalam rangkaian desimal pada garis bilangan. Pada akhir subbab, pembaca sanggup membedakan membandingkan posisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal pada garis bilangan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan posisi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan posisi dalam desimal pada garis bilangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti desimal pada garis bilangan yang menjadi perhatian di sini ialah membandingkan posisi</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 2,4 dan 2,8 dari yang kecil" sampai memperoleh kunci 2,4 lebih dulu, baru 2,8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan posisi dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — membandingkan posisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal pada garis bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami membandingkan posisi, pengertian pokok desimal pada garis bilangan perlu ditegaskan lebih dulu. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Ilustrasinya, 0,9 terletak 9 persepuluhan dari titik nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan posisi bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan posisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur membandingkan posisi mengikuti alur pengerjaan contohnya sendiri: mula-mula bagian bulat dan persepuluhannya sama; sesudah itu pada perseratusan, 2,8 memuat 0 sedangkan 2,76 memuat 6, jadi 2,8 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi desimal pada garis bilangan diambil kasus yang memuat membandingkan posisi, lalu membandingkan posisi dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan posisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan posisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 2,8 dan 2,76. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 2,8 memuat 0 sedangkan 2,76 memuat 6, jadi 2,8 lebih besar. Latihan: urutkan 2,4 dan 2,8 dari yang kecil. Kunci: 2,4 lebih dulu, baru 2,8. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal pada garis bilangan. Ruang subbab sebelumnya ("Desimal di antara dua bilangan") dan subbab berikutnya ("Menaksir letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membandingkan posisi. Materi "Menaksir letak" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Desimal di antara dua bilangan" sebagai bekal masuk; tanpa bekal itu, membandingkan posisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan desimal pada garis bilangan dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Desimal di antara dua bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menaksir letak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan posisi, kekeliruan khas pembaca adalah tertukar antara membandingkan posisi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab membandingkan posisi adalah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,8 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -1012,43 +694,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir letak secara tepat dalam rangkaian desimal pada garis bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir letak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menaksir letak secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir letak dalam desimal pada garis bilangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok desimal pada garis bilangan ditinjau khusus lewat menaksir letak</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir letak, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menaksir letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal pada garis bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Persepuluhan membagi ruas satuan menjadi sepuluh; perseratusan dibagi lagi oleh seratus. Tekanan subbab ini ada pada menaksir letak: Ilustrasinya, 0,3 terletak 3 persepuluhan dari titik nol. Pembeda nyatanya terletak pada keadaan berikut: 0,4 terletak 4 persepuluhan dari titik nol. Keadaan itu dipakai untuk menunjukkan maksud menaksir letak secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 0,5 terletak 5 persepuluhan dari titik nol. Keadaan itu dipakai untuk menunjukkan maksud menaksir letak secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menaksir letak, langkah yang dilatih ialah: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; dilanjutkan 0,7 berhenti 7 langkah dari nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang desimal pada garis bilangan yang memuat menaksir letak: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menaksir letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir letak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tempatkan 0,7 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,7 berhenti 7 langkah dari nol. Latihan: desimal apa yang terletak 8 langkah dari nol pada pembagian yang sama? Kunci: 0,8. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 8 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Rina di dapur rumah menghadapi keadaan ini: tempatkan 0,8 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,8 berhenti 8 langkah dari nol. Keadaan keseharian semacam itu sengaja dipilih agar menaksir letak terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Dedi di warung ibu: tempatkan 0,4 pada garis bilangan. Pengerjaan: ruas 0 sampai 1 dibagi sepuluh bagian sama besar; 0,4 berhenti 4 langkah dari nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menaksir letak tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada garis bilangan. Ruang subbab sebelumnya ("Membandingkan posisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menaksir letak; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan posisi" sebagai bekal masuk; tanpa bekal itu, menaksir letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal desimal pada garis bilangan untuk dipakai pada bab berikutnya, "Membandingkan desimal". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membandingkan posisi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir letak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menaksir letak ialah menaruh 0,85 lebih dekat ke nol padahal sudah jauh melewati setengah. Obatnya, pengerjaan 0,7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -1057,7 +724,7 @@
 <details>
 <summary><h2>Bab 5: Membandingkan desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui membandingkan digit per digit; Menambahkan nol di belakang; Mengurutkan lima desimal; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui membandingkan digit per digit; Menambahkan nol di belakang; Mengurutkan lima desimal; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membandingkan digit per digit</h3></summary>
@@ -1065,43 +732,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan digit per digit secara tepat dalam rangkaian membandingkan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan digit per digit tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan digit per digit sebagai bekal menguasai membandingkan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan digit per digit dalam membandingkan desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membandingkan desimal yang menjadi perhatian di sini ialah membandingkan digit per digit</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 9,4 dan 9,1 dari yang kecil" sampai memperoleh kunci 9,1 lebih dulu, baru 9,4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan digit per digit, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — membandingkan digit per digit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menambah nol di belakang koma (0,4 = 0,40) tidak mengubah nilai dan memudahkan perbandingan. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan digit per digit: Ilustrasinya, 0,3 sama dengan 0,30 dan keduanya lebih besar dari 0,29.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan digit per digit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan digit per digit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk membandingkan digit per digit, langkah yang dilatih ialah: bagian bulat dan persepuluhannya sama; dilanjutkan pada perseratusan, 9,1 memuat 0 sedangkan 9,06 memuat 6, jadi 9,1 lebih besar; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan desimal yang memuat membandingkan digit per digit: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada membandingkan digit per digit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan digit per digit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan digit per digit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 9,1 dan 9,06. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 9,1 memuat 0 sedangkan 9,06 memuat 6, jadi 9,1 lebih besar. Latihan: urutkan 9,4 dan 9,1 dari yang kecil. Kunci: 9,1 lebih dulu, baru 9,4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menambahkan nol di belakang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan digit per digit; pokok "Menambahkan nol di belakang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan digit per digit meletakkan bekal bagi seluruh rangkaian membandingkan desimal. Ke depan, hasilnya diteruskan ke "Menambahkan nol di belakang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menambahkan nol di belakang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan digit per digit ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab membandingkan digit per digit adalah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9,1 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -1111,43 +763,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambahkan nol di belakang secara tepat dalam rangkaian membandingkan desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menambahkan nol di belakang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menambahkan nol di belakang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menambahkan nol di belakang dalam membandingkan desimal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok membandingkan desimal ditinjau khusus lewat menambahkan nol di belakang</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 6,5 dan 6,9 dari yang kecil" sampai memperoleh kunci 6,5 lebih dulu, baru 6,9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menambahkan nol di belakang, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menambahkan nol di belakang) diurai lebih dulu, sebab kekeliruan pada membandingkan desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Desimal dibandingkan digit per digit dari tempat terbesar; nol di belakang koma tidak mengubah nilai dan boleh ditambahkan untuk menyamakan panjang. Dalam subbab ini pengertian tersebut difokuskan pada menambahkan nol di belakang: Ilustrasinya, 0,9 sama dengan 0,90 dan keduanya lebih besar dari 0,89.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menambahkan nol di belakang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menambahkan nol di belakang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menambahkan nol di belakang berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 6,9 memuat 0 sedangkan 6,85 memuat 5, jadi 6,9 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan desimal yang memuat menambahkan nol di belakang: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menambahkan nol di belakang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menambahkan nol di belakang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menambahkan nol di belakang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 6,9 dan 6,85. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 6,9 memuat 0 sedangkan 6,85 memuat 5, jadi 6,9 lebih besar. Latihan: urutkan 6,5 dan 6,9 dari yang kecil. Kunci: 6,5 lebih dulu, baru 6,9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan desimal. Ruang subbab sebelumnya ("Membandingkan digit per digit") dan subbab berikutnya ("Mengurutkan lima desimal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menambahkan nol di belakang; kelanjutannya pada "Mengurutkan lima desimal" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan digit per digit" sebagai bekal masuk; tanpa bekal itu, menambahkan nol di belakang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan lima desimal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membandingkan digit per digit" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengurutkan lima desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menambahkan nol di belakang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menambahkan nol di belakang ialah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Obatnya, pengerjaan 6,9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -1157,43 +794,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan lima desimal secara tepat dalam rangkaian membandingkan desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengurutkan lima desimal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengurutkan lima desimal secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan lima desimal dalam membandingkan desimal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok membandingkan desimal ditinjau khusus lewat mengurutkan lima desimal</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 9,4 dan 9,6 dari yang kecil" sampai memperoleh kunci 9,4 lebih dulu, baru 9,6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengurutkan lima desimal sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — mengurutkan lima desimal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menambah nol di belakang koma (0,4 = 0,40) tidak mengubah nilai dan memudahkan perbandingan. Tekanan subbab ini ada pada mengurutkan lima desimal: Ilustrasinya, 0,8 sama dengan 0,80 dan keduanya lebih besar dari 0,79.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengurutkan lima desimal diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengurutkan lima desimal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan mengurutkan lima desimal berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 9,6 memuat 0 sedangkan 9,56 memuat 6, jadi 9,6 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengurutkan lima desimal dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada mengurutkan lima desimal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengurutkan lima desimal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengurutkan lima desimal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 9,6 dan 9,56. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 9,6 memuat 0 sedangkan 9,56 memuat 6, jadi 9,6 lebih besar. Latihan: urutkan 9,4 dan 9,6 dari yang kecil. Kunci: 9,4 lebih dulu, baru 9,6. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan desimal. Ruang subbab sebelumnya ("Menambahkan nol di belakang") dan subbab berikutnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengurutkan lima desimal; kelanjutannya pada "Kesalahan lazim" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambahkan nol di belakang" sebagai bekal masuk; tanpa bekal itu, mengurutkan lima desimal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan lazim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengurutkan lima desimal sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menambahkan nol di belakang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengurutkan lima desimal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat mengurutkan lima desimal karena menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Pada pengerjaan 9,6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -1203,40 +825,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan lazim secara tepat dalam rangkaian membandingkan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan lazim tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup kesalahan lazim sebagai bekal menguasai membandingkan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan lazim dalam membandingkan desimal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membandingkan desimal yang menjadi perhatian di sini ialah kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 6,6 dan 6,1 dari yang kecil" sampai memperoleh kunci 6,1 lebih dulu, baru 6,6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan lazim dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — kesalahan lazim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal dibandingkan digit per digit dari tempat terbesar; nol di belakang koma tidak mengubah nilai dan boleh ditambahkan untuk menyamakan panjang. Tekanan subbab ini ada pada kesalahan lazim: Ilustrasinya, 0,3 sama dengan 0,30 dan keduanya lebih besar dari 0,29.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan lazim bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan lazim dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan kesalahan lazim berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 6,1 memuat 0 sedangkan 6,04 memuat 4, jadi 6,1 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan desimal diambil kasus yang memuat kesalahan lazim, lalu kesalahan lazim dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan lazim dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan lazim harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 6,1 dan 6,04. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 6,1 memuat 0 sedangkan 6,04 memuat 4, jadi 6,1 lebih besar. Latihan: urutkan 6,6 dan 6,1 dari yang kecil. Kunci: 6,1 lebih dulu, baru 6,6. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan desimal. Ruang subbab sebelumnya ("Mengurutkan lima desimal") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan lima desimal" sebagai bekal masuk; tanpa bekal itu, kesalahan lazim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan desimal dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Mengurutkan lima desimal" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1246,40 +854,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membandingkan desimal. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan desimal.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam membandingkan desimal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama membandingkan desimal dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 9,8 dan 9,9 dari yang kecil" sampai memperoleh kunci 9,8 lebih dulu, baru 9,9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada membandingkan desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menambah nol di belakang koma (0,4 = 0,40) tidak mengubah nilai dan memudahkan perbandingan. Tekanan memeriksa hasil menjadi jelas lewat keadaan ini: 0,4 sama dengan 0,40 dan keduanya lebih besar dari 0,39. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab membandingkan desimal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama bagian bulat dan persepuluhannya sama; berikutnya pada perseratusan, 9,9 memuat 0 sedangkan 9,82 memuat 2, jadi 9,9 lebih besar; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan desimal yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Putri di lapangan kampung menghadapi soal bandingkan 5,9 dan 5,86. Penyelesaiannya berjalan sebagai berikut: bagian bulat dan persepuluhannya sama; pada perseratusan, 5,9 memuat 0 sedangkan 5,86 memuat 6, jadi 5,9 lebih besar. Soal latihan yang sejajar dengannya ialah urutkan 5,4 dan 5,9 dari yang kecil. Kunci: 5,4 lebih dulu, baru 5,9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan desimal. Ruang subbab sebelumnya ("Kesalahan lazim") dan subbab berikutnya ("penerapan Membandingkan digit per digit pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "penerapan Membandingkan digit per digit pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan lazim" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membandingkan digit per digit pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Kesalahan lazim" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Membandingkan digit per digit pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1289,43 +883,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membandingkan digit per digit pada soal sehari-hari secara tepat dalam rangkaian membandingkan desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Membandingkan digit per digit pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Membandingkan digit per digit pada soal sehari-hari sebagai bekal menguasai membandingkan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membandingkan digit per digit pada soal sehari-hari dalam membandingkan desimal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti membandingkan desimal yang menjadi perhatian di sini ialah penerapan Membandingkan digit per digit pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 9,8 dan 9,9 dari yang kecil" sampai memperoleh kunci 9,8 lebih dulu, baru 9,9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Membandingkan digit per digit pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — penerapan Membandingkan digit per digit pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membandingkan digit per digit dalam soal sehari-hari dipakai ketika memilih yang lebih murah atau lebih panjang dari dua ukuran berdesimal pada label. Perbandingan dimulai dari tempat terbesar, bukan dari banyaknya digit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Membandingkan digit per digit pada soal sehari-hari diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Membandingkan digit per digit pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sejajarkan dua desimal dari komanya, samakan tempat dengan nol tambahan, bandingkan digit demi digit dari kiri, dan putuskan pada digit pertama yang berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Membandingkan digit per digit pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada penerapan Membandingkan digit per digit pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Membandingkan digit per digit pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Membandingkan digit per digit pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pita A panjangnya 1,35 meter dan pita B 1,4 meter; mana lebih panjang? Pengerjaan: 1,4 ditulis 1,40; perseratusan 40 melawan 35, jadi pita B lebih panjang. Latihan: bandingkan berat 0,85 kg dan 0,9 kg. Kunci: 0,9 kg lebih berat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Membandingkan digit per digit pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Membandingkan digit per digit pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan desimal untuk dipakai pada bab berikutnya, "Penjumlahan desimal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Membandingkan digit per digit pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Membandingkan digit per digit pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Membandingkan digit per digit pada soal sehari-hari karena menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Pada pengerjaan 9,9 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -1334,7 +913,7 @@
 <details>
 <summary><h2>Bab 6: Penjumlahan desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyejajarkan tanda koma; Menyimpan; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyejajarkan tanda koma; Menyimpan; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyejajarkan tanda koma</h3></summary>
@@ -1342,40 +921,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyejajarkan tanda koma secara tepat dalam rangkaian penjumlahan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyejajarkan tanda koma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyejajarkan tanda koma sebagai bekal menguasai penjumlahan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyejajarkan tanda koma dalam penjumlahan desimal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok penjumlahan desimal ditinjau khusus lewat menyejajarkan tanda koma</li>
+    <li>Keterampilan menyelesaikan soal "hitung 9,4 + 0,2" sampai memperoleh kunci 9,6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyejajarkan tanda koma, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menyejajarkan tanda koma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penjumlahan desimal dikerjakan dengan koma lurus sejajar agar tempat yang sama bertemu; kosong diisi nol. Pada subbab ini tekanan diberikan pada menyejajarkan tanda koma: Ilustrasinya, 4,8 dan 3,08 ditulis berjejer dengan koma segaris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyejajarkan tanda koma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyejajarkan tanda koma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menyejajarkan tanda koma, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 10,02; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan desimal yang memuat menyejajarkan tanda koma: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menyejajarkan tanda koma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyejajarkan tanda koma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyejajarkan tanda koma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 9,6 + 0,42. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; pengerjaan bersusun dari tempat terkecil memberi 10,02. Latihan: hitung 9,4 + 0,2. Kunci: 9,6. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan desimal. Ruang subbab berikutnya ("Menyimpan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyejajarkan tanda koma; kelanjutannya pada "Menyimpan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyejajarkan tanda koma meletakkan bekal bagi seluruh rangkaian penjumlahan desimal. Ke depan, hasilnya diteruskan ke "Menyimpan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyimpan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1385,43 +950,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpan secara tepat dalam rangkaian penjumlahan desimal. Pada akhir subbab, pembaca sanggup membedakan menyimpan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan desimal.</p>
-
+  <p>Pembaca diharapkan bisa menyimpan dengan tepat, sebagai bagian dari penguasaan penjumlahan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpan dalam penjumlahan desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti penjumlahan desimal yang menjadi perhatian di sini ialah menyimpan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 8,7 + 0,6" sampai memperoleh kunci 9,3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — menyimpan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penjumlahan desimal dikerjakan dengan koma lurus sejajar agar tempat yang sama bertemu; kosong diisi nol. Pada subbab ini tekanan diberikan pada menyimpan: Ilustrasinya, 6,9 dan 5,09 ditulis berjejer dengan koma segaris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menyimpan mengikuti alur pengerjaan contohnya sendiri: mula-mula sejajarkan koma dan lengkapi nol, tulis 8,8 sebagai 8,8; sesudah itu pengerjaan bersusun dari tempat terkecil memberi 9,56; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan desimal diambil kasus yang memuat menyimpan, lalu menyimpan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 8,8 + 0,76. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 8,8 sebagai 8,8; pengerjaan bersusun dari tempat terkecil memberi 9,56. Latihan: hitung 8,7 + 0,6. Kunci: 9,3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan desimal. Ruang subbab sebelumnya ("Menyejajarkan tanda koma") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyimpan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyejajarkan tanda koma" sebagai bekal masuk; tanpa bekal itu, menyimpan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan desimal dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menyejajarkan tanda koma" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpan, kekeliruan khas pembaca adalah tertukar antara menyimpan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyimpan ialah menyejajarkan bilangan dari kanan seperti bilangan bulat, bukan dari komanya. Karena itu hasil pengerjaan 8,8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -1431,40 +981,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian penjumlahan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan penjumlahan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam penjumlahan desimal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok penjumlahan desimal ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "hitung 6,3 + 0,8" sampai memperoleh kunci 7,1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada penjumlahan desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Koma yang sejajar membuat persepuluhan bertemu persepuluhan dan perseratusan bertemu perseratusan. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, 7,1 dan 6,01 ditulis berjejer dengan koma segaris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama sejajarkan koma dan lengkapi nol, tulis 6,2 sebagai 6,2; berikutnya pengerjaan bersusun dari tempat terkecil memberi 6,58; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 6,2 + 0,38. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 6,2 sebagai 6,2; pengerjaan bersusun dari tempat terkecil memberi 6,58. Latihan: hitung 6,3 + 0,8. Kunci: 7,1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan desimal. Ruang subbab sebelumnya ("Menyimpan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Sesudah "Menyimpan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1474,40 +1010,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penjumlahan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam penjumlahan desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok penjumlahan desimal ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "hitung 5,5 + 0,7" sampai memperoleh kunci 6,2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Koma yang sejajar membuat persepuluhan bertemu persepuluhan dan perseratusan bertemu perseratusan. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 6,4 dan 5,04 ditulis berjejer dengan koma segaris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 5,7 sebagai 5,7; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 6,27; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan desimal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 5,7 + 0,57. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 5,7 sebagai 5,7; pengerjaan bersusun dari tempat terkecil memberi 6,27. Latihan: hitung 5,5 + 0,7. Kunci: 6,2. Latihan memakai bilangan lain, antara lain 4 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan desimal. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan desimal dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1517,40 +1039,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian penjumlahan desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cerita — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan penjumlahan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam penjumlahan desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti penjumlahan desimal yang menjadi perhatian di sini ialah soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "hitung 8,8 + 0,7" sampai memperoleh kunci 9,5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal cerita dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — soal cerita — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Koma yang sejajar membuat persepuluhan bertemu persepuluhan dan perseratusan bertemu perseratusan. Dalam subbab ini pengertian tersebut difokuskan pada soal cerita: Ilustrasinya, 6,9 dan 5,09 ditulis berjejer dengan koma segaris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal cerita bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal cerita dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk soal cerita, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 8,7 sebagai 8,7; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 9,57; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan desimal diambil kasus yang memuat soal cerita, lalu soal cerita dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal cerita dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal cerita harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 8,7 + 0,87. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 8,7 sebagai 8,7; pengerjaan bersusun dari tempat terkecil memberi 9,57. Latihan: hitung 8,8 + 0,7. Kunci: 9,5. Angka 5 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cerita; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penjumlahan desimal untuk dipakai pada bab berikutnya, "Pengurangan desimal". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan desimal dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1559,7 +1067,7 @@
 <details>
 <summary><h2>Bab 7: Pengurangan desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyejajarkan tanda koma; Meminjam; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyejajarkan tanda koma; Meminjam; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyejajarkan tanda koma</h3></summary>
@@ -1567,43 +1075,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyejajarkan tanda koma secara tepat dalam rangkaian pengurangan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyejajarkan tanda koma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyejajarkan tanda koma tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyejajarkan tanda koma dalam pengurangan desimal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pengurangan desimal yang menjadi perhatian di sini ialah menyejajarkan tanda koma</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 5,7" sampai memperoleh kunci 5 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyejajarkan tanda koma, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menyejajarkan tanda koma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada menyejajarkan tanda koma: Ilustrasinya, 7,3 berarti 7 satuan ditambah 3 persepuluhan. Satu gambaran yang hanya dibahas di sini: 5,1 berarti 5 satuan ditambah 1 persepuluhan. Dari gambaran itu pembaca melihat wujud nyata menyejajarkan tanda koma dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyejajarkan tanda koma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyejajarkan tanda koma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyejajarkan tanda koma dapat dibaca dari contoh: pertama 4,24 = 4 + 2/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengurangan desimal yang memuat menyejajarkan tanda koma: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menyejajarkan tanda koma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyejajarkan tanda koma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyejajarkan tanda koma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 4,24 menurut nilai tempat. Pengerjaan: 4,24 = 4 + 2/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,7. Kunci: 5 + 7/10. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Tuti di warung ibu menghadapi keadaan ini: uraikan 2,63 menurut nilai tempat. Pengerjaan: 2,63 = 2 + 6/10 + 3/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Keadaan keseharian semacam itu sengaja dipilih agar menyejajarkan tanda koma terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan desimal. Ruang subbab berikutnya ("Meminjam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyejajarkan tanda koma. Materi "Meminjam" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyejajarkan tanda koma meletakkan bekal bagi seluruh rangkaian pengurangan desimal. Ke depan, hasilnya diteruskan ke "Meminjam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Meminjam". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyejajarkan tanda koma ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyejajarkan tanda koma ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 4,24 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -1613,40 +1106,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu meminjam secara tepat dalam rangkaian pengurangan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok meminjam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu meminjam sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok meminjam dalam pengurangan desimal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok pengurangan desimal ditinjau khusus lewat meminjam</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,7" sampai memperoleh kunci 3 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah meminjam, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — meminjam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada meminjam: Ilustrasinya, 7,8 berarti 7 satuan ditambah 8 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2,8 berarti 2 satuan ditambah 8 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks meminjam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada meminjam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada meminjam dapat dibaca dari contoh: pertama 2,97 = 2 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengurangan desimal yang memuat meminjam: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada meminjam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada meminjam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada meminjam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,97 menurut nilai tempat. Pengerjaan: 2,97 = 2 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,7. Kunci: 3 + 7/10. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Rina di perpustakaan kecil menghadapi keadaan ini: uraikan 3,32 menurut nilai tempat. Pengerjaan: 3,32 = 3 + 3/10 + 2/100, dengan koma memisahkan bagian bulat 3 dari bagian pecahan. Keadaan keseharian semacam itu sengaja dipilih agar meminjam terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan desimal. Ruang subbab sebelumnya ("Menyejajarkan tanda koma") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas meminjam; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyejajarkan tanda koma" sebagai bekal masuk; tanpa bekal itu, meminjam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menyejajarkan tanda koma" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1656,40 +1135,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian pengurangan desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam pengurangan desimal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pengurangan desimal yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 7,9" sampai memperoleh kunci 7 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, 3,3 berarti 3 satuan ditambah 3 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2,3 berarti 2 satuan ditambah 3 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk contoh, langkah yang dilatih ialah: 6,38 = 6 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengurangan desimal yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 6,38 menurut nilai tempat. Pengerjaan: 6,38 = 6 + 3/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,9. Kunci: 7 + 9/10. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Dedi: uraikan 6,88 menurut nilai tempat. Pengerjaan: 6,88 = 6 + 8/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan desimal. Ruang subbab sebelumnya ("Meminjam") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Meminjam" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Meminjam" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1699,43 +1164,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pengurangan desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pengurangan desimal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama pengurangan desimal dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,4" sampai memperoleh kunci 6 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memeriksa hasil, pengertian pokok pengurangan desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 8,6 berarti 8 satuan ditambah 6 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: 5,25 = 5 + 2/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengurangan desimal yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 5,25 menurut nilai tempat. Pengerjaan: 5,25 = 5 + 2/10 + 5/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,4. Kunci: 6 + 4/10. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengurangan desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab memeriksa hasil adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5,25 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -1745,40 +1195,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian pengurangan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal cerita tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal cerita sebagai bekal menguasai pengurangan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam pengurangan desimal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pengurangan desimal dibedah dari sisi soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,9" sampai memperoleh kunci 3 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cerita sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (soal cerita) diurai lebih dulu, sebab kekeliruan pada pengurangan desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami soal cerita, pengertian pokok pengurangan desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 4,6 berarti 4 satuan ditambah 6 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cerita diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cerita pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan soal cerita berjalan runtut: diawali 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cerita dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada soal cerita, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cerita yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cerita dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,96 menurut nilai tempat. Pengerjaan: 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,9. Kunci: 3 + 9/10. Latihan memakai bilangan lain, antara lain 6 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan desimal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Menyejajarkan tanda koma pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "penerapan Menyejajarkan tanda koma pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyejajarkan tanda koma pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cerita sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Menyejajarkan tanda koma pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1788,43 +1224,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyejajarkan tanda koma pada soal sehari-hari secara tepat dalam rangkaian pengurangan desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menyejajarkan tanda koma pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menyejajarkan tanda koma pada soal sehari-hari sebagai bekal menguasai pengurangan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyejajarkan tanda koma pada soal sehari-hari dalam pengurangan desimal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti pengurangan desimal yang menjadi perhatian di sini ialah penerapan Menyejajarkan tanda koma pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 5,9" sampai memperoleh kunci 5 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menyejajarkan tanda koma pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menyejajarkan tanda koma pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada penerapan Menyejajarkan tanda koma pada soal sehari-hari: Ilustrasinya, 6,4 berarti 6 satuan ditambah 4 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menyejajarkan tanda koma pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menyejajarkan tanda koma pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Menyejajarkan tanda koma pada soal sehari-hari, langkah yang dilatih ialah: 4,64 = 4 + 6/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan desimal diambil kasus yang memuat penerapan Menyejajarkan tanda koma pada soal sehari-hari, lalu penerapan Menyejajarkan tanda koma pada soal sehari-hari dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menyejajarkan tanda koma pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menyejajarkan tanda koma pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 4,64 menurut nilai tempat. Pengerjaan: 4,64 = 4 + 6/10 + 4/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,9. Kunci: 5 + 9/10. Latihan memakai bilangan lain, antara lain 6 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan desimal. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Menyejajarkan tanda koma pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, penerapan Menyejajarkan tanda koma pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan desimal dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Soal cerita", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menyejajarkan tanda koma pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menyejajarkan tanda koma pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menyejajarkan tanda koma pada soal sehari-hari karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 4,64 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -1834,43 +1255,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma secara tepat dalam rangkaian pengurangan desimal. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan desimal.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma sebagai bekal menguasai pengurangan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma dalam pengurangan desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pengurangan desimal dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 8,7" sampai memperoleh kunci 8 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma: Ilustrasinya, 6,1 berarti 6 satuan ditambah 1 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma, langkah yang dilatih ialah: 7,48 = 7 + 4/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 7,48 menurut nilai tempat. Pengerjaan: 7,48 = 7 + 4/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,7. Kunci: 8 + 7/10. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan desimal. Ruang subbab sebelumnya ("penerapan Menyejajarkan tanda koma pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan sepuluh dan seratus".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menyejajarkan tanda koma pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengurangan desimal untuk dipakai pada bab berikutnya, "Perkalian dengan sepuluh dan seratus". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "penerapan Menyejajarkan tanda koma pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan sepuluh dan seratus". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengurangan desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Menyejajarkan tanda koma ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 7,48 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -1879,7 +1285,7 @@
 <details>
 <summary><h2>Bab 8: Perkalian dengan sepuluh dan seratus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menggeser koma; Contoh; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan sepuluh dan seratus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menggeser koma; Contoh; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan sepuluh dan seratus sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menggeser koma</h3></summary>
@@ -1887,40 +1293,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggeser koma secara tepat dalam rangkaian perkalian dengan sepuluh dan seratus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggeser koma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menggeser koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggeser koma dalam perkalian dengan sepuluh dan seratus</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi menggeser koma</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,62 × 10" sampai memperoleh kunci 6,2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggeser koma sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menggeser koma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perkalian dengan sepuluh dan seratus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Perkalian desimal mula-mula mengabaikan koma; sesudah hasil diperoleh, koma diletakkan sesuai jumlah tempat desimal kedua pengali. Dalam subbab ini pengertian tersebut difokuskan pada menggeser koma: Ilustrasinya, 8,9 × 10 menjadi 89 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggeser koma diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggeser koma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menggeser koma, langkah yang dilatih ialah: mengali 100 menggeser koma dua tempat ke kanan, menjadi 320; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggeser koma dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menggeser koma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggeser koma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggeser koma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 3,2 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 320. Latihan: hitung 0,62 × 10. Kunci: 6,2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian dengan sepuluh dan seratus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menggeser koma. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menggeser koma meletakkan bekal bagi seluruh rangkaian perkalian dengan sepuluh dan seratus. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggeser koma sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -1930,43 +1322,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian perkalian dengan sepuluh dan seratus. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perkalian dengan sepuluh dan seratus.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai perkalian dengan sepuluh dan seratus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam perkalian dengan sepuluh dan seratus</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi contoh</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,6 × 0,6" sampai memperoleh kunci 0,36</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada perkalian dengan sepuluh dan seratus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Tekanan subbab ini ada pada contoh: Ilustrasinya, 3,7 × 10 menjadi 37 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali abaikan koma, 62 × 3 = 186; diteruskan kedua pengali memuat dua tempat desimal, jadi hasilnya 1,86; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 6,2 × 0,3. Pengerjaan: abaikan koma, 62 × 3 = 186; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,86. Latihan: hitung 0,6 × 0,6. Kunci: 0,36. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian dengan sepuluh dan seratus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menggeser koma") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggeser koma" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menggeser koma", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perkalian dengan sepuluh dan seratus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat contoh ialah meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Karena itu hasil pengerjaan 6,2 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -1976,40 +1353,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perkalian dengan sepuluh dan seratus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam perkalian dengan sepuluh dan seratus</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,59 × 10" sampai memperoleh kunci 5,9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada perkalian dengan sepuluh dan seratus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa hasil, pengertian pokok perkalian dengan sepuluh dan seratus perlu ditegaskan lebih dulu. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Ilustrasinya, 4,6 × 10 menjadi 46 karena koma bergeser satu tempat. Satu gambaran yang hanya dibahas di sini: 4,4 × 10 menjadi 44 karena koma bergeser satu tempat. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama mengali 100 menggeser koma dua tempat ke kanan, menjadi 690; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perkalian dengan sepuluh dan seratus diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 6,9 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 690. Latihan: hitung 0,59 × 10. Kunci: 5,9. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Putri di lapangan kampung menghadapi keadaan ini: hitung 2,3 × 0,3. Pengerjaan: abaikan koma, 23 × 3 = 69; kedua pengali memuat dua tempat desimal, jadi hasilnya 0,69. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perkalian dengan sepuluh dan seratus. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perkalian dengan sepuluh dan seratus dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2019,40 +1382,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian perkalian dengan sepuluh dan seratus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan perkalian dengan sepuluh dan seratus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam perkalian dengan sepuluh dan seratus</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,33 × 10" sampai memperoleh kunci 3,3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perkalian dengan sepuluh dan seratus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Perkalian desimal mula-mula mengabaikan koma; sesudah hasil diperoleh, koma diletakkan sesuai jumlah tempat desimal kedua pengali. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 8,7 × 10 menjadi 87 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama mengali 100 menggeser koma dua tempat ke kanan, menjadi 420; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perkalian dengan sepuluh dan seratus yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 4,2 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 420. Latihan: hitung 0,33 × 10. Kunci: 3,3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian dengan sepuluh dan seratus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "Latihan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2062,43 +1411,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan secara tepat dalam rangkaian perkalian dengan sepuluh dan seratus. Pada akhir subbab, pembaca sanggup membedakan latihan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perkalian dengan sepuluh dan seratus.</p>
-
+  <p>Di akhir subbab, pembaca mampu latihan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan dalam perkalian dengan sepuluh dan seratus</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti perkalian dengan sepuluh dan seratus yang menjadi perhatian di sini ialah latihan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,8 × 0,2" sampai memperoleh kunci 0,16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (latihan) diurai lebih dulu, sebab kekeliruan pada perkalian dengan sepuluh dan seratus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Pada subbab ini tekanan diberikan pada latihan: Ilustrasinya, 4,8 × 10 menjadi 48 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur latihan mengikuti alur pengerjaan contohnya sendiri: mula-mula abaikan koma, 84 × 6 = 504; sesudah itu kedua pengali memuat dua tempat desimal, jadi hasilnya 5,04; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perkalian dengan sepuluh dan seratus diambil kasus yang memuat latihan, lalu latihan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 8,4 × 0,6. Pengerjaan: abaikan koma, 84 × 6 = 504; kedua pengali memuat dua tempat desimal, jadi hasilnya 5,04. Latihan: hitung 0,8 × 0,2. Kunci: 0,16. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perkalian dengan sepuluh dan seratus. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("penerapan Menggeser koma pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada latihan; pokok "penerapan Menggeser koma pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, latihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menggeser koma pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perkalian dengan sepuluh dan seratus dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menggeser koma pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan, kekeliruan khas pembaca adalah tertukar antara latihan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat latihan karena meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Pada pengerjaan 8,4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -2108,43 +1442,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menggeser koma pada soal sehari-hari secara tepat dalam rangkaian perkalian dengan sepuluh dan seratus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Menggeser koma pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menggeser koma pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menggeser koma pada soal sehari-hari dalam perkalian dengan sepuluh dan seratus</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama perkalian dengan sepuluh dan seratus dibedah dari sisi penerapan Menggeser koma pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,37 × 10" sampai memperoleh kunci 3,7</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menggeser koma pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menggeser koma pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perkalian dengan sepuluh dan seratus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Tekanan subbab ini ada pada penerapan Menggeser koma pada soal sehari-hari: Ilustrasinya, 9,4 × 10 menjadi 94 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menggeser koma pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menggeser koma pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Menggeser koma pada soal sehari-hari dapat dibaca dari contoh: pertama mengali 100 menggeser koma dua tempat ke kanan, menjadi 590; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menggeser koma pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada penerapan Menggeser koma pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menggeser koma pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menggeser koma pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 5,9 × 100. Pengerjaan: mengali 100 menggeser koma dua tempat ke kanan, menjadi 590. Latihan: hitung 0,37 × 10. Kunci: 3,7. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian dengan sepuluh dan seratus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menggeser koma pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dua desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan" sebagai bekal masuk; tanpa bekal itu, penerapan Menggeser koma pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perkalian dengan sepuluh dan seratus untuk dipakai pada bab berikutnya, "Perkalian dua desimal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menggeser koma pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Latihan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dua desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menggeser koma pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perkalian dengan sepuluh dan seratus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Menggeser koma pada soal sehari-hari ialah meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Obatnya, pengerjaan 5,9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -2153,7 +1472,7 @@
 <details>
 <summary><h2>Bab 9: Perkalian dua desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui mengalikan tanpa koma; Menempatkan koma; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dua desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui mengalikan tanpa koma; Menempatkan koma; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dua desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengalikan tanpa koma</h3></summary>
@@ -2161,43 +1480,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengalikan tanpa koma secara tepat dalam rangkaian perkalian dua desimal. Pada akhir subbab, pembaca sanggup membedakan mengalikan tanpa koma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perkalian dua desimal.</p>
-
+  <p>Di akhir subbab, pembaca mampu mengalikan tanpa koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengalikan tanpa koma dalam perkalian dua desimal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti perkalian dua desimal yang menjadi perhatian di sini ialah mengalikan tanpa koma</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,7 × 0,8" sampai memperoleh kunci 0,56</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengalikan tanpa koma dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mengalikan tanpa koma) diurai lebih dulu, sebab kekeliruan pada perkalian dua desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Dalam subbab ini pengertian tersebut difokuskan pada mengalikan tanpa koma: Ilustrasinya, 4,1 × 10 menjadi 41 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengalikan tanpa koma bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengalikan tanpa koma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mengalikan tanpa koma dapat dibaca dari contoh: pertama abaikan koma, 74 × 5 = 370; berikutnya kedua pengali memuat dua tempat desimal, jadi hasilnya 3,7; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perkalian dua desimal diambil kasus yang memuat mengalikan tanpa koma, lalu mengalikan tanpa koma dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengalikan tanpa koma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengalikan tanpa koma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 7,4 × 0,5. Pengerjaan: abaikan koma, 74 × 5 = 370; kedua pengali memuat dua tempat desimal, jadi hasilnya 3,7. Latihan: hitung 0,7 × 0,8. Kunci: 0,56. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian dua desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menempatkan koma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengalikan tanpa koma; pokok "Menempatkan koma" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengalikan tanpa koma meletakkan bekal bagi seluruh rangkaian perkalian dua desimal. Ke depan, hasilnya diteruskan ke "Menempatkan koma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan perkalian dua desimal dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menempatkan koma". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengalikan tanpa koma, kekeliruan khas pembaca adalah tertukar antara mengalikan tanpa koma dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat mengalikan tanpa koma karena meletakkan koma hasil sesuka hati tanpa menghitung tempat desimal kedua pengali. Pada pengerjaan 7,4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -2207,40 +1511,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menempatkan koma secara tepat dalam rangkaian perkalian dua desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menempatkan koma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menempatkan koma secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menempatkan koma dalam perkalian dua desimal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti perkalian dua desimal yang menjadi perhatian di sini ialah menempatkan koma</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,5 × 0,1" sampai memperoleh kunci 0,05</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menempatkan koma, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — menempatkan koma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perkalian dua desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Tekanan subbab ini ada pada menempatkan koma: Ilustrasinya, 7,8 × 10 menjadi 78 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menempatkan koma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menempatkan koma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menempatkan koma, langkah yang dilatih ialah: abaikan koma, 55 × 3 = 165; dilanjutkan kedua pengali memuat dua tempat desimal, jadi hasilnya 1,65; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perkalian dua desimal yang memuat menempatkan koma: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menempatkan koma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menempatkan koma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menempatkan koma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 5,5 × 0,3. Pengerjaan: abaikan koma, 55 × 3 = 165; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,65. Latihan: hitung 0,5 × 0,1. Kunci: 0,05. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian dua desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengalikan tanpa koma") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menempatkan koma. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengalikan tanpa koma" sebagai bekal masuk; tanpa bekal itu, menempatkan koma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Mengalikan tanpa koma" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2250,40 +1540,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian perkalian dua desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam perkalian dua desimal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama perkalian dua desimal dibedah dari sisi contoh</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,5 × 0,3" sampai memperoleh kunci 0,15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada perkalian dua desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok perkalian dua desimal perlu ditegaskan lebih dulu. Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Ilustrasinya, 2,6 × 10 menjadi 26 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama abaikan koma, 55 × 2 = 110; berikutnya kedua pengali memuat dua tempat desimal, jadi hasilnya 1,1; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 5,5 × 0,2. Pengerjaan: abaikan koma, 55 × 2 = 110; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,1. Latihan: hitung 0,5 × 0,3. Kunci: 0,15. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perkalian dua desimal. Ruang subbab sebelumnya ("Menempatkan koma") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menempatkan koma" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Menempatkan koma" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2293,40 +1569,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perkalian dua desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai perkalian dua desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam perkalian dua desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti perkalian dua desimal yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,4 × 0,5" sampai memperoleh kunci 0,2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perkalian dua desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Perkalian desimal mula-mula mengabaikan koma; sesudah hasil diperoleh, koma diletakkan sesuai jumlah tempat desimal kedua pengali. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 9,5 × 10 menjadi 95 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula abaikan koma, 46 × 4 = 184; sesudah itu kedua pengali memuat dua tempat desimal, jadi hasilnya 1,84; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 4,6 × 0,4. Pengerjaan: abaikan koma, 46 × 4 = 184; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,84. Latihan: hitung 0,4 × 0,5. Kunci: 0,2. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perkalian dua desimal. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2336,40 +1598,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian perkalian dua desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam perkalian dua desimal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama perkalian dua desimal dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 0,5 × 0,8" sampai memperoleh kunci 0,4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perkalian dua desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mengali dengan 10, 100, 1.000 menggeser koma ke kanan sebanyak nol faktornya. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 8,3 × 10 menjadi 83 karena koma bergeser satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: abaikan koma, 54 × 2 = 108; dilanjutkan kedua pengali memuat dua tempat desimal, jadi hasilnya 1,08; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 5,4 × 0,2. Pengerjaan: abaikan koma, 54 × 2 = 108; kedua pengali memuat dua tempat desimal, jadi hasilnya 1,08. Latihan: hitung 0,5 × 0,8. Kunci: 0,4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perkalian dua desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Pembagian desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perkalian dua desimal untuk dipakai pada bab berikutnya, "Pembagian desimal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2378,7 +1626,7 @@
 <details>
 <summary><h2>Bab 10: Pembagian desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui pembagi bilangan bulat; Pembagi desimal; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui pembagi bilangan bulat; Pembagi desimal; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pembagi bilangan bulat</h3></summary>
@@ -2386,40 +1634,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembagi bilangan bulat secara tepat dalam rangkaian pembagian desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembagi bilangan bulat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu pembagi bilangan bulat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembagi bilangan bulat dalam pembagian desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pembagian desimal ditinjau khusus lewat pembagi bilangan bulat</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,533 ke perseratusan" sampai memperoleh kunci 0,53, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembagi bilangan bulat sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pembagi bilangan bulat) diurai lebih dulu, sebab kekeliruan pada pembagian desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hasil bagi desimal dapat diteruskan sampai sisa nol atau berhenti pada ketelitian yang diminta. Pada subbab ini tekanan diberikan pada pembagi bilangan bulat: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembagi bilangan bulat diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembagi bilangan bulat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pembagi bilangan bulat dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 4,24; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembagi bilangan bulat dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada pembagi bilangan bulat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembagi bilangan bulat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembagi bilangan bulat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 4,237 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 4,24. Latihan: bulatkan 0,533 ke perseratusan. Kunci: 0,53, sebab digit ketiganya 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pembagian desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pembagi desimal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pembagi bilangan bulat. Materi "Pembagi desimal" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembagi bilangan bulat meletakkan bekal bagi seluruh rangkaian pembagian desimal. Ke depan, hasilnya diteruskan ke "Pembagi desimal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembagi bilangan bulat sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Pembagi desimal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2429,43 +1663,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembagi desimal secara tepat dalam rangkaian pembagian desimal. Pada akhir subbab, pembaca sanggup membedakan pembagi desimal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembagian desimal.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pembagi desimal secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembagi desimal dalam pembagian desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah pembagi desimal</li>
+    <li>Keterampilan menyelesaikan soal "hitung 3,6 ÷ 0,9" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembagi desimal, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — pembagi desimal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembagian desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Pada subbab ini tekanan diberikan pada pembagi desimal: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Catatan pembeda subbab ini: 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma; gambaran itu menegaskan sisi pembagi desimal yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembagi desimal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembagi desimal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pembagi desimal dapat dibaca dari contoh: pertama geser koma kedua bilangan satu tempat ke kanan menjadi 9 ÷ 9 supaya pembagi bulat; berikutnya hasilnya 1; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembagian desimal yang memuat pembagi desimal: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada pembagi desimal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembagi desimal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembagi desimal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 0,9 ÷ 0,9. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 9 ÷ 9 supaya pembagi bulat; hasilnya 1. Latihan: hitung 3,6 ÷ 0,9. Kunci: 4. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di taman dekat rumah, Lala menjumpai persoalan berikut: hitung 0,7 ÷ 1. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 7 ÷ 10 supaya pembagi bulat; hasilnya 0,7. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembagian desimal. Ruang subbab sebelumnya ("Pembagi bilangan bulat") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pembagi desimal; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembagi bilangan bulat" sebagai bekal masuk; tanpa bekal itu, pembagi desimal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Pembagi bilangan bulat", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembagi desimal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab pembagi desimal adalah menggeser koma pembagi saja tanpa menggeser yang dibagi. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 0,9 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -2475,43 +1694,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian pembagian desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam pembagian desimal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1,8 ÷ 0,3" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembagian desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok pembagian desimal perlu ditegaskan lebih dulu. Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Satu gambaran yang hanya dibahas di sini: 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Dari gambaran itu pembaca melihat wujud nyata contoh dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma kedua bilangan satu tempat ke kanan menjadi 1,8 ÷ 3 supaya pembagi bulat; sesudah itu hasilnya 0,6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembagian desimal diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 0,18 ÷ 0,3. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 1,8 ÷ 3 supaya pembagi bulat; hasilnya 0,6. Latihan: hitung 1,8 ÷ 0,3. Kunci: 6. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari lapangan kampung yang melibatkan Dedi: hitung 0,6 ÷ 1. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 6 ÷ 10 supaya pembagi bulat; hasilnya 0,6. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembagian desimal. Ruang subbab sebelumnya ("Pembagi desimal") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembagi desimal" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembagian desimal dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Pembagi desimal" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh, kekeliruan khas pembaca adalah tertukar antara contoh dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab contoh adalah menggeser koma pembagi saja tanpa menggeser yang dibagi. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 0,18 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -2521,40 +1725,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pembagian desimal. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembagian desimal.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai pembagian desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pembagian desimal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok pembagian desimal ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "hitung 2,4 ÷ 0,4" sampai memperoleh kunci 6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembagian desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Sisi khas memeriksa hasil tampak ketika 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma kedua bilangan satu tempat ke kanan menjadi 2 ÷ 4 supaya pembagi bulat; sesudah itu hasilnya 0,5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembagian desimal yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 0,2 ÷ 0,4. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 2 ÷ 4 supaya pembagi bulat; hasilnya 0,5. Latihan: hitung 2,4 ÷ 0,4. Kunci: 6. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembagian desimal. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2564,43 +1754,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian pembagian desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam pembagian desimal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pembagian desimal dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1,6 ÷ 0,4" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembagian desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama geser koma kedua bilangan satu tempat ke kanan menjadi 3,6 ÷ 4 supaya pembagi bulat; berikutnya hasilnya 0,9; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembagian desimal diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 0,36 ÷ 0,4. Pengerjaan: geser koma kedua bilangan satu tempat ke kanan menjadi 3,6 ÷ 4 supaya pembagi bulat; hasilnya 0,9. Latihan: hitung 1,6 ÷ 0,4. Kunci: 4. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembagian desimal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Pembagi bilangan bulat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Pembagi bilangan bulat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Pembagi bilangan bulat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembagian desimal dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Pembagi bilangan bulat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis kesimpulan, kekeliruan khas pembaca adalah tertukar antara menulis kesimpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menulis kesimpulan ialah menggeser koma pembagi saja tanpa menggeser yang dibagi. Obatnya, pengerjaan 0,36 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -2610,43 +1785,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Pembagi bilangan bulat pada soal sehari-hari secara tepat dalam rangkaian pembagian desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Pembagi bilangan bulat pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Pembagi bilangan bulat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Pembagi bilangan bulat pada soal sehari-hari dalam pembagian desimal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah penerapan Pembagi bilangan bulat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,523 ke perseratusan" sampai memperoleh kunci 0,52, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Pembagi bilangan bulat pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Pembagi bilangan bulat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembagian desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil bagi desimal dapat diteruskan sampai sisa nol atau berhenti pada ketelitian yang diminta. Tekanan subbab ini ada pada penerapan Pembagi bilangan bulat pada soal sehari-hari: Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Pembagi bilangan bulat pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Pembagi bilangan bulat pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Pembagi bilangan bulat pada soal sehari-hari berjalan runtut: diawali digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; diteruskan hasilnya 4,33; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembagian desimal yang memuat penerapan Pembagi bilangan bulat pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Pembagi bilangan bulat pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Pembagi bilangan bulat pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Pembagi bilangan bulat pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 4,327 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 4,33. Latihan: bulatkan 0,523 ke perseratusan. Kunci: 0,52, sebab digit ketiganya 3. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembagian desimal. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Pembagi bilangan bulat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Pembagi bilangan bulat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Pembagi bilangan bulat pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Pembagi bilangan bulat pada soal sehari-hari ialah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Obatnya, pengerjaan 4,327 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -2656,40 +1816,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat secara tepat dalam rangkaian pembagian desimal. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembagian desimal.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat dalam pembagian desimal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti pembagian desimal yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 1,053 ke perseratusan" sampai memperoleh kunci 1,05, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembagian desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat, pengertian pokok pembagian desimal perlu ditegaskan lebih dulu. Pembagian dengan desimal diubah menjadi pembagian bulat dengan menggeser koma pembagi dan yang dibagi sama jauh. Ilustrasinya, 4,5 ÷ 0,5 diubah menjadi 45 ÷ 5 dengan menggeser koma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat, langkah yang dilatih ialah: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; dilanjutkan hasilnya 9,66; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembagian desimal yang memuat pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 9,657 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 9,66. Latihan: bulatkan 1,053 ke perseratusan. Kunci: 1,05, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembagian desimal. Ruang subbab sebelumnya ("penerapan Pembagi bilangan bulat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Pembagi bilangan bulat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Pembagi bilangan bulat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembagian desimal untuk dipakai pada bab berikutnya, "Pembulatan desimal". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "penerapan Pembagi bilangan bulat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2698,7 +1844,7 @@
 <details>
 <summary><h2>Bab 11: Pembulatan desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui ke persepuluhan; Ke perseratusan; Pembulatan pada uang; Pengaruh pembulatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui ke persepuluhan; Ke perseratusan; Pembulatan pada uang; Pengaruh pembulatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Ke persepuluhan</h3></summary>
@@ -2706,40 +1852,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ke persepuluhan secara tepat dalam rangkaian pembulatan desimal. Pada akhir subbab, pembaca sanggup membedakan ke persepuluhan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pembulatan desimal.</p>
-
+  <p>Di akhir subbab, pembaca mampu ke persepuluhan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ke persepuluhan dalam pembulatan desimal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pembulatan desimal ditinjau khusus lewat ke persepuluhan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,363 ke perseratusan" sampai memperoleh kunci 0,36, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ke persepuluhan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — ke persepuluhan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembulatan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke bilangan bulat terdekat cukup menengok digit persepuluhan. Tekanan subbab ini ada pada ke persepuluhan: Ilustrasinya, 8,27 dibulatkan ke persepuluhan menjadi 8,3. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 9,77 dibulatkan ke persepuluhan menjadi 9,8, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ke persepuluhan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ke persepuluhan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada ke persepuluhan dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 2,67; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pembulatan desimal yang memuat ke persepuluhan: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada ke persepuluhan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ke persepuluhan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ke persepuluhan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 2,667 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 2,67. Latihan: bulatkan 0,363 ke perseratusan. Kunci: 0,36, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan desimal. Ruang subbab berikutnya ("Ke perseratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas ke persepuluhan; kelanjutannya pada "Ke perseratusan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ke persepuluhan meletakkan bekal bagi seluruh rangkaian pembulatan desimal. Ke depan, hasilnya diteruskan ke "Ke perseratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Ke perseratusan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2749,40 +1881,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ke perseratusan secara tepat dalam rangkaian pembulatan desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ke perseratusan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu ke perseratusan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ke perseratusan dalam pembulatan desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah ke perseratusan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,643 ke perseratusan" sampai memperoleh kunci 0,64, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ke perseratusan sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — ke perseratusan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pembulatan desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pembulatan ke bilangan bulat terdekat cukup menengok digit persepuluhan. Pada subbab ini tekanan diberikan pada ke perseratusan: Ilustrasinya, 9,87 dibulatkan ke persepuluhan menjadi 9,9. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 5,67 dibulatkan ke persepuluhan menjadi 5,7; keadaan tersebut menjadi ciri ke perseratusan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ke perseratusan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ke perseratusan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada ke perseratusan dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 5,65; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ke perseratusan dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada ke perseratusan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ke perseratusan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ke perseratusan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 5,647 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 5,65. Latihan: bulatkan 0,643 ke perseratusan. Kunci: 0,64, sebab digit ketiganya 3. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pembulatan desimal. Ruang subbab sebelumnya ("Ke persepuluhan") dan subbab berikutnya ("Pembulatan pada uang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas ke perseratusan; kelanjutannya pada "Pembulatan pada uang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ke persepuluhan" sebagai bekal masuk; tanpa bekal itu, ke perseratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembulatan pada uang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ke perseratusan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Ke persepuluhan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Pembulatan pada uang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2792,43 +1910,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembulatan pada uang secara tepat dalam rangkaian pembulatan desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembulatan pada uang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pembulatan pada uang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembulatan pada uang dalam pembulatan desimal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah pembulatan pada uang</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,333 ke perseratusan" sampai memperoleh kunci 0,33, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembulatan pada uang dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pembulatan pada uang) diurai lebih dulu, sebab kekeliruan pada pembulatan desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pembulatan desimal menengok digit sesudah tempat yang dipertahankan: 5 atau lebih menaikkan, kurang dari 5 membiarkan. Dalam subbab ini pengertian tersebut difokuskan pada pembulatan pada uang: Ilustrasinya, 5,37 dibulatkan ke persepuluhan menjadi 5,4. Sisi khas pembulatan pada uang tampak ketika 5,27 dibulatkan ke persepuluhan menjadi 5,3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembulatan pada uang bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembulatan pada uang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pembulatan pada uang berjalan runtut: diawali digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; diteruskan hasilnya 2,14; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan desimal diambil kasus yang memuat pembulatan pada uang, lalu pembulatan pada uang dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembulatan pada uang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembulatan pada uang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 2,137 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 2,14. Latihan: bulatkan 0,333 ke perseratusan. Kunci: 0,33, sebab digit ketiganya 3. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan desimal. Ruang subbab sebelumnya ("Ke perseratusan") dan subbab berikutnya ("Pengaruh pembulatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pembulatan pada uang; pokok "Pengaruh pembulatan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ke perseratusan" sebagai bekal masuk; tanpa bekal itu, pembulatan pada uang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh pembulatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan desimal dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Ke perseratusan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Pengaruh pembulatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pembulatan pada uang, kekeliruan khas pembaca adalah tertukar antara pembulatan pada uang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat pembulatan pada uang karena membulatkan dengan membuang semua digit tanpa menengok digit penentu. Pada pengerjaan 2,137 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -2838,43 +1941,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh pembulatan secara tepat dalam rangkaian pembulatan desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh pembulatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa pengaruh pembulatan dengan tepat, sebagai bagian dari penguasaan pembulatan desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengaruh pembulatan dalam pembulatan desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah pengaruh pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,843 ke perseratusan" sampai memperoleh kunci 0,84, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh pembulatan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (pengaruh pembulatan) diurai lebih dulu, sebab kekeliruan pada pembulatan desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pembulatan desimal menengok digit sesudah tempat yang dipertahankan: 5 atau lebih menaikkan, kurang dari 5 membiarkan. Dalam subbab ini pengertian tersebut difokuskan pada pengaruh pembulatan: Ilustrasinya, 2,47 dibulatkan ke persepuluhan menjadi 2,5. Catatan pembeda subbab ini: 7,97 dibulatkan ke persepuluhan menjadi 7,0; gambaran itu menegaskan sisi pengaruh pembulatan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh pembulatan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh pembulatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pengaruh pembulatan dapat dibaca dari contoh: pertama digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; berikutnya hasilnya 7,15; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan desimal diambil kasus yang memuat pengaruh pembulatan, lalu pengaruh pembulatan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh pembulatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh pembulatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 7,147 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 7,15. Latihan: bulatkan 0,843 ke perseratusan. Kunci: 0,84, sebab digit ketiganya 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan desimal. Ruang subbab sebelumnya ("Pembulatan pada uang") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pengaruh pembulatan; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembulatan pada uang" sebagai bekal masuk; tanpa bekal itu, pengaruh pembulatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan desimal dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Pembulatan pada uang" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh pembulatan, kekeliruan khas pembaca adalah tertukar antara pengaruh pembulatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab pengaruh pembulatan adalah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7,147 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -2884,40 +1972,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pembulatan desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pembulatan desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti pembulatan desimal yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,483 ke perseratusan" sampai memperoleh kunci 0,48, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pembulatan desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan desimal menengok digit sesudah tempat yang dipertahankan: 5 atau lebih menaikkan, kurang dari 5 membiarkan. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 8,77 dibulatkan ke persepuluhan menjadi 8,8.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; diteruskan hasilnya 3,59; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pembulatan desimal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 3,587 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 3,59. Latihan: bulatkan 0,483 ke perseratusan. Kunci: 0,48, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pembulatan desimal. Ruang subbab sebelumnya ("Pengaruh pembulatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Desimal pada uang".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh pembulatan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pembulatan desimal untuk dipakai pada bab berikutnya, "Desimal pada uang". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pembulatan desimal dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Pengaruh pembulatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal pada uang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2926,7 +2000,7 @@
 <details>
 <summary><h2>Bab 12: Desimal pada uang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menulis rupiah; Menjumlah belanja; Menghitung kembalian; Pembulatan pembayaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada uang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menulis rupiah; Menjumlah belanja; Menghitung kembalian; Pembulatan pembayaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada uang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis rupiah</h3></summary>
@@ -2934,40 +2008,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis rupiah secara tepat dalam rangkaian desimal pada uang. Pada akhir subbab, pembaca sanggup membedakan menulis rupiah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal pada uang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis rupiah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis rupiah dalam desimal pada uang</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok desimal pada uang ditinjau khusus lewat menulis rupiah</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 12500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis rupiah sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menulis rupiah) diurai lebih dulu, sebab kekeliruan pada desimal pada uang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menulis rupiah, pengertian pokok desimal pada uang perlu ditegaskan lebih dulu. Penulisan rupiah memakai koma desimal untuk sen; jumlah besar memakai titik pemisah ribuan di sebelah kiri koma. Ilustrasinya, Rp7.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Satu gambaran yang hanya dibahas di sini: Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Dari gambaran itu pembaca melihat wujud nyata menulis rupiah dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis rupiah diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis rupiah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis rupiah, langkah yang dilatih ialah: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp17.000,00 yang titik-ribuannya menandai kelompok tiga digit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis rupiah dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis rupiah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis rupiah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis rupiah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 17000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp17.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 12500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp12.500,00 dibaca 12500 rupiah. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Bima menjumpai persoalan berikut: tuliskan 19000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp19.000,00 yang titik-ribuannya menandai kelompok tiga digit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini desimal pada uang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menjumlah belanja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis rupiah; pokok "Menjumlah belanja" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menulis rupiah meletakkan bekal bagi seluruh rangkaian desimal pada uang. Ke depan, hasilnya diteruskan ke "Menjumlah belanja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis rupiah sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menjumlah belanja". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -2977,43 +2037,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah belanja secara tepat dalam rangkaian desimal pada uang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menjumlah belanja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menjumlah belanja secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah belanja dalam desimal pada uang</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok desimal pada uang ditinjau khusus lewat menjumlah belanja</li>
+    <li>Keterampilan menyelesaikan soal "hitung 9,8 + 0,7" sampai memperoleh kunci 10,5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjumlah belanja, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (menjumlah belanja) diurai lebih dulu, sebab kekeliruan pada desimal pada uang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penulisan rupiah memakai koma desimal untuk sen; jumlah besar memakai titik pemisah ribuan di sebelah kiri koma. Tekanan subbab ini ada pada menjumlah belanja: Ilustrasinya, Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjumlah belanja.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjumlah belanja, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menjumlah belanja, langkah yang dilatih ialah: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; dilanjutkan pengerjaan bersusun dari tempat terkecil memberi 10,47; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang desimal pada uang yang memuat menjumlah belanja: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menjumlah belanja baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjumlah belanja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjumlah belanja, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 9,6 + 0,87. Pengerjaan: sejajarkan koma dan lengkapi nol, tulis 9,6 sebagai 9,6; pengerjaan bersusun dari tempat terkecil memberi 10,47. Latihan: hitung 9,8 + 0,7. Kunci: 10,5. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini desimal pada uang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis rupiah") dan subbab berikutnya ("Menghitung kembalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah belanja; kelanjutannya pada "Menghitung kembalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis rupiah" sebagai bekal masuk; tanpa bekal itu, menjumlah belanja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung kembalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis rupiah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menghitung kembalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah belanja ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menjumlah belanja karena menyejajarkan bilangan dari kanan seperti bilangan bulat, bukan dari komanya. Pada pengerjaan 9,6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -3023,43 +2068,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung kembalian secara tepat dalam rangkaian desimal pada uang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung kembalian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung kembalian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung kembalian dalam desimal pada uang</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama desimal pada uang dibedah dari sisi menghitung kembalian</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 9500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung kembalian dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menghitung kembalian) diurai lebih dulu, sebab kekeliruan pada desimal pada uang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penulisan rupiah memakai koma desimal untuk sen; jumlah besar memakai titik pemisah ribuan di sebelah kiri koma. Dalam subbab ini pengertian tersebut difokuskan pada menghitung kembalian: Ilustrasinya, Rp8.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Satu gambaran yang hanya dibahas di sini: Rp6.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: Rp8.500,00 memisahkan ribuan dengan titik dan sen dengan koma. Keadaan itu dipakai untuk menunjukkan maksud menghitung kembalian secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung kembalian bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung kembalian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menghitung kembalian, langkah yang dilatih ialah: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp14.000,00 yang titik-ribuannya menandai kelompok tiga digit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi desimal pada uang diambil kasus yang memuat menghitung kembalian, lalu menghitung kembalian dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung kembalian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung kembalian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 14000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp14.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 9500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp9.500,00 dibaca 9500 rupiah. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Tuti: tuliskan 18000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp18.000,00 yang titik-ribuannya menandai kelompok tiga digit. Keadaan tambahan ini memperlihatkan bahwa menghitung kembalian bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada uang. Ruang subbab sebelumnya ("Menjumlah belanja") dan subbab berikutnya ("Pembulatan pembayaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung kembalian; kelanjutannya pada "Pembulatan pembayaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah belanja" sebagai bekal masuk; tanpa bekal itu, menghitung kembalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembulatan pembayaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan desimal pada uang dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menjumlah belanja" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Pembulatan pembayaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung kembalian, kekeliruan khas pembaca adalah tertukar antara menghitung kembalian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menghitung kembalian karena memakai koma sebagai pemisah ribuan pada rupiah, tertukar dengan titik. Pada pengerjaan 14.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -3069,43 +2099,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembulatan pembayaran secara tepat dalam rangkaian desimal pada uang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembulatan pembayaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu pembulatan pembayaran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembulatan pembayaran dalam desimal pada uang</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama desimal pada uang dibedah dari sisi pembulatan pembayaran</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 0,353 ke perseratusan" sampai memperoleh kunci 0,35, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembulatan pembayaran sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (pembulatan pembayaran) diurai lebih dulu, sebab kekeliruan pada desimal pada uang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai sen di bawah satu rupiah ditulis sesudah koma dua tempat, misalnya Rp0,75. Pada subbab ini tekanan diberikan pada pembulatan pembayaran: Ilustrasinya, Rp2.500,00 memisahkan ribuan dengan titik dan sen dengan koma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembulatan pembayaran diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembulatan pembayaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pembulatan pembayaran mengikuti alur pengerjaan contohnya sendiri: mula-mula digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; sesudah itu hasilnya 2,36; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembulatan pembayaran dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada pembulatan pembayaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembulatan pembayaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembulatan pembayaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 2,357 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 2,36. Latihan: bulatkan 0,353 ke perseratusan. Kunci: 0,35, sebab digit ketiganya 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada uang. Ruang subbab sebelumnya ("Menghitung kembalian") dan subbab berikutnya ("Memeriksa struk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pembulatan pembayaran; kelanjutannya pada "Memeriksa struk" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung kembalian" sebagai bekal masuk; tanpa bekal itu, pembulatan pembayaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa struk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembulatan pembayaran sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menghitung kembalian" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa struk". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembulatan pembayaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam desimal pada uang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab pembulatan pembayaran adalah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,357 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -3115,40 +2130,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa struk secara tepat dalam rangkaian desimal pada uang. Pada akhir subbab, pembaca sanggup membedakan memeriksa struk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal pada uang.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa struk dengan tepat, sebagai bagian dari penguasaan desimal pada uang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa struk dalam desimal pada uang</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti desimal pada uang yang menjadi perhatian di sini ialah memeriksa struk</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 10500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa struk, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — memeriksa struk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam desimal pada uang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memeriksa struk, pengertian pokok desimal pada uang perlu ditegaskan lebih dulu. Nilai sen di bawah satu rupiah ditulis sesudah koma dua tempat, misalnya Rp0,75. Ilustrasinya, Rp7.500,00 memisahkan ribuan dengan titik dan sen dengan koma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa struk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa struk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memeriksa struk mengikuti alur pengerjaan contohnya sendiri: mula-mula ribuan dipisahkan titik dan tidak ada sen, tertulis Rp15.000,00 yang titik-ribuannya menandai kelompok tiga digit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang desimal pada uang yang memuat memeriksa struk: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada memeriksa struk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa struk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa struk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 15000 rupiah dengan tanda desimal. Pengerjaan: ribuan dipisahkan titik dan tidak ada sen, tertulis Rp15.000,00 yang titik-ribuannya menandai kelompok tiga digit. Latihan: tuliskan 10500 rupiah dalam bentuk uang kertas dan sen. Kunci: Rp10.500,00 dibaca 10500 rupiah. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal pada uang. Ruang subbab sebelumnya ("Pembulatan pembayaran") dan subbab berikutnya ("penerapan Menulis rupiah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa struk. Materi "penerapan Menulis rupiah pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembulatan pembayaran" sebagai bekal masuk; tanpa bekal itu, memeriksa struk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menulis rupiah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Pembulatan pembayaran" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Menulis rupiah pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3158,43 +2159,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menulis rupiah pada soal sehari-hari secara tepat dalam rangkaian desimal pada uang. Pada akhir subbab, pembaca sanggup membedakan penerapan Menulis rupiah pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal pada uang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menulis rupiah pada soal sehari-hari sebagai bekal menguasai desimal pada uang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menulis rupiah pada soal sehari-hari dalam desimal pada uang</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama desimal pada uang dibedah dari sisi penerapan Menulis rupiah pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 11500 rupiah dalam bentuk uang kertas dan sen" sampai memperoleh kunci Rp11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menulis rupiah pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menulis rupiah pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal pada uang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menulis rupiah dalam soal sehari-hari tampak pada struk kasir: harga-harga ditulis dengan titik ribuan dan koma sen. Keterampilan ini membuat pembaca tidak salah membaca harga Rp15.500,00 sebagai lima belas ribu lima ratus rupiah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menulis rupiah pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menulis rupiah pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Baca harga pada soal, pisahkan kelompok ribuan dengan titik dari kiri, tuliskan koma dan dua digit sen, lalu bacakan nilai uangnya dengan lantang untuk memeriksa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menulis rupiah pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada penerapan Menulis rupiah pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menulis rupiah pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menulis rupiah pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan harga boneka lima belas ribu lima ratus rupiah dari soal cerita. Pengerjaan: kelompok ribuan 15 dan 500 memberi Rp15.500,00. Latihan: tuliskan tujuh ribu dua ratus lima puluh rupiah. Kunci: Rp7.250,00.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal pada uang. Ruang subbab sebelumnya ("Memeriksa struk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menulis rupiah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Desimal pada pengukuran".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa struk" sebagai bekal masuk; tanpa bekal itu, penerapan Menulis rupiah pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal desimal pada uang untuk dipakai pada bab berikutnya, "Desimal pada pengukuran". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menulis rupiah pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Memeriksa struk" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal pada pengukuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menulis rupiah pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam desimal pada uang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menulis rupiah pada soal sehari-hari karena memakai koma sebagai pemisah ribuan pada rupiah, tertukar dengan titik. Pada pengerjaan 16.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -3203,7 +2189,7 @@
 <details>
 <summary><h2>Bab 13: Desimal pada pengukuran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui meter dan sentimeter; Kilogram dan gram; Liter dan mililiter; Mengubah satuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada pengukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui meter dan sentimeter; Kilogram dan gram; Liter dan mililiter; Mengubah satuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal pada pengukuran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Meter dan sentimeter</h3></summary>
@@ -3211,41 +2197,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu meter dan sentimeter secara tepat dalam rangkaian desimal pada pengukuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil meter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup meter dan sentimeter sebagai bekal menguasai desimal pada pengukuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok meter dalam desimal pada pengukuran</li>
-    <li>Pokok sentimeter pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti desimal pada pengukuran yang menjadi perhatian di sini ialah meter dan sentimeter</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 0,49 kilogram dalam gram" sampai memperoleh kunci 490 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti meter dan sentimeter sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — meter; sentimeter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal pada pengukuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu meter memuat 100 sentimeter; satu kilogram 1.000 gram; satu liter 1.000 mililiter. Tekanan subbab ini ada pada meter dan sentimeter: Ilustrasinya, 1,8 meter adalah 180 sentimeter.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur meter dan sentimeter diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi meter dan sentimeter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk meter dan sentimeter, langkah yang dilatih ialah: satu meter 100 sentimeter, jadi 5,4 × 100 = 540 sentimeter; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus meter dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada meter dan sentimeter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data meter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang meter dan sentimeter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5,4 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 5,4 × 100 = 540 sentimeter. Latihan: nyatakan 0,49 kilogram dalam gram. Kunci: 490 gram. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada pengukuran. Ruang subbab berikutnya ("Kilogram dan gram") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada meter dan sentimeter; pokok "Kilogram dan gram" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, meter dan sentimeter meletakkan bekal bagi seluruh rangkaian desimal pada pengukuran. Ke depan, hasilnya diteruskan ke "Kilogram dan gram", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil meter dan sentimeter sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Kilogram dan gram". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3255,44 +2226,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kilogram dan gram secara tepat dalam rangkaian desimal pada pengukuran. Pada akhir subbab, pembaca sanggup membedakan kilogram dari gram dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal pada pengukuran.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil kilogram dan gram tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kilogram dalam desimal pada pengukuran</li>
-    <li>Pokok gram pada subbab ini</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok desimal pada pengukuran ditinjau khusus lewat kilogram dan gram</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 0,59 kilogram dalam gram" sampai memperoleh kunci 590 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kilogram dan gram dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — kilogram; gram — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal pada pengukuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami kilogram dan gram, pengertian pokok desimal pada pengukuran perlu ditegaskan lebih dulu. Satu meter memuat 100 sentimeter; satu kilogram 1.000 gram; satu liter 1.000 mililiter. Ilustrasinya, 1,4 meter adalah 140 sentimeter.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kilogram dan gram bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kilogram dan gram dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada kilogram dan gram dapat dibaca dari contoh: pertama satu meter 100 sentimeter, jadi 9,8 × 100 = 980 sentimeter; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi desimal pada pengukuran diambil kasus yang memuat kilogram, lalu kilogram dan gram dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kilogram dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kilogram dan gram harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9,8 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 9,8 × 100 = 980 sentimeter. Latihan: nyatakan 0,59 kilogram dalam gram. Kunci: 590 gram. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada pengukuran. Ruang subbab sebelumnya ("Meter dan sentimeter") dan subbab berikutnya ("Liter dan mililiter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kilogram dan gram. Materi "Liter dan mililiter" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Meter dan sentimeter" sebagai bekal masuk; tanpa bekal itu, kilogram dan gram kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Liter dan mililiter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan desimal pada pengukuran dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Meter dan sentimeter" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Liter dan mililiter". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kilogram dan gram, kekeliruan khas pembaca adalah tertukar antara kilogram dan gram, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat kilogram dan gram karena menyatakan 1,5 meter sama dengan 15 sentimeter, kurang satu nol. Pada pengerjaan 9,8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -3302,41 +2257,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liter dan mililiter secara tepat dalam rangkaian desimal pada pengukuran. Pada akhir subbab, pembaca sanggup membedakan liter dari mililiter dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal pada pengukuran.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup liter dan mililiter sebagai bekal menguasai desimal pada pengukuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok liter dalam desimal pada pengukuran</li>
-    <li>Pokok mililiter pada subbab ini</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok desimal pada pengukuran ditinjau khusus lewat liter dan mililiter</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 0,63 kilogram dalam gram" sampai memperoleh kunci 630 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah liter dan mililiter, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — liter; mililiter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal pada pengukuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Desimal pada pengukuran menyatakan satuan pecahan di antara dua tanda; diubah ke satuan lebih kecil dengan mengali isi satu satuan. Pada subbab ini tekanan diberikan pada liter dan mililiter: Ilustrasinya, 1,7 meter adalah 170 sentimeter.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks liter dan mililiter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada liter dan mililiter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada liter dan mililiter dapat dibaca dari contoh: pertama satu meter 100 sentimeter, jadi 6,4 × 100 = 640 sentimeter; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang desimal pada pengukuran yang memuat liter: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada liter dan mililiter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada liter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada liter dan mililiter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6,4 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 6,4 × 100 = 640 sentimeter. Latihan: nyatakan 0,63 kilogram dalam gram. Kunci: 630 gram. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada pengukuran. Ruang subbab sebelumnya ("Kilogram dan gram") dan subbab berikutnya ("Mengubah satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada liter dan mililiter; pokok "Mengubah satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kilogram dan gram" sebagai bekal masuk; tanpa bekal itu, liter dan mililiter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Kilogram dan gram", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Mengubah satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3346,43 +2286,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah satuan secara tepat dalam rangkaian desimal pada pengukuran. Pada akhir subbab, pembaca sanggup membedakan mengubah satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal pada pengukuran.</p>
-
+  <p>Di akhir subbab, pembaca mampu mengubah satuan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah satuan dalam desimal pada pengukuran</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti desimal pada pengukuran yang menjadi perhatian di sini ialah mengubah satuan</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 0,73 kilogram dalam gram" sampai memperoleh kunci 730 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengubah satuan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (mengubah satuan) diurai lebih dulu, sebab kekeliruan pada desimal pada pengukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Desimal pada pengukuran menyatakan satuan pecahan di antara dua tanda; diubah ke satuan lebih kecil dengan mengali isi satu satuan. Dalam subbab ini pengertian tersebut difokuskan pada mengubah satuan: Ilustrasinya, 1,3 meter adalah 130 sentimeter.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengubah satuan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengubah satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan mengubah satuan berjalan runtut: diawali satu meter 100 sentimeter, jadi 2,8 × 100 = 280 sentimeter; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengubah satuan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada mengubah satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengubah satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengubah satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 2,8 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 2,8 × 100 = 280 sentimeter. Latihan: nyatakan 0,73 kilogram dalam gram. Kunci: 730 gram. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal pada pengukuran. Ruang subbab sebelumnya ("Liter dan mililiter") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengubah satuan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Liter dan mililiter" sebagai bekal masuk; tanpa bekal itu, mengubah satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengubah satuan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Liter dan mililiter" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengubah satuan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam desimal pada pengukuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat mengubah satuan karena menyatakan 1,5 meter sama dengan 15 sentimeter, kurang satu nol. Pada pengerjaan 2,8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -3392,40 +2317,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian desimal pada pengukuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam desimal pada pengukuran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok desimal pada pengukuran ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 0,35 kilogram dalam gram" sampai memperoleh kunci 350 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam desimal pada pengukuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Satu meter memuat 100 sentimeter; satu kilogram 1.000 gram; satu liter 1.000 mililiter. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 1,2 meter adalah 120 sentimeter.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: satu meter 100 sentimeter, jadi 4,1 × 100 = 410 sentimeter; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi desimal pada pengukuran diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4,1 meter dalam sentimeter. Pengerjaan: satu meter 100 sentimeter, jadi 4,1 × 100 = 410 sentimeter. Latihan: nyatakan 0,35 kilogram dalam gram. Kunci: 350 gram. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal pada pengukuran. Ruang subbab sebelumnya ("Mengubah satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Desimal berulang".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah satuan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal desimal pada pengukuran untuk dipakai pada bab berikutnya, "Desimal berulang". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan desimal pada pengukuran dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Mengubah satuan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Desimal berulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3434,7 +2345,7 @@
 <details>
 <summary><h2>Bab 14: Desimal berulang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui arti desimal berulang; Contoh; Pembulatan; Membandingkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal berulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui arti desimal berulang; Contoh; Pembulatan; Membandingkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan desimal berulang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti desimal berulang</h3></summary>
@@ -3442,40 +2353,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti desimal berulang secara tepat dalam rangkaian desimal berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arti desimal berulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu arti desimal berulang sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti desimal berulang dalam desimal berulang</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok desimal berulang ditinjau khusus lewat arti desimal berulang</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arti desimal berulang dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — arti desimal berulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Pada subbab arti desimal berulang, pengertian bab desimal berulang itu dipakai dalam keadaan khusus: 1/3 ditulis 0,333… karena angka 3 terus berulang. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arti desimal berulang bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arti desimal berulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk arti desimal berulang, langkah yang dilatih ialah: pembagian 2÷3 tidak pernah bersisa nol; dilanjutkan hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi desimal berulang diambil kasus yang memuat arti desimal berulang, lalu arti desimal berulang dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arti desimal berulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arti desimal berulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Lala tengah beraktivitas di kelas seusai pelajaran ketika muncul soal tuliskan 2/3 sebagai desimal berulang. Ia menulis langkahnya dengan teliti: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Latihan penutup untuknya berbunyi tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini desimal berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya arti desimal berulang. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arti desimal berulang meletakkan bekal bagi seluruh rangkaian desimal berulang. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan desimal berulang dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3485,40 +2382,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian desimal berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam desimal berulang</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok desimal berulang ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam desimal berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Contoh desimal berulang memperlihatkan satu pembagian yang digitnya tidak pernah berhenti, misalnya 2÷3 = 0,666… Titik tiga menandakan pola digit itu berlanjut terus, dan nilai yang dipakai dalam hitungan adalah pembulatannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bagi pembilang oleh penyebut sampai pola berulang tampak tiga atau empat digit, tandai pengulangannya dengan titik tiga atau garis di atas digit, dan tulis pembulatannya bila soal meminta berhenti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang desimal berulang yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 2/3 sebagai desimal. Pengerjaan: 2÷3 menghasilkan 0,666… dengan 6 berulang; dibulatkan dua tempat menjadi 0,67. Latihan: tuliskan 5/9 dibulatkan ke perseratusan. Kunci: 0,56, dari 0,555…</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal berulang. Ruang subbab sebelumnya ("Arti desimal berulang") dan subbab berikutnya ("Pembulatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Pembulatan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti desimal berulang" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembulatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Arti desimal berulang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Pembulatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3528,43 +2411,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembulatan secara tepat dalam rangkaian desimal berulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembulatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pembulatan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembulatan dalam desimal berulang</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti desimal berulang yang menjadi perhatian di sini ialah pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 1,073 ke perseratusan" sampai memperoleh kunci 1,07, sebab digit ketiganya 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembulatan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pembulatan) diurai lebih dulu, sebab kekeliruan pada desimal berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Desimal berulang mempunyai pola digit yang berulang tanpa henti, misalnya 1/3 = 0,333…; dalam hitungan praktis ia dibulatkan. Pada subbab ini tekanan diberikan pada pembulatan: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembulatan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembulatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pembulatan mengikuti alur pengerjaan contohnya sendiri: mula-mula digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; sesudah itu hasilnya 9,98; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembulatan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada pembulatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembulatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembulatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bulatkan 9,977 ke perseratusan terdekat. Pengerjaan: digit perseribuan adalah 7, yang tidak kurang dari 5, jadi tempat perseratusan naik satu dan sisanya dibuang; hasilnya 9,98. Latihan: bulatkan 1,073 ke perseratusan. Kunci: 1,07, sebab digit ketiganya 3. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal berulang. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pembulatan; kelanjutannya pada "Membandingkan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, pembulatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembulatan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membandingkan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembulatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam desimal berulang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada pembulatan ialah membulatkan dengan membuang semua digit tanpa menengok digit penentu. Obatnya, pengerjaan 9,977 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -3574,43 +2442,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan secara tepat dalam rangkaian desimal berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membandingkan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dalam desimal berulang</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama desimal berulang dibedah dari sisi membandingkan</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 7,3 dan 7,4 dari yang kecil" sampai memperoleh kunci 7,3 lebih dulu, baru 7,4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — membandingkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal berulang mempunyai pola digit yang berulang tanpa henti, misalnya 1/3 = 0,333…; dalam hitungan praktis ia dibulatkan. Tekanan subbab ini ada pada membandingkan: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan membandingkan berjalan runtut: diawali bagian bulat dan persepuluhannya sama; diteruskan pada perseratusan, 7,4 memuat 0 sedangkan 7,37 memuat 7, jadi 7,4 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada membandingkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 7,4 dan 7,37. Pengerjaan: bagian bulat dan persepuluhannya sama; pada perseratusan, 7,4 memuat 0 sedangkan 7,37 memuat 7, jadi 7,4 lebih besar. Latihan: urutkan 7,3 dan 7,4 dari yang kecil. Kunci: 7,3 lebih dulu, baru 7,4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam desimal berulang. Ruang subbab sebelumnya ("Pembulatan") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembulatan" sebagai bekal masuk; tanpa bekal itu, membandingkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Pembulatan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam desimal berulang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membandingkan ialah menyatakan 0,9 lebih kecil dari 0,75 karena 9 lebih kecil dari 75. Karena itu hasil pengerjaan 7,4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -3620,40 +2473,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian desimal berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan desimal berulang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam desimal berulang</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama desimal berulang dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di desimal berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang. Satu gambaran yang hanya dibahas di sini: 1/3 ditulis 0,333… karena angka 3 terus berulang. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini. Sisi khas menulis kesimpulan tampak ketika 1/3 ditulis 0,333… karena angka 3 terus berulang. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula pembagian 2÷3 tidak pernah bersisa nol; sesudah itu hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang desimal berulang yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Latihan: tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari pasar pagi yang melibatkan Maya: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Keadaan tambahan ini memperlihatkan bahwa menulis kesimpulan bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Nina di kelas seusai pelajaran menghadapi keadaan ini: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini desimal berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan") dan subbab berikutnya ("penerapan Arti desimal berulang pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Arti desimal berulang pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Arti desimal berulang pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Membandingkan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Arti desimal berulang pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3663,43 +2502,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Arti desimal berulang pada soal sehari-hari secara tepat dalam rangkaian desimal berulang. Pada akhir subbab, pembaca sanggup membedakan penerapan Arti desimal berulang pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam desimal berulang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Arti desimal berulang pada soal sehari-hari sebagai bekal menguasai desimal berulang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Arti desimal berulang pada soal sehari-hari dalam desimal berulang</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok desimal berulang ditinjau khusus lewat penerapan Arti desimal berulang pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Arti desimal berulang pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — penerapan Arti desimal berulang pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam desimal berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Tekanan subbab ini ada pada penerapan Arti desimal berulang pada soal sehari-hari: Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang. Catatan pembeda subbab ini: 1/3 ditulis 0,333… karena angka 3 terus berulang; gambaran itu menegaskan sisi penerapan Arti desimal berulang pada soal sehari-hari yang tidak ditekankan subbab lain. Sisi khas penerapan Arti desimal berulang pada soal sehari-hari tampak ketika 1/3 ditulis 0,333… karena angka 3 terus berulang. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Arti desimal berulang pada soal sehari-hari diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Arti desimal berulang pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penerapan Arti desimal berulang pada soal sehari-hari, langkah yang dilatih ialah: pembagian 1÷3 tidak pernah bersisa nol; dilanjutkan hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Arti desimal berulang pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada penerapan Arti desimal berulang pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Arti desimal berulang pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Arti desimal berulang pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Latihan: tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 8, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Rudi: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Keadaan tambahan ini memperlihatkan bahwa penerapan Arti desimal berulang pada soal sehari-hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari lapangan kampung yang melibatkan Fajar: tuliskan 1/3 sebagai desimal berulang. Pengerjaan: pembagian 1÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,33. Keadaan tambahan ini memperlihatkan bahwa penerapan Arti desimal berulang pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal berulang. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Arti desimal berulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Arti desimal berulang pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Arti desimal berulang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Arti desimal berulang pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Arti desimal berulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Arti desimal berulang pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Arti desimal berulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Arti desimal berulang pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam desimal berulang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Arti desimal berulang pada soal sehari-hari karena menulis 0,333… berhenti pada tiga tempat lalu menganggapnya persis sama dengan 1/3. Pada pengerjaan 0,333 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -3709,40 +2533,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Arti desimal berulang secara tepat dalam rangkaian desimal berulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Arti desimal berulang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Arti desimal berulang sebagai bekal menguasai desimal berulang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Arti desimal berulang dalam desimal berulang</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama desimal berulang dibedah dari sisi pemeriksaan hasil pekerjaan tentang Arti desimal berulang</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 1/3 dibulatkan ke perseratusan" sampai memperoleh kunci 0,33</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Arti desimal berulang sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Arti desimal berulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam desimal berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Arti desimal berulang, pengertian pokok desimal berulang perlu ditegaskan lebih dulu. Desimal berulang dari pecahan yang penyebutnya mempunyai faktor selain 2 dan 5 sesudah disederhanakan. Ilustrasinya, 1/3 ditulis 0,333… karena angka 3 terus berulang. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 1/3 ditulis 0,333… karena angka 3 terus berulang, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: 1/3 ditulis 0,333… karena angka 3 terus berulang. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Arti desimal berulang secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Arti desimal berulang diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Arti desimal berulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Arti desimal berulang mengikuti alur pengerjaan contohnya sendiri: mula-mula pembagian 2÷3 tidak pernah bersisa nol; sesudah itu hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Arti desimal berulang dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada pemeriksaan hasil pekerjaan tentang Arti desimal berulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Arti desimal berulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Arti desimal berulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Latihan: tuliskan 1/3 dibulatkan ke perseratusan. Kunci: 0,33. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Eko di lapangan kampung: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang pemeriksaan hasil pekerjaan tentang Arti desimal berulang tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Bima di pasar pagi: tuliskan 2/3 sebagai desimal berulang. Pengerjaan: pembagian 2÷3 tidak pernah bersisa nol; hasilnya 0,333… dengan pola digit yang diulang, dan dibulatkan dua tempat menjadi 0,67. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang pemeriksaan hasil pekerjaan tentang Arti desimal berulang tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam desimal berulang. Ruang subbab sebelumnya ("penerapan Arti desimal berulang pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Arti desimal berulang; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Arti desimal berulang pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Arti desimal berulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal desimal berulang untuk dipakai pada bab berikutnya, "Kesalahan lazim desimal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Arti desimal berulang sebagai bahan mentahnya.</p>
+  <p>Bekal dari "penerapan Arti desimal berulang pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim desimal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3751,7 +2561,7 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui salah menyejajarkan koma; Salah meletakkan koma; Lupa menulis nol; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui salah menyejajarkan koma; Salah meletakkan koma; Lupa menulis nol; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menyejajarkan koma</h3></summary>
@@ -3759,40 +2569,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menyejajarkan koma secara tepat dalam rangkaian kesalahan lazim desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah menyejajarkan koma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil salah menyejajarkan koma tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menyejajarkan koma dalam kesalahan lazim desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok kesalahan lazim desimal ditinjau khusus lewat salah menyejajarkan koma</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 9,9" sampai memperoleh kunci 9 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menyejajarkan koma, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — salah menyejajarkan koma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada salah menyejajarkan koma: Ilustrasinya, 8,3 berarti 8 satuan ditambah 3 persepuluhan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 5,4 berarti 5 satuan ditambah 4 persepuluhan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menyejajarkan koma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menyejajarkan koma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada salah menyejajarkan koma dapat dibaca dari contoh: pertama 8,12 = 8 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim desimal yang memuat salah menyejajarkan koma: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada salah menyejajarkan koma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menyejajarkan koma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menyejajarkan koma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 8,12 menurut nilai tempat. Pengerjaan: 8,12 = 8 + 1/10 + 2/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,9. Kunci: 9 + 9/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 6, agar ketepatan langkah pembaca teruji. Di pasar pagi, Sinta menjumpai persoalan berikut: uraikan 4,73 menurut nilai tempat. Pengerjaan: 4,73 = 4 + 7/10 + 3/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim desimal. Ruang subbab berikutnya ("Salah meletakkan koma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada salah menyejajarkan koma; pokok "Salah meletakkan koma" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah menyejajarkan koma meletakkan bekal bagi seluruh rangkaian kesalahan lazim desimal. Ke depan, hasilnya diteruskan ke "Salah meletakkan koma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah meletakkan koma". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3802,40 +2598,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah meletakkan koma secara tepat dalam rangkaian kesalahan lazim desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah meletakkan koma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu salah meletakkan koma sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah meletakkan koma dalam kesalahan lazim desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti kesalahan lazim desimal yang menjadi perhatian di sini ialah salah meletakkan koma</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah meletakkan koma sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — salah meletakkan koma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Salah meletakkan koma adalah kesalahan menulis digit yang benar pada tempat yang keliru sesudah menghitung, misalnya hasil 3,75 tertulis 37,5. Kesalahan ini menggeser nilai sepuluh kali lipat dan terdeteksi lewat taksiran bulat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah meletakkan koma diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah meletakkan koma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sesudah menghitung tanpa koma, hitung tempat desimal yang seharusnya, letakkan koma dihitung dari kanan hasil, lalu bandingkan dengan taksiran bilangan bulat terdekat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah meletakkan koma dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada salah meletakkan koma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah meletakkan koma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah meletakkan koma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dito menulis 2,5 × 4 = 100. Pemeriksaan: taksirannya sekitar 3 × 4 = 12, jadi koma jelas tergeser; yang benar 10,0. Latihan: betulkan letak koma pada 0,6 × 5 = 30. Kunci: 3,0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim desimal. Ruang subbab sebelumnya ("Salah menyejajarkan koma") dan subbab berikutnya ("Lupa menulis nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah meletakkan koma; kelanjutannya pada "Lupa menulis nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menyejajarkan koma" sebagai bekal masuk; tanpa bekal itu, salah meletakkan koma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa menulis nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah meletakkan koma sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Salah menyejajarkan koma" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Lupa menulis nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3845,40 +2627,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menulis nol secara tepat dalam rangkaian kesalahan lazim desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lupa menulis nol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa lupa menulis nol dengan tepat, sebagai bagian dari penguasaan kesalahan lazim desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa menulis nol dalam kesalahan lazim desimal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kesalahan lazim desimal yang menjadi perhatian di sini ialah lupa menulis nol</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,7" sampai memperoleh kunci 3 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa menulis nol, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (lupa menulis nol) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami lupa menulis nol, pengertian pokok kesalahan lazim desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 2,3 berarti 2 satuan ditambah 3 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa menulis nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa menulis nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan lupa menulis nol berjalan runtut: diawali 2,22 = 2 + 2/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim desimal yang memuat lupa menulis nol: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada lupa menulis nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa menulis nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa menulis nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,22 menurut nilai tempat. Pengerjaan: 2,22 = 2 + 2/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,7. Kunci: 3 + 7/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim desimal. Ruang subbab sebelumnya ("Salah meletakkan koma") dan subbab berikutnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lupa menulis nol. Materi "Cara memeriksa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah meletakkan koma" sebagai bekal masuk; tanpa bekal itu, lupa menulis nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Salah meletakkan koma" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cara memeriksa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3888,40 +2656,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa secara tepat dalam rangkaian kesalahan lazim desimal. Pada akhir subbab, pembaca sanggup membedakan cara memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim desimal.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup cara memeriksa sebagai bekal menguasai kesalahan lazim desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa dalam kesalahan lazim desimal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama kesalahan lazim desimal dibedah dari sisi cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,9" sampai memperoleh kunci 6 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memeriksa sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — cara memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Cara memeriksa pekerjaan desimal berarti menjalankan pemeriksaan yang sesuai dengan operasi yang dikerjakan: jumlah dicek dengan pengurangan, selisih dengan penjumlahan, dan letak koma ditaksir dengan bilangan bulat terdekat. Satu cara periksa dipakai berulang sampai menjadi kebiasaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memeriksa diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pilih pemeriksaan berdasarkan operasinya, hitung ulang dengan operasi kebalikan atau cara kasar, lalu bandingkan hasil periksa dengan jawaban awal dan betulkan bila berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada cara memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa hasil 4,6 + 2,75 = 7,35. Pengerjaan: kurangkan 7,35 − 2,75 = 4,6, cocok dengan bilangan pertama; taksirannya pun antara 7 dan 8. Latihan: periksa 5,2 − 1,85 = 3,35 dengan penjumlahan balik. Kunci: 3,35 + 1,85 = 5,2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim desimal. Ruang subbab sebelumnya ("Lupa menulis nol") dan subbab berikutnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "Latihan bertingkat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menulis nol" sebagai bekal masuk; tanpa bekal itu, cara memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memeriksa sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Lupa menulis nol" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3931,40 +2685,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan bertingkat secara tepat dalam rangkaian kesalahan lazim desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan bertingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat latihan bertingkat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan bertingkat dalam kesalahan lazim desimal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kesalahan lazim desimal yang menjadi perhatian di sini ialah latihan bertingkat</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 8,9" sampai memperoleh kunci 8 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan bertingkat dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (latihan bertingkat) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, 8,1 berarti 8 satuan ditambah 1 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan bertingkat bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan bertingkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur latihan bertingkat mengikuti alur pengerjaan contohnya sendiri: mula-mula 7,18 = 7 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim desimal diambil kasus yang memuat latihan bertingkat, lalu latihan bertingkat dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan bertingkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan bertingkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 7,18 menurut nilai tempat. Pengerjaan: 7,18 = 7 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,9. Kunci: 8 + 9/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memeriksa") dan subbab berikutnya ("penerapan Salah menyejajarkan koma pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada latihan bertingkat; pokok "penerapan Salah menyejajarkan koma pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan bertingkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Salah menyejajarkan koma pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim desimal dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Cara memeriksa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Salah menyejajarkan koma pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -3974,43 +2714,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Salah menyejajarkan koma pada soal sehari-hari secara tepat dalam rangkaian kesalahan lazim desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Salah menyejajarkan koma pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Salah menyejajarkan koma pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Salah menyejajarkan koma pada soal sehari-hari dalam kesalahan lazim desimal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama kesalahan lazim desimal dibedah dari sisi penerapan Salah menyejajarkan koma pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 7,4" sampai memperoleh kunci 7 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Salah menyejajarkan koma pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (penerapan Salah menyejajarkan koma pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada penerapan Salah menyejajarkan koma pada soal sehari-hari: Ilustrasinya, 4,3 berarti 4 satuan ditambah 3 persepuluhan. Satu gambaran yang hanya dibahas di sini: 7,9 berarti 7 satuan ditambah 9 persepuluhan. Dari gambaran itu pembaca melihat wujud nyata penerapan Salah menyejajarkan koma pada soal sehari-hari dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Salah menyejajarkan koma pada soal sehari-hari bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Salah menyejajarkan koma pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Salah menyejajarkan koma pada soal sehari-hari, langkah yang dilatih ialah: 6,35 = 6 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim desimal diambil kasus yang memuat penerapan Salah menyejajarkan koma pada soal sehari-hari, lalu penerapan Salah menyejajarkan koma pada soal sehari-hari dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Salah menyejajarkan koma pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Salah menyejajarkan koma pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 6,35 menurut nilai tempat. Pengerjaan: 6,35 = 6 + 3/10 + 5/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,4. Kunci: 7 + 4/10. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Salah menyejajarkan koma pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan bertingkat" sebagai bekal masuk; tanpa bekal itu, penerapan Salah menyejajarkan koma pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim desimal untuk dipakai pada bab berikutnya, "Soal cerita desimal". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim desimal dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita desimal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Salah menyejajarkan koma pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Salah menyejajarkan koma pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Salah menyejajarkan koma pada soal sehari-hari ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 6,35 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -4019,7 +2744,7 @@
 <details>
 <summary><h2>Bab 16: Soal cerita desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui memilih operasi; Menyusun langkah; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui memilih operasi; Menyusun langkah; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih operasi</h3></summary>
@@ -4027,43 +2752,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih operasi secara tepat dalam rangkaian soal cerita desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih operasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memilih operasi dengan tepat, sebagai bagian dari penguasaan soal cerita desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih operasi dalam soal cerita desimal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama soal cerita desimal dibedah dari sisi memilih operasi</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 10,2" sampai memperoleh kunci 10 + 2/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih operasi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (memilih operasi) diurai lebih dulu, sebab kekeliruan pada soal cerita desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada memilih operasi: Ilustrasinya, 4,1 berarti 4 satuan ditambah 1 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih operasi diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memilih operasi, langkah yang dilatih ialah: 9,76 = 9 + 7/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih operasi dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada memilih operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 9,76 menurut nilai tempat. Pengerjaan: 9,76 = 9 + 7/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,2. Kunci: 10 + 2/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita desimal. Ruang subbab berikutnya ("Menyusun langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memilih operasi; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih operasi meletakkan bekal bagi seluruh rangkaian soal cerita desimal. Ke depan, hasilnya diteruskan ke "Menyusun langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih operasi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat memilih operasi karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 9,76 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -4073,43 +2783,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian soal cerita desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun langkah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam soal cerita desimal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti soal cerita desimal yang menjadi perhatian di sini ialah menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 9,5" sampai memperoleh kunci 9 + 5/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menyusun langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menyusun langkah, pengertian pokok soal cerita desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 4,3 berarti 4 satuan ditambah 3 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun langkah bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menyusun langkah, langkah yang dilatih ialah: 8,63 = 8 + 6/10 + 3/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita desimal diambil kasus yang memuat menyusun langkah, lalu menyusun langkah dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 8,63 menurut nilai tempat. Pengerjaan: 8,63 = 8 + 6/10 + 3/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,5. Kunci: 9 + 5/10. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita desimal. Ruang subbab sebelumnya ("Memilih operasi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih operasi" sebagai bekal masuk; tanpa bekal itu, menyusun langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita desimal dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun langkah, kekeliruan khas pembaca adalah tertukar antara menyusun langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Obatnya, pengerjaan 8,63 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -4119,40 +2814,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal cerita desimal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam soal cerita desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama soal cerita desimal dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 10,5" sampai memperoleh kunci 10 + 5/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 9,9 berarti 9 satuan ditambah 9 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: 9,15 = 9 + 1/10 + 5/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita desimal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 9,15 menurut nilai tempat. Pengerjaan: 9,15 = 9 + 1/10 + 5/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,5. Kunci: 10 + 5/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita desimal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita desimal dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menyusun langkah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -4162,40 +2843,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian soal cerita desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam soal cerita desimal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama soal cerita desimal dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 7,8" sampai memperoleh kunci 7 + 8/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, 3,5 berarti 3 satuan ditambah 5 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali 6,87 = 6 + 8/10 + 7/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita desimal diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 6,87 menurut nilai tempat. Pengerjaan: 6,87 = 6 + 8/10 + 7/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,8. Kunci: 7 + 8/10. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita desimal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyusun soal serupa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "Menyusun soal serupa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun soal serupa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita desimal dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menyusun soal serupa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -4205,43 +2872,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun soal serupa secara tepat dalam rangkaian soal cerita desimal. Pada akhir subbab, pembaca sanggup membedakan menyusun soal serupa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita desimal.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun soal serupa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun soal serupa dalam soal cerita desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti soal cerita desimal yang menjadi perhatian di sini ialah menyusun soal serupa</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 5,2" sampai memperoleh kunci 5 + 2/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun soal serupa sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menyusun soal serupa) diurai lebih dulu, sebab kekeliruan pada soal cerita desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menyusun soal serupa, pengertian pokok soal cerita desimal perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 9,2 berarti 9 satuan ditambah 2 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun soal serupa diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun soal serupa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menyusun soal serupa, langkah yang dilatih ialah: 4,18 = 4 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun soal serupa dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada menyusun soal serupa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun soal serupa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun soal serupa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 4,18 menurut nilai tempat. Pengerjaan: 4,18 = 4 + 1/10 + 8/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,2. Kunci: 5 + 2/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita desimal. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun soal serupa; sambungan materinya diteruskan pada bab berikutnya, "Proyek daftar belanja".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, menyusun soal serupa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita desimal untuk dipakai pada bab berikutnya, "Proyek daftar belanja". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun soal serupa sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek daftar belanja". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun soal serupa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab menyusun soal serupa adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4,18 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -4250,7 +2902,7 @@
 <details>
 <summary><h2>Bab 17: Proyek daftar belanja</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyusun daftar; Menghitung total; Menyajikan hasil; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek daftar belanja sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui menyusun daftar; Menghitung total; Menyajikan hasil; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek daftar belanja sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun daftar</h3></summary>
@@ -4258,43 +2910,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun daftar secara tepat dalam rangkaian proyek daftar belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun daftar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menyusun daftar dengan tepat, sebagai bagian dari penguasaan proyek daftar belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun daftar dalam proyek daftar belanja</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah menyusun daftar</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,3" sampai memperoleh kunci 3 + 3/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun daftar sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menyusun daftar) diurai lebih dulu, sebab kekeliruan pada proyek daftar belanja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada menyusun daftar: Ilustrasinya, 6,9 berarti 6 satuan ditambah 9 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun daftar diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun daftar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menyusun daftar mengikuti alur pengerjaan contohnya sendiri: mula-mula 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun daftar dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menyusun daftar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun daftar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun daftar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,66 menurut nilai tempat. Pengerjaan: 2,66 = 2 + 6/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,3. Kunci: 3 + 3/10. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek daftar belanja. Ruang subbab berikutnya ("Menghitung total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun daftar; kelanjutannya pada "Menghitung total" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun daftar meletakkan bekal bagi seluruh rangkaian proyek daftar belanja. Ke depan, hasilnya diteruskan ke "Menghitung total", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun daftar sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung total". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun daftar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek daftar belanja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyusun daftar ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 2,66 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -4304,43 +2941,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total secara tepat dalam rangkaian proyek daftar belanja. Pada akhir subbab, pembaca sanggup membedakan menghitung total dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek daftar belanja.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung total tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total dalam proyek daftar belanja</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama proyek daftar belanja dibedah dari sisi menghitung total</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,4" sampai memperoleh kunci 3 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung total dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menghitung total — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek daftar belanja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Dalam subbab ini pengertian tersebut difokuskan pada menghitung total: Ilustrasinya, 2,2 berarti 2 satuan ditambah 2 persepuluhan. Pembeda nyatanya terletak pada keadaan berikut: 2,9 berarti 2 satuan ditambah 9 persepuluhan. Keadaan itu dipakai untuk menunjukkan maksud menghitung total secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung total bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung total dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung total dapat dibaca dari contoh: pertama 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek daftar belanja diambil kasus yang memuat menghitung total, lalu menghitung total dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung total dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung total harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,96 menurut nilai tempat. Pengerjaan: 2,96 = 2 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,4. Kunci: 3 + 4/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Maya di lapangan kampung: uraikan 7,17 menurut nilai tempat. Pengerjaan: 7,17 = 7 + 1/10 + 7/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung total tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek daftar belanja. Ruang subbab sebelumnya ("Menyusun daftar") dan subbab berikutnya ("Menyajikan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung total; kelanjutannya pada "Menyajikan hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun daftar" sebagai bekal masuk; tanpa bekal itu, menghitung total kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek daftar belanja dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menyusun daftar" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menyajikan hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung total, kekeliruan khas pembaca adalah tertukar antara menghitung total dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menghitung total karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 2,96 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -4350,40 +2972,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan hasil secara tepat dalam rangkaian proyek daftar belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyajikan hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyajikan hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan hasil dalam proyek daftar belanja</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama proyek daftar belanja dibedah dari sisi menyajikan hasil</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 5,1" sampai memperoleh kunci 5 + 1/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyajikan hasil, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menyajikan hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek daftar belanja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Pada subbab ini tekanan diberikan pada menyajikan hasil: Ilustrasinya, 7,3 berarti 7 satuan ditambah 3 persepuluhan. Pembeda nyatanya terletak pada keadaan berikut: 2,5 berarti 2 satuan ditambah 5 persepuluhan. Keadaan itu dipakai untuk menunjukkan maksud menyajikan hasil secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyajikan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyajikan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menyajikan hasil berjalan runtut: diawali 4,55 = 4 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek daftar belanja yang memuat menyajikan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menyajikan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyajikan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyajikan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 4,55 menurut nilai tempat. Pengerjaan: 4,55 = 4 + 5/10 + 5/100, dengan koma memisahkan bagian bulat 4 dari bagian pecahan. Latihan: uraikan 5,1. Kunci: 5 + 1/10. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek daftar belanja. Ruang subbab sebelumnya ("Menghitung total") dan subbab berikutnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyajikan hasil. Materi "Memeriksa hitungan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total" sebagai bekal masuk; tanpa bekal itu, menyajikan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Menghitung total" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -4393,43 +3001,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hitungan secara tepat dalam rangkaian proyek daftar belanja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hitungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hitungan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hitungan dalam proyek daftar belanja</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah memeriksa hitungan</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,4" sampai memperoleh kunci 6 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hitungan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hitungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek daftar belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memeriksa hitungan, pengertian pokok proyek daftar belanja perlu ditegaskan lebih dulu. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Ilustrasinya, 8,7 berarti 8 satuan ditambah 7 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hitungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hitungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hitungan dapat dibaca dari contoh: pertama 5,97 = 5 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek daftar belanja yang memuat memeriksa hitungan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memeriksa hitungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hitungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hitungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 5,97 menurut nilai tempat. Pengerjaan: 5,97 = 5 + 9/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,4. Kunci: 6 + 4/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek daftar belanja. Ruang subbab sebelumnya ("Menyajikan hasil") dan subbab berikutnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hitungan; kelanjutannya pada "Menilai hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menyajikan hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menilai hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hitungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa hitungan karena membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Pada pengerjaan 5,97 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
+  
 
   </details>
 
@@ -4439,43 +3032,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai hasil secara tepat dalam rangkaian proyek daftar belanja. Pada akhir subbab, pembaca sanggup membedakan menilai hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek daftar belanja.</p>
-
+  <p>Pembaca diharapkan bisa menilai hasil dengan tepat, sebagai bagian dari penguasaan proyek daftar belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai hasil dalam proyek daftar belanja</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah menilai hasil</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,1" sampai memperoleh kunci 6 + 1/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai hasil, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menilai hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek daftar belanja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada menilai hasil: Ilustrasinya, 4,3 berarti 4 satuan ditambah 3 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menilai hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 5,37 = 5 + 3/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek daftar belanja yang memuat menilai hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menilai hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan 5,37 menurut nilai tempat. Pengerjaan: 5,37 = 5 + 3/10 + 7/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Latihan: uraikan 6,1. Kunci: 6 + 1/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek daftar belanja. Ruang subbab sebelumnya ("Memeriksa hitungan") dan subbab berikutnya ("penerapan Menyusun daftar pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menilai hasil; kelanjutannya pada "penerapan Menyusun daftar pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hitungan" sebagai bekal masuk; tanpa bekal itu, menilai hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun daftar pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Memeriksa hitungan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun daftar pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menilai hasil ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Obatnya, pengerjaan 5,37 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -4485,43 +3063,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun daftar pada soal sehari-hari secara tepat dalam rangkaian proyek daftar belanja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Menyusun daftar pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menyusun daftar pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun daftar pada soal sehari-hari dalam proyek daftar belanja</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti proyek daftar belanja yang menjadi perhatian di sini ialah penerapan Menyusun daftar pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 3,9" sampai memperoleh kunci 3 + 9/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menyusun daftar pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — penerapan Menyusun daftar pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek daftar belanja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Pada subbab ini tekanan diberikan pada penerapan Menyusun daftar pada soal sehari-hari: Ilustrasinya, 5,1 berarti 5 satuan ditambah 1 persepuluhan. Catatan pembeda subbab ini: 6,7 berarti 6 satuan ditambah 7 persepuluhan; gambaran itu menegaskan sisi penerapan Menyusun daftar pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menyusun daftar pada soal sehari-hari bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menyusun daftar pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Menyusun daftar pada soal sehari-hari, langkah yang dilatih ialah: 2,92 = 2 + 9/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek daftar belanja diambil kasus yang memuat penerapan Menyusun daftar pada soal sehari-hari, lalu penerapan Menyusun daftar pada soal sehari-hari dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menyusun daftar pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menyusun daftar pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 2,92 menurut nilai tempat. Pengerjaan: 2,92 = 2 + 9/10 + 2/100, dengan koma memisahkan bagian bulat 2 dari bagian pecahan. Latihan: uraikan 3,9. Kunci: 3 + 9/10. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Andi di warung ibu: uraikan 5,54 menurut nilai tempat. Pengerjaan: 5,54 = 5 + 5/10 + 4/100, dengan koma memisahkan bagian bulat 5 dari bagian pecahan. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang penerapan Menyusun daftar pada soal sehari-hari tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek daftar belanja. Ruang subbab sebelumnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menyusun daftar pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji desimal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun daftar pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyek daftar belanja untuk dipakai pada bab berikutnya, "Menguji desimal". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek daftar belanja dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menilai hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji desimal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menyusun daftar pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menyusun daftar pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab penerapan Menyusun daftar pada soal sehari-hari adalah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2,92 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
+  
 
   </details>
 
@@ -4530,7 +3093,7 @@
 <details>
 <summary><h2>Bab 18: Menguji desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji desimal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Desimal dan Nilai Tempatnya" (Bidang Matematika, cabang Aritmatika, kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji desimal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4538,40 +3101,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji desimal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menguji desimal ditinjau khusus lewat soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 9,8" sampai memperoleh kunci 9 + 8/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal cepat dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — soal cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami soal cepat, pengertian pokok menguji desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 8,8 berarti 8 satuan ditambah 8 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal cepat bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 8,45 = 8 + 4/10 + 5/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji desimal diambil kasus yang memuat soal cepat, lalu soal cepat dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 8,45 menurut nilai tempat. Pengerjaan: 8,45 = 8 + 4/10 + 5/100, dengan koma memisahkan bagian bulat 8 dari bagian pecahan. Latihan: uraikan 9,8. Kunci: 9 + 8/10. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji desimal. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji desimal. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji desimal dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -4581,40 +3130,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal campuran sebagai bekal menguasai menguji desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji desimal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji desimal ditinjau khusus lewat soal campuran</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 6,7" sampai memperoleh kunci 6 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Soal campuran pada ujian desimal menggabungkan dua keterampilan sekaligus dalam satu soal, misalnya menjumlahkan lalu membandingkan hasilnya. Penyelesaiannya menuntut urutan operasi yang benar, bukan satu langkah tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca soal sampai menemukan dua perintah tersembunyi di dalamnya, kerjakan operasi hitungnya lebih dulu dengan koma sejajar, lalu jawab perintah kedua memakai hasil pertama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji desimal yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 2,45 + 1,3, lalu nyatakan apakah hasilnya melebihi 3,5. Pengerjaan: jumlahnya 3,75; dibandingkan dengan 3,5 ternyata lebih besar. Latihan: hitung 4,1 − 0,65 dan bandingkan dengan 3. Kunci: 3,45, lebih besar dari 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji desimal. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -4624,40 +3159,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal cerita tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal cerita secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji desimal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok menguji desimal ditinjau khusus lewat soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 8,2" sampai memperoleh kunci 8 + 2/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cerita sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (soal cerita) diurai lebih dulu, sebab kekeliruan pada menguji desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada soal cerita: Ilustrasinya, 8,5 berarti 8 satuan ditambah 5 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cerita diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cerita pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan soal cerita berjalan runtut: diawali 7,42 = 7 + 4/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cerita dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada soal cerita, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cerita yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cerita dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 7,42 menurut nilai tempat. Pengerjaan: 7,42 = 7 + 4/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,2. Kunci: 8 + 2/10. Latihan memakai bilangan lain, antara lain 9 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji desimal. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cerita sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -4667,40 +3188,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa jawaban secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji desimal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti menguji desimal yang menjadi perhatian di sini ialah memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 10,4" sampai memperoleh kunci 10 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jawaban dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — memeriksa jawaban — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memeriksa jawaban, pengertian pokok menguji desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 6,6 berarti 6 satuan ditambah 6 persepuluhan. Sisi khas memeriksa jawaban tampak ketika 9,6 berarti 9 satuan ditambah 6 persepuluhan. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jawaban bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa jawaban berjalan runtut: diawali 9,83 = 9 + 8/10 + 3/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji desimal diambil kasus yang memuat memeriksa jawaban, lalu memeriksa jawaban dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 9,83 menurut nilai tempat. Pengerjaan: 9,83 = 9 + 8/10 + 3/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,4. Kunci: 10 + 4/10. Latihan memakai bilangan lain, antara lain 8 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji desimal. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji desimal dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
@@ -4710,43 +3217,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menjelaskan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjelaskan strategi sebagai bekal menguasai menguji desimal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji desimal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti menguji desimal yang menjadi perhatian di sini ialah menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 10,4" sampai memperoleh kunci 10 + 4/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjelaskan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menjelaskan strategi) diurai lebih dulu, sebab kekeliruan pada menguji desimal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menjelaskan strategi, pengertian pokok menguji desimal perlu ditegaskan lebih dulu. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Ilustrasinya, 6,2 berarti 6 satuan ditambah 2 persepuluhan. Catatan pembeda subbab ini: 2,2 berarti 2 satuan ditambah 2 persepuluhan; gambaran itu menegaskan sisi menjelaskan strategi yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjelaskan strategi diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjelaskan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menjelaskan strategi dapat dibaca dari contoh: pertama 9,96 = 9 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjelaskan strategi dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menjelaskan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjelaskan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjelaskan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 9,96 menurut nilai tempat. Pengerjaan: 9,96 = 9 + 9/10 + 6/100, dengan koma memisahkan bagian bulat 9 dari bagian pecahan. Latihan: uraikan 10,4. Kunci: 10 + 4/10. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji desimal. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjelaskan strategi sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Soal cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menjelaskan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menjelaskan strategi ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Obatnya, pengerjaan 9,96 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
+  
 
   </details>
 
@@ -4756,43 +3248,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji desimal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Soal cepat pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Soal cepat pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji desimal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti menguji desimal yang menjadi perhatian di sini ialah penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 8,7" sampai memperoleh kunci 8 + 7/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Soal cepat pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Soal cepat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji desimal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan desimal memanjangkan nilai tempat ke kanan koma: tempat pertama persepuluhan, kedua perseratusan, ketiga perseribuan. Koma memisahkan bagian bulat dari bagian pecahan. Tekanan subbab ini ada pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, 8,5 berarti 8 satuan ditambah 5 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Soal cepat pada soal sehari-hari diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Soal cepat pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama 7,72 = 7 + 7/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Soal cepat pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada penerapan Soal cepat pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Soal cepat pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Soal cepat pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan 7,72 menurut nilai tempat. Pengerjaan: 7,72 = 7 + 7/10 + 2/100, dengan koma memisahkan bagian bulat 7 dari bagian pecahan. Latihan: uraikan 8,7. Kunci: 8 + 7/10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji desimal. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Soal cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Soal cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Soal cepat pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menjelaskan strategi" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Soal cepat pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji desimal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Soal cepat pada soal sehari-hari ialah membaca 2,5 sebagai dua puluh lima karena mengabaikan koma. Karena itu hasil pengerjaan 7,72 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
+  
 
   </details>
 
@@ -4802,40 +3279,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji desimal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Soal cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji desimal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama menguji desimal dibedah dari sisi pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "uraikan 7,8" sampai memperoleh kunci 7 + 8/10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Soal cepat dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji desimal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat di kanan koma cermin dari kiri koma: perseribuan berpasangan dengan ribuan. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, 3,9 berarti 3 satuan ditambah 9 persepuluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Soal cepat bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Soal cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Soal cepat berjalan runtut: diawali 6,68 = 6 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji desimal diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Soal cepat, lalu pemeriksaan hasil pekerjaan tentang Soal cepat dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Soal cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Soal cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan 6,68 menurut nilai tempat. Pengerjaan: 6,68 = 6 + 6/10 + 8/100, dengan koma memisahkan bagian bulat 6 dari bagian pecahan. Latihan: uraikan 7,8. Kunci: 7 + 8/10. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji desimal. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Desimal, Persen &amp; Ekuivalen Bentuk. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji desimal dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.1.</p>
+  
+  
+  
 
   </details>
 
