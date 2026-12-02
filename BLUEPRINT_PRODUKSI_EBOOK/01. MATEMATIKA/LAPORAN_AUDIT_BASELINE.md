@@ -52,7 +52,7 @@ Sebuah berkas dinyatakan selesai bila memenuhi seluruhnya:
 | Gelombang | Cakupan | Berkas | Status |
 |---|---|---:|---|
 | 0 | Aljabar Elementer (Buku 01–06) | 6 | ✅ Selesai (commit `b3ca1fc`) |
-| 1 | **Aljabar — Rumpun 02. Aljabar Linier (Buku 07–11)** | 5 | ⏳ Berikutnya — rumpun kedua Aljabar belum beres, **tidak boleh di-skip** |
+| 1 | **Aljabar — Rumpun 02. Aljabar Linier (Buku 07–11)** | 5 | 🔄 Berlangsung — audit parsial Auditor diterima (branch `arena/8d8c2c5e…`, commit `1a5a056`: 5 DT, 6 GN, 5 KB); perbaikan temuan lokal DT-01–DT-05, GN-01–GN-06, KB-01, KB-02, KB-04, KB-05 (lokasi spesifik) sudah dieksekusi Executor. Masih terbuka: **KB-03 (keputusan Operator soal cakupan Buku 10)**, migrasi format HTML, penanda sumber 562 Brief, dan audit tuntas seluruh contoh/latihan |
 | 2 | Aljabar — Rumpun 03–07 (Teori Grup; Gelanggang, Lapangan & Galois; Modul/Komutatif/Geometri Aljabar; Aljabar Khusus; Terapan & Komputasi) | 27 | Belum mulai |
 | 3 | Aritmatika | 42 | Belum mulai |
 | 4 | Geometri + Trigonometri | 54 | Belum mulai |
