@@ -1029,7 +1029,7 @@
   <p>Ambil e dan (12) sebagai wakil H, lalu b=(13).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>bH berbeda dari (12)bH.</p>
+  <p>H={e,(12)}, b=(13): bH={(13), (123)} sedangkan (12)bH={(132), (23)}. Padahal eH=(12)H=H, jadi wakil e memberi produk bH tetapi wakil (12) dari kelas yang sama memberi (12)bH — dua hasil berbeda, maka produk koset naif tidak bebas wakil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Koset dan partisi Buku 12; komposisi kanan dahulu Buku 13.</p>

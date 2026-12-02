@@ -2846,7 +2846,7 @@
   <p>Tulis grup, domain, fixed counts dan wakil kelas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>objek baru: kata biner panjang 5 dengan geseran C₅ (metode Bab 15B–C): banyak kata tetap tiap geseran (32,2,2,2,2), jumlah 40, jadi 40/5=8 orbit. Latihan: daftarkan wakil tiap orbit (misalnya 00000, 00001, 00011, 00101, 00111, 01011, 01111, 11111) dan buktikan jumlahnya delapan lewat rata-rata Burnside.</p>
+  <p>objek baru: kata biner panjang 5 dengan geseran C₅ (metode Bab 15B–C). Delapan wakil berikut diberikan sebagai sertifikat: 00000, 00001, 00011, 00101, 00111, 01011, 01111, 11111. Latihan pembenaran: buktikan tiap kata biner panjang 5 rotasi-setara dengan tepat satu wakil itu, dan hitung jumlah orbit lewat rata-rata Burnside (kata tetap tiap geseran (32,2,2,2,2), jumlah 40, jadi 40/5=8) sehingga daftar sertifikat terbukti lengkap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggunakan software sebagai bukti umum; diagram bangun konkret di luar scope.</p>

@@ -33,7 +33,7 @@
   <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Buku 12–15; ruang vektor Buku 09 hanya untuk interpretasi A/pA. Detail finite fields Buku 22 dirujuk, bukan prasyarat survei nama keluarga; hasil operasi koordinat menyiapkan Bab 1B (Produk internal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Buku 12–15; ruang vektor Buku 09 hanya untuk interpretasi A/pA. Detail finite fields Buku 22 dirujuk, bukan prasyarat survei nama keluarga; hasil operasi koordinat menyiapkan Bab 1B (Produk internal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -63,7 +63,7 @@
   <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 1A (Operasi koordinat); hasil produk internal menyiapkan Bab 1C (Orde pasangan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 1A (Operasi koordinat); hasil produk internal menyiapkan Bab 1C (Orde pasangan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -93,7 +93,7 @@
   <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 1B (Produk internal); hasil orde pasangan menyiapkan Bab 1D (Eksponen grup finite abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 1B (Produk internal); hasil orde pasangan menyiapkan Bab 1D (Eksponen grup finite abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -123,7 +123,7 @@
   <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 1C (Orde pasangan); hasil eksponen grup finite abelian menyiapkan Bab 1E (Produk trivial dan faktor satu). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 1C (Orde pasangan); hasil eksponen grup finite abelian menyiapkan Bab 1E (Produk trivial dan faktor satu). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -153,7 +153,7 @@
   <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 1D (Eksponen grup finite abelian); hasil produk trivial dan faktor satu menyiapkan Bab 2 (Komponen primer dan pemisahan prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 1D (Eksponen grup finite abelian); hasil produk trivial dan faktor satu menyiapkan Bab 2 (Komponen primer dan pemisahan prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -190,7 +190,7 @@
   <p>A finite abelian; komutativitas esensial bagi closure.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 1 (Produk langsung grup abelian); hasil komponen p-primer menyiapkan Bab 2B (Intersection prima berbeda). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 1 (Produk langsung grup abelian); hasil komponen p-primer menyiapkan Bab 2B (Intersection prima berbeda). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -220,7 +220,7 @@
   <p>A finite abelian; komutativitas esensial bagi closure.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 2A (Komponen p-primer); hasil intersection prima berbeda menyiapkan Bab 2C (Membangun komponen unsur). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 2A (Komponen p-primer); hasil intersection prima berbeda menyiapkan Bab 2C (Membangun komponen unsur). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -250,7 +250,7 @@
   <p>A finite abelian; komutativitas esensial bagi closure.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 2B (Intersection prima berbeda); hasil membangun komponen unsur menyiapkan Bab 2D (Produk semua komponen). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 2B (Intersection prima berbeda); hasil membangun komponen unsur menyiapkan Bab 2D (Produk semua komponen). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -280,7 +280,7 @@
   <p>A finite abelian; komutativitas esensial bagi closure.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 2C (Membangun komponen unsur); hasil produk semua komponen menyiapkan Bab 2E (Keunikan komponen primer). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 2C (Membangun komponen unsur); hasil produk semua komponen menyiapkan Bab 2E (Keunikan komponen primer). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -310,7 +310,7 @@
   <p>A finite abelian; komutativitas esensial bagi closure.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 2D (Produk semua komponen); hasil keunikan komponen primer menyiapkan Bab 3 (Grup abelian pangkat prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 2D (Produk semua komponen); hasil keunikan komponen primer menyiapkan Bab 3 (Grup abelian pangkat prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -347,7 +347,7 @@
   <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 2 (Komponen primer dan pemisahan prima); hasil definisi p-group finite menyiapkan Bab 3B (Unsur orde maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 2 (Komponen primer dan pemisahan prima); hasil definisi p-group finite menyiapkan Bab 3B (Unsur orde maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -377,7 +377,7 @@
   <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 3A (Definisi p-group finite); hasil unsur orde maksimal menyiapkan Bab 3C (Unsur di luar faktor siklik). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 3A (Definisi p-group finite); hasil unsur orde maksimal menyiapkan Bab 3C (Unsur di luar faktor siklik). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -407,7 +407,7 @@
   <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 3B (Unsur orde maksimal); hasil unsur di luar faktor siklik menyiapkan Bab 3D (Komplemen faktor maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 3B (Unsur orde maksimal); hasil unsur di luar faktor siklik menyiapkan Bab 3D (Komplemen faktor maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -437,7 +437,7 @@
   <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 3C (Unsur di luar faktor siklik); hasil komplemen faktor maksimal menyiapkan Bab 3E (Tandingan komplemen arbitrary). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 3C (Unsur di luar faktor siklik); hasil komplemen faktor maksimal menyiapkan Bab 3E (Tandingan komplemen arbitrary). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -467,7 +467,7 @@
   <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 3D (Komplemen faktor maksimal); hasil tandingan komplemen arbitrary menyiapkan Bab 4 (Teorema dasar abelian hingga). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 3D (Komplemen faktor maksimal); hasil tandingan komplemen arbitrary menyiapkan Bab 4 (Teorema dasar abelian hingga). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -504,7 +504,7 @@
   <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 3 (Grup abelian pangkat prima); hasil pernyataan existence menyiapkan Bab 4B (Induksi pada ukuran p-group). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 3 (Grup abelian pangkat prima); hasil pernyataan existence menyiapkan Bab 4B (Induksi pada ukuran p-group). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -534,7 +534,7 @@
   <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 4A (Pernyataan existence); hasil induksi pada ukuran p-group menyiapkan Bab 4C (Gabungkan komponen berbeda prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 4A (Pernyataan existence); hasil induksi pada ukuran p-group menyiapkan Bab 4C (Gabungkan komponen berbeda prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -558,13 +558,13 @@
   <p>Gunakan pemisahan primer lalu induksi setiap komponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Grup abelian orde72 memiliki komponen2 dan3.</p>
+  <p>contoh terhitung: grup abelian orde 72=2³·3² dipecah menjadi komponen-2 berorde 8 dan komponen-3 berorde 9; tiap komponen diinduksi terpisah (misalnya tipe C8 dan C9) lalu digabung menjadi C8×C9≅C72 karena gcd(8,9)=1. Latihan: tentukan orde komponen-2 dan komponen-3 untuk orde 360=2³·3²·5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
+  <p>Komponen prima berbeda digabung bebas di akhir; jangan menggabungkan eksponen lintas prima ke satu faktor siklik sebelum memeriksa koprima orde faktor-faktornya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 4B (Induksi pada ukuran p-group); hasil gabungkan komponen berbeda prima menyiapkan Bab 4D (Elementary divisors). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 4B (Induksi pada ukuran p-group); hasil gabungkan komponen berbeda prima menyiapkan Bab 4D (Elementary divisors). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -594,7 +594,7 @@
   <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 4C (Gabungkan komponen berbeda prima); hasil elementary divisors menyiapkan Bab 4E (Existence berbeda dari uniqueness). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 4C (Gabungkan komponen berbeda prima); hasil elementary divisors menyiapkan Bab 4E (Existence berbeda dari uniqueness). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -624,7 +624,7 @@
   <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 4D (Elementary divisors); hasil existence berbeda dari uniqueness menyiapkan Bab 5 (Invariant filtrasi dan uniqueness). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 4D (Elementary divisors); hasil existence berbeda dari uniqueness menyiapkan Bab 5 (Invariant filtrasi dan uniqueness). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -661,7 +661,7 @@
   <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Himpunan p^jA adalah image perkalian scalar; bedakan dari kernel A[p^j].</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 4 (Teorema dasar abelian hingga); hasil subgroup p^ja menyiapkan Bab 5B (Kernel scalar p^j). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 4 (Teorema dasar abelian hingga); hasil subgroup p^ja menyiapkan Bab 5B (Kernel scalar p^j). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -691,7 +691,7 @@
   <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Untuk kernel gunakan persamaan p^j a=0; identitas termasuk hitungan dan hanya dibuang bila menghitung orde tepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 5A (Subgroup p^jA); hasil kernel scalar p^j menyiapkan Bab 5C (Selisih log ukuran). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 5A (Subgroup p^jA); hasil kernel scalar p^j menyiapkan Bab 5C (Selisih log ukuran). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -721,7 +721,7 @@
   <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. j≥0 dan t0=0; log_p yang dipakai adalah integer exact karena menghitung subgroup p-primer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 5B (Kernel scalar p^j); hasil selisih log ukuran menyiapkan Bab 5D (Rekonstruksi partisi eksponen). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 5B (Kernel scalar p^j); hasil selisih log ukuran menyiapkan Bab 5D (Rekonstruksi partisi eksponen). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -751,7 +751,7 @@
   <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Data r_j akhirnya nol; multiplicity eksponen j diperoleh dari r_j−r_(j+1), bukan dari satu nilai eksponen grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 5C (Selisih log ukuran); hasil rekonstruksi partisi eksponen menyiapkan Bab 5E (Keunikan elementary divisors). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 5C (Selisih log ukuran); hasil rekonstruksi partisi eksponen menyiapkan Bab 5E (Keunikan elementary divisors). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -781,7 +781,7 @@
   <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Perbandingan dua grup dilakukan untuk setiap prima p pada komponen primernya; subgroup faktor konkret tidak harus unik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 5D (Rekonstruksi partisi eksponen); hasil keunikan elementary divisors menyiapkan Bab 6 (Bentuk faktor invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 5D (Rekonstruksi partisi eksponen); hasil keunikan elementary divisors menyiapkan Bab 6 (Bentuk faktor invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -818,7 +818,7 @@
   <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Faktor berorde1 diabaikan dan diurutkan d1 membagi d2 hingga dr.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 5 (Invariant filtrasi dan uniqueness); hasil faktor invariant menyiapkan Bab 6B (Menyelaraskan eksponen tiap prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 5 (Invariant filtrasi dan uniqueness); hasil faktor invariant menyiapkan Bab 6B (Menyelaraskan eksponen tiap prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -848,7 +848,7 @@
   <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Eksponen tiap prima diurutkan menaik dan dipad nol di kiri, lalu faktor prime-power berbeda prima digabung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 6A (Faktor invariant); hasil menyelaraskan eksponen tiap prima menyiapkan Bab 6C (Memecah faktor invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 6A (Faktor invariant); hasil menyelaraskan eksponen tiap prima menyiapkan Bab 6C (Memecah faktor invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -878,7 +878,7 @@
   <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Setiap d_i difaktorkan ke prime powers dan faktor coprime dipisahkan; repeated primes tidak diperlakukan coprime.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 6B (Menyelaraskan eksponen tiap prima); hasil memecah faktor invariant menyiapkan Bab 6D (Menghindari duplikasi bentuk). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 6B (Menyelaraskan eksponen tiap prima); hasil memecah faktor invariant menyiapkan Bab 6D (Menghindari duplikasi bentuk). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -908,7 +908,7 @@
   <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Kedua daftar harus dinormalisasi ke konvensi sama sebelum dibandingkan; kesamaan orde total saja tidak cukup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 6C (Memecah faktor invariant); hasil menghindari duplikasi bentuk menyiapkan Bab 6E (Siklik dalam bentuk invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 6C (Memecah faktor invariant); hasil menghindari duplikasi bentuk menyiapkan Bab 6E (Siklik dalam bentuk invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -938,7 +938,7 @@
   <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Criterion cyclic memakai tepat satu faktor nontrivial dalam bentuk invariant; jangan menghitung faktor satu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 6D (Menghindari duplikasi bentuk); hasil siklik dalam bentuk invariant menyiapkan Bab 7 (Menghitung tipe abelian orde tertentu). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 6D (Menghindari duplikasi bentuk); hasil siklik dalam bentuk invariant menyiapkan Bab 7 (Menghitung tipe abelian orde tertentu). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -975,7 +975,7 @@
   <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 6 (Bentuk faktor invariant); hasil partisi eksponen menyiapkan Bab 7B (Tiga tipe orde delapan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 6 (Bentuk faktor invariant); hasil partisi eksponen menyiapkan Bab 7B (Tiga tipe orde delapan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1005,7 +1005,7 @@
   <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 7A (Partisi eksponen); hasil tiga tipe orde delapan menyiapkan Bab 7C (Tipe orde tujuh puluh dua). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 7A (Partisi eksponen); hasil tiga tipe orde delapan menyiapkan Bab 7C (Tipe orde tujuh puluh dua). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1029,13 +1029,13 @@
   <p>Gabungkan tiga partisi3 dan dua partisi2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ada enam tipe abelian orde72.</p>
+  <p>contoh terhitung: orde 72=2³·3² — partisi eksponen 3 bagi prima 2 ada tiga ((3),(2,1),(1,1,1)) dan partisi eksponen 2 bagi prima 3 ada dua ((2),(1,1)); pilihan kedua komponen bebas, jadi 3×2=6 tipe abelian orde 72. Latihan: hitung banyak tipe untuk orde 108=2²·3³ dengan cara yang sama (kunci: 2×3=6).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 7B (Tiga tipe orde delapan); hasil tipe orde tujuh puluh dua menyiapkan Bab 7D (Daftar bentuk normal orde72). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 7B (Tiga tipe orde delapan); hasil tipe orde tujuh puluh dua menyiapkan Bab 7D (Daftar bentuk normal orde72). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1065,7 +1065,7 @@
   <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 7C (Tipe orde tujuh puluh dua); hasil daftar bentuk normal orde72 menyiapkan Bab 7E (Pemeriksaan daftar tipe). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 7C (Tipe orde tujuh puluh dua); hasil daftar bentuk normal orde72 menyiapkan Bab 7E (Pemeriksaan daftar tipe). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1095,7 +1095,7 @@
   <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 7D (Daftar bentuk normal orde72); hasil pemeriksaan daftar tipe menyiapkan Bab 8 (Generator minimal dan torsion abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 7D (Daftar bentuk normal orde72); hasil pemeriksaan daftar tipe menyiapkan Bab 8 (Generator minimal dan torsion abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1132,7 +1132,7 @@
   <p>Finite abelian; teori modul formal ditunda Buku 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 7 (Menghitung tipe abelian orde tertentu); hasil generator dari faktor koordinat menyiapkan Bab 8B (Batas bawah lewat A/pA). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 7 (Menghitung tipe abelian orde tertentu); hasil generator dari faktor koordinat menyiapkan Bab 8B (Batas bawah lewat A/pA). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1162,7 +1162,7 @@
   <p>Finite abelian; teori modul formal ditunda Buku 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 8A (Generator dari faktor koordinat); hasil batas bawah lewat a/pa menyiapkan Bab 8C (Jumlah generator minimum finite). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 8A (Generator dari faktor koordinat); hasil batas bawah lewat a/pa menyiapkan Bab 8C (Jumlah generator minimum finite). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1192,7 +1192,7 @@
   <p>Finite abelian; teori modul formal ditunda Buku 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 8B (Batas bawah lewat A/pA); hasil jumlah generator minimum finite menyiapkan Bab 8D (Torsion subgroup umum). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 8B (Batas bawah lewat A/pA); hasil jumlah generator minimum finite menyiapkan Bab 8D (Torsion subgroup umum). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1222,7 +1222,7 @@
   <p>khusus subgrup torsion T(A) pada grup abelian (boleh tak hingga); klasifikasi grup hingga tetap milik Bab 8A–C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 8C (Jumlah generator minimum finite); hasil torsion subgroup umum menyiapkan Bab 8E (Torsion-free tidak selalu cyclic). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 8C (Jumlah generator minimum finite); hasil torsion subgroup umum menyiapkan Bab 8E (Torsion-free tidak selalu cyclic). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1252,7 +1252,7 @@
   <p>khusus contoh tandingan torsion-free tak siklik ℤ² pada ranah tak hingga; jangan diterapkan pada grup hingga (yang torsion-free hanyalah grup trivial).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 8D (Torsion subgroup umum); hasil torsion-free tidak selalu cyclic menyiapkan Bab 9 (Abelian dibangkitkan hingga dan rank). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 8D (Torsion subgroup umum); hasil torsion-free tidak selalu cyclic menyiapkan Bab 9 (Abelian dibangkitkan hingga dan rank). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1289,7 +1289,7 @@
   <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 8 (Generator minimal dan torsion abelian); hasil pernyataan finite-generated menyiapkan Bab 9B (Rank bebas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 8 (Generator minimal dan torsion abelian); hasil pernyataan finite-generated menyiapkan Bab 9B (Rank bebas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1319,7 +1319,7 @@
   <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 9A (Pernyataan finite-generated); hasil rank bebas menyiapkan Bab 9C (Torsion canonically determined). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 9A (Pernyataan finite-generated); hasil rank bebas menyiapkan Bab 9C (Torsion canonically determined). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1349,7 +1349,7 @@
   <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 9B (Rank bebas); hasil torsion canonically determined menyiapkan Bab 9D (Mengapa Q bukan finite-generated abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 9B (Rank bebas); hasil torsion canonically determined menyiapkan Bab 9D (Mengapa Q bukan finite-generated abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1379,7 +1379,7 @@
   <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 9C (Torsion canonically determined); hasil mengapa q bukan finite-generated abelian menyiapkan Bab 9E (Batas pembuktian rank decomposition). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 9C (Torsion canonically determined); hasil mengapa q bukan finite-generated abelian menyiapkan Bab 9E (Batas pembuktian rank decomposition). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1409,7 +1409,7 @@
   <p>Theorem struktur dinyatakan hanya untuk A abelian finitely generated. Bukti struktur umum infinite dan alat modul tidak dibuka; sifat finite generation tidak berarti card A finite.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: B16-08D Definisi &amp; notasi torsion dan B16-09D tandingan Q. Menyiapkan perbandingan invariant rank/torsion; theorem finite B16-04 tidak dipakai sebagai proof kasus infinite. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Alat: B16-08D Definisi &amp; notasi torsion dan B16-09D tandingan Q. Menyiapkan perbandingan invariant rank/torsion; theorem finite B16-04 tidak dipakai sebagai proof kasus infinite. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1446,7 +1446,7 @@
   <p>p prima dan p membagi card G; tidak menyimpulkan existence subgroup setiap pembagi komposit. Proof dirangkai dari B16-10B–D, tanpa memakai hasil klasifikasi abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bandingkan batas theorem di B12-17E satu kali saja. Alat: B15-12B Rumus &amp; prosedur congruence fixed-points; menyiapkan B16-10B–E dan existence Sylow, bukan mengambil alih Lagrange. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Bandingkan batas theorem di B12-17E satu kali saja. Alat: B15-12B Rumus &amp; prosedur congruence fixed-points; menyiapkan B16-10B–E dan existence Sylow, bukan mengambil alih Lagrange. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1476,7 +1476,7 @@
   <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 10A (Pernyataan Cauchy); hasil tuple berproduk identitas menyiapkan Bab 10C (Rotasi tuple mempertahankan X). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 10A (Pernyataan Cauchy); hasil tuple berproduk identitas menyiapkan Bab 10C (Rotasi tuple mempertahankan X). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1506,7 +1506,7 @@
   <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 10B (Tuple berproduk identitas); hasil rotasi tuple mempertahankan x menyiapkan Bab 10D (Titik tetap rotasi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 10B (Tuple berproduk identitas); hasil rotasi tuple mempertahankan x menyiapkan Bab 10D (Titik tetap rotasi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1536,7 +1536,7 @@
   <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai B15-12B Rumus &amp; prosedur congruence fixed-points untuk aksi Cp serta B16-10B–C yang membangun set tuple dan aksinya. Hasil akar nonidentitas menyiapkan B16-10E subgroup orde p; tidak bergantung klasifikasi abelian. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai B15-12B Rumus &amp; prosedur congruence fixed-points untuk aksi Cp serta B16-10B–C yang membangun set tuple dan aksinya. Hasil akar nonidentitas menyiapkan B16-10E subgroup orde p; tidak bergantung klasifikasi abelian. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -1566,7 +1566,7 @@
   <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 10D (Titik tetap rotasi); hasil subgroup dari cauchy menyiapkan Bab 11 (Sylow: keberadaan subgroup p maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 10D (Titik tetap rotasi); hasil subgroup dari cauchy menyiapkan Bab 11 (Sylow: keberadaan subgroup p maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2231,7 +2231,7 @@
   <p>Grup sederhana didefinisikan nontrivial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 14 (Penerapan Sylow pada orde kecil); hasil definisi sederhana menyiapkan Bab 15B (Abelian simple iff orde prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 14 (Penerapan Sylow pada orde kecil); hasil definisi sederhana menyiapkan Bab 15B (Abelian simple iff orde prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2261,7 +2261,7 @@
   <p>Grup sederhana didefinisikan nontrivial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 15A (Definisi sederhana); hasil abelian simple iff orde prima menyiapkan Bab 15C (Kernel peta dari simple group). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 15A (Definisi sederhana); hasil abelian simple iff orde prima menyiapkan Bab 15C (Kernel peta dari simple group). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2291,7 +2291,7 @@
   <p>Grup sederhana didefinisikan nontrivial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 15B (Abelian simple iff orde prima); hasil kernel peta dari simple group menyiapkan Bab 15D (Normal subgroup sebagai union kelas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 15B (Abelian simple iff orde prima); hasil kernel peta dari simple group menyiapkan Bab 15D (Normal subgroup sebagai union kelas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2321,7 +2321,7 @@
   <p>Grup sederhana didefinisikan nontrivial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 15C (Kernel peta dari simple group); hasil normal subgroup sebagai union kelas menyiapkan Bab 15E (Simplicity berbeda dari solvability). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 15C (Kernel peta dari simple group); hasil normal subgroup sebagai union kelas menyiapkan Bab 15E (Simplicity berbeda dari solvability). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2351,7 +2351,7 @@
   <p>Grup sederhana didefinisikan nontrivial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 15D (Normal subgroup sebagai union kelas); hasil simplicity berbeda dari solvability menyiapkan Bab 16 (A4 dan A5 sebagai studi kesederhanaan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 15D (Normal subgroup sebagai union kelas); hasil simplicity berbeda dari solvability menyiapkan Bab 16 (A4 dan A5 sebagai studi kesederhanaan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2388,7 +2388,7 @@
   <p>A4 finite dan H diasumsikan ada hanya untuk kontradiksi. Orde citra membagi orde asal; quotient A4/H berorde2 karena H indeks dua sehingga normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai B14-05D normalitas indeks dua, B14-08E orde citra dan B13-16B pencacahan3-siklus. Menuntaskan janji B12-17E; V4 normal cukup dirujuk B14-05E, tidak dibuktikan ulang. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai B14-05D normalitas indeks dua, B14-08E orde citra dan B13-16B pencacahan3-siklus. Menuntaskan janji B12-17E; V4 normal cukup dirujuk B14-05E, tidak dibuktikan ulang. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2418,7 +2418,7 @@
   <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai B13-16D Rumus &amp; prosedur pencacahan cycle type dan B16-15D normal subgroup sebagai union kelas. Setelah hambatan subgroup pada B16-16A, hitungan tipe menyiapkan pemisahan kelas B16-16C; parity tetap milik Buku13. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai B13-16D Rumus &amp; prosedur pencacahan cycle type dan B16-15D normal subgroup sebagai union kelas. Setelah hambatan subgroup pada B16-16A, hitungan tipe menyiapkan pemisahan kelas B16-16C; parity tetap milik Buku13. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2448,7 +2448,7 @@
   <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 16B (Tipe unsur A5); hasil pemisahan kelas 5-siklus menyiapkan Bab 16D (Uji normal dengan ukuran kelas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 16B (Tipe unsur A5); hasil pemisahan kelas 5-siklus menyiapkan Bab 16D (Uji normal dengan ukuran kelas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2478,7 +2478,7 @@
   <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai B15-11C Rumus &amp; prosedur persamaan kelas dan B12-17A divisibility orde subgroup. Gabungkan kelas dari B16-16C untuk uji normal subgroup A5; proof umum An tetap B16-17. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai B15-11C Rumus &amp; prosedur persamaan kelas dan B12-17A divisibility orde subgroup. Gabungkan kelas dari B16-16C untuk uji normal subgroup A5; proof umum An tetap B16-17. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2508,7 +2508,7 @@
   <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 16D (Uji normal dengan ukuran kelas); hasil rangkuman batas alternating menyiapkan Bab 17 (Teorema An sederhana dan batas bukti). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 16D (Uji normal dengan ukuran kelas); hasil rangkuman batas alternating menyiapkan Bab 17 (Teorema An sederhana dan batas bukti). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2859,7 +2859,7 @@
   <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 18 (Peta klasifikasi grup sederhana hingga); hasil deret normal subnormal menyiapkan Bab 19B (Deret komposisi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 18 (Peta klasifikasi grup sederhana hingga); hasil deret normal subnormal menyiapkan Bab 19B (Deret komposisi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2889,7 +2889,7 @@
   <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 19A (Deret normal subnormal); hasil deret komposisi menyiapkan Bab 19C (Existence pada grup finite). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 19A (Deret normal subnormal); hasil deret komposisi menyiapkan Bab 19C (Existence pada grup finite). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2919,7 +2919,7 @@
   <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 19B (Deret komposisi); hasil existence pada grup finite menyiapkan Bab 19D (Pernyataan Jordan–Hölder). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 19B (Deret komposisi); hasil existence pada grup finite menyiapkan Bab 19D (Pernyataan Jordan–Hölder). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2949,7 +2949,7 @@
   <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 19C (Existence pada grup finite); hasil pernyataan jordan–hölder menyiapkan Bab 19E (Faktor sama belum grup sama). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 19C (Existence pada grup finite); hasil pernyataan jordan–hölder menyiapkan Bab 19E (Faktor sama belum grup sama). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -2979,7 +2979,7 @@
   <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 19D (Pernyataan Jordan–Hölder); hasil faktor sama belum grup sama menyiapkan Bab 19F (Sertifikat klasifikasi abelian akhir). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 19D (Pernyataan Jordan–Hölder); hasil faktor sama belum grup sama menyiapkan Bab 19F (Sertifikat klasifikasi abelian akhir). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 
@@ -3009,7 +3009,7 @@
   <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 19E (Faktor sama belum grup sama); hasil sertifikat klasifikasi abelian akhir menyiapkan Buku 17 untuk struktur dua operasi; representasi tetap Buku 31. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Finite Abelian Groups".</p>
+  <p>Memakai Bab 19E (Faktor sama belum grup sama); hasil sertifikat klasifikasi abelian akhir menyiapkan Buku 17 untuk struktur dua operasi; representasi tetap Buku 31. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
   </details>
 

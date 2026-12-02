@@ -1280,10 +1280,10 @@
   <p>(στ)(i)=σ(τ(i)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lacak input melalui dua fungsi.</p>
+  <p>Lacak input melalui dua fungsi: terapkan faktor kanan dahulu — untuk (12)(23), tiap titik dilacak melalui (23) lalu (12).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>dengan komposisi kanan dahulu, (12)(23): 1→2→3, 2→3→1, 3→1→2, jadi hasilnya (123). Latihan: hitung (12)(13) dengan aturan yang sama (kunci: (132)).</p>
+  <p>dengan komposisi kanan dahulu, (12)(23): 1 →(23) 1 →(12) 2; 2 →(23) 3 →(12) 3; 3 →(23) 2 →(12) 1, jadi hasilnya (123). Latihan: hitung (12)(13) dengan aturan yang sama (kunci: (132)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>σ τ berarti terapkan τ lalu σ.</p>
@@ -1917,7 +1917,7 @@
   <p>Tidak memakai teori presentasi grup bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 12 (Orde dan pangkat permutasi); hasil definisi transposisi menyiapkan Bab 13B (Siklus menjadi transposisi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 12 (Orde dan pangkat permutasi); hasil definisi transposisi menyiapkan Bab 13B (Siklus menjadi transposisi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -1947,7 +1947,7 @@
   <p>Tidak memakai teori presentasi grup bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 13A (Definisi transposisi); hasil siklus menjadi transposisi menyiapkan Bab 13C (Semua Sn dibangkitkan transposisi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 13A (Definisi transposisi); hasil siklus menjadi transposisi menyiapkan Bab 13C (Semua Sn dibangkitkan transposisi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -1977,7 +1977,7 @@
   <p>Tidak memakai teori presentasi grup bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 13B (Siklus menjadi transposisi); hasil semua sn dibangkitkan transposisi menyiapkan Bab 13D (Pertukaran bersebelahan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 13B (Siklus menjadi transposisi); hasil semua sn dibangkitkan transposisi menyiapkan Bab 13D (Pertukaran bersebelahan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2007,7 +2007,7 @@
   <p>Tidak memakai teori presentasi grup bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 13C (Semua Sn dibangkitkan transposisi); hasil pertukaran bersebelahan menyiapkan Bab 13E (Panjang ekspansi tidak unik). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 13C (Semua Sn dibangkitkan transposisi); hasil pertukaran bersebelahan menyiapkan Bab 13E (Panjang ekspansi tidak unik). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2037,7 +2037,7 @@
   <p>Tidak memakai teori presentasi grup bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 13D (Pertukaran bersebelahan); hasil panjang ekspansi tidak unik menyiapkan Bab 14 (Paritas yang bebas ekspresi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 13D (Pertukaran bersebelahan); hasil panjang ekspansi tidak unik menyiapkan Bab 14 (Paritas yang bebas ekspresi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2074,7 +2074,7 @@
   <p>Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 13 (Transposisi sebagai pembangkit); hasil inversi pada daftar citra menyiapkan Bab 14B (Transposisi mengubah paritas inversi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 13 (Transposisi sebagai pembangkit); hasil inversi pada daftar citra menyiapkan Bab 14B (Transposisi mengubah paritas inversi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2104,7 +2104,7 @@
   <p>Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 14A (Inversi pada daftar citra); hasil transposisi mengubah paritas inversi menyiapkan Bab 14C (Tanda dari inversi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 14A (Inversi pada daftar citra); hasil transposisi mengubah paritas inversi menyiapkan Bab 14C (Tanda dari inversi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2134,7 +2134,7 @@
   <p>Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 14B (Transposisi mengubah paritas inversi); hasil tanda dari inversi menyiapkan Bab 14D (Tanda siklus). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 14B (Transposisi mengubah paritas inversi); hasil tanda dari inversi menyiapkan Bab 14D (Tanda siklus). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2164,7 +2164,7 @@
   <p>Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 14C (Tanda dari inversi); hasil tanda siklus menyiapkan Bab 14E (Tanda produk). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 14C (Tanda dari inversi); hasil tanda siklus menyiapkan Bab 14E (Tanda produk). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2188,13 +2188,13 @@
   <p>Gabungkan dua ekspansi transposisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Produk dua permutasi ganjil selalu genap.</p>
+  <p>contoh terhitung: σ=(12) dan τ=(13) keduanya ganjil; στ=(12)(13)=(132) genap, sesuai sgn(στ)=(−1)(−1)=+1. Latihan: tentukan tanda (123)(12) dari tanda faktornya tanpa menguraikan hasil akhirnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 14D (Tanda siklus); hasil tanda produk menyiapkan Bab 14F (Kasus σ²). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 14D (Tanda siklus); hasil tanda produk menyiapkan Bab 14F (Kasus σ²). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -2218,13 +2218,13 @@
   <p>Gunakan sifat produk lalu berikan kuadrat nonidentitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kuadrat (123) tetap nonidentitas meskipun genap.</p>
+  <p>contoh terhitung: σ=(123) adalah produk dua transposisi sehingga bertanda +1 (genap), dan σ²=(132) tetap nonidentitas; untuk σ=(12) yang ganjil, σ²=e. Latihan: beri satu σ ganjil dengan σ²≠e (misalnya σ=(1234)) dan buktikan sgn(σ²)=sgn(σ)²=1 selalu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memakai Bab 14E (Tanda produk); hasil kasus σ² menyiapkan Bab 15 (Grup alternating dan batas sederhana). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Cyclic Groups".</p>
+  <p>Memakai Bab 14E (Tanda produk); hasil kasus σ² menyiapkan Bab 15 (Grup alternating dan batas sederhana). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "Permutation Groups" (§5.1, Definitions and Notation — transposisi dan paritas).</p>
 
   </details>
 
@@ -3003,7 +3003,7 @@
   <p>Cocokkan periode tiap siklus dan tanda kuadrat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Koreksi klaim (123)(4567) berorde7.</p>
+  <p>Latihan diagnosis (pengingat Bab 12A, 12D, dan 14D — bukan evaluasi mandiri): koreksi klaim (123)(4567) berorde 7 (orde yang benar lcm(3,4)=12).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggunakan Cayley atau orbit-stabilizer sebelum Buku 15.</p>
