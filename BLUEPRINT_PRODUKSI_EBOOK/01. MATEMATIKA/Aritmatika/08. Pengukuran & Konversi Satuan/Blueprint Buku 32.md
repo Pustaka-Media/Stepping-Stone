@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Arti massa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui massa dan berat; Satuan massa; Alat ukur; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui massa dan berat; Satuan massa; Alat ukur; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Massa dan berat</h3></summary>
@@ -15,41 +15,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan massa dan berat secara tepat dalam rangkaian arti massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil massa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup massa dan berat sebagai bekal menguasai arti massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok massa dalam arti massa</li>
-    <li>Pokok berat pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama arti massa dibedah dari sisi massa dan berat</li>
+    <li>Keterampilan menyelesaikan soal "ubah 4 kg 450 g ke gram" sampai memperoleh kunci 4450</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: massa dan berat dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — massa; berat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Massa menyatakan banyak zat dalam benda dan tidak berubah oleh tempat; berat adalah gaya gravitasi pada massa itu dan dinyatakan dalam newton. Pada subbab ini tekanan diberikan pada massa dan berat: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata massa dan berat dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud massa dan berat secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada massa dan berat bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal massa dan berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk massa dan berat, langkah yang dilatih ialah: 3 kg = 3000 g; dilanjutkan totalnya 3900 g; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti massa diambil kasus yang memuat massa, lalu massa dan berat dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data massa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga massa dan berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Massa benda 2 kg; jika percepatan gravitasi setempat 10 m/s persegi, besar beratnya 2×10 = 20 N. Massa dan berat berbeda besaran. Latihan: Jika massa 3 kg dan g = 10 m/s persegi, berapa besar berat? Kunci: 30 N. Sebagai variasi, bayangkan Dedi di dapur rumah menghadapi keadaan ini: ubah 6 kg 800 g menjadi gram seluruhnya. Pengerjaan: 6 kg = 6000 g; totalnya 6800 g. Keadaan keseharian semacam itu sengaja dipilih agar massa dan berat terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Fajar di lapangan kampung: ubah 8 kg 300 g menjadi gram seluruhnya. Pengerjaan: 8 kg = 8000 g; totalnya 8300 g. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang massa dan berat tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti massa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Satuan massa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada massa dan berat; pokok "Satuan massa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, massa dan berat meletakkan bekal bagi seluruh rangkaian arti massa. Ke depan, hasilnya diteruskan ke "Satuan massa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti massa dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Satuan massa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -59,40 +42,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan massa secara tepat dalam rangkaian arti massa. Pada akhir subbab, pembaca sanggup membedakan satuan massa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti massa.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup satuan massa sebagai bekal menguasai arti massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok satuan massa dalam arti massa</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama arti massa dibedah dari sisi satuan massa</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 kg 200 g ke gram" sampai memperoleh kunci 8200</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti satuan massa sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — satuan massa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami satuan massa, pengertian pokok arti massa perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur satuan massa diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi satuan massa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk satuan massa, langkah yang dilatih ialah: 7 kg = 7000 g; dilanjutkan totalnya 7400 g; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus satuan massa dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada satuan massa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data satuan massa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang satuan massa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 kg 400 g menjadi gram seluruhnya. Pengerjaan: 7 kg = 7000 g; totalnya 7400 g. Latihan: ubah 8 kg 200 g ke gram. Kunci: 8200. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Massa dan berat") dan subbab berikutnya ("Alat ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya satuan massa. Materi "Alat ukur" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Massa dan berat" sebagai bekal masuk; tanpa bekal itu, satuan massa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Alat ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil satuan massa sebagai bahan mentahnya.</p>
+  <p>Sesudah "Massa dan berat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Alat ukur". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -102,40 +69,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat ukur secara tepat dalam rangkaian arti massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alat ukur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat alat ukur secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok alat ukur dalam arti massa</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok arti massa ditinjau khusus lewat alat ukur</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 kg 250 g ke gram" sampai memperoleh kunci 9250</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat ukur sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — alat ukur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Massa menyatakan banyak zat dalam benda dan tidak berubah oleh tempat; berat adalah gaya gravitasi pada massa itu dan dinyatakan dalam newton. Dalam subbab ini pengertian tersebut difokuskan pada alat ukur: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat ukur diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat ukur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk alat ukur, langkah yang dilatih ialah: 8 kg = 8000 g; dilanjutkan totalnya 8500 g; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat ukur dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada alat ukur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat ukur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 kg 500 g menjadi gram seluruhnya. Pengerjaan: 8 kg = 8000 g; totalnya 8500 g. Latihan: ubah 9 kg 250 g ke gram. Kunci: 9250. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Satuan massa") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas alat ukur; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan massa" sebagai bekal masuk; tanpa bekal itu, alat ukur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat ukur sebagai bahan mentahnya.</p>
+  <p>Sesudah "Satuan massa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -145,43 +96,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian arti massa. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti massa.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai arti massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam arti massa</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti arti massa yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "ubah 4 kg 350 g ke gram" sampai memperoleh kunci 4350</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada arti massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh, langkah yang dilatih ialah: 3 kg = 3000 g; dilanjutkan totalnya 3700 g; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 3 kg 700 g menjadi gram seluruhnya. Pengerjaan: 3 kg = 3000 g; totalnya 3700 g. Latihan: ubah 4 kg 350 g ke gram. Kunci: 4350. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti massa. Ruang subbab sebelumnya ("Alat ukur") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Menimbang ulang barang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Alat ukur" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Alat ukur", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menimbang ulang barang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat contoh karena menyamakan massa dan berat sebagai besaran yang sama satuannya. Pada pengerjaan 3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -191,40 +125,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian arti massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menimbang ulang barang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menimbang ulang barang sebagai bekal menguasai arti massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam arti massa</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hal pertama yang ditegaskan pada menimbang ulang barang: pengertian pokoknya dalam arti massa</li>
+    <li>Keterampilan menuntaskan "ubah 4 kg 200 g ke gram." sampai memperoleh kunci 4200</li>
+    <li>Kewaspadaan terhadap menyamakan massa dan — kekeliruan yang pada menimbang ulang barang wajib dihindari — berat sebagai besaran yang sama satuannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menimbang ulang barang sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menimbang ulang barang menerapkan pengertian arti massa itu pada keadaan khasnya sendiri: dalam menimbang ulang barang, besaran pada arti massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menyamakan massa dan berat sebagai besaran yang sama satuannya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menimbang ulang barang diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menimbang ulang barang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menimbang ulang barang, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 4 kg 200 g ke gram." yang jawabannya 4200. Pemeriksaan balik menutup rangkaian menimbang ulang barang ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menimbang ulang barang dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menimbang ulang barang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menimbang ulang barang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menimbang ulang barang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Rina beraktivitas mengatur jadwal piket di kios fotokopi dan memperoleh soal ubah 3 kg 400 g menjadi gram seluruhnya. Ia menulis langkahnya dengan teliti: 3 kg = 3000 g; Bagi subbab menimbang ulang barang, bagian inilah yang paling menentukan dan Rina mengerjakannya paling hati-hati. totalnya 3400 g. Latihan penutup untuknya: ubah 4 kg 200 g ke gram. Kunci: 4200.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("penerapan Massa dan berat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menimbang ulang barang dalam bingkai arti massa; kelanjutan berupa penerapan Massa dan berat pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Massa dan berat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menimbang ulang barang sebagai bahan mentahnya.</p>
+  <p>Sesudah contoh, urutan arti massa berlanjut ke menimbang ulang barang; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -234,44 +153,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Massa dan berat pada soal sehari-hari secara tepat dalam rangkaian arti massa. Pada akhir subbab, pembaca sanggup membedakan penerapan Massa dari berat pada soal sehari-hari dan memilih pendekatan yang tepat untuk masing-masing di dalam arti massa.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Massa dan berat pada soal sehari-hari sebagai bekal menguasai arti massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Massa dalam arti massa</li>
-    <li>Pokok berat pada soal sehari-hari pada subbab ini</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok arti massa ditinjau khusus lewat penerapan Massa dan berat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 kg 350 g ke gram" sampai memperoleh kunci 5350</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Massa dan berat pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — penerapan Massa; berat pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Massa menyatakan banyak zat dalam benda dan tidak berubah oleh tempat; berat adalah gaya gravitasi pada massa itu dan dinyatakan dalam newton. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Massa dan berat pada soal sehari-hari: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas penerapan Massa dan berat pada soal sehari-hari tampak ketika pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Massa dan berat pada soal sehari-hari bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Massa dan berat pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Massa dan berat pada soal sehari-hari dapat dibaca dari contoh: pertama 4 kg = 4000 g; berikutnya totalnya 4700 g; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti massa diambil kasus yang memuat penerapan Massa, lalu penerapan Massa dan berat pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Massa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Massa dan berat pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 kg 700 g menjadi gram seluruhnya. Pengerjaan: 4 kg = 4000 g; totalnya 4700 g. Latihan: ubah 5 kg 350 g ke gram. Kunci: 5350. Angka 4 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti massa. Ruang subbab sebelumnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Massa dan berat pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Satuan massa".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, penerapan Massa dan berat pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arti massa untuk dipakai pada bab berikutnya, "Satuan massa". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti massa dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menimbang ulang barang" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Satuan massa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Massa dan berat pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Massa dan berat pada soal sehari-hari, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Massa dan berat pada soal sehari-hari ialah menyamakan massa dan berat sebagai besaran yang sama satuannya. Karena itu hasil pengerjaan 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -280,7 +181,7 @@
 <details>
 <summary><h2>Bab 2: Satuan massa</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui miligram sampai ton; Hubungan antar satuan; Memilih satuan tepat; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui miligram sampai ton; Hubungan antar satuan; Memilih satuan tepat; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Miligram sampai ton</h3></summary>
@@ -288,40 +189,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan miligram sampai ton secara tepat dalam rangkaian satuan massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok miligram sampai ton tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa miligram sampai ton dengan tepat, sebagai bagian dari penguasaan satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok miligram sampai ton dalam satuan massa</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok satuan massa ditinjau khusus lewat miligram sampai ton</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah miligram sampai ton, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — miligram sampai ton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami miligram sampai ton, pengertian pokok satuan massa perlu ditegaskan lebih dulu. Satuan massa bertingkat ton, kilogram, gram, miligram; antar tingkat berselisih seribu kali kecuali kilogram ke gram seribu. Ilustrasinya, 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g. Catatan pembeda subbab ini: 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g; gambaran itu menegaskan sisi miligram sampai ton yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks miligram sampai ton.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada miligram sampai ton, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk miligram sampai ton, langkah yang dilatih ialah: 6 × 100 = 600 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan massa yang memuat miligram sampai ton: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada miligram sampai ton baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada miligram sampai ton diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada miligram sampai ton, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan massa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Hubungan antar satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya miligram sampai ton. Materi "Hubungan antar satuan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, miligram sampai ton meletakkan bekal bagi seluruh rangkaian satuan massa. Ke depan, hasilnya diteruskan ke "Hubungan antar satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Hubungan antar satuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -331,40 +216,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan antar satuan secara tepat dalam rangkaian satuan massa. Pada akhir subbab, pembaca sanggup membedakan hubungan antar satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan massa.</p>
-
+  <p>Di akhir subbab, pembaca mampu hubungan antar satuan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hubungan antar satuan dalam satuan massa</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama satuan massa dibedah dari sisi hubungan antar satuan</li>
+    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan antar satuan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (hubungan antar satuan) diurai lebih dulu, sebab kekeliruan pada satuan massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satuan massa bertingkat ton, kilogram, gram, miligram; antar tingkat berselisih seribu kali kecuali kilogram ke gram seribu. Pada subbab ini tekanan diberikan pada hubungan antar satuan: Ilustrasinya, 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan antar satuan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan antar satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan hubungan antar satuan berjalan runtut: diawali 7 × 100 = 700 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan antar satuan dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada hubungan antar satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan antar satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan antar satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Latihan memakai bilangan lain, antara lain 6 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam satuan massa. Ruang subbab sebelumnya ("Miligram sampai ton") dan subbab berikutnya ("Memilih satuan tepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya hubungan antar satuan. Materi "Memilih satuan tepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Miligram sampai ton" sebagai bekal masuk; tanpa bekal itu, hubungan antar satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih satuan tepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan antar satuan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Miligram sampai ton", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih satuan tepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -374,40 +243,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih satuan tepat secara tepat dalam rangkaian satuan massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih satuan tepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa memilih satuan tepat dengan tepat, sebagai bagian dari penguasaan satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih satuan tepat dalam satuan massa</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti satuan massa yang menjadi perhatian di sini ialah memilih satuan tepat</li>
+    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih satuan tepat dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — memilih satuan tepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di satuan massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tangga satuan massa bergerak seribu kali antar tingkat yang berurutan, dari ton sampai miligram. Pada subbab ini tekanan diberikan pada memilih satuan tepat: Ilustrasinya, 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih satuan tepat bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih satuan tepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memilih satuan tepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × 100 = 700 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan massa diambil kasus yang memuat memilih satuan tepat, lalu memilih satuan tepat dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih satuan tepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih satuan tepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan massa. Ruang subbab sebelumnya ("Hubungan antar satuan") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memilih satuan tepat. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan antar satuan" sebagai bekal masuk; tanpa bekal itu, memilih satuan tepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan satuan massa dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Hubungan antar satuan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -417,40 +270,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian satuan massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam satuan massa</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti satuan massa yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada satuan massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satuan massa bertingkat ton, kilogram, gram, miligram; antar tingkat berselisih seribu kali kecuali kilogram ke gram seribu. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g. Pembeda nyatanya terletak pada keadaan berikut: 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus. Catatan pembeda subbab ini: 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama 10 × 100 = 1000 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan massa yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji. Di pasar pagi, Tuti menjumpai persoalan berikut: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan massa. Ruang subbab sebelumnya ("Memilih satuan tepat") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Menimbang ulang barang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih satuan tepat" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memilih satuan tepat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menimbang ulang barang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -460,40 +297,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian satuan massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menimbang ulang barang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menimbang ulang barang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam satuan massa</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti satuan massa yang menjadi perhatian di sini ialah menimbang ulang barang</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menimbang ulang barang, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menimbang ulang barang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di satuan massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menimbang ulang barang, pengertian pokok satuan massa perlu ditegaskan lebih dulu. Tangga satuan massa bergerak seribu kali antar tingkat yang berurutan, dari ton sampai miligram. Ilustrasinya, 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g. Catatan pembeda subbab ini: 1 ton sama dengan 1.000 kg dan 1 kg sama dengan 1.000 g; gambaran itu menegaskan sisi menimbang ulang barang yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menimbang ulang barang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menimbang ulang barang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menimbang ulang barang berjalan runtut: diawali 10 × 100 = 1000 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan massa yang memuat menimbang ulang barang: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menimbang ulang barang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menimbang ulang barang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menimbang ulang barang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Angka 9 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam satuan massa. Ruang subbab sebelumnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menimbang ulang barang; sambungan materinya diteruskan pada bab berikutnya, "Mengubah satuan massa".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal satuan massa untuk dipakai pada bab berikutnya, "Mengubah satuan massa". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Mengubah satuan massa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -502,7 +323,7 @@
 <details>
 <summary><h2>Bab 3: Mengubah satuan massa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui ke satuan lebih kecil; Ke satuan lebih besar; Contoh; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah satuan massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui ke satuan lebih kecil; Ke satuan lebih besar; Contoh; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah satuan massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Ke satuan lebih kecil</h3></summary>
@@ -510,40 +331,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ke satuan lebih kecil secara tepat dalam rangkaian mengubah satuan massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ke satuan lebih kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup ke satuan lebih kecil sebagai bekal menguasai mengubah satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ke satuan lebih kecil dalam mengubah satuan massa</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok mengubah satuan massa ditinjau khusus lewat ke satuan lebih kecil</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 kg 450 g ke gram" sampai memperoleh kunci 10450</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ke satuan lebih kecil sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (ke satuan lebih kecil) diurai lebih dulu, sebab kekeliruan pada mengubah satuan massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengubah satuan massa mengalikan atau membagi dengan seribu di antara ton, kilogram, dan gram menurut arah ubahannya. Dalam subbab ini pengertian tersebut difokuskan pada ke satuan lebih kecil: Ilustrasinya, 4 kg gula sama dengan 4.000 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ke satuan lebih kecil diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ke satuan lebih kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan ke satuan lebih kecil berjalan runtut: diawali 9 kg = 9000 g; diteruskan totalnya 9900 g; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ke satuan lebih kecil dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada ke satuan lebih kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ke satuan lebih kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ke satuan lebih kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 kg 900 g menjadi gram seluruhnya. Pengerjaan: 9 kg = 9000 g; totalnya 9900 g. Latihan: ubah 10 kg 450 g ke gram. Kunci: 10450. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengubah satuan massa. Ruang subbab berikutnya ("Ke satuan lebih besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya ke satuan lebih kecil. Materi "Ke satuan lebih besar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ke satuan lebih kecil meletakkan bekal bagi seluruh rangkaian mengubah satuan massa. Ke depan, hasilnya diteruskan ke "Ke satuan lebih besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ke satuan lebih kecil sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Ke satuan lebih besar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -553,40 +358,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ke satuan lebih besar secara tepat dalam rangkaian mengubah satuan massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ke satuan lebih besar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup ke satuan lebih besar sebagai bekal menguasai mengubah satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ke satuan lebih besar dalam mengubah satuan massa</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti mengubah satuan massa yang menjadi perhatian di sini ialah ke satuan lebih besar</li>
+    <li>Keterampilan menyelesaikan soal "ubah 7 kg 400 g ke gram" sampai memperoleh kunci 7400</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ke satuan lebih besar, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — ke satuan lebih besar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengubah satuan massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada ke satuan lebih besar: Ilustrasinya, 5 kg gula sama dengan 5.000 gram. Satu gambaran yang hanya dibahas di sini: 6 kg gula sama dengan 6.000 gram. Dari gambaran itu pembaca melihat wujud nyata ke satuan lebih besar dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ke satuan lebih besar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ke satuan lebih besar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan ke satuan lebih besar berjalan runtut: diawali 6 kg = 6000 g; diteruskan totalnya 6800 g; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengubah satuan massa yang memuat ke satuan lebih besar: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada ke satuan lebih besar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ke satuan lebih besar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ke satuan lebih besar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 6 kg 800 g menjadi gram seluruhnya. Pengerjaan: 6 kg = 6000 g; totalnya 6800 g. Latihan: ubah 7 kg 400 g ke gram. Kunci: 7400. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Bagas di warung ibu menghadapi keadaan ini: ubah 7 kg 700 g menjadi gram seluruhnya. Pengerjaan: 7 kg = 7000 g; totalnya 7700 g. Keadaan keseharian semacam itu sengaja dipilih agar ke satuan lebih besar terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengubah satuan massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ke satuan lebih kecil") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas ke satuan lebih besar; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ke satuan lebih kecil" sebagai bekal masuk; tanpa bekal itu, ke satuan lebih besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Ke satuan lebih kecil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -596,40 +385,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian mengubah satuan massa. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah satuan massa.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai mengubah satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam mengubah satuan massa</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok mengubah satuan massa ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "ubah 7 kg 350 g ke gram" sampai memperoleh kunci 7350</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengubah satuan massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok mengubah satuan massa perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, 4 kg gula sama dengan 4.000 gram. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 8 kg gula sama dengan 8.000 gram; keadaan tersebut menjadi ciri contoh pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali 6 kg = 6000 g; diteruskan totalnya 6700 g; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengubah satuan massa diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 6 kg 700 g menjadi gram seluruhnya. Pengerjaan: 6 kg = 6000 g; totalnya 6700 g. Latihan: ubah 7 kg 350 g ke gram. Kunci: 7350. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Nina di warung ibu: ubah 6 kg 400 g menjadi gram seluruhnya. Pengerjaan: 6 kg = 6000 g; totalnya 6400 g. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengubah satuan massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ke satuan lebih besar") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Menimbang ulang barang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ke satuan lebih besar" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengubah satuan massa dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Ke satuan lebih besar", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menimbang ulang barang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -639,40 +412,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian mengubah satuan massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menimbang ulang barang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menimbang ulang barang dengan tepat, sebagai bagian dari penguasaan mengubah satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam mengubah satuan massa</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti mengubah satuan massa yang menjadi perhatian di sini ialah menimbang ulang barang</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 kg 150 g ke gram" sampai memperoleh kunci 10150</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menimbang ulang barang dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menimbang ulang barang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengubah satuan massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menimbang ulang barang, pengertian pokok mengubah satuan massa perlu ditegaskan lebih dulu. Mengubah satuan massa mengalikan atau membagi dengan seribu di antara ton, kilogram, dan gram menurut arah ubahannya. Ilustrasinya, 8 kg gula sama dengan 8.000 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menimbang ulang barang bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menimbang ulang barang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menimbang ulang barang, langkah yang dilatih ialah: 9 kg = 9000 g; dilanjutkan totalnya 9300 g; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengubah satuan massa diambil kasus yang memuat menimbang ulang barang, lalu menimbang ulang barang dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menimbang ulang barang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menimbang ulang barang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 kg 300 g menjadi gram seluruhnya. Pengerjaan: 9 kg = 9000 g; totalnya 9300 g. Latihan: ubah 10 kg 150 g ke gram. Kunci: 10150. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengubah satuan massa. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membaca neraca dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menimbang ulang barang. Materi "Membaca neraca dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca neraca dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengubah satuan massa dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membaca neraca dengan teliti". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -682,40 +439,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca neraca dengan teliti secara tepat dalam rangkaian mengubah satuan massa. Pada akhir subbab, pembaca sanggup membedakan membaca neraca dengan teliti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah satuan massa.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca neraca dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca neraca dengan teliti dalam mengubah satuan massa</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama mengubah satuan massa dibedah dari sisi membaca neraca dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 kg 250 g ke gram" sampai memperoleh kunci 8250</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca neraca dengan teliti, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (membaca neraca dengan teliti) diurai lebih dulu, sebab kekeliruan pada mengubah satuan massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membaca neraca dengan teliti, pengertian pokok mengubah satuan massa perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, 5 kg gula sama dengan 5.000 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca neraca dengan teliti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca neraca dengan teliti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur membaca neraca dengan teliti mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 kg = 7000 g; sesudah itu totalnya 7500 g; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengubah satuan massa yang memuat membaca neraca dengan teliti: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada membaca neraca dengan teliti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca neraca dengan teliti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca neraca dengan teliti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 kg 500 g menjadi gram seluruhnya. Pengerjaan: 7 kg = 7000 g; totalnya 7500 g. Latihan: ubah 8 kg 250 g ke gram. Kunci: 8250. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengubah satuan massa. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("penerapan Ke satuan lebih kecil pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca neraca dengan teliti; pokok "penerapan Ke satuan lebih kecil pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, membaca neraca dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Ke satuan lebih kecil pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menimbang ulang barang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Ke satuan lebih kecil pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -725,43 +466,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Ke satuan lebih kecil pada soal sehari-hari secara tepat dalam rangkaian mengubah satuan massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Ke satuan lebih kecil pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Ke satuan lebih kecil pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Ke satuan lebih kecil pada soal sehari-hari dalam mengubah satuan massa</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok mengubah satuan massa ditinjau khusus lewat penerapan Ke satuan lebih kecil pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 6 kg 350 g ke gram" sampai memperoleh kunci 6350</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Ke satuan lebih kecil pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (penerapan Ke satuan lebih kecil pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada mengubah satuan massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Ke satuan lebih kecil pada soal sehari-hari, pengertian pokok mengubah satuan massa perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, 6 kg gula sama dengan 6.000 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Ke satuan lebih kecil pada soal sehari-hari bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Ke satuan lebih kecil pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Ke satuan lebih kecil pada soal sehari-hari, langkah yang dilatih ialah: 5 kg = 5000 g; dilanjutkan totalnya 5700 g; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengubah satuan massa diambil kasus yang memuat penerapan Ke satuan lebih kecil pada soal sehari-hari, lalu penerapan Ke satuan lebih kecil pada soal sehari-hari dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Ke satuan lebih kecil pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Ke satuan lebih kecil pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 5 kg 700 g menjadi gram seluruhnya. Pengerjaan: 5 kg = 5000 g; totalnya 5700 g. Latihan: ubah 6 kg 350 g ke gram. Kunci: 6350. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengubah satuan massa. Ruang subbab sebelumnya ("Membaca neraca dengan teliti") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Ke satuan lebih kecil pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca neraca dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Ke satuan lebih kecil pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengubah satuan massa dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Membaca neraca dengan teliti" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Ke satuan lebih kecil pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Ke satuan lebih kecil pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Ke satuan lebih kecil pada soal sehari-hari ialah mengubah kilogram ke gram dengan mengali 100, kurang satu tangga nol. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -771,40 +495,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil secara tepat dalam rangkaian mengubah satuan massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil dengan tepat, sebagai bagian dari penguasaan mengubah satuan massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil dalam mengubah satuan massa</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti mengubah satuan massa yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 kg 100 g ke gram" sampai memperoleh kunci 9100</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengubah satuan massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mengubah satuan massa mengalikan atau membagi dengan seribu di antara ton, kilogram, dan gram menurut arah ubahannya. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil: Ilustrasinya, 5 kg gula sama dengan 5.000 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil, langkah yang dilatih ialah: 8 kg = 8000 g; dilanjutkan totalnya 8200 g; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 kg 200 g menjadi gram seluruhnya. Pengerjaan: 8 kg = 8000 g; totalnya 8200 g. Latihan: ubah 9 kg 100 g ke gram. Kunci: 9100. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengubah satuan massa. Ruang subbab sebelumnya ("penerapan Ke satuan lebih kecil pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil; sambungan materinya diteruskan pada bab berikutnya, "Menimbang bahan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Ke satuan lebih kecil pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengubah satuan massa untuk dipakai pada bab berikutnya, "Menimbang bahan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil sebagai bahan mentahnya.</p>
+  <p>Sesudah "penerapan Ke satuan lebih kecil pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menimbang bahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -813,7 +521,7 @@
 <details>
 <summary><h2>Bab 4: Menimbang bahan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membaca timbangan; Contoh; Kesalahan lazim; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menimbang bahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membaca timbangan; Contoh; Kesalahan lazim; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menimbang bahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca timbangan</h3></summary>
@@ -821,40 +529,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca timbangan secara tepat dalam rangkaian menimbang bahan. Pada akhir subbab, pembaca sanggup membedakan membaca timbangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menimbang bahan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca timbangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca timbangan dalam menimbang bahan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Letak membaca timbangan di antara subbab-subbab menimbang bahan beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "anak timbangan 2 kg dan 200 g." sampai memperoleh kunci 2.200 g</li>
+    <li>Kewaspadaan terhadap membaca neraca sebelum lengannya setimbang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca timbangan, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (membaca timbangan) diurai lebih dulu, sebab kekeliruan pada menimbang bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam menimbang bahan, kedudukan membaca timbangan bertumpu pada pengertian berikut. Menimbang adalah menentukan massa benda dengan neraca atau timbangan dalam satuan massa baku. Wujud nyatanya tampak ketika dalam membaca timbangan, besaran pada menimbang bahan dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa membaca neraca sebelum lengannya setimbang harus dicegah sejak langkah pertama membaca timbangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca timbangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca timbangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja membaca timbangan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah massa benda = 1 dijalankan, dan hasilnya diperiksa balik. Latihan "anak timbangan 2 kg dan 200 g." menjadi bukti penguasaan karena kuncinya 2.200 g.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menimbang bahan yang memuat membaca timbangan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada membaca timbangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca timbangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca timbangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Rudi di serambi masjid selagi mengukur keperluan lomba kelas menghadapi neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 200 g. Penyelesaiannya berjalan sebagai berikut: massa benda = 1.000 + 500 + 200 = 1700 g. Soal sejajar untuk latihan ialah anak timbangan 2 kg dan 200 g. Kunci: 2.200 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menimbang bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membaca timbangan pada menimbang bahan berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca timbangan meletakkan bekal bagi seluruh rangkaian menimbang bahan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Ke satuan lebih kecil yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca timbangan dalam rangkaian menimbang bahan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
 
   </details>
 
@@ -864,40 +559,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian menimbang bahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam menimbang bahan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian menimbang bahan sebagaimana dipakai khusus oleh contoh</li>
+    <li>Keterampilan menuntaskan "anak timbangan 2 kg dan 200 g." sampai memperoleh kunci 2.200 g</li>
+    <li>Kewaspadaan terhadap membaca neraca sebelum lengannya setimbang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menimbang bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi menimbang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada menimbang bahan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam menimbang bahan, apalagi bila sampai membaca neraca sebelum lengannya setimbang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pada contoh bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "anak timbangan 2 kg dan 200 g.", dan diakhiri pencocokan dengan kunci 2.200 g serta pengerjaan balik khas menimbang bahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menimbang bahan yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di serambi masjid, Lala yang tengah merapikan catatan pelajaran diminta menuntaskan neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 100 g. Cara menyelesaikannya: massa benda = 1.000 + 500 + 100 = 1600 g. Latihan lanjutannya berbunyi anak timbangan 2 kg dan 200 g. Kunci: 2.200 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menimbang bahan. Ruang subbab sebelumnya ("Membaca timbangan") dan subbab berikutnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada menimbang bahan berhenti sebelum pokok kesalahan lazim; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca timbangan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan lazim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari membaca timbangan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada menimbang bahan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
 
   </details>
 
@@ -907,43 +589,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan lazim secara tepat dalam rangkaian menimbang bahan. Pada akhir subbab, pembaca sanggup membedakan kesalahan lazim dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menimbang bahan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil kesalahan lazim tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan lazim dalam menimbang bahan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menimbang bahan ditinjau khusus lewat kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "anak timbangan 2 kg dan 200 g" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan lazim sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (kesalahan lazim) diurai lebih dulu, sebab kekeliruan pada menimbang bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami kesalahan lazim, pengertian pokok menimbang bahan perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi menimbang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi kesalahan lazim yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud kesalahan lazim secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan lazim diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan lazim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk kesalahan lazim, langkah yang dilatih ialah: massa benda = 1.000 + 500 + 350 = 1850 g; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan lazim dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada kesalahan lazim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan lazim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan lazim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 350 g. Pengerjaan: massa benda = 1.000 + 500 + 350 = 1850 g. Latihan: anak timbangan 2 kg dan 200 g. Kunci: 2.200 g. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari warung ibu yang melibatkan Joko: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 200 g. Pengerjaan: massa benda = 1.000 + 500 + 200 = 1700 g. Keadaan tambahan ini memperlihatkan bahwa kesalahan lazim bekerja juga di luar soal bersimbol. Di kelas seusai pelajaran, Dedi menjumpai persoalan berikut: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 100 g. Pengerjaan: massa benda = 1.000 + 500 + 100 = 1600 g. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menimbang bahan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kesalahan lazim; pokok "Menimbang ulang barang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, kesalahan lazim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan lazim sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menimbang ulang barang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan lazim rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menimbang bahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab kesalahan lazim adalah membaca neraca sebelum lengannya setimbang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 1 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -953,43 +618,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian menimbang bahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menimbang ulang barang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menimbang ulang barang sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam menimbang bahan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti menimbang bahan yang menjadi perhatian di sini ialah menimbang ulang barang</li>
+    <li>Keterampilan menyelesaikan soal "anak timbangan 2 kg dan 200 g" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menimbang ulang barang, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menimbang bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menimbang adalah menentukan massa benda dengan neraca atau timbangan dalam satuan massa baku. Tekanan subbab ini ada pada menimbang ulang barang: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menimbang ulang barang yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menimbang ulang barang yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menimbang ulang barang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menimbang ulang barang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menimbang ulang barang berjalan runtut: diawali massa benda = 1.000 + 500 + 400 = 1900 g; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menimbang bahan yang memuat menimbang ulang barang: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menimbang ulang barang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menimbang ulang barang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menimbang ulang barang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 400 g. Pengerjaan: massa benda = 1.000 + 500 + 400 = 1900 g. Latihan: anak timbangan 2 kg dan 200 g. Kunci: 2.200 g. Latihan memakai bilangan lain, antara lain 5 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari warung ibu yang melibatkan Sari: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 250 g. Pengerjaan: massa benda = 1.000 + 500 + 250 = 1750 g. Keadaan tambahan ini memperlihatkan bahwa menimbang ulang barang bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Maya di dapur rumah: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 300 g. Pengerjaan: massa benda = 1.000 + 500 + 300 = 1800 g. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menimbang ulang barang tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menimbang bahan. Ruang subbab sebelumnya ("Kesalahan lazim") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menimbang ulang barang; kelanjutannya pada "Menulis catatan timbang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan lazim" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis catatan timbang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menimbang ulang barang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menimbang ulang barang adalah membaca neraca sebelum lengannya setimbang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 1 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -999,40 +647,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian menimbang bahan. Pada akhir subbab, pembaca sanggup membedakan menulis catatan timbang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menimbang bahan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan timbang sebagai bekal menguasai menimbang bahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam menimbang bahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama menimbang bahan dibedah dari sisi menulis catatan timbang</li>
+    <li>Keterampilan menyelesaikan soal "anak timbangan 2 kg dan 200 g" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis catatan timbang dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menulis catatan timbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menimbang bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menimbang adalah menentukan massa benda dengan neraca atau timbangan dalam satuan massa baku. Tekanan subbab ini ada pada menulis catatan timbang: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri menulis catatan timbang pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan timbang bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis catatan timbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis catatan timbang dapat dibaca dari contoh: pertama massa benda = 1.000 + 500 + 100 = 1600 g; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menimbang bahan diambil kasus yang memuat menulis catatan timbang, lalu menulis catatan timbang dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis catatan timbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis catatan timbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 100 g. Pengerjaan: massa benda = 1.000 + 500 + 100 = 1600 g. Latihan: anak timbangan 2 kg dan 200 g. Kunci: 2.200 g. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Bima: neraca setimbang dengan anak timbangan 1 kg, 500 g, dan 150 g. Pengerjaan: massa benda = 1.000 + 500 + 150 = 1650 g. Keadaan tambahan ini memperlihatkan bahwa menulis catatan timbang bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menimbang bahan. Ruang subbab sebelumnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis catatan timbang; sambungan materinya diteruskan pada bab berikutnya, "Bruto, netto, dan tara".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menimbang bahan untuk dipakai pada bab berikutnya, "Bruto, netto, dan tara". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menimbang bahan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menimbang ulang barang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bruto, netto, dan tara". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1041,7 +673,7 @@
 <details>
 <summary><h2>Bab 5: Bruto, netto, dan tara</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membaca label; Menghitung isi bersih; Contoh; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bruto, netto, dan tara sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui membaca label; Menghitung isi bersih; Contoh; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bruto, netto, dan tara sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca label</h3></summary>
@@ -1049,40 +681,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca label secara tepat dalam rangkaian bruto, netto, dan tara. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca label tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca label sebagai bekal menguasai bruto, netto, dan tara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca label dalam bruto, netto, dan tara</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengapa membaca label ditempatkan pada rangkaian bruto, netto, dan tara dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "bruto 1400 g dan tara 50 g." sampai memperoleh kunci Netto 1350 g</li>
+    <li>Kewaspadaan terhadap menyebut Netto sebagai — kekeliruan yang pada membaca label wajib dihindari — berat kemasan, tertukar dengan tara</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca label, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — membaca label — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bruto, netto, dan tara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada membaca label ialah ini: Bruto adalah massa benda beserta kemasannya, yang di dalam subbab membaca label ditekankan secara khusus, tara adalah massa kemasan; netto adalah massa bersih benda. Keadaan yang memperlihatkannya ialah kantong tertulis bruto 1.050 g dan Netto 1.000 g berarti taranya 50 g. Karena itu pembahasan membaca label tidak dapat ditukar dengan subbab lain dalam bruto, netto, dan tara, apalagi bila sampai menyebut Netto sebagai berat kemasan, tertukar dengan tara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca label.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca label, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pada membaca label bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "bruto 1400 g dan tara 50 g.", dan diakhiri pencocokan dengan kunci Netto 1350 g serta pengerjaan balik khas bruto, netto, dan tara.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bruto, netto, dan tara yang memuat membaca label: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada membaca label baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca label diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca label, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di toko kelontong, Rina yang tengah merapikan catatan pelajaran diminta menuntaskan sekantong kopi bruto 1300 g dengan tara 50 g; berapa nettonya? Cara menyelesaikannya: Netto = bruto − tara = 1300 − 50 = 1250 g. Latihan lanjutannya berbunyi bruto 1400 g dan tara 50 g. Kunci: Netto 1350 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bruto, netto, dan tara dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung isi bersih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membaca label pada bruto, netto, dan tara berhenti sebelum pokok menghitung isi bersih; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca label meletakkan bekal bagi seluruh rangkaian bruto, netto, dan tara. Ke depan, hasilnya diteruskan ke "Menghitung isi bersih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung menulis catatan timbang yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca label dalam rangkaian bruto, netto, dan tara. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -1092,43 +709,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung isi bersih secara tepat dalam rangkaian bruto, netto, dan tara. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung isi bersih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung isi bersih sebagai bekal menguasai bruto, netto, dan tara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung isi bersih dalam bruto, netto, dan tara</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Netto adalah bruto dikurangi tara dalam satuan yang sama</li>
+    <li>Keterampilan menuntaskan "bruto 850 g, tara 50 g" sampai memperoleh kunci netto 800 g</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung isi bersih dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (menghitung isi bersih) diurai lebih dulu, sebab kekeliruan pada bruto, netto, dan tara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menghitung isi bersih atau netto berarti mengambil massa benda tanpa kemasannya. Netto diperoleh dari bruto dikurangi tara, dan ketiganya harus dalam satuan yang sama sebelum dikurangkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung isi bersih bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung isi bersih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca bruto dan tara pada kemasan, samakan satuannya, kurangkan tara dari bruto, dan tuliskan netto beserta satuannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bruto, netto, dan tara diambil kasus yang memuat menghitung isi bersih, lalu menghitung isi bersih dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung isi bersih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung isi bersih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sekantong gula bruto 1.200 g dengan tara 200 g; berapa nettonya? Pengerjaan: 1.200 dikurangi 200 sama dengan 1.000 g. Latihan: bruto 850 g, tara 50 g. Kunci: netto 800 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bruto, netto, dan tara. Ruang subbab sebelumnya ("Membaca label") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan menghitung isi bersih berhenti di sini; isi bersih berhenti di sini; label lengkap kemasan dibahas pada penerapan berikutnya. Pokok "Contoh" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca label" sebagai bekal masuk; tanpa bekal itu, menghitung isi bersih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bruto, netto, dan tara dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Membaca label"; pengertian bruto dan tara dari subbab awal bab ini dipakai menghitung isinya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung isi bersih, kekeliruan khas pembaca adalah tertukar antara menghitung isi bersih dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan khas pada menghitung isi bersih ialah mengurangkan tara gram dari bruto kilogram tanpa menyamakan satuan. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci netto 800 g melalui pengerjaan balik.</p>
+  
+  
 
   </details>
 
@@ -1138,40 +739,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian bruto, netto, dan tara. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam bruto, netto, dan tara</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengapa contoh ditempatkan pada rangkaian bruto, netto, dan tara dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "bruto 1000 g dan tara 70 g." sampai memperoleh kunci Netto 930 g</li>
+    <li>Kewaspadaan terhadap menyebut Netto sebagai — kekeliruan yang pada contoh wajib dihindari — berat kemasan, tertukar dengan tara</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bruto, netto, dan tara, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bruto adalah massa benda beserta kemasannya, yang di dalam subbab contoh ditekankan secara khusus, tara adalah massa kemasan; netto adalah massa bersih benda. Subbab contoh menerapkan pengertian bruto, netto, dan tara itu pada keadaan khasnya sendiri: kantong tertulis bruto 1.050 g dan Netto 1.000 g berarti taranya 50 g. Penerapan tersebut dijaga dari kekeliruan menyebut Netto sebagai berat kemasan, tertukar dengan tara, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja contoh dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah netto = bruto − tara = 900 − 70 = 830 g dijalankan, dan hasilnya diperiksa balik. Latihan "bruto 1000 g dan tara 70 g." menjadi bukti penguasaan karena kuncinya Netto 930 g.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bruto, netto, dan tara diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Eko sedang menyiapkan laporan kelompok di pasar pagi ketika menjumpai persoalan sekantong kopi bruto 900 g dengan tara 70 g; berapa nettonya? Ia menanganinya begini: Netto = bruto − tara = 900 − 70 = 830 g. Sesudah itu ia berlatih dengan bruto 1000 g dan tara 70 g. Kunci: Netto 930 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bruto, netto, dan tara. Ruang subbab sebelumnya ("Menghitung isi bersih") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada bruto, netto, dan tara berhenti sebelum pokok menimbang ulang barang; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung isi bersih" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bruto, netto, dan tara dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung menghitung isi bersih yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian bruto, netto, dan tara. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -1181,43 +767,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian bruto, netto, dan tara. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menimbang ulang barang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menimbang ulang barang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam bruto, netto, dan tara</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama bruto, netto, dan tara dibedah dari sisi menimbang ulang barang</li>
+    <li>Keterampilan menyelesaikan soal "bruto 1000 g dan tara 40 g" sampai memperoleh kunci Netto 960 g</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menimbang ulang barang, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (menimbang ulang barang) diurai lebih dulu, sebab kekeliruan pada bruto, netto, dan tara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi brutonetto agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menimbang ulang barang: Ilustrasinya, kantong tertulis bruto 1.050 g dan Netto 1.000 g berarti taranya 50 g. Satu gambaran yang hanya dibahas di sini: kantong tertulis bruto 1.050 g dan Netto 1.000 g berarti taranya 50 g. Dari gambaran itu pembaca melihat wujud nyata menimbang ulang barang dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menimbang ulang barang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menimbang ulang barang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menimbang ulang barang mengikuti alur pengerjaan contohnya sendiri: mula-mula Netto = bruto − tara = 900 − 40 = 860 g; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bruto, netto, dan tara yang memuat menimbang ulang barang: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menimbang ulang barang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menimbang ulang barang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menimbang ulang barang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sekantong kopi bruto 900 g dengan tara 40 g; berapa nettonya? Pengerjaan: Netto = bruto − tara = 900 − 40 = 860 g. Latihan: bruto 1000 g dan tara 40 g. Kunci: Netto 960 g. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di kelas seusai pelajaran, Andi menjumpai persoalan berikut: sekantong kopi bruto 1000 g dengan tara 40 g; berapa nettonya? Pengerjaan: Netto = bruto − tara = 1000 − 40 = 960 g. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bruto, netto, dan tara dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Berat lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menimbang ulang barang; pokok "Berat lain yang setara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berat lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Berat lain yang setara". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menimbang ulang barang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menimbang ulang barang adalah menyebut Netto sebagai berat kemasan, tertukar dengan tara. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 900 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1227,43 +796,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berat lain yang setara secara tepat dalam rangkaian bruto, netto, dan tara. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok berat lain yang setara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat berat lain yang setara secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berat lain yang setara dalam bruto, netto, dan tara</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama bruto, netto, dan tara dibedah dari sisi berat lain yang setara</li>
+    <li>Keterampilan menyelesaikan soal "bruto 1400 g dan tara 70 g" sampai memperoleh kunci Netto 1330 g</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah berat lain yang setara, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — berat lain yang setara — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bruto, netto, dan tara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi brutonetto agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada berat lain yang setara: Ilustrasinya, kantong tertulis bruto 1.050 g dan Netto 1.000 g berarti taranya 50 g. Catatan pembeda subbab ini: kantong tertulis bruto 1.050 g dan Netto 1.000 g berarti taranya 50 g; gambaran itu menegaskan sisi berat lain yang setara yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks berat lain yang setara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada berat lain yang setara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk berat lain yang setara, langkah yang dilatih ialah: Netto = bruto − tara = 1300 − 70 = 1230 g; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bruto, netto, dan tara yang memuat berat lain yang setara: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada berat lain yang setara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada berat lain yang setara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada berat lain yang setara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sekantong kopi bruto 1300 g dengan tara 70 g; berapa nettonya? Pengerjaan: Netto = bruto − tara = 1300 − 70 = 1230 g. Latihan: bruto 1400 g dan tara 70 g. Kunci: Netto 1330 g. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Sinta di taman dekat rumah menghadapi keadaan ini: sekantong kopi bruto 800 g dengan tara 40 g; berapa nettonya? Pengerjaan: Netto = bruto − tara = 800 − 40 = 760 g. Keadaan keseharian semacam itu sengaja dipilih agar berat lain yang setara terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bruto, netto, dan tara dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("penerapan Membaca label pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada berat lain yang setara; pokok "penerapan Membaca label pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, berat lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca label pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menimbang ulang barang" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca label pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada berat lain yang setara ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab berat lain yang setara adalah menyebut Netto sebagai berat kemasan, tertukar dengan tara. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 1300 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1273,43 +825,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca label pada soal sehari-hari secara tepat dalam rangkaian bruto, netto, dan tara. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Membaca label pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Membaca label pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca label pada soal sehari-hari dalam bruto, netto, dan tara</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Label kemasan nyata menjadi bahan membandingkan isi bersih antar produk</li>
+    <li>Keterampilan menuntaskan "Netto 400 g melawan Netto 0,5 kg" sampai memperoleh kunci 0,5 kg lebih banyak, sebab 500 g</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Membaca label pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — penerapan Membaca label pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bruto, netto, dan tara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca label pada soal sehari-hari berarti menemukan tulisan bruto, netto, dan tara pada kemasan nyata. Angka netto-lah yang dibandingkan antar kemasan karena ia isi yang benar-benar dibeli.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Membaca label pada soal sehari-hari bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Membaca label pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cari kata netto pada label, catat bilangannya, dan bandingkan dengan netto kemasan lain dalam satuan yang sama sebelum memutuskan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bruto, netto, dan tara diambil kasus yang memuat penerapan Membaca label pada soal sehari-hari, lalu penerapan Membaca label pada soal sehari-hari dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Membaca label pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Membaca label pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kopi A menulis Netto 200 g dan kopi B menulis Netto 250 g; mana lebih banyak isinya? Pengerjaan: 250 lebih besar dari 200, jadi kopi B lebih banyak. Latihan: Netto 400 g melawan Netto 0,5 kg. Kunci: 0,5 kg lebih banyak, sebab 500 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bruto, netto, dan tara. Ruang subbab sebelumnya ("Berat lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan penerapan Membaca label pada soal sehari-hari berhenti di sini; penerapan label berhenti pada perbandingan isi; harga per gram bukan bahasan subbab ini. Pokok "Menyamakan satuan" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berat lain yang setara" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca label pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bruto, netto, dan tara untuk dipakai pada bab berikutnya, "Menjumlah massa". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bruto, netto, dan tara dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Berat lain yang setara"; hitungan netto sebelumnya kini diuji pada label kemasan sungguhan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Membaca label pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Membaca label pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan khas pada penerapan Membaca label pada soal sehari-hari ialah membandingkan bruto dua kemasan padahal kemasannya berbeda berat. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci 0,5 kg lebih banyak, sebab 500 g melalui pengerjaan balik.</p>
+  
+  
 
   </details>
 
@@ -1318,7 +854,7 @@
 <details>
 <summary><h2>Bab 6: Menjumlah massa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyamakan satuan; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyamakan satuan; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyamakan satuan</h3></summary>
@@ -1326,40 +862,39 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyamakan satuan secara tepat dalam rangkaian menjumlah massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyamakan satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyamakan satuan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyamakan satuan dalam menjumlah massa</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian yang menjadi tumpuan menyamakan satuan dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "2 kg ditambah 300 g." dalam konteks menjumlah massa sampai memperoleh kunci 2.300 g</li>
+    <li>Kewaspadaan terhadap menjumlahkan kilogram dan — kekeliruan yang pada menyamakan satuan wajib dihindari — gram secara langsung tanpa konversi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyamakan satuan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menyamakan satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menjumlah massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apa yang dimaksud menyamakan satuan pada menjumlah massa? Jawabannya bertumpu pada pengertian ini: Massa gabungan dua benda adalah jumlah massa masing-masing sesudah satuannya disamakan. Contoh keadaannya ialah dalam menyamakan satuan, besaran pada menjumlah massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda menyamakan satuan dari subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyamakan satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyamakan satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja menyamakan satuan pada menjumlah massa dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 8 × 1 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah massa yang memuat menyamakan satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menyamakan satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyamakan satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyamakan satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Sinta beraktivitas menimbang bahan prakarya di toko kelontong dan memperoleh soal beras 8 kg ditambah gula 600 g; berapa massa seluruhnya dalam gram? Ia menulis langkahnya dengan teliti: 8 × 1.000 = 8.000 g, ditambah 600 menjadi 8.600 g. Latihan penutup untuknya: 2 kg ditambah 300 g. Kunci: 2.300 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menjumlah massa. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menyamakan satuan saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam menjumlah massa. Penanda batasnya pada menjumlah massa ialah besaran, satuan, dan alat yang menjadi ciri subbab menyamakan satuan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyamakan satuan meletakkan bekal bagi seluruh rangkaian menjumlah massa. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah penerapan Membaca label pada soal sehari-hari, urutan menjumlah massa berlanjut ke menyamakan satuan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1369,40 +904,38 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian menjumlah massa. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menjumlah massa.</p>
-
+  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan menjumlah massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam menjumlah massa</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengapa contoh ditempatkan pada rangkaian menjumlah massa dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "2 kg ditambah 300 g." dalam konteks menjumlah massa sampai memperoleh kunci 2.300 g</li>
+    <li>Kewaspadaan terhadap menjumlahkan kilogram dan — kekeliruan yang pada contoh wajib dihindari — gram secara langsung tanpa konversi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menjumlah massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada contoh ialah ini: Menjumlah massa dilakukan sesudah satuan disamakan, yang di dalam subbab contoh ditekankan secara khusus, massa total adalah gabungan massa seluruh benda. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada menjumlah massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam menjumlah massa, apalagi bila sampai menjumlahkan kilogram dan gram secara langsung tanpa konversi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal menjumlah massa, meniru alur contoh dari langkah 7 × 1, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah massa yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Nina sedang mengatur jadwal piket di perpustakaan kecil ketika menjumpai persoalan beras 7 kg ditambah gula 200 g; berapa massa seluruhnya dalam gram? Ia menanganinya begini: 7 × 1.000 = 7.000 g, ditambah 200 menjadi 7.200 g. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari menjumlah massa sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan 2 kg ditambah 300 g. Kunci: 2.300 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyamakan satuan") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada menjumlah massa berhenti sebelum pokok menimbang ulang barang; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menjumlah massa ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyamakan satuan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah menyamakan satuan, urutan menjumlah massa berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1412,40 +945,40 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian menjumlah massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menimbang ulang barang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menimbang ulang barang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam menjumlah massa</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hal pertama yang ditegaskan pada menimbang ulang barang: pengertian pokoknya dalam menjumlah massa</li>
+    <li>Keterampilan menuntaskan "2 kg ditambah 300 g." dalam konteks menjumlah massa sampai memperoleh kunci 2.300 g</li>
+    <li>Kewaspadaan terhadap menjumlahkan kilogram dan — kekeliruan yang pada menimbang ulang barang wajib dihindari — gram secara langsung tanpa konversi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menimbang ulang barang dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menjumlah massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, menimbang ulang barang dibedakan oleh tekanannya sendiri di dalam menjumlah massa. Menjumlah massa dilakukan sesudah satuan disamakan, yang di dalam subbab menimbang ulang barang ditekankan secara khusus, massa total adalah gabungan massa seluruh benda. Keadaan penandanya: dalam menimbang ulang barang, besaran pada menjumlah massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menimbang ulang barang bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menimbang ulang barang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah menimbang ulang barang dapat ditulis bernomor: (1) baca persoalan menjumlah massa dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu 6 × 1; (3) uji pada latihan "2 kg ditambah 300 g."; (4) cocokkan dengan kunci 2.300 g.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menjumlah massa diambil kasus yang memuat menimbang ulang barang, lalu menimbang ulang barang dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menimbang ulang barang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menimbang ulang barang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sari di halaman sekolah selagi menyusun data untuk mading menghadapi beras 6 kg ditambah gula 400 g; berapa massa seluruhnya dalam gram? Penyelesaiannya berjalan sebagai berikut: 6 × 1.000 = 6.000 g, ditambah 400 menjadi 6.400 g. Penimbangan ulang pada menimbang ulang barang membandingkan bacaan kedua dengan bacaan pertama; selisihnya dibahas sebelum massa akhir ditetapkan. Soal sejajar untuk latihan ialah 2 kg ditambah 300 g. Kunci: 2.300 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menjumlah massa. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menimbang ulang barang pada menjumlah massa berhenti sebelum pokok menulis catatan timbang; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menjumlah massa ialah besaran, satuan, dan alat yang menjadi ciri subbab menimbang ulang barang ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menjumlah massa dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menimbang ulang barang sebagai tekanan baru pada menjumlah massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1455,40 +988,40 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian menjumlah massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis catatan timbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan timbang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam menjumlah massa</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian yang menjadi tumpuan menulis catatan timbang dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "2 kg ditambah 300 g." dalam konteks menjumlah massa sampai memperoleh kunci 2.300 g</li>
+    <li>Kewaspadaan terhadap menjumlahkan kilogram dan — kekeliruan yang pada menulis catatan timbang wajib dihindari — gram secara langsung tanpa konversi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis catatan timbang, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan timbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menjumlah massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, menulis catatan timbang dibedakan oleh tekanannya sendiri di dalam menjumlah massa. Menjumlah massa dilakukan sesudah satuan disamakan, yang di dalam subbab menulis catatan timbang ditekankan secara khusus, massa total adalah gabungan massa seluruh benda. Keadaan penandanya: dalam menulis catatan timbang, besaran pada menjumlah massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis catatan timbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis catatan timbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Singkatnya, menulis catatan timbang dikerjakan dengan membaca soal menjumlah massa, meniru alur contoh dari langkah 5 × 1, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah massa yang memuat menulis catatan timbang: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menulis catatan timbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis catatan timbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis catatan timbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu mengatur jadwal piket di gudang kecil sekolah, Eko menerima tantangan beras 5 kg ditambah gula 800 g; berapa massa seluruhnya dalam gram? Ia menjawab tantangan itu langkah demi langkah: 5 × 1.000 = 5.000 g, ditambah 800 menjadi 5.800 g. Catatan menulis catatan timbang membedakan kolom soal, pengerjaan, dan kunci agar pekerjaan menjumlah massa tidak tercampur aduk. Tantangan penutupnya: 2 kg ditambah 300 g. Kunci: 2.300 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menjumlah massa. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Berat lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menulis catatan timbang dalam bingkai menjumlah massa; kelanjutan berupa berat lain yang setara dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menjumlah massa ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan timbang ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berat lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung menimbang ulang barang yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan timbang dalam rangkaian menjumlah massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1498,40 +1031,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berat lain yang setara secara tepat dalam rangkaian menjumlah massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil berat lain yang setara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu berat lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berat lain yang setara dalam menjumlah massa</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Letak berat lain yang setara di antara subbab-subbab menjumlah massa beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "2 kg ditambah 300 g." dalam konteks menjumlah massa sampai memperoleh kunci 2.300 g</li>
+    <li>Kewaspadaan terhadap menjumlahkan kilogram dan — kekeliruan yang pada berat lain yang setara wajib dihindari — gram secara langsung tanpa konversi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: berat lain yang setara dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — berat lain yang setara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menjumlah massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam menjumlah massa, kedudukan berat lain yang setara bertumpu pada pengertian berikut. Menjumlah massa dilakukan sesudah satuan disamakan, yang di dalam subbab berat lain yang setara ditekankan secara khusus, massa total adalah gabungan massa seluruh benda. Wujud nyatanya tampak ketika dalam berat lain yang setara, besaran pada menjumlah massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menjumlahkan kilogram dan gram secara langsung tanpa konversi harus dicegah sejak langkah pertama berat lain yang setara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada berat lain yang setara bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal berat lain yang setara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk berat lain yang setara dalam menjumlah massa, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 8 × 1 — kemudian menguji diri pada "2 kg ditambah 300 g." yang jawabannya 2.300 g.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menjumlah massa diambil kasus yang memuat berat lain yang setara, lalu berat lain yang setara dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data berat lain yang setara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga berat lain yang setara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Lala beraktivitas menyiapkan laporan kelompok di taman dekat rumah dan memperoleh soal beras 8 kg ditambah gula 900 g; berapa massa seluruhnya dalam gram? Ia menulis langkahnya dengan teliti: 8 × 1.000 = 8.000 g, ditambah 900 menjadi 8.900 g. Bentuk setara pada berat lain yang setara memperlihatkan jawaban menjumlah massa yang sama dalam satuan berbeda, dan pembaca memilih bentuk yang paling mudah dibaca. Latihan penutup untuknya: 2 kg ditambah 300 g. Kunci: 2.300 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menjumlah massa. Ruang subbab sebelumnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup berat lain yang setara pada menjumlah massa berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menjumlah massa ialah besaran, satuan, dan alat yang menjadi ciri subbab berat lain yang setara ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, berat lain yang setara kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menjumlah massa untuk dipakai pada bab berikutnya, "Selisih massa". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menjumlah massa dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah menulis catatan timbang, urutan menjumlah massa berlanjut ke berat lain yang setara; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1540,7 +1069,7 @@
 <details>
 <summary><h2>Bab 7: Selisih massa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Menimbang ulang barang; Menulis catatan timbang; Berat lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selisih massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Menimbang ulang barang; Menulis catatan timbang; Berat lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selisih massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Contoh</h3></summary>
@@ -1548,43 +1077,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian selisih massa. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam selisih massa.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai selisih massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam selisih massa</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam selisih massa</li>
+    <li>Keterampilan menuntaskan "5 kg dikurangi 200 g." sampai memperoleh kunci 4.800 g</li>
+    <li>Kewaspadaan terhadap mengurangkan massa yang — kekeliruan yang pada contoh wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada selisih massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam selisih massa, kedudukan contoh bertumpu pada pengertian berikut. Selisih massa adalah massa yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Wujud nyatanya tampak ketika dalam contoh, besaran pada selisih massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa mengurangkan massa yang satuannya berbeda tanpa menyamakannya harus dicegah sejak langkah pertama contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "5 kg dikurangi 200 g." yang jawabannya 4.800 g. Pemeriksaan balik menutup rangkaian contoh ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Andi di balai warga selagi membantu pekerjaan rumah menghadapi karung 10 kg diambil 900 g; berapa sisanya dalam gram? Penyelesaiannya berjalan sebagai berikut: 10000 dikurangi 900 sama dengan 9.100 g. Soal sejajar untuk latihan ialah 5 kg dikurangi 200 g. Kunci: 4.800 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selisih massa. Ruang subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah contoh dalam bingkai selisih massa; kelanjutan berupa menimbang ulang barang dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh meletakkan bekal bagi seluruh rangkaian selisih massa. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari berat lain yang setara dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada selisih massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam selisih massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat contoh karena mengurangkan massa yang satuannya berbeda tanpa menyamakannya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 4.800 g terbukti kembali.</p>
+  
+  
 
   </details>
 
@@ -1594,40 +1107,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian selisih massa. Pada akhir subbab, pembaca sanggup membedakan menimbang ulang barang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam selisih massa.</p>
-
+  <p>Pembaca diharapkan bisa menimbang ulang barang dengan tepat, sebagai bagian dari penguasaan selisih massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam selisih massa</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa menimbang ulang barang ditempatkan pada rangkaian selisih massa dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "5 kg dikurangi 200 g." sampai memperoleh kunci 4.800 g</li>
+    <li>Kewaspadaan terhadap mengurangkan massa yang — kekeliruan yang pada menimbang ulang barang wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menimbang ulang barang dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menimbang ulang barang) diurai lebih dulu, sebab kekeliruan pada selisih massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selisih massa adalah massa yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Subbab menimbang ulang barang menerapkan pengertian selisih massa itu pada keadaan khasnya sendiri: dalam menimbang ulang barang, besaran pada selisih massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan mengurangkan massa yang satuannya berbeda tanpa menyamakannya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menimbang ulang barang bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menimbang ulang barang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pada menimbang ulang barang bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "5 kg dikurangi 200 g.", dan diakhiri pencocokan dengan kunci 4.800 g serta pengerjaan balik khas selisih massa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi selisih massa diambil kasus yang memuat menimbang ulang barang, lalu menimbang ulang barang dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menimbang ulang barang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menimbang ulang barang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Tuti sedang merapikan catatan pelajaran di pasar pagi ketika menjumpai persoalan karung 9 kg diambil 600 g; berapa sisanya dalam gram? Ia menanganinya begini: 9000 dikurangi 600 sama dengan 8.400 g. Sesudah itu ia berlatih dengan 5 kg dikurangi 200 g. Kunci: 4.800 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selisih massa. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menimbang ulang barang pada selisih massa berhenti sebelum pokok menulis catatan timbang; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan selisih massa dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menimbang ulang barang dalam rangkaian selisih massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
 
   </details>
 
@@ -1637,43 +1136,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian selisih massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis catatan timbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis catatan timbang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam selisih massa</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok selisih massa ditinjau khusus lewat menulis catatan timbang</li>
+    <li>Keterampilan menyelesaikan soal "5 kg dikurangi 200 g" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan timbang sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis catatan timbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam selisih massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selisih massa menunjukkan berapa gram atau kilogram benda pertama melebihi benda kedua. Dalam subbab ini pengertian tersebut difokuskan pada menulis catatan timbang: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas menulis catatan timbang tampak ketika pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan timbang diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan timbang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis catatan timbang, langkah yang dilatih ialah: 4000 dikurangi 500 sama dengan 3.500 g; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan timbang dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis catatan timbang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan timbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan timbang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: karung 4 kg diambil 500 g; berapa sisanya dalam gram? Pengerjaan: 4000 dikurangi 500 sama dengan 3.500 g. Latihan: 5 kg dikurangi 200 g. Kunci: 4.800 g. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Rudi di warung ibu: karung 9 kg diambil 300 g; berapa sisanya dalam gram? Pengerjaan: 9000 dikurangi 300 sama dengan 8.700 g. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis catatan timbang tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selisih massa. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Berat lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis catatan timbang; pokok "Berat lain yang setara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berat lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan timbang sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menimbang ulang barang" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Berat lain yang setara". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis catatan timbang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam selisih massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menulis catatan timbang karena mengurangkan massa yang satuannya berbeda tanpa menyamakannya. Pada pengerjaan 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1683,40 +1165,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berat lain yang setara secara tepat dalam rangkaian selisih massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok berat lain yang setara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat berat lain yang setara secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berat lain yang setara dalam selisih massa</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama selisih massa dibedah dari sisi berat lain yang setara</li>
+    <li>Keterampilan menyelesaikan soal "5 kg dikurangi 200 g" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: berat lain yang setara dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — berat lain yang setara — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam selisih massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selisih massa menunjukkan berapa gram atau kilogram benda pertama melebihi benda kedua. Dalam subbab ini pengertian tersebut difokuskan pada berat lain yang setara: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada berat lain yang setara bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal berat lain yang setara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan berat lain yang setara berjalan runtut: diawali 8000 dikurangi 700 sama dengan 7.300 g; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi selisih massa diambil kasus yang memuat berat lain yang setara, lalu berat lain yang setara dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data berat lain yang setara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga berat lain yang setara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: karung 8 kg diambil 700 g; berapa sisanya dalam gram? Pengerjaan: 8000 dikurangi 700 sama dengan 7.300 g. Latihan: 5 kg dikurangi 200 g. Kunci: 4.800 g. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Sinta di perpustakaan kecil menghadapi keadaan ini: karung 7 kg diambil 400 g; berapa sisanya dalam gram? Pengerjaan: 7000 dikurangi 400 sama dengan 6.600 g. Keadaan keseharian semacam itu sengaja dipilih agar berat lain yang setara terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini selisih massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis catatan timbang") dan subbab berikutnya ("Membaca neraca dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas berat lain yang setara; kelanjutannya pada "Membaca neraca dengan teliti" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, berat lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca neraca dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan selisih massa dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menulis catatan timbang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca neraca dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1726,40 +1192,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca neraca dengan teliti secara tepat dalam rangkaian selisih massa. Pada akhir subbab, pembaca sanggup membedakan membaca neraca dengan teliti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam selisih massa.</p>
-
+  <p>Pembaca diharapkan bisa membaca neraca dengan teliti dengan tepat, sebagai bagian dari penguasaan selisih massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca neraca dengan teliti dalam selisih massa</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukan membaca neraca dengan teliti terhadap subbab sebelum dan sesudahnya dalam selisih massa</li>
+    <li>Keterampilan menuntaskan "5 kg dikurangi 200 g." sampai memperoleh kunci 4.800 g</li>
+    <li>Kewaspadaan terhadap mengurangkan massa yang — kekeliruan yang pada membaca neraca dengan teliti wajib dihindari — satuannya berbeda tanpa menyamakannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca neraca dengan teliti dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — membaca neraca dengan teliti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam selisih massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada membaca neraca dengan teliti ialah ini: Selisih massa adalah massa yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Keadaan yang memperlihatkannya ialah dalam membaca neraca dengan teliti, besaran pada selisih massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan membaca neraca dengan teliti tidak dapat ditukar dengan subbab lain dalam selisih massa, apalagi bila sampai mengurangkan massa yang satuannya berbeda tanpa menyamakannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca neraca dengan teliti bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca neraca dengan teliti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja membaca neraca dengan teliti dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 5000 dikurangi 200 sama dengan 4 dijalankan, dan hasilnya diperiksa balik. Latihan "5 kg dikurangi 200 g." menjadi bukti penguasaan karena kuncinya 4.800 g.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi selisih massa diambil kasus yang memuat membaca neraca dengan teliti, lalu membaca neraca dengan teliti dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca neraca dengan teliti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca neraca dengan teliti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di teras rumah tetangga, Bima yang tengah memeriksa ukuran peralatan diminta menuntaskan karung 5 kg diambil 200 g; berapa sisanya dalam gram? Cara menyelesaikannya: 5000 dikurangi 200 sama dengan 4.800 g. Latihan lanjutannya berbunyi 5 kg dikurangi 200 g. Kunci: 4.800 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini selisih massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Berat lain yang setara") dan subbab berikutnya ("penerapan Contoh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membaca neraca dengan teliti pada selisih massa berhenti sebelum pokok penerapan Contoh pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berat lain yang setara" sebagai bekal masuk; tanpa bekal itu, membaca neraca dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Contoh pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan selisih massa dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari berat lain yang setara dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca neraca dengan teliti sebagai tekanan baru pada selisih massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -1769,43 +1220,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Contoh pada soal sehari-hari secara tepat dalam rangkaian selisih massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Contoh pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Contoh pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan selisih massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Contoh pada soal sehari-hari dalam selisih massa</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama selisih massa dibedah dari sisi penerapan Contoh pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "5 kg dikurangi 200 g" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Contoh pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (penerapan Contoh pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada selisih massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selisih massa adalah massa yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Contoh pada soal sehari-hari: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Contoh pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Contoh pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penerapan Contoh pada soal sehari-hari, langkah yang dilatih ialah: 5000 dikurangi 200 sama dengan 4.800 g; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Contoh pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Contoh pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Contoh pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Contoh pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: karung 5 kg diambil 200 g; berapa sisanya dalam gram? Pengerjaan: 5000 dikurangi 200 sama dengan 4.800 g. Latihan: 5 kg dikurangi 200 g. Kunci: 4.800 g. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini selisih massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca neraca dengan teliti") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Contoh pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca neraca dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Contoh pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Contoh pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Membaca neraca dengan teliti", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Contoh pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam selisih massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Contoh pada soal sehari-hari adalah mengurangkan massa yang satuannya berbeda tanpa menyamakannya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1815,40 +1249,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Contoh secara tepat dalam rangkaian selisih massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Contoh sebagai bekal menguasai selisih massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Contoh dalam selisih massa</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama selisih massa dibedah dari sisi pemeriksaan hasil pekerjaan tentang Contoh</li>
+    <li>Keterampilan menyelesaikan soal "5 kg dikurangi 200 g" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Contoh dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Contoh) diurai lebih dulu, sebab kekeliruan pada selisih massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Contoh, pengertian pokok selisih massa perlu ditegaskan lebih dulu. Selisih massa adalah massa yang lebih besar dikurangi yang lebih kecil sesudah satuannya sama. Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Contoh secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Contoh bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Contoh dapat dibaca dari contoh: pertama 4000 dikurangi 400 sama dengan 3.600 g; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi selisih massa diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Contoh, lalu pemeriksaan hasil pekerjaan tentang Contoh dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: karung 4 kg diambil 400 g; berapa sisanya dalam gram? Pengerjaan: 4000 dikurangi 400 sama dengan 3.600 g. Latihan: 5 kg dikurangi 200 g. Kunci: 4.800 g. Latihan memakai bilangan lain, antara lain 3 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Maya di warung ibu menghadapi keadaan ini: karung 7 kg diambil 800 g; berapa sisanya dalam gram? Pengerjaan: 7000 dikurangi 800 sama dengan 6.200 g. Keadaan keseharian semacam itu sengaja dipilih agar pemeriksaan hasil pekerjaan tentang Contoh terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini selisih massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Contoh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Contoh; sambungan materinya diteruskan pada bab berikutnya, "Massa pada resep".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Contoh pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Contoh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal selisih massa untuk dipakai pada bab berikutnya, "Massa pada resep". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan selisih massa dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "penerapan Contoh pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Massa pada resep". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1857,7 +1275,7 @@
 <details>
 <summary><h2>Bab 8: Massa pada resep</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menakar bahan; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa pada resep sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menakar bahan; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa pada resep sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menakar bahan</h3></summary>
@@ -1865,40 +1283,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar bahan secara tepat dalam rangkaian massa pada resep. Pada akhir subbab, pembaca sanggup membedakan menakar bahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa pada resep.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menakar bahan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menakar bahan dalam massa pada resep</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama massa pada resep dibedah dari sisi menakar bahan</li>
+    <li>Keterampilan menyelesaikan soal "tepung untuk 4 porsi dari resep 600 g per 8 porsi" sampai memperoleh kunci 300 g</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menakar bahan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menakar bahan) diurai lebih dulu, sebab kekeliruan pada massa pada resep umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konversi massa pada resep mengubah satuan takaran bahan tanpa mengubah perbandingan resep. Dalam subbab ini pengertian tersebut difokuskan pada menakar bahan: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menakar bahan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menakar bahan diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menakar bahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menakar bahan dapat dibaca dari contoh: pertama porsi berlipat dua, tepung menjadi 600 g; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menakar bahan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menakar bahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menakar bahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menakar bahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: resep memakai 300 g tepung untuk 4 porsi; berapa untuk 8 porsi? Pengerjaan: porsi berlipat dua, tepung menjadi 600 g. Latihan: tepung untuk 4 porsi dari resep 600 g per 8 porsi. Kunci: 300 g. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari halaman sekolah yang melibatkan Lala: resep memakai 400 g tepung untuk 6 porsi; berapa untuk 12 porsi? Pengerjaan: porsi berlipat dua, tepung menjadi 800 g. Keadaan tambahan ini memperlihatkan bahwa menakar bahan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pada resep. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menakar bahan; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menakar bahan meletakkan bekal bagi seluruh rangkaian massa pada resep. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menakar bahan sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1908,40 +1310,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian massa pada resep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan massa pada resep.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam massa pada resep</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti massa pada resep yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "tepung untuk 4 porsi dari resep 600 g per 8 porsi" sampai memperoleh kunci 300 g</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pada resep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok massa pada resep perlu ditegaskan lebih dulu. Konversi massa pada resep mengubah satuan takaran bahan tanpa mengubah perbandingan resep. Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas contoh tampak ketika pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali porsi berlipat dua, tepung menjadi 600 g; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pada resep yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: resep memakai 300 g tepung untuk 4 porsi; berapa untuk 8 porsi? Pengerjaan: porsi berlipat dua, tepung menjadi 600 g. Latihan: tepung untuk 4 porsi dari resep 600 g per 8 porsi. Kunci: 300 g. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Sari: resep memakai 450 g tepung untuk 7 porsi; berapa untuk 14 porsi? Pengerjaan: porsi berlipat dua, tepung menjadi 900 g. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini massa pada resep dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menakar bahan") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Menimbang ulang barang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar bahan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menakar bahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menimbang ulang barang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1951,43 +1337,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian massa pada resep. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menimbang ulang barang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menimbang ulang barang dengan tepat, sebagai bagian dari penguasaan massa pada resep.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam massa pada resep</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian massa pada resep sebagaimana dipakai khusus oleh menimbang ulang barang</li>
+    <li>Keterampilan menuntaskan "tepung untuk 6 porsi dari resep 800 g per 12 porsi." sampai memperoleh kunci 400 g</li>
+    <li>Kewaspadaan terhadap menggandakan satu bahan — kekeliruan yang pada menimbang ulang barang wajib dihindari — resep saja saat porsi digandakan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menimbang ulang barang dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pada resep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada menimbang ulang barang ialah ini: Konversi massa pada resep mengubah satuan takaran bahan tanpa mengubah perbandingan resep. Keadaan yang memperlihatkannya ialah dalam menimbang ulang barang, besaran pada massa pada resep dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menimbang ulang barang tidak dapat ditukar dengan subbab lain dalam massa pada resep, apalagi bila sampai menggandakan satu bahan resep saja saat porsi digandakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menimbang ulang barang bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menimbang ulang barang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menimbang ulang barang, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "tepung untuk 6 porsi dari resep 800 g per 12 porsi." yang jawabannya 400 g. Pemeriksaan balik menutup rangkaian menimbang ulang barang ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa pada resep diambil kasus yang memuat menimbang ulang barang, lalu menimbang ulang barang dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menimbang ulang barang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menimbang ulang barang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di bengkel sepeda, Putri yang tengah mengatur jadwal piket diminta menuntaskan resep memakai 400 g tepung untuk 6 porsi; berapa untuk 12 porsi? Cara menyelesaikannya: porsi berlipat dua, tepung menjadi 800 g. Latihan lanjutannya berbunyi tepung untuk 6 porsi dari resep 800 g per 12 porsi. Kunci: 400 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pada resep. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menimbang ulang barang saja. Begitu pembahasan menyentuh menulis catatan timbang, wilayahnya sudah berpindah ke subbab berikutnya dalam massa pada resep.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa pada resep dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menimbang ulang barang sebagai tekanan baru pada massa pada resep. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menimbang ulang barang, kekeliruan khas pembaca adalah tertukar antara menimbang ulang barang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menimbang ulang barang karena menggandakan satu bahan resep saja saat porsi digandakan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 400 g terbukti kembali.</p>
+  
+  
 
   </details>
 
@@ -1997,40 +1367,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian massa pada resep. Pada akhir subbab, pembaca sanggup membedakan menulis catatan timbang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa pada resep.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis catatan timbang sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam massa pada resep</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama massa pada resep dibedah dari sisi menulis catatan timbang</li>
+    <li>Keterampilan menyelesaikan soal "tepung untuk 5 porsi dari resep 700 g per 10 porsi" sampai memperoleh kunci 350 g</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan timbang sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan timbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pada resep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konversi massa pada resep mengubah satuan takaran bahan tanpa mengubah perbandingan resep. Dalam subbab ini pengertian tersebut difokuskan pada menulis catatan timbang: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menulis catatan timbang yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan timbang diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan timbang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis catatan timbang, langkah yang dilatih ialah: porsi berlipat dua, tepung menjadi 700 g; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan timbang dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menulis catatan timbang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan timbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan timbang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: resep memakai 350 g tepung untuk 5 porsi; berapa untuk 10 porsi? Pengerjaan: porsi berlipat dua, tepung menjadi 700 g. Latihan: tepung untuk 5 porsi dari resep 700 g per 10 porsi. Kunci: 350 g. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pada resep. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Berat lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis catatan timbang; pokok "Berat lain yang setara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berat lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan timbang sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Menimbang ulang barang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Berat lain yang setara". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2040,40 +1394,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berat lain yang setara secara tepat dalam rangkaian massa pada resep. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil berat lain yang setara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil berat lain yang setara tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berat lain yang setara dalam massa pada resep</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Letak berat lain yang setara di antara subbab-subbab massa pada resep beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "tepung untuk 4 porsi dari resep 600 g per 8 porsi." sampai memperoleh kunci 300 g</li>
+    <li>Kewaspadaan terhadap menggandakan satu bahan — kekeliruan yang pada berat lain yang setara wajib dihindari — resep saja saat porsi digandakan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: berat lain yang setara dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — berat lain yang setara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pada resep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada berat lain yang setara ialah ini: Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam berat lain yang setara, besaran pada massa pada resep dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan berat lain yang setara tidak dapat ditukar dengan subbab lain dalam massa pada resep, apalagi bila sampai menggandakan satu bahan resep saja saat porsi digandakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada berat lain yang setara bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal berat lain yang setara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pada berat lain yang setara bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "tepung untuk 4 porsi dari resep 600 g per 8 porsi.", dan diakhiri pencocokan dengan kunci 300 g serta pengerjaan balik khas massa pada resep.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa pada resep diambil kasus yang memuat berat lain yang setara, lalu berat lain yang setara dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data berat lain yang setara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga berat lain yang setara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Putri beraktivitas menyusun data untuk mading di halaman sekolah dan memperoleh soal resep memakai 300 g tepung untuk 4 porsi; berapa untuk 8 porsi? Ia menulis langkahnya dengan teliti: porsi berlipat dua, tepung menjadi 600 g. Latihan penutup untuknya: tepung untuk 4 porsi dari resep 600 g per 8 porsi. Kunci: 300 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pada resep. Ruang subbab sebelumnya ("Menulis catatan timbang") dan subbab berikutnya ("penerapan Menakar bahan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan berat lain yang setara saja. Begitu pembahasan menyentuh penerapan Menakar bahan pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam massa pada resep.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, berat lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menakar bahan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa pada resep dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari menulis catatan timbang dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju berat lain yang setara sebagai tekanan baru pada massa pada resep. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -2083,43 +1422,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menakar bahan pada soal sehari-hari secara tepat dalam rangkaian massa pada resep. Pada akhir subbab, pembaca sanggup membedakan penerapan Menakar bahan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa pada resep.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Menakar bahan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan massa pada resep.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menakar bahan pada soal sehari-hari dalam massa pada resep</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama massa pada resep dibedah dari sisi penerapan Menakar bahan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "tepung untuk 2 porsi dari resep 400 g per 4 porsi" sampai memperoleh kunci 200 g</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menakar bahan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Menakar bahan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pada resep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada penerapan Menakar bahan pada soal sehari-hari: Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi penerapan Menakar bahan pada soal sehari-hari yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata penerapan Menakar bahan pada soal sehari-hari dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menakar bahan pada soal sehari-hari diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menakar bahan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Menakar bahan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula porsi berlipat dua, tepung menjadi 400 g; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menakar bahan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada penerapan Menakar bahan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menakar bahan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menakar bahan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: resep memakai 200 g tepung untuk 2 porsi; berapa untuk 4 porsi? Pengerjaan: porsi berlipat dua, tepung menjadi 400 g. Latihan: tepung untuk 2 porsi dari resep 400 g per 4 porsi. Kunci: 200 g. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Putri di halaman sekolah menghadapi keadaan ini: resep memakai 350 g tepung untuk 5 porsi; berapa untuk 10 porsi? Pengerjaan: porsi berlipat dua, tepung menjadi 700 g. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Menakar bahan pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pada resep. Ruang subbab sebelumnya ("Berat lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menakar bahan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Massa pada pengiriman".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berat lain yang setara" sebagai bekal masuk; tanpa bekal itu, penerapan Menakar bahan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal massa pada resep untuk dipakai pada bab berikutnya, "Massa pada pengiriman". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menakar bahan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Berat lain yang setara", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Massa pada pengiriman". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menakar bahan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam massa pada resep. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Menakar bahan pada soal sehari-hari adalah menggandakan satu bahan resep saja saat porsi digandakan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 200 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2128,7 +1450,7 @@
 <details>
 <summary><h2>Bab 9: Massa pada pengiriman</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui berat paket; Ongkos kirim; Contoh; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa pada pengiriman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui berat paket; Ongkos kirim; Contoh; Menimbang ulang barang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa pada pengiriman sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Berat paket</h3></summary>
@@ -2136,40 +1458,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berat paket secara tepat dalam rangkaian massa pada pengiriman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil berat paket dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa berat paket dengan tepat, sebagai bagian dari penguasaan massa pada pengiriman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berat paket dalam massa pada pengiriman</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ongkos kirim ditentukan massa paket dan aturan pembulatan jasa kirim</li>
+    <li>Keterampilan menuntaskan "paket 1 kg 750 g dibulatkan ke atas" sampai memperoleh kunci 2 kg</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah berat paket, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — berat paket — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pada pengiriman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Berat paket pada pengiriman adalah massa paket yang ditimbang jasa kirim untuk menentukan ongkos. Banyak jasa membulatkan massa ke kilogram berikutnya, sehingga paket 2,3 kg dihitung sebagai 3 kg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks berat paket.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada berat paket, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Timbang paket beserta kemasannya, nyatakan dalam kilogram, bulatkan ke atas bila tarif meminta kilogram bulat, lalu kalikan dengan tarif per kilogram.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pada pengiriman yang memuat berat paket: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada berat paket baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada berat paket diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada berat paket, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: paket bermassa 2 kg 300 g akan dikirim dengan pembulatan ke atas; berapa massa hitungnya? Pengerjaan: 2 kg 300 g adalah 2,3 kg, dibulatkan ke atas menjadi 3 kg. Latihan: paket 1 kg 750 g dibulatkan ke atas. Kunci: 2 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pada pengiriman. Ruang subbab berikutnya ("Ongkos kirim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berat paket berhenti di sini; massa paket berhenti dibahas begitu ongkos dihitung pada bab berikutnya. Pokok "Ongkos kirim" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, berat paket meletakkan bekal bagi seluruh rangkaian massa pada pengiriman. Ke depan, hasilnya diteruskan ke "Ongkos kirim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "penerapan Menakar bahan pada soal sehari-hari"; timbangan yang dipakai menimbang bahan pada bab sebelumnya kini menimbang paket kiriman. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2179,40 +1489,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ongkos kirim secara tepat dalam rangkaian massa pada pengiriman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ongkos kirim tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil ongkos kirim tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ongkos kirim dalam massa pada pengiriman</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kedudukan ongkos kirim terhadap subbab sebelum dan sesudahnya dalam massa pada pengiriman</li>
+    <li>Keterampilan menuntaskan "tepung untuk 7 porsi dari resep 900 g per 14 porsi." sampai memperoleh kunci 450 g</li>
+    <li>Kewaspadaan terhadap menimbang isi saja — kekeliruan yang pada ongkos kirim wajib dihindari — untuk ongkos kirim, melupakan kemasan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ongkos kirim sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (ongkos kirim) diurai lebih dulu, sebab kekeliruan pada massa pada pengiriman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam massa pada pengiriman, kedudukan ongkos kirim bertumpu pada pengertian berikut. Massa pada pengiriman menentukan tarif kirim karena jasa pengiriman menimbang paket dalam kilogram. Wujud nyatanya tampak ketika dalam ongkos kirim, besaran pada massa pada pengiriman dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menimbang isi saja untuk ongkos kirim, melupakan kemasan harus dicegah sejak langkah pertama ongkos kirim.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ongkos kirim diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ongkos kirim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk ongkos kirim, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "tepung untuk 7 porsi dari resep 900 g per 14 porsi." yang jawabannya 450 g. Pemeriksaan balik menutup rangkaian ongkos kirim ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ongkos kirim dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada ongkos kirim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ongkos kirim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ongkos kirim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Nina di teras rumah tetangga selagi menimbang bahan prakarya menghadapi resep memakai 450 g tepung untuk 7 porsi; berapa untuk 14 porsi? Penyelesaiannya berjalan sebagai berikut: porsi berlipat dua, tepung menjadi 900 g. Soal sejajar untuk latihan ialah tepung untuk 7 porsi dari resep 900 g per 14 porsi. Kunci: 450 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pada pengiriman. Ruang subbab sebelumnya ("Berat paket") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan ongkos kirim saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam massa pada pengiriman.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berat paket" sebagai bekal masuk; tanpa bekal itu, ongkos kirim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ongkos kirim sebagai bahan mentahnya.</p>
+  <p>Bekal dari berat paket dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju ongkos kirim sebagai tekanan baru pada massa pada pengiriman. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2222,40 +1520,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian massa pada pengiriman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam massa pada pengiriman</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Formulir kirim menuntut satuan tertentu dan massa paket harus mengikuti satuan itu</li>
+    <li>Keterampilan menuntaskan "paket 2,5 kg dalam gram" sampai memperoleh kunci 2</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pada pengiriman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Contoh massa pengiriman memperlihatkan paket ditimbang lalu massanya ditulis dalam satuan yang diminta formulir kirim. Formulir yang meminta gram mewajibkan ubahan dari kilogram sebelum angka dituliskan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Timbang paket, baca satuannya pada formulir, ubah massa ke satuan formulir itu, dan periksa kewajaran bilangan hasilnya terhadap ukuran paket.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa pada pengiriman diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: paket 3 kg ditulis pada formulir yang meminta gram; berapa yang ditulis? Pengerjaan: 3 dikali 1.000 sama dengan 3.000 g. Latihan: paket 2,5 kg dalam gram. Kunci: 2.500 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pada pengiriman. Ruang subbab sebelumnya ("Ongkos kirim") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan contoh berhenti di sini; contoh pengiriman ini tidak membahas tarif, hanya satuan massa pada formulir. Pokok "Menimbang ulang barang" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ongkos kirim" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa pada pengiriman dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Ongkos kirim"; penimbangan bahan dan bruto-netto sebelumnya menjadi bekal membaca massa paket. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
 
   </details>
 
@@ -2265,43 +1550,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian massa pada pengiriman. Pada akhir subbab, pembaca sanggup membedakan menimbang ulang barang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa pada pengiriman.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menimbang ulang barang sebagai bekal menguasai massa pada pengiriman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam massa pada pengiriman</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian yang menjadi tumpuan menimbang ulang barang dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "tepung untuk 5 porsi dari resep 700 g per 10 porsi." sampai memperoleh kunci 350 g</li>
+    <li>Kewaspadaan terhadap menimbang isi saja — kekeliruan yang pada menimbang ulang barang wajib dihindari — untuk ongkos kirim, melupakan kemasan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menimbang ulang barang, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menimbang ulang barang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pada pengiriman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam massa pada pengiriman, kedudukan menimbang ulang barang bertumpu pada pengertian berikut. Massa pada pengiriman menentukan tarif kirim karena jasa pengiriman menimbang paket dalam kilogram. Wujud nyatanya tampak ketika dalam menimbang ulang barang, besaran pada massa pada pengiriman dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menimbang isi saja untuk ongkos kirim, melupakan kemasan harus dicegah sejak langkah pertama menimbang ulang barang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menimbang ulang barang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menimbang ulang barang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja menimbang ulang barang dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah porsi berlipat dua, tepung menjadi 700 g dijalankan, dan hasilnya diperiksa balik. Latihan "tepung untuk 5 porsi dari resep 700 g per 10 porsi." menjadi bukti penguasaan karena kuncinya 350 g.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pada pengiriman yang memuat menimbang ulang barang: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada menimbang ulang barang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menimbang ulang barang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menimbang ulang barang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Rudi beraktivitas mengatur jadwal piket di toko kelontong dan memperoleh soal resep memakai 350 g tepung untuk 5 porsi; berapa untuk 10 porsi? Ia menulis langkahnya dengan teliti: porsi berlipat dua, tepung menjadi 700 g. Latihan penutup untuknya: tepung untuk 5 porsi dari resep 700 g per 10 porsi. Kunci: 350 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pada pengiriman. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menimbang ulang barang pada massa pada pengiriman berhenti sebelum pokok menulis catatan timbang; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menimbang ulang barang sebagai tekanan baru pada massa pada pengiriman. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menimbang ulang barang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas menimbang ulang barang adalah menimbang isi saja untuk ongkos kirim, melupakan kemasan. Karena itu latihan "tepung untuk 5 porsi dari resep 700 g per 10 porsi." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 350 g melalui cara kedua.</p>
+  
+  
+  
 
   </details>
 
@@ -2311,40 +1581,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian massa pada pengiriman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis catatan timbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan timbang sebagai bekal menguasai massa pada pengiriman.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam massa pada pengiriman</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hal pertama yang ditegaskan pada menulis catatan timbang: pengertian pokoknya dalam massa pada pengiriman</li>
+    <li>Keterampilan menuntaskan "tepung untuk 5 porsi dari resep 700 g per 10 porsi." sampai memperoleh kunci 350 g</li>
+    <li>Kewaspadaan terhadap menimbang isi saja — kekeliruan yang pada menulis catatan timbang wajib dihindari — untuk ongkos kirim, melupakan kemasan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis catatan timbang, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menulis catatan timbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pada pengiriman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Massa pada pengiriman menentukan tarif kirim karena jasa pengiriman menimbang paket dalam kilogram. Subbab menulis catatan timbang menerapkan pengertian massa pada pengiriman itu pada keadaan khasnya sendiri: dalam menulis catatan timbang, besaran pada massa pada pengiriman dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menimbang isi saja untuk ongkos kirim, melupakan kemasan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis catatan timbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis catatan timbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pada menulis catatan timbang bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "tepung untuk 5 porsi dari resep 700 g per 10 porsi.", dan diakhiri pencocokan dengan kunci 350 g serta pengerjaan balik khas massa pada pengiriman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pada pengiriman yang memuat menulis catatan timbang: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada menulis catatan timbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis catatan timbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis catatan timbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Rina di balai warga selagi memeriksa ukuran peralatan menghadapi resep memakai 350 g tepung untuk 5 porsi; berapa untuk 10 porsi? Penyelesaiannya berjalan sebagai berikut: porsi berlipat dua, tepung menjadi 700 g. Soal sejajar untuk latihan ialah tepung untuk 5 porsi dari resep 700 g per 10 porsi. Kunci: 350 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pada pengiriman. Ruang subbab sebelumnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menulis catatan timbang dalam bingkai massa pada pengiriman; kelanjutan berupa menaksir dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal massa pada pengiriman untuk dipakai pada bab berikutnya, "Taksiran massa". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari menimbang ulang barang dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan timbang sebagai tekanan baru pada massa pada pengiriman. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
 
   </details>
 
@@ -2353,7 +1610,7 @@
 <details>
 <summary><h2>Bab 10: Taksiran massa</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menaksir; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menaksir; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menaksir</h3></summary>
@@ -2361,43 +1618,74 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir secara tepat dalam rangkaian taksiran massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menaksir tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir dalam taksiran massa</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukan menaksir terhadap subbab sebelum dan sesudahnya dalam taksiran massa</li>
+    <li>Keterampilan menuntaskan "taksir massa 25 liter air" dalam konteks taksiran massa sampai memperoleh kunci kira-kira 25 kg</li>
+    <li>Kewaspadaan terhadap menaksir massa benda — kekeliruan yang pada menaksir wajib dihindari — besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — menaksir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menaksir massa berarti memperkirakan berat benda dengan pembanding yang massanya dikenal, misalnya satu liter air yang kira-kira satu kilogram. Taksiran dipakai sebelum menimbang dan untuk menilai kewajaran hasil timbangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih benda pembanding yang dikenal massanya, perkirakan benda yang ditaksir setara berapa pembanding, lalu nyatakan taksiran sebagai perkiraan, bukan nilai pasti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran massa diambil kasus yang memuat menaksir, lalu menaksir dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jeriken berisi 5 liter air ditaksir massanya. Pengerjaan: satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 5 kg di luar massa jerikennya. Latihan: taksir massa 8 liter air. Kunci: kira-kira 8 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran massa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menaksir pada taksiran massa berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada taksiran massa ialah besaran, satuan, dan alat yang menjadi ciri subbab menaksir ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menaksir meletakkan bekal bagi seluruh rangkaian taksiran massa. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran massa dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari menulis catatan timbang dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menaksir sebagai tekanan baru pada taksiran massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir, kekeliruan khas pembaca adalah tertukar antara menaksir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menaksir karena menaksir massa benda besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci kira-kira 25 kg terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2407,40 +1695,37 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian taksiran massa. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam taksiran massa.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam taksiran massa</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam taksiran massa</li>
+    <li>Keterampilan menuntaskan "taksir massa 10 liter air." dalam konteks taksiran massa sampai memperoleh kunci kira-kira 10 kg</li>
+    <li>Kewaspadaan terhadap menaksir massa benda — kekeliruan yang pada contoh wajib dihindari — besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada contoh ialah ini: Satu liter air bermassa kira-kira satu kilogram menjadi patokan taksiran massa benda lain. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada taksiran massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam taksiran massa, apalagi bila sampai menaksir massa benda besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa contoh: mulai dari kunci kira-kira 10 kg, telusuri kembali langkah contoh pada taksiran massa, dan pastikan latihan "taksir massa 10 liter air." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Nina sedang memeriksa ukuran peralatan di halaman sekolah ketika menjumpai persoalan jeriken berisi 7 liter air ditaksir massanya. Ia menanganinya begini: satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 7 kg di luar massa jerikennya. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari taksiran massa sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan taksir massa 10 liter air. Kunci: kira-kira 10 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran massa. Ruang subbab sebelumnya ("Menaksir") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah contoh dalam bingkai taksiran massa; kelanjutan berupa menimbang ulang barang dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran massa ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Bekal dari menaksir dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada taksiran massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2450,40 +1735,35 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian taksiran massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menimbang ulang barang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menimbang ulang barang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam taksiran massa</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengapa menimbang ulang barang ditempatkan pada rangkaian taksiran massa dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "taksir massa 10 liter air." dalam konteks taksiran massa sampai memperoleh kunci kira-kira 10 kg</li>
+    <li>Kewaspadaan terhadap menaksir massa benda — kekeliruan yang pada menimbang ulang barang wajib dihindari — besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menimbang ulang barang sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apa yang dimaksud menimbang ulang barang pada taksiran massa? Jawabannya bertumpu pada pengertian ini: Satu liter air bermassa kira-kira satu kilogram menjadi patokan taksiran massa benda lain. Contoh keadaannya ialah dalam menimbang ulang barang, besaran pada taksiran massa dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda menimbang ulang barang dari subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menimbang ulang barang diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menimbang ulang barang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada taksiran massa, pengerjaan menimbang ulang barang mengikuti alur contohnya sendiri: satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 7 kg di luar massa jerikennya; sesudah itu latihan "taksir massa 10 liter air." dikerjakan dan dicocokkan dengan kunci kira-kira 10 kg.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menimbang ulang barang dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menimbang ulang barang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menimbang ulang barang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menimbang ulang barang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Tuti beraktivitas menyiapkan laporan kelompok di balai warga dan memperoleh soal jeriken berisi 7 liter air ditaksir massanya. Ia menulis langkahnya dengan teliti: satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 7 kg di luar massa jerikennya. Penimbangan ulang pada menimbang ulang barang membandingkan bacaan kedua dengan bacaan pertama; selisihnya dibahas sebelum massa akhir ditetapkan. Latihan penutup untuknya: taksir massa 10 liter air. Kunci: kira-kira 10 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menimbang ulang barang saja. Begitu pembahasan menyentuh menulis catatan timbang, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran massa. Penanda batasnya pada taksiran massa ialah besaran, satuan, dan alat yang menjadi ciri subbab menimbang ulang barang ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menimbang ulang barang sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menimbang ulang barang dalam rangkaian taksiran massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2493,40 +1773,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian taksiran massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis catatan timbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan timbang sebagai bekal menguasai taksiran massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam taksiran massa</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama taksiran massa dibedah dari sisi menulis catatan timbang</li>
+    <li>Keterampilan menyelesaikan soal "taksir massa 10 liter air" sampai memperoleh kunci kira-kira 10 kg</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis catatan timbang dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan timbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menulis catatan timbang, pengertian pokok taksiran massa perlu ditegaskan lebih dulu. Satu liter air bermassa kira-kira satu kilogram menjadi patokan taksiran massa benda lain. Ilustrasinya, pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata menulis catatan timbang dalam bab ini. Catatan pembeda subbab ini: pada pokok massa dan berat besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi menulis catatan timbang yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan timbang bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis catatan timbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menulis catatan timbang berjalan runtut: diawali satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 6 kg di luar massa jerikennya; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran massa diambil kasus yang memuat menulis catatan timbang, lalu menulis catatan timbang dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis catatan timbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis catatan timbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jeriken berisi 6 liter air ditaksir massanya. Pengerjaan: satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 6 kg di luar massa jerikennya. Latihan: taksir massa 10 liter air. Kunci: kira-kira 10 kg. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Sari di warung ibu: jeriken berisi 3 liter air ditaksir massanya. Pengerjaan: satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 3 kg di luar massa jerikennya. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis catatan timbang tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Dedi di perpustakaan kecil menghadapi keadaan ini: jeriken berisi 8 liter air ditaksir massanya. Pengerjaan: satu liter air kira-kira 1 kg, jadi jeriken itu kira-kira 8 kg di luar massa jerikennya. Keadaan keseharian semacam itu sengaja dipilih agar menulis catatan timbang terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Membaca neraca dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis catatan timbang. Materi "Membaca neraca dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca neraca dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran massa dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menimbang ulang barang" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca neraca dengan teliti". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2536,43 +1800,41 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca neraca dengan teliti secara tepat dalam rangkaian taksiran massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca neraca dengan teliti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca neraca dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca neraca dengan teliti dalam taksiran massa</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian yang menjadi tumpuan membaca neraca dengan teliti dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "taksir massa 10 liter air." dalam konteks taksiran massa sampai memperoleh kunci kira-kira 10 kg</li>
+    <li>Kewaspadaan terhadap menaksir massa benda — kekeliruan yang pada membaca neraca dengan teliti wajib dihindari — besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca neraca dengan teliti dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — membaca neraca dengan teliti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca neraca dengan teliti berarti menunggu lengan neraca berhenti bergerak dan memastikan benda ditahan tepat oleh jumlah anak timbangan. Bacaan massa adalah jumlah seluruh anak timbangan pada lengan seimbang itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca neraca dengan teliti bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca neraca dengan teliti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Nolkan neraca, letakkan benda, tambahkan anak timbangan dari yang besar ke yang kecil sampai seimbang, lalu jumlahkan semua anak timbangan sebagai massa benda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran massa diambil kasus yang memuat membaca neraca dengan teliti, lalu membaca neraca dengan teliti dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca neraca dengan teliti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca neraca dengan teliti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: neraca seimbang dengan anak timbangan 1 kg dan 500 g. Pengerjaan: 1 kg adalah 1.000 g, ditambah 500 menjadi 1.500 g atau 1,5 kg. Latihan: anak timbangan 2 kg dan 200 g. Kunci: 2.200 g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis catatan timbang") dan subbab berikutnya ("penerapan Menaksir pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan membaca neraca dengan teliti saja. Begitu pembahasan menyentuh penerapan Menaksir pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran massa. Penanda batasnya pada taksiran massa ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca neraca dengan teliti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, membaca neraca dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menaksir pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran massa dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari menulis catatan timbang dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membaca neraca dengan teliti sebagai tekanan baru pada taksiran massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membaca neraca dengan teliti, kekeliruan khas pembaca adalah tertukar antara membaca neraca dengan teliti dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat membaca neraca dengan teliti karena menaksir massa benda besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci kira-kira 10 kg terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2582,43 +1844,70 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menaksir pada soal sehari-hari secara tepat dalam rangkaian taksiran massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menaksir pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menaksir pada soal sehari-hari sebagai bekal menguasai taksiran massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menaksir pada soal sehari-hari dalam taksiran massa</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di antara membaca neraca dengan teliti dan pemeriksaan hasil pekerjaan tentang Menaksir, hanya subbab inilah yang menuntaskan penerapan Menaksir pada soal sehari-hari dalam rangkaian taksiran massa.</li>
+    <li>Keterampilan menuntaskan "taksir massa 25 liter air" dalam konteks taksiran massa sampai memperoleh kunci kira-kira 25 kg</li>
+    <li>Kewaspadaan terhadap menaksir massa benda — kekeliruan yang pada penerapan Menaksir pada soal sehari-hari wajib dihindari — besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menaksir pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (penerapan Menaksir pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada taksiran massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>penerapan menaksir massa pada kehidupan sehari-hari terlihat saat memperkirakan beban belanjaan, kiriman, atau bawaan tanpa timbangan. Patokan liter air dan kantong gula satu kilogram menjadi pembanding yang mudah diingat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menaksir pada soal sehari-hari diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menaksir pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kenali benda yang dibawa, bandingkan dengan patokan satu kilogram dalam genggaman atau ingatan, lalu kalikan perkiraan itu sebanyak benda yang setara.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menaksir pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada penerapan Menaksir pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menaksir pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menaksir pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ibu membawa 3 liter air minum dalam botol besar; taksirlah massanya. Pengerjaan: 3 liter air kira-kira 3 kg. Latihan: taksir massa 4 liter air. Kunci: kira-kira 4 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran massa. Ruang subbab sebelumnya ("Membaca neraca dengan teliti") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menaksir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan penerapan Menaksir pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Menaksir, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran massa. Penanda batasnya pada taksiran massa ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menaksir pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca neraca dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Menaksir pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menaksir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menaksir pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung membaca neraca dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Menaksir pada soal sehari-hari dalam rangkaian taksiran massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menaksir pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menaksir pada soal sehari-hari karena menaksir massa benda besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci kira-kira 25 kg terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2628,43 +1917,70 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menaksir secara tepat dalam rangkaian taksiran massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Menaksir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Menaksir tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menaksir dalam taksiran massa</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Letak pemeriksaan hasil pekerjaan tentang Menaksir di antara subbab-subbab taksiran massa beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "taksir massa 25 liter air" dalam konteks taksiran massa sampai memperoleh kunci kira-kira 25 kg</li>
+    <li>Kewaspadaan terhadap menaksir massa benda — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Menaksir wajib dihindari — besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Menaksir sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Menaksir) diurai lebih dulu, sebab kekeliruan pada taksiran massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa hasil taksiran massa berarti membandingkan angka taksiran dengan hasil timbangan yang sebenarnya. Selisih kecil menunjukkan taksiran baik; selisih besar berarti patokan atau perbandingannya perlu diperbaiki.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Menaksir diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Menaksir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis taksiran sebelum menimbang, timbang bendanya, kurangkan hasil timbangan dengan taksiran, dan nilai apakah selisih itu masih wajar untuk keperluan saat itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Menaksir dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada pemeriksaan hasil pekerjaan tentang Menaksir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Menaksir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Menaksir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: taksiran massa karung 10 kg dan timbangan menunjukkan 9,8 kg; periksalah. Pengerjaan: selisihnya 0,2 kg, kecil di dekat taksiran, jadi taksiran itu baik. Latihan: taksiran 5 kg, timbangan 5,4 kg. Kunci: selisih 0,4 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Menaksir pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang Menaksir dalam bingkai taksiran massa; kelanjutan berupa arti massa jenis dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran massa ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Menaksir ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menaksir pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menaksir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal taksiran massa untuk dipakai pada bab berikutnya, "Massa jenis pengenalan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Menaksir sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung penerapan Menaksir pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Menaksir dalam rangkaian taksiran massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Menaksir rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang Menaksir adalah menaksir massa benda besar dari benda pembanding yang jauh lebih ringan tanpa kalipatan. Karena itu latihan "taksir massa 25 liter air" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci kira-kira 25 kg melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2673,7 +1989,7 @@
 <details>
 <summary><h2>Bab 11: Massa jenis pengenalan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti massa jenis; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa jenis pengenalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti massa jenis; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa jenis pengenalan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti massa jenis</h3></summary>
@@ -2681,43 +1997,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti massa jenis secara tepat dalam rangkaian massa jenis pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arti massa jenis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa arti massa jenis dengan tepat, sebagai bagian dari penguasaan massa jenis pengenalan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti massa jenis dalam massa jenis pengenalan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian massa jenis pengenalan sebagaimana dipakai khusus oleh arti massa jenis</li>
+    <li>Keterampilan menuntaskan "massa 60 g volume 10 cm kubik." sampai memperoleh kunci 6 g/cm kubik</li>
+    <li>Kewaspadaan terhadap membagi volume dengan — kekeliruan yang pada arti massa jenis wajib dihindari — massa untuk massa jenis, terbalik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arti massa jenis dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — arti massa jenis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa jenis pengenalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab arti massa jenis menerapkan pengertian massa jenis pengenalan itu pada keadaan khasnya sendiri: dalam arti massa jenis, besaran pada massa jenis pengenalan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan membagi volume dengan massa untuk massa jenis, terbalik, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arti massa jenis bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arti massa jenis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk arti massa jenis, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "massa 60 g volume 10 cm kubik." yang jawabannya 6 g/cm kubik. Pemeriksaan balik menutup rangkaian arti massa jenis ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa jenis pengenalan diambil kasus yang memuat arti massa jenis, lalu arti massa jenis dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arti massa jenis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arti massa jenis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Maya sedang membantu pekerjaan rumah di pasar pagi ketika menjumpai persoalan benda bermassa 60 g bervolume 5 cm kubik; berapa massa jenisnya? Ia menanganinya begini: massa jenis = massa ÷ volume = 60 ÷ 5 = 12 g/cm kubik. Sesudah itu ia berlatih dengan massa 60 g volume 10 cm kubik. Kunci: 6 g/cm kubik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini massa jenis pengenalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup arti massa jenis pada massa jenis pengenalan berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arti massa jenis meletakkan bekal bagi seluruh rangkaian massa jenis pengenalan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa jenis pengenalan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Menaksir yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke arti massa jenis dalam rangkaian massa jenis pengenalan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada arti massa jenis, kekeliruan khas pembaca adalah tertukar antara arti massa jenis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada arti massa jenis ialah membagi volume dengan massa untuk massa jenis, terbalik. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 6 g/cm kubik dengan pengerjaan balik.</p>
+  
+  
 
   </details>
 
@@ -2727,40 +2027,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian massa jenis pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam massa jenis pengenalan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengapa contoh ditempatkan pada rangkaian massa jenis pengenalan dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "massa 40 g volume 16 cm kubik." sampai memperoleh kunci 2,5 g/cm kubik</li>
+    <li>Kewaspadaan terhadap membagi volume dengan — kekeliruan yang pada contoh wajib dihindari — massa untuk massa jenis, terbalik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa jenis pengenalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam massa jenis pengenalan, kedudukan contoh bertumpu pada pengertian berikut. Massa jenis adalah massa setiap satuan volume suatu zat, yang di dalam subbab contoh ditekankan secara khusus, dinyatakan misalnya dalam gram per sentimeter kubik. Wujud nyatanya tampak ketika dalam contoh, besaran pada massa jenis pengenalan dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa membagi volume dengan massa untuk massa jenis, terbalik harus dicegah sejak langkah pertama contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pada contoh bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "massa 40 g volume 16 cm kubik.", dan diakhiri pencocokan dengan kunci 2,5 g/cm kubik serta pengerjaan balik khas massa jenis pengenalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa jenis pengenalan yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di bengkel sepeda, Andi yang tengah membantu pekerjaan rumah diminta menuntaskan benda bermassa 40 g bervolume 8 cm kubik; berapa massa jenisnya? Cara menyelesaikannya: massa jenis = massa ÷ volume = 40 ÷ 8 = 5 g/cm kubik. Latihan lanjutannya berbunyi massa 40 g volume 16 cm kubik. Kunci: 2,5 g/cm kubik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini massa jenis pengenalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arti massa jenis") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menimbang ulang barang, wilayahnya sudah berpindah ke subbab berikutnya dalam massa jenis pengenalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti massa jenis" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung arti massa jenis yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian massa jenis pengenalan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
 
   </details>
 
@@ -2770,43 +2056,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian massa jenis pengenalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menimbang ulang barang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menimbang ulang barang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam massa jenis pengenalan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian massa jenis pengenalan sebagaimana dipakai khusus oleh menimbang ulang barang</li>
+    <li>Keterampilan menuntaskan "massa 70 g volume 8 cm kubik." sampai memperoleh kunci 8,75 g/cm kubik</li>
+    <li>Kewaspadaan terhadap membagi volume dengan — kekeliruan yang pada menimbang ulang barang wajib dihindari — massa untuk massa jenis, terbalik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menimbang ulang barang, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa jenis pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Massa jenis adalah massa setiap satuan volume suatu zat, yang di dalam subbab menimbang ulang barang ditekankan secara khusus, dinyatakan misalnya dalam gram per sentimeter kubik. Subbab menimbang ulang barang menerapkan pengertian massa jenis pengenalan itu pada keadaan khasnya sendiri: dalam menimbang ulang barang, besaran pada massa jenis pengenalan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan membagi volume dengan massa untuk massa jenis, terbalik, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menimbang ulang barang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menimbang ulang barang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja menimbang ulang barang dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah massa jenis = massa ÷ volume = 70 ÷ 4 = 17,5 g/cm kubik dijalankan, dan hasilnya diperiksa balik. Latihan "massa 70 g volume 8 cm kubik." menjadi bukti penguasaan karena kuncinya 8,75 g/cm kubik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa jenis pengenalan yang memuat menimbang ulang barang: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada menimbang ulang barang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menimbang ulang barang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menimbang ulang barang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Rudi sedang menyusun data untuk mading di kios fotokopi ketika menjumpai persoalan benda bermassa 70 g bervolume 4 cm kubik; berapa massa jenisnya? Ia menanganinya begini: massa jenis = massa ÷ volume = 70 ÷ 4 = 17,5 g/cm kubik. Sesudah itu ia berlatih dengan massa 70 g volume 8 cm kubik. Kunci: 8,75 g/cm kubik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini massa jenis pengenalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menimbang ulang barang saja. Begitu pembahasan menyentuh menulis catatan timbang, wilayahnya sudah berpindah ke subbab berikutnya dalam massa jenis pengenalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menimbang ulang barang dalam rangkaian massa jenis pengenalan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menimbang ulang barang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas menimbang ulang barang adalah membagi volume dengan massa untuk massa jenis, terbalik. Karena itu latihan "massa 70 g volume 8 cm kubik." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 8,75 g/cm kubik melalui cara kedua.</p>
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2816,40 +2089,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian massa jenis pengenalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis catatan timbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis catatan timbang sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam massa jenis pengenalan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian massa jenis pengenalan sebagaimana dipakai khusus oleh menulis catatan timbang</li>
+    <li>Keterampilan menuntaskan "massa 40 g volume 14 cm kubik." sampai memperoleh kunci 2,86 g/cm kubik</li>
+    <li>Kewaspadaan terhadap membagi volume dengan — kekeliruan yang pada menulis catatan timbang wajib dihindari — massa untuk massa jenis, terbalik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis catatan timbang dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan timbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa jenis pengenalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada menulis catatan timbang ialah ini: Massa jenis adalah massa setiap satuan volume suatu zat, yang di dalam subbab menulis catatan timbang ditekankan secara khusus, dinyatakan misalnya dalam gram per sentimeter kubik. Keadaan yang memperlihatkannya ialah dalam menulis catatan timbang, besaran pada massa jenis pengenalan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan menulis catatan timbang tidak dapat ditukar dengan subbab lain dalam massa jenis pengenalan, apalagi bila sampai membagi volume dengan massa untuk massa jenis, terbalik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan timbang bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis catatan timbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menulis catatan timbang, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "massa 40 g volume 14 cm kubik." yang jawabannya 2,86 g/cm kubik. Pemeriksaan balik menutup rangkaian menulis catatan timbang ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa jenis pengenalan diambil kasus yang memuat menulis catatan timbang, lalu menulis catatan timbang dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis catatan timbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis catatan timbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di serambi masjid, Sari yang tengah membantu pekerjaan rumah diminta menuntaskan benda bermassa 40 g bervolume 7 cm kubik; berapa massa jenisnya? Cara menyelesaikannya: massa jenis = massa ÷ volume = 40 ÷ 7 kira-kira 5,71 g/cm kubik. Latihan lanjutannya berbunyi massa 40 g volume 14 cm kubik. Kunci: 2,86 g/cm kubik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa jenis pengenalan. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Membaca neraca dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis catatan timbang saja. Begitu pembahasan menyentuh membaca neraca dengan teliti, wilayahnya sudah berpindah ke subbab berikutnya dalam massa jenis pengenalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca neraca dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa jenis pengenalan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah menimbang ulang barang, urutan massa jenis pengenalan berlanjut ke menulis catatan timbang; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
 
   </details>
 
@@ -2859,40 +2118,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca neraca dengan teliti secara tepat dalam rangkaian massa jenis pengenalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca neraca dengan teliti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa membaca neraca dengan teliti dengan tepat, sebagai bagian dari penguasaan massa jenis pengenalan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca neraca dengan teliti dalam massa jenis pengenalan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengapa membaca neraca dengan teliti ditempatkan pada rangkaian massa jenis pengenalan dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "massa 70 g volume 12 cm kubik." sampai memperoleh kunci 5,83 g/cm kubik</li>
+    <li>Kewaspadaan terhadap membagi volume dengan — kekeliruan yang pada membaca neraca dengan teliti wajib dihindari — massa untuk massa jenis, terbalik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca neraca dengan teliti, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — membaca neraca dengan teliti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa jenis pengenalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi banyaknya zat benda agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab membaca neraca dengan teliti menerapkan pengertian massa jenis pengenalan itu pada keadaan khasnya sendiri: dalam membaca neraca dengan teliti, besaran pada massa jenis pengenalan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan membagi volume dengan massa untuk massa jenis, terbalik, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca neraca dengan teliti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca neraca dengan teliti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja membaca neraca dengan teliti dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah massa jenis = massa ÷ volume = 70 ÷ 6 kira-kira 11,67 g/cm kubik dijalankan, dan hasilnya diperiksa balik. Latihan "massa 70 g volume 12 cm kubik." menjadi bukti penguasaan karena kuncinya 5,83 g/cm kubik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa jenis pengenalan yang memuat membaca neraca dengan teliti: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada membaca neraca dengan teliti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca neraca dengan teliti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca neraca dengan teliti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di perpustakaan kecil, Joko yang tengah menyiapkan laporan kelompok diminta menuntaskan benda bermassa 70 g bervolume 6 cm kubik; berapa massa jenisnya? Cara menyelesaikannya: massa jenis = massa ÷ volume = 70 ÷ 6 kira-kira 11,67 g/cm kubik. Latihan lanjutannya berbunyi massa 70 g volume 12 cm kubik. Kunci: 5,83 g/cm kubik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini massa jenis pengenalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membaca neraca dengan teliti dalam bingkai massa jenis pengenalan; kelanjutan berupa hubungan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, membaca neraca dengan teliti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal massa jenis pengenalan untuk dipakai pada bab berikutnya, "Massa dan volume". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah menulis catatan timbang, urutan massa jenis pengenalan berlanjut ke membaca neraca dengan teliti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
 
   </details>
 
@@ -2901,7 +2146,7 @@
 <details>
 <summary><h2>Bab 12: Massa dan volume</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui hubungan; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa dan volume sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui hubungan; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa dan volume sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hubungan</h3></summary>
@@ -2909,40 +2154,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan secara tepat dalam rangkaian massa dan volume. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup hubungan sebagai bekal menguasai massa dan volume.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hubungan dalam massa dan volume</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Letak hubungan di antara subbab-subbab massa dan volume beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "11 meter ke sentimeter." sampai memperoleh kunci 1100 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada hubungan wajib dihindari — massavolume32 dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — hubungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa dan volume, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam massa dan volume, kedudukan hubungan bertumpu pada pengertian berikut. Benda yang volumenya sama dapat berbeda massa apabila massa jenisnya berbeda. Wujud nyatanya tampak ketika 2 liter air bermassa kira-kira 2 kg; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok massavolume32 dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama hubungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pada hubungan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "11 meter ke sentimeter.", dan diakhiri pencocokan dengan kunci 1100 cm serta pengerjaan balik khas massa dan volume.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa dan volume diambil kasus yang memuat hubungan, lalu hubungan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di gudang kecil sekolah, Maya yang tengah menyiapkan laporan kelompok diminta menuntaskan nyatakan 9 meter dalam sentimeter. Cara menyelesaikannya: 9 × 100 = 900 cm. Latihan lanjutannya berbunyi 11 meter ke sentimeter. Kunci: 1100 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa dan volume. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah hubungan dalam bingkai massa dan volume; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan meletakkan bekal bagi seluruh rangkaian massa dan volume. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa dan volume dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung membaca neraca dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke hubungan dalam rangkaian massa dan volume. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -2952,40 +2182,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian massa dan volume. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam massa dan volume</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam massa dan volume</li>
+    <li>Keterampilan menuntaskan "8 meter ke sentimeter." sampai memperoleh kunci 800 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada contoh wajib dihindari — massavolume32 dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada massa dan volume umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Massa dan volume berhubungan lewat massa jenis: massa sama dengan massa jenis dikali volume. Subbab contoh menerapkan pengertian massa dan volume itu pada keadaan khasnya sendiri: 2 liter air bermassa kira-kira 2 kg. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok massavolume32 dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja contoh dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 6 × 100 = 600 cm dijalankan, dan hasilnya diperiksa balik. Latihan "8 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 800 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Tuti sedang merapikan catatan pelajaran di warung ibu ketika menjumpai persoalan nyatakan 6 meter dalam sentimeter. Ia menanganinya begini: 6 × 100 = 600 cm. Sesudah itu ia berlatih dengan 8 meter ke sentimeter. Kunci: 800 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa dan volume. Ruang subbab sebelumnya ("Hubungan") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah contoh dalam bingkai massa dan volume; kelanjutan berupa menimbang ulang barang dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Sesudah hubungan, urutan massa dan volume berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -2995,40 +2210,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian massa dan volume. Pada akhir subbab, pembaca sanggup membedakan menimbang ulang barang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa dan volume.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menimbang ulang barang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam massa dan volume</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti massa dan volume yang menjadi perhatian di sini ialah menimbang ulang barang</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menimbang ulang barang dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa dan volume. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Massa dan volume berhubungan lewat massa jenis: massa sama dengan massa jenis dikali volume. Dalam subbab ini pengertian tersebut difokuskan pada menimbang ulang barang: Ilustrasinya, 2 liter air bermassa kira-kira 2 kg. Catatan pembeda subbab ini: 2 liter air bermassa kira-kira 2 kg; gambaran itu menegaskan sisi menimbang ulang barang yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menimbang ulang barang bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menimbang ulang barang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menimbang ulang barang mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × 100 = 500 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa dan volume diambil kasus yang memuat menimbang ulang barang, lalu menimbang ulang barang dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menimbang ulang barang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menimbang ulang barang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa dan volume. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menimbang ulang barang. Materi "Menulis catatan timbang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa dan volume dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan timbang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3038,40 +2237,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian massa dan volume. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis catatan timbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menulis catatan timbang dengan tepat, sebagai bagian dari penguasaan massa dan volume.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam massa dan volume</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok massa dan volume ditinjau khusus lewat menulis catatan timbang</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis catatan timbang dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis catatan timbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa dan volume. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Massa dan volume berhubungan lewat massa jenis: massa sama dengan massa jenis dikali volume. Dalam subbab ini pengertian tersebut difokuskan pada menulis catatan timbang: Ilustrasinya, 2 liter air bermassa kira-kira 2 kg. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 2 liter air bermassa kira-kira 2 kg; keadaan tersebut menjadi ciri menulis catatan timbang pada bab ini. Sisi khas menulis catatan timbang tampak ketika 2 liter air bermassa kira-kira 2 kg. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan timbang bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis catatan timbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menulis catatan timbang mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × 100 = 900 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa dan volume diambil kasus yang memuat menulis catatan timbang, lalu menulis catatan timbang dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis catatan timbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis catatan timbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 8, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Joko di warung ibu: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis catatan timbang tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa dan volume. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Membaca neraca dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis catatan timbang. Materi "Membaca neraca dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca neraca dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa dan volume dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menimbang ulang barang" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membaca neraca dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3081,43 +2264,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca neraca dengan teliti secara tepat dalam rangkaian massa dan volume. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca neraca dengan teliti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membaca neraca dengan teliti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca neraca dengan teliti dalam massa dan volume</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama massa dan volume dibedah dari sisi membaca neraca dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca neraca dengan teliti sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — membaca neraca dengan teliti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa dan volume. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami membaca neraca dengan teliti, pengertian pokok massa dan volume perlu ditegaskan lebih dulu. Benda yang volumenya sama dapat berbeda massa apabila massa jenisnya berbeda. Ilustrasinya, 2 liter air bermassa kira-kira 2 kg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca neraca dengan teliti diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca neraca dengan teliti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur membaca neraca dengan teliti mengikuti alur pengerjaan contohnya sendiri: mula-mula 10 × 100 = 1000 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca neraca dengan teliti dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada membaca neraca dengan teliti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca neraca dengan teliti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca neraca dengan teliti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa dan volume. Ruang subbab sebelumnya ("Menulis catatan timbang") dan subbab berikutnya ("penerapan Hubungan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membaca neraca dengan teliti. Materi "penerapan Hubungan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, membaca neraca dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Hubungan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca neraca dengan teliti sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menulis catatan timbang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Hubungan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca neraca dengan teliti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam massa dan volume. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada membaca neraca dengan teliti ialah mengabaikan kekhasan pokok massavolume32 dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3127,43 +2293,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Hubungan pada soal sehari-hari secara tepat dalam rangkaian massa dan volume. Pada akhir subbab, pembaca sanggup membedakan penerapan Hubungan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa dan volume.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Hubungan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan massa dan volume.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Hubungan pada soal sehari-hari dalam massa dan volume</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama massa dan volume dibedah dari sisi penerapan Hubungan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Hubungan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Hubungan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa dan volume. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Benda yang volumenya sama dapat berbeda massa apabila massa jenisnya berbeda. Pada subbab ini tekanan diberikan pada penerapan Hubungan pada soal sehari-hari: Ilustrasinya, 2 liter air bermassa kira-kira 2 kg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Hubungan pada soal sehari-hari bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Hubungan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Hubungan pada soal sehari-hari berjalan runtut: diawali 9 × 100 = 900 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa dan volume diambil kasus yang memuat penerapan Hubungan pada soal sehari-hari, lalu penerapan Hubungan pada soal sehari-hari dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Hubungan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Hubungan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa dan volume. Ruang subbab sebelumnya ("Membaca neraca dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Hubungan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim massa".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca neraca dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Hubungan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal massa dan volume untuk dipakai pada bab berikutnya, "Kesalahan lazim massa". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan massa dan volume dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Membaca neraca dengan teliti" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim massa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Hubungan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Hubungan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Hubungan pada soal sehari-hari ialah mengabaikan kekhasan pokok massavolume32 dan menyamakannya dengan pokok tetangga. Karena itu hasil pengerjaan 9 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3172,7 +2321,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan lazim massa</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah satuan; Lupa tara; Salah membaca; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah satuan; Lupa tara; Salah membaca; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah satuan</h3></summary>
@@ -3180,40 +2329,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah satuan secara tepat dalam rangkaian kesalahan lazim massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah satuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat salah satuan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah satuan dalam kesalahan lazim massa</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama kesalahan lazim massa dibedah dari sisi salah satuan</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah satuan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — salah satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahan32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada salah satuan: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; keadaan tersebut menjadi ciri salah satuan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah satuan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan salah satuan berjalan runtut: diawali 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah satuan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada salah satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim massa. Ruang subbab berikutnya ("Lupa tara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah satuan; kelanjutannya pada "Lupa tara" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah satuan meletakkan bekal bagi seluruh rangkaian kesalahan lazim massa. Ke depan, hasilnya diteruskan ke "Lupa tara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah satuan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Lupa tara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3223,40 +2356,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa tara secara tepat dalam rangkaian kesalahan lazim massa. Pada akhir subbab, pembaca sanggup membedakan lupa tara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim massa.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil lupa tara tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa tara dalam kesalahan lazim massa</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok kesalahan lazim massa ditinjau khusus lewat lupa tara</li>
+    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa tara dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (lupa tara) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bab kesalahan lazim massa dan berat mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Dalam subbab ini pengertian tersebut difokuskan pada lupa tara: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu; keadaan tersebut menjadi ciri lupa tara pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa tara bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa tara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada lupa tara dapat dibaca dari contoh: pertama 1060 cm, dan dibagi 100 kembali 10 m lebih 60 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim massa diambil kasus yang memuat lupa tara, lalu lupa tara dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa tara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa tara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 10 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1060 cm, dan dibagi 100 kembali 10 m lebih 60 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Tuti di kelas seusai pelajaran menghadapi keadaan ini: ubah 6 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 640 cm, dan dibagi 100 kembali 6 m lebih 40 cm. Keadaan keseharian semacam itu sengaja dipilih agar lupa tara terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim massa. Ruang subbab sebelumnya ("Salah satuan") dan subbab berikutnya ("Salah membaca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas lupa tara; kelanjutannya pada "Salah membaca" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah satuan" sebagai bekal masuk; tanpa bekal itu, lupa tara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah membaca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim massa dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Salah satuan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Salah membaca". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3266,40 +2383,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah membaca secara tepat dalam rangkaian kesalahan lazim massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah membaca — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah membaca sebagai bekal menguasai kesalahan lazim massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah membaca dalam kesalahan lazim massa</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti kesalahan lazim massa yang menjadi perhatian di sini ialah salah membaca</li>
+    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah membaca sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — salah membaca — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahan32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada salah membaca: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Satu gambaran yang hanya dibahas di sini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Dari gambaran itu pembaca melihat wujud nyata salah membaca dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah membaca diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah membaca pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur salah membaca mengikuti alur pengerjaan contohnya sendiri: mula-mula 670 cm, dan dibagi 100 kembali 6 m lebih 70 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah membaca dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada salah membaca, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah membaca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah membaca dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 6 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 670 cm, dan dibagi 100 kembali 6 m lebih 70 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Angka 5 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bagas di perpustakaan kecil menghadapi keadaan ini: ubah 5 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm. Keadaan keseharian semacam itu sengaja dipilih agar salah membaca terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim massa. Ruang subbab sebelumnya ("Lupa tara") dan subbab berikutnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah membaca; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa tara" sebagai bekal masuk; tanpa bekal itu, salah membaca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah membaca sebagai bahan mentahnya.</p>
+  <p>Sesudah "Lupa tara", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cara memeriksa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3309,40 +2410,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa secara tepat dalam rangkaian kesalahan lazim massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup cara memeriksa sebagai bekal menguasai kesalahan lazim massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa dalam kesalahan lazim massa</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama kesalahan lazim massa dibedah dari sisi cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memeriksa dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — cara memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bab kesalahan lazim massa dan berat mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Tekanan subbab ini ada pada cara memeriksa: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memeriksa bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur cara memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim massa diambil kasus yang memuat cara memeriksa, lalu cara memeriksa dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Angka 6 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim massa. Ruang subbab sebelumnya ("Salah membaca") dan subbab berikutnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "Latihan bertingkat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah membaca" sebagai bekal masuk; tanpa bekal itu, cara memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim massa dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Salah membaca", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3352,40 +2437,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan bertingkat secara tepat dalam rangkaian kesalahan lazim massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan bertingkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil latihan bertingkat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan bertingkat dalam kesalahan lazim massa</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kesalahan lazim massa yang menjadi perhatian di sini ialah latihan bertingkat</li>
+    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan bertingkat sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (latihan bertingkat) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi kesalahan32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Pembeda nyatanya terletak pada keadaan berikut: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Keadaan itu dipakai untuk menunjukkan maksud latihan bertingkat secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan bertingkat diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan bertingkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur latihan bertingkat mengikuti alur pengerjaan contohnya sendiri: mula-mula 1070 cm, dan dibagi 100 kembali 10 m lebih 70 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan bertingkat dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada latihan bertingkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan bertingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan bertingkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 10 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1070 cm, dan dibagi 100 kembali 10 m lebih 70 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Joko di halaman sekolah menghadapi keadaan ini: ubah 8 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm. Keadaan keseharian semacam itu sengaja dipilih agar latihan bertingkat terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim massa. Ruang subbab sebelumnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada latihan bertingkat; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita massa".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan bertingkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim massa untuk dipakai pada bab berikutnya, "Soal cerita massa". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan bertingkat sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Cara memeriksa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita massa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3394,7 +2463,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita massa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun langkah; Menimbang ulang barang; Menulis catatan timbang; Berat lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun langkah; Menimbang ulang barang; Menulis catatan timbang; Berat lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun langkah</h3></summary>
@@ -3402,43 +2471,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian soal cerita massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun langkah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam soal cerita massa</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukan menyusun langkah terhadap subbab sebelum dan sesudahnya dalam soal cerita massa</li>
+    <li>Keterampilan menuntaskan "ubah 11 m 25 cm ke cm." sampai memperoleh kunci 1125 cm</li>
+    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada menyusun langkah wajib dihindari — hasil massa dan berat tanpa menafsirkan maknanya dalam cerita</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun langkah, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menyusun langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada menyusun langkah ialah ini: Soal cerita massa dan berat menuntut besaran pada cerita diidentifikasi satuannya, yang di dalam subbab menyusun langkah ditekankan secara khusus, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Keadaan yang memperlihatkannya ialah cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Karena itu pembahasan menyusun langkah tidak dapat ditukar dengan subbab lain dalam soal cerita massa, apalagi bila sampai berhenti pada angka hasil massa dan berat tanpa menafsirkan maknanya dalam cerita.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menyusun langkah, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 11 m 25 cm ke cm." yang jawabannya 1125 cm. Pemeriksaan balik menutup rangkaian menyusun langkah ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita massa yang memuat menyusun langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menyusun langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sari sedang memeriksa ukuran peralatan di pos ronda ketika menjumpai persoalan ubah 10 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 1020 cm, dan dibagi 100 kembali 10 m lebih 20 cm. Sesudah itu ia berlatih dengan ubah 11 m 25 cm ke cm. Kunci: 1125 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita massa. Ruang subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menyusun langkah dalam bingkai soal cerita massa; kelanjutan berupa menimbang ulang barang dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun langkah meletakkan bekal bagi seluruh rangkaian soal cerita massa. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung latihan bertingkat yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun langkah dalam rangkaian soal cerita massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas menyusun langkah adalah berhenti pada angka hasil massa dan berat tanpa menafsirkan maknanya dalam cerita. Karena itu latihan "ubah 11 m 25 cm ke cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1125 cm melalui cara kedua.</p>
+  
+  
+  
 
   </details>
 
@@ -3448,40 +2502,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian soal cerita massa. Pada akhir subbab, pembaca sanggup membedakan menimbang ulang barang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita massa.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menimbang ulang barang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam soal cerita massa</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama soal cerita massa dibedah dari sisi menimbang ulang barang</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menimbang ulang barang dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (menimbang ulang barang) diurai lebih dulu, sebab kekeliruan pada soal cerita massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Soal cerita massa dan berat menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Pada subbab ini tekanan diberikan pada menimbang ulang barang: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Satu gambaran yang hanya dibahas di sini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Dari gambaran itu pembaca melihat wujud nyata menimbang ulang barang dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menimbang ulang barang bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menimbang ulang barang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menimbang ulang barang berjalan runtut: diawali 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita massa diambil kasus yang memuat menimbang ulang barang, lalu menimbang ulang barang dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menimbang ulang barang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menimbang ulang barang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita massa. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menimbang ulang barang; kelanjutannya pada "Menulis catatan timbang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita massa dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis catatan timbang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3491,43 +2529,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian soal cerita massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis catatan timbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan timbang sebagai bekal menguasai soal cerita massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam soal cerita massa</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti soal cerita massa yang menjadi perhatian di sini ialah menulis catatan timbang</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis catatan timbang dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan timbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi cerita32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menulis catatan timbang: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Catatan pembeda subbab ini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung; gambaran itu menegaskan sisi menulis catatan timbang yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Dari gambaran itu pembaca melihat wujud nyata menulis catatan timbang dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan timbang bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis catatan timbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis catatan timbang dapat dibaca dari contoh: pertama 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita massa diambil kasus yang memuat menulis catatan timbang, lalu menulis catatan timbang dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis catatan timbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis catatan timbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari taman dekat rumah yang melibatkan Bagas: ubah 4 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm. Keadaan tambahan ini memperlihatkan bahwa menulis catatan timbang bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Rudi di halaman sekolah menghadapi keadaan ini: ubah 5 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm. Keadaan keseharian semacam itu sengaja dipilih agar menulis catatan timbang terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Berat lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis catatan timbang. Materi "Berat lain yang setara" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Berat lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita massa dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menimbang ulang barang" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Berat lain yang setara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis catatan timbang, kekeliruan khas pembaca adalah tertukar antara menulis catatan timbang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab menulis catatan timbang adalah berhenti pada angka hasil massa dan berat tanpa menafsirkan maknanya dalam cerita. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3537,40 +2558,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berat lain yang setara secara tepat dalam rangkaian soal cerita massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok berat lain yang setara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat berat lain yang setara secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok berat lain yang setara dalam soal cerita massa</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengapa berat lain yang setara ditempatkan pada rangkaian soal cerita massa dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "ubah 7 m 25 cm ke cm." sampai memperoleh kunci 725 cm</li>
+    <li>Kewaspadaan terhadap berhenti pada angka — kekeliruan yang pada berat lain yang setara wajib dihindari — hasil massa dan berat tanpa menafsirkan maknanya dalam cerita</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: berat lain yang setara dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — berat lain yang setara — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada berat lain yang setara ialah ini: Pokok ini ditegaskan lagi dari sisi cerita32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Karena itu pembahasan berat lain yang setara tidak dapat ditukar dengan subbab lain dalam soal cerita massa, apalagi bila sampai berhenti pada angka hasil massa dan berat tanpa menafsirkan maknanya dalam cerita.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada berat lain yang setara bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal berat lain yang setara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja berat lain yang setara dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 650 cm, dan dibagi 100 kembali 6 m lebih 50 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 7 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 725 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita massa diambil kasus yang memuat berat lain yang setara, lalu berat lain yang setara dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data berat lain yang setara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga berat lain yang setara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di pos ronda, Rudi yang tengah membantu pekerjaan rumah diminta menuntaskan ubah 6 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 650 cm, dan dibagi 100 kembali 6 m lebih 50 cm. Latihan lanjutannya berbunyi ubah 7 m 25 cm ke cm. Kunci: 725 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis catatan timbang") dan subbab berikutnya ("Menyusun soal serupa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah berat lain yang setara dalam bingkai soal cerita massa; kelanjutan berupa menyusun soal serupa dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, berat lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun soal serupa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita massa dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah menulis catatan timbang, urutan soal cerita massa berlanjut ke berat lain yang setara; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
 
   </details>
 
@@ -3580,43 +2587,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun soal serupa secara tepat dalam rangkaian soal cerita massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun soal serupa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun soal serupa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun soal serupa dalam soal cerita massa</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok soal cerita massa ditinjau khusus lewat menyusun soal serupa</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun soal serupa sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (menyusun soal serupa) diurai lebih dulu, sebab kekeliruan pada soal cerita massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Soal cerita massa dan berat menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Pada subbab ini tekanan diberikan pada menyusun soal serupa: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun soal serupa diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun soal serupa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menyusun soal serupa berjalan runtut: diawali 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun soal serupa dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menyusun soal serupa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun soal serupa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun soal serupa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 490 cm, dan dibagi 100 kembali 4 m lebih 90 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita massa. Ruang subbab sebelumnya ("Berat lain yang setara") dan subbab berikutnya ("penerapan Menyusun langkah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun soal serupa; kelanjutannya pada "penerapan Menyusun langkah pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berat lain yang setara" sebagai bekal masuk; tanpa bekal itu, menyusun soal serupa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun langkah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun soal serupa sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Berat lain yang setara" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun langkah pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun soal serupa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab menyusun soal serupa adalah berhenti pada angka hasil massa dan berat tanpa menafsirkan maknanya dalam cerita. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3626,43 +2616,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun langkah pada soal sehari-hari secara tepat dalam rangkaian soal cerita massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Menyusun langkah pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menyusun langkah pada soal sehari-hari sebagai bekal menguasai soal cerita massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun langkah pada soal sehari-hari dalam soal cerita massa</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti soal cerita massa yang menjadi perhatian di sini ialah penerapan Menyusun langkah pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menyusun langkah pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — penerapan Menyusun langkah pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Menyusun langkah pada soal sehari-hari, pengertian pokok soal cerita massa perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi cerita32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menyusun langkah pada soal sehari-hari bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menyusun langkah pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur penerapan Menyusun langkah pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita massa diambil kasus yang memuat penerapan Menyusun langkah pada soal sehari-hari, lalu penerapan Menyusun langkah pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menyusun langkah pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menyusun langkah pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 6 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun soal serupa") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menyusun langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menyusun langkah pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun soal serupa" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun langkah pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menyusun langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita massa dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menyusun soal serupa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menyusun langkah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menyusun langkah pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menyusun langkah pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Menyusun langkah pada soal sehari-hari ialah berhenti pada angka hasil massa dan berat tanpa menafsirkan maknanya dalam cerita. Karena itu hasil pengerjaan 6 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3672,43 +2645,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menyusun langkah secara tepat dalam rangkaian soal cerita massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Menyusun langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Menyusun langkah sebagai bekal menguasai soal cerita massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menyusun langkah dalam soal cerita massa</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama soal cerita massa dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Menyusun langkah, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Menyusun langkah) diurai lebih dulu, sebab kekeliruan pada soal cerita massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi cerita32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Menyusun langkah: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Menyusun langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyusun langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Menyusun langkah mengikuti alur pengerjaan contohnya sendiri: mula-mula 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita massa yang memuat pemeriksaan hasil pekerjaan tentang Menyusun langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada pemeriksaan hasil pekerjaan tentang Menyusun langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Menyusun langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyusun langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita massa. Ruang subbab sebelumnya ("penerapan Menyusun langkah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyusun langkah; sambungan materinya diteruskan pada bab berikutnya, "Proyek menimbang belanja".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menyusun langkah pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menyusun langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita massa untuk dipakai pada bab berikutnya, "Proyek menimbang belanja". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "penerapan Menyusun langkah pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek menimbang belanja". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menyusun langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menyusun langkah ialah berhenti pada angka hasil massa dan berat tanpa menafsirkan maknanya dalam cerita. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3717,7 +2673,7 @@
 <details>
 <summary><h2>Bab 15: Proyek menimbang belanja</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui mengumpulkan data; Menyusun tabel; Menyajikan hasil; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek menimbang belanja sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui mengumpulkan data; Menyusun tabel; Menyajikan hasil; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek menimbang belanja sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengumpulkan data</h3></summary>
@@ -3725,40 +2681,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengumpulkan data secara tepat dalam rangkaian proyek menimbang belanja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengumpulkan data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu mengumpulkan data sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengumpulkan data dalam proyek menimbang belanja</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Letak mengumpulkan data di antara subbab-subbab proyek menimbang belanja beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "ubah 6 m 25 cm ke cm." sampai memperoleh kunci 625 cm</li>
+    <li>Kewaspadaan terhadap menyajikan hasil proyek — kekeliruan yang pada mengumpulkan data wajib dihindari — massa dan berat tanpa tabel data yang mendasarinya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengumpulkan data dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — mengumpulkan data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menimbang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada mengumpulkan data ialah ini: Proyek massa dan berat meminta kelompok mengukur atau mencatat benda nyata, yang di dalam subbab mengumpulkan data ditekankan secara khusus, mengolah hasilnya, dan menyajikannya untuk dinilai. Keadaan yang memperlihatkannya ialah hasil proyek diumumkan bersama tabel ukurannya. Karena itu pembahasan mengumpulkan data tidak dapat ditukar dengan subbab lain dalam proyek menimbang belanja, apalagi bila sampai menyajikan hasil proyek massa dan berat tanpa tabel data yang mendasarinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengumpulkan data bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengumpulkan data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pada mengumpulkan data bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 6 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 625 cm serta pengerjaan balik khas proyek menimbang belanja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek menimbang belanja diambil kasus yang memuat mengumpulkan data, lalu mengumpulkan data dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengumpulkan data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengumpulkan data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Dedi di bengkel sepeda selagi menimbang bahan prakarya menghadapi ubah 5 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm. Soal sejajar untuk latihan ialah ubah 6 m 25 cm ke cm. Kunci: 625 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek menimbang belanja dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan mengumpulkan data saja. Begitu pembahasan menyentuh menyusun tabel, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek menimbang belanja.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengumpulkan data meletakkan bekal bagi seluruh rangkaian proyek menimbang belanja. Ke depan, hasilnya diteruskan ke "Menyusun tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek menimbang belanja dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Menyusun langkah yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengumpulkan data dalam rangkaian proyek menimbang belanja. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -3768,43 +2709,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun tabel secara tepat dalam rangkaian proyek menimbang belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menyusun tabel dengan tepat, sebagai bagian dari penguasaan proyek menimbang belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun tabel dalam proyek menimbang belanja</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti proyek menimbang belanja yang menjadi perhatian di sini ialah menyusun tabel</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun tabel, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — menyusun tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek menimbang belanja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Proyek massa dan berat meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Dalam subbab ini pengertian tersebut difokuskan pada menyusun tabel: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun tabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun tabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menyusun tabel mengikuti alur pengerjaan contohnya sendiri: mula-mula 890 cm, dan dibagi 100 kembali 8 m lebih 90 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek menimbang belanja yang memuat menyusun tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menyusun tabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun tabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 890 cm, dan dibagi 100 kembali 8 m lebih 90 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek menimbang belanja. Ruang subbab sebelumnya ("Mengumpulkan data") dan subbab berikutnya ("Menyajikan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun tabel; pokok "Menyajikan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengumpulkan data" sebagai bekal masuk; tanpa bekal itu, menyusun tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Mengumpulkan data", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menyajikan hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun tabel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyusun tabel ialah menyajikan hasil proyek massa dan berat tanpa tabel data yang mendasarinya. Karena itu hasil pengerjaan 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3814,40 +2738,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan hasil secara tepat dalam rangkaian proyek menimbang belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyajikan hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyajikan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan hasil dalam proyek menimbang belanja</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama proyek menimbang belanja dibedah dari sisi menyajikan hasil</li>
+    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyajikan hasil, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menyajikan hasil) diurai lebih dulu, sebab kekeliruan pada proyek menimbang belanja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi proyek32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menyajikan hasil: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: hasil proyek diumumkan bersama tabel ukurannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyajikan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyajikan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menyajikan hasil, langkah yang dilatih ialah: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek menimbang belanja yang memuat menyajikan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menyajikan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyajikan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyajikan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 5 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Bagas di perpustakaan kecil: ubah 8 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 870 cm, dan dibagi 100 kembali 8 m lebih 70 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menyajikan hasil tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek menimbang belanja. Ruang subbab sebelumnya ("Menyusun tabel") dan subbab berikutnya ("Memeriksa data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyajikan hasil. Materi "Memeriksa data" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun tabel" sebagai bekal masuk; tanpa bekal itu, menyajikan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menyusun tabel", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa data". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3857,43 +2765,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data secara tepat dalam rangkaian proyek menimbang belanja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa data sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa data dalam proyek menimbang belanja</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian yang menjadi tumpuan memeriksa data dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "ubah 11 m 25 cm ke cm." sampai memperoleh kunci 1125 cm</li>
+    <li>Kewaspadaan terhadap menyajikan hasil proyek — kekeliruan yang pada memeriksa data wajib dihindari — massa dan berat tanpa tabel data yang mendasarinya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa data sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — memeriksa data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menimbang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Proyek massa dan berat meminta kelompok mengukur atau mencatat benda nyata, yang di dalam subbab memeriksa data ditekankan secara khusus, mengolah hasilnya, dan menyajikannya untuk dinilai. Subbab memeriksa data menerapkan pengertian proyek menimbang belanja itu pada keadaan khasnya sendiri: hasil proyek diumumkan bersama tabel ukurannya. Penerapan tersebut dijaga dari kekeliruan menyajikan hasil proyek massa dan berat tanpa tabel data yang mendasarinya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa data diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pada memeriksa data bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "ubah 11 m 25 cm ke cm.", dan diakhiri pencocokan dengan kunci 1125 cm serta pengerjaan balik khas proyek menimbang belanja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa data dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada memeriksa data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di teras rumah tetangga, Lala yang tengah menyusun data untuk mading diminta menuntaskan ubah 10 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 1080 cm, dan dibagi 100 kembali 10 m lebih 80 cm. Latihan lanjutannya berbunyi ubah 11 m 25 cm ke cm. Kunci: 1125 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek menimbang belanja. Ruang subbab sebelumnya ("Menyajikan hasil") dan subbab berikutnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa data dalam bingkai proyek menimbang belanja; kelanjutan berupa menilai hasil dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa data sebagai bahan mentahnya.</p>
-
+  <p>Sesudah menyajikan hasil, urutan proyek menimbang belanja berlanjut ke memeriksa data; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek menimbang belanja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas memeriksa data adalah menyajikan hasil proyek massa dan berat tanpa tabel data yang mendasarinya. Karena itu latihan "ubah 11 m 25 cm ke cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 1125 cm melalui cara kedua.</p>
+  
+  
 
   </details>
 
@@ -3903,40 +2795,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai hasil secara tepat dalam rangkaian proyek menimbang belanja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menilai hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai hasil dalam proyek menimbang belanja</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian yang menjadi tumpuan menilai hasil dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "ubah 7 m 25 cm ke cm." sampai memperoleh kunci 725 cm</li>
+    <li>Kewaspadaan terhadap menyajikan hasil proyek — kekeliruan yang pada menilai hasil wajib dihindari — massa dan berat tanpa tabel data yang mendasarinya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai hasil, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menilai hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menimbang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada menilai hasil ialah ini: Proyek massa dan berat meminta kelompok mengukur atau mencatat benda nyata, yang di dalam subbab menilai hasil ditekankan secara khusus, mengolah hasilnya, dan menyajikannya untuk dinilai. Keadaan yang memperlihatkannya ialah hasil proyek diumumkan bersama tabel ukurannya. Karena itu pembahasan menilai hasil tidak dapat ditukar dengan subbab lain dalam proyek menimbang belanja, apalagi bila sampai menyajikan hasil proyek massa dan berat tanpa tabel data yang mendasarinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja menilai hasil dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 690 cm, dan dibagi 100 kembali 6 m lebih 90 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 7 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 725 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek menimbang belanja yang memuat menilai hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menilai hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di halaman sekolah, Eko yang tengah merapikan catatan pelajaran diminta menuntaskan ubah 6 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Cara menyelesaikannya: 690 cm, dan dibagi 100 kembali 6 m lebih 90 cm. Latihan lanjutannya berbunyi ubah 7 m 25 cm ke cm. Kunci: 725 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek menimbang belanja. Ruang subbab sebelumnya ("Memeriksa data") dan subbab berikutnya ("penerapan Mengumpulkan data pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menilai hasil saja. Begitu pembahasan menyentuh penerapan Mengumpulkan data pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek menimbang belanja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa data" sebagai bekal masuk; tanpa bekal itu, menilai hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Mengumpulkan data pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah memeriksa data, urutan proyek menimbang belanja berlanjut ke menilai hasil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -3946,43 +2823,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Mengumpulkan data pada soal sehari-hari secara tepat dalam rangkaian proyek menimbang belanja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Mengumpulkan data pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Mengumpulkan data pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Mengumpulkan data pada soal sehari-hari dalam proyek menimbang belanja</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok proyek menimbang belanja ditinjau khusus lewat penerapan Mengumpulkan data pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Mengumpulkan data pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Mengumpulkan data pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menimbang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Mengumpulkan data pada soal sehari-hari, pengertian pokok proyek menimbang belanja perlu ditegaskan lebih dulu. Proyek massa dan berat meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Sisi khas penerapan Mengumpulkan data pada soal sehari-hari tampak ketika hasil proyek diumumkan bersama tabel ukurannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu hasil proyek diumumkan bersama tabel ukurannya; keadaan tersebut menjadi ciri penerapan Mengumpulkan data pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Mengumpulkan data pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Mengumpulkan data pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Mengumpulkan data pada soal sehari-hari dapat dibaca dari contoh: pertama 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek menimbang belanja yang memuat penerapan Mengumpulkan data pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada penerapan Mengumpulkan data pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Mengumpulkan data pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Mengumpulkan data pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari lapangan kampung yang melibatkan Andi: ubah 7 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 770 cm, dan dibagi 100 kembali 7 m lebih 70 cm. Keadaan tambahan ini memperlihatkan bahwa penerapan Mengumpulkan data pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek menimbang belanja. Ruang subbab sebelumnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Mengumpulkan data pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Neraca dan anak timbangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Mengumpulkan data pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyek menimbang belanja untuk dipakai pada bab berikutnya, "Neraca dan anak timbangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menilai hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Neraca dan anak timbangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Mengumpulkan data pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab penerapan Mengumpulkan data pada soal sehari-hari adalah menyajikan hasil proyek massa dan berat tanpa tabel data yang mendasarinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3991,7 +2851,7 @@
 <details>
 <summary><h2>Bab 16: Neraca dan anak timbangan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui prinsip kerja; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan neraca dan anak timbangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui prinsip kerja; Contoh; Menimbang ulang barang; Menulis catatan timbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan neraca dan anak timbangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Prinsip kerja</h3></summary>
@@ -3999,43 +2859,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja secara tepat dalam rangkaian neraca dan anak timbangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa prinsip kerja dengan tepat, sebagai bagian dari penguasaan neraca dan anak timbangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok prinsip kerja dalam neraca dan anak timbangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti neraca dan anak timbangan yang menjadi perhatian di sini ialah prinsip kerja</li>
+    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — prinsip kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam neraca dan anak timbangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Neraca membandingkan massa benda dengan anak timbangan sampai kedua lengan seimbang. Tekanan subbab ini ada pada prinsip kerja: Ilustrasinya, neraca seimbang saat anak timbangan 500 g menahan se kantong gula.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan prinsip kerja berjalan runtut: diawali 4 × 100 = 400 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang neraca dan anak timbangan yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada prinsip kerja baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam neraca dan anak timbangan. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas prinsip kerja; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip kerja meletakkan bekal bagi seluruh rangkaian neraca dan anak timbangan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat prinsip kerja ialah mengabaikan kekhasan pokok neraca32 dan menyamakannya dengan pokok tetangga. Karena itu hasil pengerjaan 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4045,40 +2888,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian neraca dan anak timbangan. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam neraca dan anak timbangan.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam neraca dan anak timbangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok neraca dan anak timbangan ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di neraca dan anak timbangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Neraca seimbang berarti massa benda sama dengan jumlah anak timbangan di sisi lawan. Tekanan subbab ini ada pada contoh: Ilustrasinya, neraca seimbang saat anak timbangan 500 g menahan se kantong gula. Catatan pembeda subbab ini: neraca seimbang saat anak timbangan 500 g menahan se kantong gula; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk contoh, langkah yang dilatih ialah: 6 × 100 = 600 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi neraca dan anak timbangan diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam neraca dan anak timbangan. Ruang subbab sebelumnya ("Prinsip kerja") dan subbab berikutnya ("Menimbang ulang barang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Menimbang ulang barang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip kerja" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menimbang ulang barang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan neraca dan anak timbangan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Prinsip kerja" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menimbang ulang barang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4088,43 +2915,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang ulang barang secara tepat dalam rangkaian neraca dan anak timbangan. Pada akhir subbab, pembaca sanggup membedakan menimbang ulang barang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam neraca dan anak timbangan.</p>
-
+  <p>Pembaca diharapkan bisa menimbang ulang barang dengan tepat, sebagai bagian dari penguasaan neraca dan anak timbangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang ulang barang dalam neraca dan anak timbangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama neraca dan anak timbangan dibedah dari sisi menimbang ulang barang</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menimbang ulang barang, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menimbang ulang barang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam neraca dan anak timbangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Neraca membandingkan massa benda dengan anak timbangan sampai kedua lengan seimbang. Tekanan subbab ini ada pada menimbang ulang barang: Ilustrasinya, neraca seimbang saat anak timbangan 500 g menahan se kantong gula. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: neraca seimbang saat anak timbangan 500 g menahan se kantong gula, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menimbang ulang barang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menimbang ulang barang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menimbang ulang barang mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 100 = 600 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang neraca dan anak timbangan yang memuat menimbang ulang barang: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menimbang ulang barang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menimbang ulang barang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menimbang ulang barang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari taman dekat rumah yang melibatkan Tuti: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Keadaan tambahan ini memperlihatkan bahwa menimbang ulang barang bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam neraca dan anak timbangan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menimbang ulang barang; pokok "Menulis catatan timbang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menimbang ulang barang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan timbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis catatan timbang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menimbang ulang barang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menimbang ulang barang karena mengabaikan kekhasan pokok neraca32 dan menyamakannya dengan pokok tetangga. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4134,40 +2944,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan timbang secara tepat dalam rangkaian neraca dan anak timbangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis catatan timbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis catatan timbang dengan tepat, sebagai bagian dari penguasaan neraca dan anak timbangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan timbang dalam neraca dan anak timbangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti neraca dan anak timbangan yang menjadi perhatian di sini ialah menulis catatan timbang</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan timbang sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menulis catatan timbang) diurai lebih dulu, sebab kekeliruan pada neraca dan anak timbangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menulis catatan timbang, pengertian pokok neraca dan anak timbangan perlu ditegaskan lebih dulu. Neraca seimbang berarti massa benda sama dengan jumlah anak timbangan di sisi lawan. Ilustrasinya, neraca seimbang saat anak timbangan 500 g menahan se kantong gula. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu neraca seimbang saat anak timbangan 500 g menahan se kantong gula; keadaan tersebut menjadi ciri menulis catatan timbang pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: neraca seimbang saat anak timbangan 500 g menahan se kantong gula. Keadaan itu dipakai untuk menunjukkan maksud menulis catatan timbang secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan timbang diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan timbang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis catatan timbang mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 100 = 600 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan timbang dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menulis catatan timbang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan timbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan timbang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Rudi menjumpai persoalan berikut: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam neraca dan anak timbangan. Ruang subbab sebelumnya ("Menimbang ulang barang") dan subbab berikutnya ("Membaca neraca dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis catatan timbang. Materi "Membaca neraca dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang ulang barang" sebagai bekal masuk; tanpa bekal itu, menulis catatan timbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca neraca dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan timbang sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Menimbang ulang barang" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membaca neraca dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4177,40 +2971,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca neraca dengan teliti secara tepat dalam rangkaian neraca dan anak timbangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca neraca dengan teliti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membaca neraca dengan teliti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca neraca dengan teliti dalam neraca dan anak timbangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok neraca dan anak timbangan ditinjau khusus lewat membaca neraca dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca neraca dengan teliti, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — membaca neraca dengan teliti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam neraca dan anak timbangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Neraca seimbang berarti massa benda sama dengan jumlah anak timbangan di sisi lawan. Pada subbab ini tekanan diberikan pada membaca neraca dengan teliti: Ilustrasinya, neraca seimbang saat anak timbangan 500 g menahan se kantong gula. Satu gambaran yang hanya dibahas di sini: neraca seimbang saat anak timbangan 500 g menahan se kantong gula. Dari gambaran itu pembaca melihat wujud nyata membaca neraca dengan teliti dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca neraca dengan teliti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca neraca dengan teliti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membaca neraca dengan teliti dapat dibaca dari contoh: pertama 10 × 100 = 1000 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang neraca dan anak timbangan yang memuat membaca neraca dengan teliti: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada membaca neraca dengan teliti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca neraca dengan teliti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca neraca dengan teliti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Lala di pasar pagi menghadapi keadaan ini: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Keadaan keseharian semacam itu sengaja dipilih agar membaca neraca dengan teliti terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam neraca dan anak timbangan. Ruang subbab sebelumnya ("Menulis catatan timbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca neraca dengan teliti; sambungan materinya diteruskan pada bab berikutnya, "Laporan penimbangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan timbang" sebagai bekal masuk; tanpa bekal itu, membaca neraca dengan teliti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal neraca dan anak timbangan untuk dipakai pada bab berikutnya, "Laporan penimbangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Menulis catatan timbang" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Laporan penimbangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4219,7 +2997,7 @@
 <details>
 <summary><h2>Bab 17: Laporan penimbangan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun tabel; Menulis satuan; Menghitung rata-rata; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan laporan penimbangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun tabel; Menulis satuan; Menghitung rata-rata; Memeriksa data. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan laporan penimbangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun tabel</h3></summary>
@@ -4227,43 +3005,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun tabel secara tepat dalam rangkaian laporan penimbangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyusun tabel secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun tabel dalam laporan penimbangan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok laporan penimbangan ditinjau khusus lewat menyusun tabel</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun tabel, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menyusun tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam laporan penimbangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menyusun tabel, pengertian pokok laporan penimbangan perlu ditegaskan lebih dulu. Laporan massa dan berat menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun tabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun tabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyusun tabel dapat dibaca dari contoh: pertama 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laporan penimbangan yang memuat menyusun tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menyusun tabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun tabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 790 cm, dan dibagi 100 kembali 7 m lebih 90 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini laporan penimbangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menulis satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyusun tabel. Materi "Menulis satuan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun tabel meletakkan bekal bagi seluruh rangkaian laporan penimbangan. Ke depan, hasilnya diteruskan ke "Menulis satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menulis satuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun tabel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun tabel ialah menulis laporan massa dan berat tanpa kesimpulan yang menjawab tujuannya. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4273,40 +3034,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis satuan secara tepat dalam rangkaian laporan penimbangan. Pada akhir subbab, pembaca sanggup membedakan menulis satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam laporan penimbangan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis satuan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis satuan dalam laporan penimbangan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama laporan penimbangan dibedah dari sisi menulis satuan</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis satuan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menulis satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laporan penimbangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Laporan massa dan berat menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Dalam subbab ini pengertian tersebut difokuskan pada menulis satuan: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menulis satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laporan penimbangan yang memuat menulis satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menulis satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam laporan penimbangan. Ruang subbab sebelumnya ("Menyusun tabel") dan subbab berikutnya ("Menghitung rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis satuan. Materi "Menghitung rata-rata" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun tabel" sebagai bekal masuk; tanpa bekal itu, menulis satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menyusun tabel" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung rata-rata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4316,43 +3061,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung rata-rata secara tepat dalam rangkaian laporan penimbangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung rata-rata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung rata-rata tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung rata-rata dalam laporan penimbangan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti laporan penimbangan yang menjadi perhatian di sini ialah menghitung rata-rata</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung rata-rata, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menghitung rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laporan penimbangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Laporan massa dan berat menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Dalam subbab ini pengertian tersebut difokuskan pada menghitung rata-rata: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung rata-rata dapat dibaca dari contoh: pertama 830 cm, dan dibagi 100 kembali 8 m lebih 30 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laporan penimbangan yang memuat menghitung rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menghitung rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 830 cm, dan dibagi 100 kembali 8 m lebih 30 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam laporan penimbangan. Ruang subbab sebelumnya ("Menulis satuan") dan subbab berikutnya ("Memeriksa data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung rata-rata; kelanjutannya pada "Memeriksa data" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis satuan" sebagai bekal masuk; tanpa bekal itu, menghitung rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis satuan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa data". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung rata-rata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menghitung rata-rata karena menulis laporan massa dan berat tanpa kesimpulan yang menjawab tujuannya. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4362,40 +3090,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa data secara tepat dalam rangkaian laporan penimbangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa data tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa data dalam laporan penimbangan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok laporan penimbangan ditinjau khusus lewat memeriksa data</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa data, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — memeriksa data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam laporan penimbangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Laporan massa dan berat menyusun tujuan, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Pada subbab ini tekanan diberikan pada memeriksa data: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya. Satu gambaran yang hanya dibahas di sini: laporan memuat tabel hasil ukur beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata memeriksa data dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: laporan memuat tabel hasil ukur beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa data, langkah yang dilatih ialah: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laporan penimbangan yang memuat memeriksa data: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada memeriksa data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Bima di taman dekat rumah menghadapi keadaan ini: ubah 8 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 890 cm, dan dibagi 100 kembali 8 m lebih 90 cm. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa data terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam laporan penimbangan. Ruang subbab sebelumnya ("Menghitung rata-rata") dan subbab berikutnya ("Menilai laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa data. Materi "Menilai laporan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung rata-rata" sebagai bekal masuk; tanpa bekal itu, memeriksa data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menghitung rata-rata" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai laporan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4405,40 +3117,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai laporan secara tepat dalam rangkaian laporan penimbangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menilai laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menilai laporan dengan tepat, sebagai bagian dari penguasaan laporan penimbangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai laporan dalam laporan penimbangan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian yang menjadi tumpuan menilai laporan dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "ubah 6 m 25 cm ke cm." sampai memperoleh kunci 625 cm</li>
+    <li>Kewaspadaan terhadap menulis laporan massa — kekeliruan yang pada menilai laporan wajib dihindari — dan berat tanpa kesimpulan yang menjawab tujuannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai laporan, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — menilai laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laporan penimbangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam laporan penimbangan, kedudukan menilai laporan bertumpu pada pengertian berikut. Laporan massa dan berat menyusun tujuan, yang di dalam subbab menilai laporan ditekankan secara khusus, alat, langkah, tabel hasil, dan kesimpulan pengukuran secara tertulis dan runtut. Wujud nyatanya tampak ketika laporan memuat tabel hasil ukur beserta satuannya; dari wujud itu pula terlihat mengapa menulis laporan massa dan berat tanpa kesimpulan yang menjawab tujuannya harus dicegah sejak langkah pertama menilai laporan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja menilai laporan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm dijalankan, dan hasilnya diperiksa balik. Latihan "ubah 6 m 25 cm ke cm." menjadi bukti penguasaan karena kuncinya 625 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laporan penimbangan yang memuat menilai laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menilai laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Bagas di taman dekat rumah selagi menyusun data untuk mading menghadapi ubah 5 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Penyelesaiannya berjalan sebagai berikut: 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm. Soal sejajar untuk latihan ialah ubah 6 m 25 cm ke cm. Kunci: 625 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam laporan penimbangan. Ruang subbab sebelumnya ("Memeriksa data") dan subbab berikutnya ("penerapan Menyusun tabel pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menilai laporan dalam bingkai laporan penimbangan; kelanjutan berupa penerapan Menyusun tabel pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa data" sebagai bekal masuk; tanpa bekal itu, menilai laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun tabel pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung memeriksa data yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menilai laporan dalam rangkaian laporan penimbangan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -4448,43 +3145,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun tabel pada soal sehari-hari secara tepat dalam rangkaian laporan penimbangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Menyusun tabel pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Menyusun tabel pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan laporan penimbangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun tabel pada soal sehari-hari dalam laporan penimbangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti laporan penimbangan yang menjadi perhatian di sini ialah penerapan Menyusun tabel pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menyusun tabel pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menyusun tabel pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laporan penimbangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi laporan32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada penerapan Menyusun tabel pada soal sehari-hari: Ilustrasinya, laporan memuat tabel hasil ukur beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menyusun tabel pada soal sehari-hari bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menyusun tabel pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Menyusun tabel pada soal sehari-hari berjalan runtut: diawali 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi laporan penimbangan diambil kasus yang memuat penerapan Menyusun tabel pada soal sehari-hari, lalu penerapan Menyusun tabel pada soal sehari-hari dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menyusun tabel pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menyusun tabel pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam laporan penimbangan. Ruang subbab sebelumnya ("Menilai laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menyusun tabel pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji massa".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai laporan" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun tabel pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal laporan penimbangan untuk dipakai pada bab berikutnya, "Menguji massa". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan laporan penimbangan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menilai laporan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji massa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menyusun tabel pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menyusun tabel pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Menyusun tabel pada soal sehari-hari ialah menulis laporan massa dan berat tanpa kesimpulan yang menjawab tujuannya. Karena itu hasil pengerjaan 9 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4493,7 +3173,7 @@
 <details>
 <summary><h2>Bab 18: Menguji massa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji massa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Massa dan Berat" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji massa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4501,40 +3181,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa soal cepat dengan tepat, sebagai bagian dari penguasaan menguji massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji massa</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menguji massa ditinjau khusus lewat soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cepat, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi ujian32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Pembeda nyatanya terletak pada keadaan berikut: soal ujian dikerjakan dari konversi yang paling dikuasai. Keadaan itu dipakai untuk menunjukkan maksud soal cepat secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan soal cepat berjalan runtut: diawali 830 cm, dan dibagi 100 kembali 8 m lebih 30 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji massa yang memuat soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 830 cm, dan dibagi 100 kembali 8 m lebih 30 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Angka 7 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sari di lapangan kampung: ubah 6 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 650 cm, dan dibagi 100 kembali 6 m lebih 50 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang soal cepat tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji massa. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji massa. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Soal campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4544,40 +3208,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji massa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal campuran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji massa</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama menguji massa dibedah dari sisi soal campuran</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ujian massa dan berat mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Pada subbab ini tekanan diberikan pada soal campuran: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: soal ujian dikerjakan dari konversi yang paling dikuasai, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal campuran dapat dibaca dari contoh: pertama 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji massa diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji massa dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4587,43 +3235,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal cerita tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal cerita sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji massa</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Letak soal cerita di antara subbab-subbab menguji massa beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "ubah 11 m 25 cm ke cm." sampai memperoleh kunci 1125 cm</li>
+    <li>Kewaspadaan terhadap menghabiskan waktu pada — kekeliruan yang pada soal cerita wajib dihindari — satu soal ujian massa dan berat dan melewatkan soal lain</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal cerita dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — soal cerita — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada soal cerita ialah ini: Ujian massa dan berat mencampur soal cepat konversi, yang di dalam subbab soal cerita ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari konversi yang paling dikuasai. Karena itu pembahasan soal cerita tidak dapat ditukar dengan subbab lain dalam menguji massa, apalagi bila sampai menghabiskan waktu pada satu soal ujian massa dan berat dan melewatkan soal lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal cerita bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal cerita dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk soal cerita, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 11 m 25 cm ke cm." yang jawabannya 1125 cm. Pemeriksaan balik menutup rangkaian soal cerita ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji massa diambil kasus yang memuat soal cerita, lalu soal cerita dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal cerita dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal cerita harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Andi sedang menimbang bahan prakarya di kios fotokopi ketika menjumpai persoalan ubah 10 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 1050 cm, dan dibagi 100 kembali 10 m lebih 50 cm. Sesudah itu ia berlatih dengan ubah 11 m 25 cm ke cm. Kunci: 1125 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji massa. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup soal cerita pada menguji massa berhenti sebelum pokok memeriksa jawaban; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji massa dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari soal campuran dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju soal cerita sebagai tekanan baru pada menguji massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal cerita, kekeliruan khas pembaca adalah tertukar antara soal cerita dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada soal cerita ialah menghabiskan waktu pada satu soal ujian massa dan berat dan melewatkan soal lain. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 1125 cm dengan pengerjaan balik.</p>
+  
+  
 
   </details>
 
@@ -4633,40 +3265,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji massa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji massa</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti menguji massa yang menjadi perhatian di sini ialah memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jawaban dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi ujian32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa jawaban: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Sisi khas memeriksa jawaban tampak ketika soal ujian dikerjakan dari konversi yang paling dikuasai. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jawaban bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa jawaban berjalan runtut: diawali 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji massa diambil kasus yang memuat memeriksa jawaban, lalu memeriksa jawaban dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 5 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 550 cm, dan dibagi 100 kembali 5 m lebih 50 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Latihan memakai bilangan lain, antara lain 4 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di taman dekat rumah, Bima menjumpai persoalan berikut: ubah 9 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji massa. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji massa dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Soal cerita", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4676,40 +3292,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjelaskan strategi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menjelaskan strategi dengan tepat, sebagai bagian dari penguasaan menguji massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji massa</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji massa ditinjau khusus lewat menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjelaskan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menjelaskan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji massa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi ujian32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menjelaskan strategi: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Sisi khas menjelaskan strategi tampak ketika soal ujian dikerjakan dari konversi yang paling dikuasai. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjelaskan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjelaskan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menjelaskan strategi, langkah yang dilatih ialah: 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji massa yang memuat menjelaskan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menjelaskan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjelaskan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjelaskan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 950 cm, dan dibagi 100 kembali 9 m lebih 50 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Fajar menjumpai persoalan berikut: ubah 8 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji massa. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjelaskan strategi; pokok "penerapan Soal cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Soal cepat pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4719,43 +3319,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji massa. Pada akhir subbab, pembaca sanggup membedakan penerapan Soal cepat pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji massa.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Soal cepat pada soal sehari-hari sebagai bekal menguasai menguji massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji massa</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti menguji massa yang menjadi perhatian di sini ialah penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Soal cepat pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (penerapan Soal cepat pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menguji massa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Soal cepat pada soal sehari-hari, pengertian pokok menguji massa perlu ditegaskan lebih dulu. Ujian massa dan berat mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Soal cepat pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Soal cepat pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Soal cepat pada soal sehari-hari berjalan runtut: diawali 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Soal cepat pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Soal cepat pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Soal cepat pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Soal cepat pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji massa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Soal cepat pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Soal cepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Soal cepat pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Soal cepat pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji massa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah menghabiskan waktu pada satu soal ujian massa dan berat dan melewatkan soal lain. Obatnya, pengerjaan 4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4765,43 +3348,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji massa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Soal cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Soal cepat sebagai bekal menguasai menguji massa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji massa</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hal pertama yang ditegaskan pada pemeriksaan hasil pekerjaan tentang Soal cepat: pengertian pokoknya dalam menguji massa</li>
+    <li>Keterampilan menuntaskan "ubah 7 m 25 cm ke cm." sampai memperoleh kunci 725 cm</li>
+    <li>Kewaspadaan terhadap menghabiskan waktu pada — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Soal cepat wajib dihindari — satu soal ujian massa dan berat dan melewatkan soal lain</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Soal cepat dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji massa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada pemeriksaan hasil pekerjaan tentang Soal cepat ialah ini: Pokok ini ditegaskan lagi dari sisi ujian32 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari konversi yang paling dikuasai. Karena itu pembahasan pemeriksaan hasil pekerjaan tentang Soal cepat tidak dapat ditukar dengan subbab lain dalam menguji massa, apalagi bila sampai menghabiskan waktu pada satu soal ujian massa dan berat dan melewatkan soal lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Soal cepat bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Soal cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Soal cepat, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "ubah 7 m 25 cm ke cm." yang jawabannya 725 cm. Pemeriksaan balik menutup rangkaian pemeriksaan hasil pekerjaan tentang Soal cepat ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji massa diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Soal cepat, lalu pemeriksaan hasil pekerjaan tentang Soal cepat dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Soal cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Soal cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Maya sedang merapikan catatan pelajaran di warung ibu ketika menjumpai persoalan ubah 6 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Ia menanganinya begini: 620 cm, dan dibagi 100 kembali 6 m lebih 20 cm. Sesudah itu ia berlatih dengan ubah 7 m 25 cm ke cm. Kunci: 725 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji massa. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Soal cepat berhenti pada akhir menguji massa; sambungannya diteruskan pada bab berikutnya, .</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji massa dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung penerapan Soal cepat pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Soal cepat dalam rangkaian menguji massa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Soal cepat, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Soal cepat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang Soal cepat adalah menghabiskan waktu pada satu soal ujian massa dan berat dan melewatkan soal lain. Karena itu latihan "ubah 7 m 25 cm ke cm." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 725 cm melalui cara kedua.</p>
+  
+  
 
   </details>
 
