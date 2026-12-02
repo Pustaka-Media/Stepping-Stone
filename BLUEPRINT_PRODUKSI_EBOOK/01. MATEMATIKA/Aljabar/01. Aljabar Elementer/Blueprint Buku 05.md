@@ -217,7 +217,7 @@
   <p>aturan: F(x) ≡ G(x) ⇔ semua koefisien F dan G sama; prosedur klasifikasi: baca pertanyaan → tentukan "semua x" atau "x mana" → pilih sikap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>klasifikasikan: x² − 4 = (x − 2)(x + 2); x² − 4 = 0; 3(x + 1) ≡ 3x + 3; sebutkan satu nilai x yang membuat persamaan pertama salah bila dianggap persamaan biasa (pilih titik mana pun — apa artinya).</p>
+  <p>klasifikasikan: x² − 4 = (x − 2)(x + 2) (identitas); x² − 4 = 0 (persamaan); 3(x + 1) ≡ 3x + 3 (identitas); latihan: apakah ada nilai x yang membuat identitas pertama salah? Jelaskan lewat pengembangan ruas kanan (jawaban: tidak ada).</p>
 
   <h4>Batas Cakupan</h4>
   <p>identitas diperiksa untuk seluruh real; pembuktian formal bukan tugas buku.</p>
@@ -594,7 +594,7 @@
   <p>rumus: deg(Pⁿ) = n·deg P; (aₙxⁿ)ⁿ … pimpinan: (aₙ)ⁿ; prosedur: tentukan derajat &amp; pimpinan hasil → hitung bertahap → kanonik → cocokkan pemeriksaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: : (x + 1)² = (x + 1)^2; latihan: (x + 1)³ (kalikan hasil kuadrat dengan (x + 1)); (2x − 1)²; (x² + x)² — sebutkan derajat hasil SEBELUM menghitung tiap butir.</p>
+  <p>contoh terhitung: (x + 1)² = (x + 1)(x + 1) = x² + 2x + 1 (derajat 2); latihan dengan hasil yang diharapkan: (x + 1)³ = x³ + 3x² + 3x + 1 (derajat 3); (2x − 1)² = 4x² − 4x + 1 (derajat 2); (x² + x)² = x⁴ + 2x³ + x² (derajat 4) — sebutkan derajat hasil SEBELUM menghitung tiap butir, lalu cocokkan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat bulat ≥ 2; ekspansi binomial besar (n tinggi) tidak diwajibkan.</p>
@@ -871,7 +871,7 @@
   <p>prosedur per butir: putuskan teknik → jalankan → tulis hasil → verifikasi balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x³ − 8, nilai P(2) = 8 − 8 = 0, jadi (x − 2) faktor dari P; latihan: enam butir: (x² − 7x + 10) ÷ (x − 2) [sintetis]; (3x³ + 5x − 1) ÷ (x + 2) [panjang; sertakan koefisien nol untuk pangkat yang absen]; (x³ − 8) ÷ (x − 2) [cek habis?]; (4x² − 1) ÷ (2x + 1) [pembagi non-monik]; (x + 3) ÷ (x − 1) [derajat rendah]; hasil sintetis 1, −2, k dengan sisa 7 untuk (x + 1) → tentukan k dan tulis P(x).</p>
+  <p>contoh terhitung: untuk P(x) = x³ − 8, nilai P(2) = 8 − 8 = 0, jadi (x − 2) faktor dari P; latihan: enam butir: (x² − 7x + 10) ÷ (x − 2) [sintetis]; (3x³ + 5x − 1) ÷ (x + 2) [panjang; sertakan koefisien nol untuk pangkat yang absen]; (x³ − 8) ÷ (x − 2) [cek habis?]; (4x² − 1) ÷ (2x + 1) [pembagi non-monik]; (x + 3) ÷ (x − 1) [derajat rendah]; hasil sintetis 1, −2, k dengan sisa 7 untuk pembagi (x + 1) dan koefisien x pada P sebesar 3 → tentukan k dan tulis P(x) (kunci: k = 5, P(x) = x³ − x² + 3x + 12).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh pembagian dengan pembagi linear/kuadrat nyata; parameter real.</p>
@@ -2229,7 +2229,7 @@
   <p>prosedur: daftar slot → sintetis tiap akar diketahui → tangani sisa → rekap jumlah → cocokkan derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: akar 1 dan 4 berjumlah 5 dan berkal 4, sesuai x² − 5x + 4 = (x − 1)(x − 4); latihan: lengkapi: derajat 4 dengan (x − 1) dan (x + 2) faktor → faktorkan penuh; derajat 3 dengan dua akar nyata 1 dan 3 → akar ketiganya tanpa kandidat ulang (pakai Vieta atau bagi); P(x) = x⁴ − 3x³ + … dengan dua akar diberikan — jalankan langkah pertama.</p>
+  <p>contoh terhitung: akar 1 dan 4 berjumlah 5 dan berkal 4, sesuai x² − 5x + 4 = (x − 1)(x − 4); latihan: (1) P(x) = x⁴ + x³ − x² + x − 2 dengan faktor (x − 1)(x + 2): bagi dan faktorkan sisanya (x² + 1); (2) kubik monik berakar 1 dan 3 dengan koefisien x² sebesar −9: tentukan akar ketiga (kunci: 5); (3) P(x) = x⁴ − 9x³ + 23x² − 15x berakar 1 dan 3: bagi dua kali dan faktorkan sisa kuadratnya (kunci: akar lain 0 dan 5).</p>
 
   <h4>Batas Cakupan</h4>
   <p>data benar (konsisten derajat); bila data melampaui derajat → kontradiksi, tandai.</p>
@@ -2636,7 +2636,7 @@
   <p>rumus: (a + bi)/(c + di) = [(a + bi)(c − di)]/(c² + d²); prosedur: kali konjugat → ekspansi → bagikan per bagian → a + bi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 + 3i) + (1 − i) = 3 + 2i, dan i² = −1; latihan: hitung: (3 + 2i)/(1 − i); (5 − i)/(2i) (penyebut murni — konjugatnya); buktikan hasil bagi (4 + 2i)/(2 − 2i) berupa bilangan real; pemeriksaan balik: hasil kali ulang dengan penyebut awal.</p>
+  <p>contoh terhitung: (2 + 3i) + (1 − i) = 3 + 2i, dan i² = −1; latihan: hitung (3 + 2i)/(1 − i) = 1/2 + 5i/2; (5 − i)/(2i) = −1/2 − 5i/2; tentukan (4 + 2i)/(2 − 2i) dan periksa apakah hasilnya real (hasilnya 1/2 + 3i/2, bukan real); pemeriksaan balik: kalikan hasil dengan penyebut awal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut ≠ 0 (bila 0 → pecahan tak terdefinisi); seluruh hasil akhir a + bi.</p>
@@ -2856,10 +2856,10 @@
   <p>rumus: jawaban = (lingkup) + (jumlah akar) + (pengulangan bila ada); prosedur: identifikasi yang ditanyakan → cocokkan ke A/B/C/D → tulis dengan lingkup eksplisit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jawablah: (1) x⁷ − 4x³ + x − 9 = 0 — berapa penyelesaian di ℂ; (2) berapa yang pasti nyata (dari data: tidak ada) — tulis jawaban amannya; (3) dengan (x − 2)³ membagi P derajat 6 → berapa akar tersisa; (4) nyatakan bahwa (x² + 1)¹⁰ tetap punya akar meski tiap faktor D-nya negatif.</p>
+  <p>jawablah: (1) x⁷ − 4x³ + x − 9 = 0 — berapa penyelesaian di ℂ (tujuh dengan multiplisitas); (2) berapa akar real yang pasti dijamin (sedikitnya satu, sebab derajat ganjil; pada contoh ini tepat satu, terletak di (0, 2) karena P(0) = −9 dan P(2) = 89) — tulis jawaban amannya; (3) dengan (x − 2)³ membagi P derajat 6 → berapa akar tersisa; (4) nyatakan bahwa (x² + 1)¹⁰ tetap punya akar di ℂ meski tiap faktor berdiskriminan negatif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>jawaban soal (2) memakai bahasa "dijamin ada di ℂ, jumlah nyata menunggu Bab 17".</p>
+  <p>jawaban soal (2): dijamin sedikitnya satu akar real oleh derajat ganjil; jumlah akar real tepat menunggu Bab 17.</p>
 
   <h4>Keterkaitan</h4>
   <p>gerbang menuju kaitan pasangan konjugat. Sumber: OpenStax, College Algebra 2e (2021), §5.4.</p>

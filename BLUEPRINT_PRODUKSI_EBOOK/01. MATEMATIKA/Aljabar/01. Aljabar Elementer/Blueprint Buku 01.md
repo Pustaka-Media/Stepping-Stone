@@ -241,10 +241,10 @@
   <p>Pembaca menyebut anggota ℕ dan ℤ secara tepat, termasuk posisi nol dan bilangan negatif.</p>
 
   <h4>Poin bahasan</h4>
-  <p>bilangan cacah sebagai bilangan hitungan; bilangan bulat menambahkan nol dan lawan negatif; posisi nol di kedua himpunan.</p>
+  <p>bilangan asli sebagai bilangan hitungan mulai 1; bilangan cacah menambahkan nol di depan; bilangan bulat menambahkan lawan negatif; posisi nol: anggota cacah dan bulat, bukan anggota ℕ pada konvensi seri ini.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ℕ = {1, 2, 3, …} memakai konvensi seri tanpa nol; ℤ = {…, −2, −1, 0, 1, 2, …}; tanda … untuk lanjutan yang berpola.</p>
+  <p>bilangan asli = {1, 2, 3, …}; bilangan cacah = {0, 1, 2, 3, …} (bilangan asli ditambah nol); seri ini menulis ℕ untuk bilangan asli {1, 2, 3, …}, sehingga 0 bukan anggota ℕ pada konvensi seri tetapi tetap bilangan cacah; ℤ = {…, −2, −1, 0, 1, 2, …}; tanda … untuk lanjutan yang berpola.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur klasifikasi: tanyakan apakah perlu dihitung (→ ℕ), apakah bisa negatif atau nol (→ ℤ, keluar dari ℕ).</p>
@@ -253,7 +253,7 @@
   <p>contoh terhitung: 4 bukan anggota {1, 3, 5} sebab tidak tercantum; gabungannya dengan {4} menjadi {1, 3, 4, 5}; latihan: kelompokkan −7, 0, 3, 12 ke himpunan yang tepat, lalu tulis dua anggota ℤ yang bukan anggota ℕ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>konvensi seri memakai ℕ tanpa nol; bila sumber lain memakai nol, anggap beda kesepakatan, bukan kesalahan hitung.</p>
+  <p>konvensi seri: ℕ = bilangan asli tanpa nol; istilah cacah selalu memuat 0. Bila sumber lain memakai ℕ termasuk 0, itu beda kesepakatan notasi, bukan mengubah arti kata cacah.</p>
 
   <h4>Keterkaitan</h4>
   <p>dibaca ulang sebagai bagian rantai pada Bab 2D. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.8.</p>
@@ -346,7 +346,7 @@
   <p>prosedur perbaikan: baca ulang syarat keanggotaan → uji satu per satu → tulis simpulan pada tingkat terkecil yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3 adalah anggota {1, 3, 5} sebab 3 tercantum; {1, 3} dan {3, 5} beririsan {3}; latihan: audit tiga pernyataan: "0 bukan cacah", "−3 adalah cacah", "5/1 bukan bulat". Tulis koreksi dan syarat keanggotaannya; untuk 0 ∈ ℕ, nyatakan dahulu konvensi ℕ pada Bab 2A.</p>
+  <p>contoh terhitung: 0 adalah bilangan cacah tetapi bukan bilangan asli, dan 5/1 = 5 adalah bilangan bulat; latihan: nilai benar/salah lalu perbaiki: "0 bukan cacah" (salah — 0 adalah cacah), "−3 adalah cacah" (salah), "5/1 bukan bulat" (salah); untuk 0 ∈ ℕ, nyatakan dahulu konvensi ℕ pada Bab 2B.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak mengulang daftar definisi Bab 2A–2D; seluruh butir berupa diagnosis dengan alasan.</p>

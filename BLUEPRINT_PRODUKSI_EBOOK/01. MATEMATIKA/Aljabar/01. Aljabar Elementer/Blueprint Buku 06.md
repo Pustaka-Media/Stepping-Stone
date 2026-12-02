@@ -277,7 +277,7 @@
   <p>untuk √u(x)/v(x), tentukan D_u dan D_v → ambil irisan → tambahkan u(x) ≥ 0 dan v(x) ≠ 0 → selesaikan syarat → tulis domain. Untuk 1/√u(x), gunakan u(x) lebih dari 0 pada D_u, karena penyebut tidak boleh nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² memenuhi f(−3) = 9 = f(3), jadi f genap terhadap sumbu tegak; latihan: tentukan domain: √(3x + 6); √(x − 1)/(x − 4); 1/√(x + 2) (dua syarat — irisannya); √(x² + 1) (isinya selalu ≥ 0 — domainnya alami).</p>
+  <p>contoh terhitung: domain √(x − 1)/(x − 4): syarat x − 1 ≥ 0 dan x ≠ 4, irisannya [1, 4) ∪ (4, ∞); latihan: tentukan domain: √(3x + 6) (kunci [−2, ∞)); 1/√(x + 2) (kunci (−2, ∞)); √(x² + 1) (kunci ℝ, sebab isinya selalu ≥ 1).</p>
 
   <h4>Batas Cakupan</h4>
   <p>real; akar indeks ganjil terdefinisi pada semua real (cukup disebut, tidak dipakai berulang).</p>
@@ -877,7 +877,7 @@
   <p>rumus: (a, b) → (a/k, b) untuk f(kx); prosedur: pilih titik induk → bagi koordinat datarnya dengan k → gambar → cek titik tegak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan efek: f(2x), f(x/2), f(−x) (satuan atau dua langkah); dari f(x) = x² dengan titik (4, 16): di mana titik hasil pada f(2x) = x² pada x = 2 bandingkan; ubah |x| menjadi |2x| — apa yang terjadi pada lebar "V"-nya.</p>
+  <p>tentukan efek: f(2x), f(x/2), f(−x); contoh terhitung: dari f(x) = x², fungsi g(x) = f(2x) = 4x² memetakan titik (4, 16) pada f menjadi (2, 16) pada g, dan g(2) = 16; latihan: ubah |x| menjadi |2x| — apa yang terjadi pada lebar "V"-nya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>k lebih dari 0 untuk skala murni (negatif → pantulan datar); kualitatif + satu titik, tanpa analisis lanjutan.</p>
@@ -1441,7 +1441,7 @@
   <p>prosedur: syarat → ujung → titik → simpulkan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: enam butir: (1) D dan R f(x) = √(x); (2) D dan titik ujung f(x) = √(−x + 9); (3) sederhanakan √((2x − 6)²) untuk seluruh real (hasil dalam |…|); (4) gambar f(x) = √x − 2 pada x ≥ 0 (titik ujung dan potong-y-nya); (5) f(x) = √(x² − 4): domainnya dua rentang — tulis (kait akar polinomial Buku 05); (6) buktikan dengan dua titik bahwa g(x) = √(x) dan h(x) = −√(x) tidak pernah berbagi nilai non-nol (kapan mereka berpotongan).</p>
+  <p>contoh terhitung: f(x) = √(−x + 9) berdomain x ≤ 9 dengan titik ujung (9, 0), dan f(5) = 2; latihan: enam butir: (1) D dan R f(x) = √(x); (2) D dan titik ujung f(x) = √(−x + 9); (3) sederhanakan √((2x − 6)²) untuk seluruh real (hasil dalam |…|); (4) gambar f(x) = √x − 2 pada x ≥ 0 (titik ujung dan potong-y-nya); (5) f(x) = √(x² − 4): domainnya dua rentang — tulis (kait akar polinomial Buku 05); (6) dengan masukan umum x ≥ 0: g(x) = √x ≥ 0 dan h(x) = −√x ≤ 0, jadi nilai bersama hanya mungkin 0 dan tercapai hanya pada x = 0; rentang keduanya beririsan tepat {0}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>real; √ = akar kuadrat utama; tanpa turunan.</p>
@@ -1668,13 +1668,13 @@
   <p>rumus: umumnya (f ∘ g)(x) ≠ (g ∘ f)(x); prosedur: hitung dua arah pada satu titik → bandingkan → bila berbeda, urutan yang diperiksa ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung dua arah untuk f(x) = x², g(x) = x − 3 pada x = 5 (hasilnya berbeda apa); tulis ulang h(x) = (3x − 1)² sebagai f ∘ g (mana yang jadi g); sebutkan urutan langkah membaca f(g(2x)) dari dalam; buktikan dengan satu titik bahwa komposisi identitas e(x) = x bersifat netral di kiri dan kanan: (e ∘ f) = f = (f ∘ e).</p>
+  <p>hitung dua arah untuk f(x) = x², g(x) = x − 3 pada x = 5 (hasilnya berbeda apa); tulis ulang h(x) = (3x − 1)² sebagai f ∘ g (mana yang jadi g); sebutkan urutan langkah membaca f(g(2x)) dari dalam; dengan masukan umum: untuk setiap fungsi f, (e ∘ f)(x) = e(f(x)) = f(x) dan (f ∘ e)(x) = f(e(x)) = f(x), jadi komposisi identitas e(x) = x netral di kiri dan kanan (satu titik, misalnya x = 2 pada f(x) = x², hanya ilustrasi 4 = 4, bukan bukti).</p>
 
   <h4>Batas Cakupan</h4>
   <p>kebetulan sama pada pasangan tertentu tidak mengubah sifat umumnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup urutan; domain → subbab C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §10.1.</p>
+  <p>menutup urutan; domain → subbab D. Sumber: OpenStax, Intermediate Algebra 2e (2020), §10.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menganggap komposisi dapat ditukar — (f ∘ g) dan (g ∘ f) adalah dua fungsi berbeda pada umumnya; tanda ∘ dibaca dari dalam (g berjalan lebih dulu), dan kesalahan urutan ini baru terlihat saat diuji pada satu titik: untuk f(x) = 2x dan g(x) = x + 1, (f ∘ g)(0) = 2 sementara (g ∘ f)(0) = 1.</p>
@@ -2141,7 +2141,7 @@
   <p>rumus: (a, b) ∈ grafik f ⇔ (b, a) ∈ grafik f⁻¹; prosedur: tandai 3 titik asli → tukar koordinat → titik-titik hasil → sambung pantulan → uji tegak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x + 5 mempunyai invers f⁻¹(x) = x − 5, sebab f⁻¹(9) = 4 dan f(4) = 9; latihan: dari grafik f melalui (0, −2) dan (1, 1): gambar pantulan lalu tulis dua titik hasilnya; tukar koordinat titik (2, −2): hasilnya (−2, 2) — simpulkan bahwa garis y = −x terpantulkan ke dirinya sendiri sebagai garis meski tiap titiknya bertukar pasangan; gambar kasar y = 2x + 1 dan bayangannya; pada gambar hasil, temukan satu garis tegak yang memotong dua kurva dan simpulkan apakah aslinya satu-satu.</p>
+  <p>contoh terhitung: f(x) = x + 5 mempunyai invers f⁻¹(x) = x − 5, sebab f⁻¹(9) = 4 dan f(4) = 9; latihan: dari grafik f melalui (0, −2) dan (1, 1): gambar pantulan lalu tulis dua titik hasilnya; pada gambar balikan saja, jalankan uji garis tegak — bila satu garis tegak memotong grafik balikan lebih dari sekali, balikan itu bukan fungsi (uji garis datar pada grafik asal memberi kesimpulan yang sama tentang satu-satu); tukar koordinat titik (2, −2): hasilnya (−2, 2).</p>
 
   <h4>Batas Cakupan</h4>
   <p>skala sumbu sama agar pantulan 45° terjaga; gambar disediakan/digambar sendiri.</p>
@@ -3279,7 +3279,7 @@
   <p>domain → batas terbuka/tertutup → titik nilai sah → sketsa tiap komponen terpisah → cek tanda radikand.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>sketsa domain f(x)=√((x−1)/(x+2)) dengan x=1 tertutup dan x=−2 terlarang; sketsa domain 1/√(x²−4) pada dua interval; tandai mengapa grafik tidak mengisi x=2 pada 1/(√(x−2)−1).</p>
+  <p>sketsa domain f(x)=√((x−1)/(x+2)) dengan x=1 tertutup dan x=−2 terlarang; sketsa domain 1/√(x²−4) pada dua interval; untuk 1/(√(x−2)−1): domainnya x ≥ 2 dan x ≠ 3 — tandai titik (2, −1) sebagai ujung tertutup yang sah dan x = 3 sebagai lubang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>sketsa kualitatif tanpa turunan atau limit; titik tambahan dihitung hanya di domain.</p>

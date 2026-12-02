@@ -81,16 +81,16 @@
   <p>menghitung banyak faktor; faktor yang tertukar urutannya tetap sama; perkalian bertanda (faktor negatif); perkalian yang memuat satu hasil sebagai faktor (bukan satu bilangan).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>banyak faktor = nilai eksponen; perkalian dua bilangan berbeda tidak menjadi satu pangkat tunggal.</p>
+  <p>banyak faktor identik yang langsung tertulis = nilai eksponen; perkalian faktor berbeda tidak langsung menjadi satu pangkat, tetapi pengelompokan ulang dapat menghasilkan faktor identik baru (misalnya 2·2·3·3 = 6·6 = 6²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur: pastikan seluruh faktor identik → hitung ulangannya → tulis aⁿ.</p>
+  <p>prosedur: baca faktor sebagaimana tertulis → bila semua identik, hitung ulangannya → tulis aⁿ; bila tidak identik, periksa dulu apakah pengelompokan yang sah menghasilkan faktor identik sebelum menyimpulkan tidak bisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: tulis (−3)(−3)(−3)(−3) sebagai pangkat, 8 · 8 sebagai pangkat, lalu tentukan mana yang TIDAK bisa ditulis sebagai satu pangkat: 2 · 2 · 3 · 3.</p>
+  <p>contoh terhitung: (−3)(−3)(−3)(−3) = (−3)⁴ = 81 dan 8·8 = 8² = 64; latihan: tulis 5·5·5 sebagai pangkat, lalu tentukan apakah 2·2·3·3 dapat ditulis sebagai satu pangkat setelah pengelompokan (ya: 6²).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>bentuk hasil pengalian (misalnya 6 · 6) tetap sah sebagai pangkat karena faktornya 6.</p>
+  <p>klaim "tidak dapat ditulis sebagai satu pangkat" hanya berlaku untuk faktor yang langsung tertulis tanpa pengelompokan ulang; bentuk hasil pengelompokan (misalnya 6·6) tetap sah sebagai pangkat karena faktornya 6.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai istilah Bab 1B. Sumber: OpenStax, Prealgebra 2e (2020), §1.4.</p>
@@ -2012,7 +2012,7 @@
   <p>rumus: √(a²b) = a√b, a ≥ 0, b ≥ 0; prosedur: keluarkan akar faktor kuadrat → gabungkan sisa di bawah akar → cek balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² = 25 berpenyelesaian x = 5 atau x = −5, sebab kedua nilai itu dikuadratkan menjadi 25; latihan: sederhanakan √36 dan √50 dalam bentuk a√b, lalu cek hasil dengan mengkuadratkan.</p>
+  <p>contoh terhitung: √50 = √(25·2) = 5√2 dan √72 = √(36·2) = 6√2 (cek: (5√2)² = 50); latihan: sederhanakan √36 dan √98 dalam bentuk a√b, lalu cek dengan mengkuadratkan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>bentuk akhir dianggap sederhana bila sudah tak ada faktor kuadrat tersisa; kaidah kesamaan bentuk sederhana dibahas pada Bab 12E.</p>
@@ -2042,7 +2042,7 @@
   <p>prosedur: (1) uji akar bulat? → (2) bila tidak, cari faktor kuadrat → (3) pecah → (4) tulis bentuk a√b → (5) cek balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 5x + 6 = 0 berpenyelesaian x = 2 atau x = 3, sebab (x − 2)(x − 3) = 0; latihan: sederhanakan √72, √128, dan √150 dengan catatan langkah dan pemeriksaan.</p>
+  <p>contoh terhitung: √128 = √(64·2) = 8√2 dan √150 = √(25·6) = 5√6, tiap langkah mengeluarkan faktor kuadrat terbesar; latihan: sederhanakan √72 dan √200 dengan catatan langkah dan pemeriksaan kuadrat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>radikan bilangan bulat positif; radikan pecahan ditangani Bab 12D.</p>
@@ -2072,7 +2072,7 @@
   <p>rumus: √(a/b) = √a/√b; prosedur: pilih jalan → kerjakan dua sisi/isi → sederhanakan pecahan hasil → cek balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x − 1)² = 9 berpenyelesaian x = 4 atau x = −2; latihan: sederhanakan √(50/9) dan √(72/25) dengan dua jalan berbeda, pastikan hasilnya sama.</p>
+  <p>contoh terhitung: √(50/9) = √50/√9 = 5√2/3; jalan lain: √(50/9) = √(25·2/9) = (5/3)√2 — hasilnya sama; latihan: sederhanakan √(72/25) dengan dua jalan berbeda dan pastikan hasilnya sama (6√2/5).</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut tidak nol dan hasil nyata; bila hasil masih memerlukan operasi pecahan di luar akar, biarkan sebagai bentuk berakar.</p>
@@ -2102,7 +2102,7 @@
   <p>prosedur: faktor kuadrat di radikan? → radikan pecahan? → pecahan sudah paling sederhana? → bila semua tidak → bentuk sudah sederhana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² = 25 berpenyelesaian x = 5 atau x = −5, sebab kedua nilai itu dikuadratkan menjadi 25; latihan: nilai bentuk berikut: √18; 3√2; √(3/4); 7/√3 — tentukan mana yang sudah sederhana dan kerjakan yang belum.</p>
+  <p>contoh terhitung: √18 = 3√2, jadi bentuk √18 belum sederhana sedangkan 3√2 sudah; 7/√3 = 7√3/3 setelah penyebut dirasionalkan; latihan: nilai √45, √(3/4), dan 5/√2 — tentukan mana yang sudah sederhana dan kerjakan yang belum.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kriteria ini berlaku untuk keperluan buku ini dan dipakai konsisten di seluruh latihannya.</p>

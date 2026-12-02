@@ -3016,10 +3016,10 @@
   <p>prosedur: bongkar sejauj yang bisa → periksa D tiap faktor sisa → daftar akar real → cocokkan dengan derajat → bila ada "kurang" → jelaskan dari faktor ber-D-negatif → tulis kesimpulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan dan catat: x³ − 1 = 0; x⁴ + 16 = 0 (buktikan tidak ada faktor pola — apa kesimpulannya); (x − 2)(x² + 9) = 0; tentukan jumlah akar real dari x³ − 3x² + 4x − 12 = 0 setelah faktor per kelompok.</p>
+  <p>selesaikan dan catat: x³ − 1 = 0; x⁴ + 16 = 0 (tunjukkan x⁴ + 16 ≥ 16 lebih dari 0 untuk semua bilangan real, jadi tanpa akar real — jangan menyimpulkan dari ketiadaan faktor pola); (x − 2)(x² + 9) = 0; tentukan jumlah akar real dari x³ − 3x² + 4x − 12 = 0 setelah faktor per kelompok.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>kesimpulan "tanpa akar real" hanya setelah seluruh jalur faktorisasi yang wajar dicoba; jangan menuliskan akar non-real apa pun di buku ini.</p>
+  <p>kesimpulan "tanpa akar real" harus bertumpu pada argumen sah (positivitas, diskriminan, atau tanda), bukan pada kegagalan menemukan faktor pola; jangan menuliskan akar non-real apa pun di buku ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai diskriminan Bab 8C dan pagar Bab 5E. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>

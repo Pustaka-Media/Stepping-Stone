@@ -1282,7 +1282,7 @@
   <p>rumus: A/B ⋛ 0 ⇔ (A·B ⋛ 0) dengan B ≠ 0; prosedur: tulis ulang ke bentuk satu pecahan vs nol → aturan tanda → periksa domain → senarai hasil kali → tulis solusi tanpa titik terlarang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: terjemahkan: (x − 1)/(x + 4) lebih dari 0; (2x)/(x − 3) ≤ 0; (x² + 1)/(x − 1) ≥ 0 — tentukan syarat domain tiap butir sebelum lanjut.</p>
+  <p>contoh terhitung: (x − 1)/(x + 2) lebih besar dari 0 setara dengan (x − 1)(x + 2) lebih besar dari 0 dengan x ≠ −2, berpenyelesaian x lebih kecil dari −2 atau x lebih besar dari 1; latihan: terjemahkan: (x − 1)/(x + 4) lebih dari 0; (2x)/(x − 3) ≤ 0; (x² + 1)/(x − 1) ≥ 0 — tentukan syarat domain tiap butir sebelum lanjut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>bentuk sudah satu pecahan vs nol; bentuk dua pecahan → subbab E.</p>
@@ -1499,7 +1499,7 @@
   <p>rumus: |isi| kurang dari a → −a kurang dari isi kurang dari a (dengan a lebih dari 0); prosedur: pastikan kanan lebih dari 0 → buka rantai → selesaikan dua batas → tulis rantai → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: selesaikan: |x| kurang dari 4; |x| ≤ 0,5; |x| kurang dari 0 (baca dulu sebelum menulis apa pun); tulis tiga wujud untuk tiap jawaban.</p>
+  <p>contoh terhitung: |x − 2| lebih kecil dari 3 berarti −3 lebih kecil dari x − 2 lebih kecil dari 3, sehingga −1 lebih kecil dari x lebih kecil dari 5; latihan: selesaikan: |x| lebih kecil dari 4; |x| ≤ 0,5; |x| lebih kecil dari 0 (baca dulu sebelum menulis apa pun); tulis tiga wujud untuk tiap jawaban.</p>
 
   <h4>Batas Cakupan</h4>
   <p>isi mutlak masih konstanta-ber-variabel tunggal polos; isi linear → Bab 10B.</p>
@@ -1876,7 +1876,7 @@
   <p>rumus: |x − p| ≤ d ⇔ p − d ≤ x ≤ p + d; prosedur: identifikasi p dan d → tulis mutlak → selesaikan (Bab 9F) → baca sebagai interval → jawab kalimat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: selesaikan dan tulis kalimat: panjang seharusnya 12 cm dengan toleransi 0,25 cm → rentang nilai yang diterima; bilangan berjarak kurang dari 4 dari −3 → rentang; "meleset dari 50 gram sebanyak paling banyak 2 gram" → rentang + status ujung.</p>
+  <p>contoh terhitung: panjang 12 cm dengan toleransi 0,25 cm berarti |p − 12| ≤ 0,25, sehingga 11,75 ≤ p ≤ 12,25 cm; latihan: selesaikan dan tulis kalimat: bilangan berjarak kurang dari 4 dari −3 → rentang; "meleset dari 50 gram sebanyak paling banyak 2 gram" → rentang dalam gram.</p>
 
   <h4>Batas Cakupan</h4>
   <p>situasi dengan satu titik acuan; dua acuan berbeda → Bab 11B.</p>
