@@ -52,15 +52,27 @@ Sebuah berkas dinyatakan selesai bila memenuhi seluruhnya:
 | Gelombang | Cakupan | Berkas | Status |
 |---|---|---:|---|
 | 0 | Aljabar Elementer (Buku 01–06) | 6 | ✅ Selesai (commit `b3ca1fc`) |
-| 1 | Aritmatika | 42 | ⏳ Berikutnya — fondasi paling hilir, dampak terbesar ke cabang lain |
-| 2 | Geometri + Trigonometri | 54 | Belum mulai |
-| 3 | Logika Matematika + Matematika Diskrit + Teori Bilangan | 108 | Belum mulai |
-| 4 | Probabilitas + Statistika + Matematika Keuangan | 99 | Belum mulai |
-| 5 | Matematika Terapan + Persamaan Diferensial | 81 | Belum mulai |
-| 6 | Topologi | 38 | Belum mulai |
-| 7 | Kerangka: Aljabar lanjutan (32) + Calculus (40) — bangun Brief dari nol | 72 | Belum mulai |
+| 1 | **Aljabar — Rumpun 02. Aljabar Linier (Buku 07–11)** | 5 | ⏳ Berikutnya — rumpun kedua Aljabar belum beres, **tidak boleh di-skip** |
+| 2 | Aljabar — Rumpun 03–07 (Teori Grup; Gelanggang, Lapangan & Galois; Modul/Komutatif/Geometri Aljabar; Aljabar Khusus; Terapan & Komputasi) | 27 | Belum mulai |
+| 3 | Aritmatika | 42 | Belum mulai |
+| 4 | Geometri + Trigonometri | 54 | Belum mulai |
+| 5 | Logika Matematika + Matematika Diskrit + Teori Bilangan | 108 | Belum mulai |
+| 6 | Probabilitas + Statistika + Matematika Keuangan | 99 | Belum mulai |
+| 7 | Matematika Terapan + Persamaan Diferensial | 81 | Belum mulai |
+| 8 | Topologi | 38 | Belum mulai |
+| 9 | Calculus (kerangka bab — bangun Brief dari nol) | 40 | Belum mulai |
 
 Urutan dapat ditukar mengikuti prioritas penerbitan; tabel status diperbarui pada commit yang sama dengan penyelesaian tiap gelombang.
+
+Koreksi baseline §2 butir 3: berkas-berkas Aljabar di luar Aljabar Elementer (32 berkas) **bukan** kerangka kosong; Rumpun 02. Aljabar Linier misalnya memuat Brief utuh (Buku 07–11: 105 bab, 562 Brief) tetapi dalam **format lama** — `<summary><strong>` bukan `<h2>/<h3>`, label berupa daftar cetak tebal, label `Batas & asumsi` (bukan `Batas Cakupan`), dan tanpa penanda sumber sama sekali. Hanya Calculus (40 berkas) yang benar-benar kerangka bab.
+
+## 4A. Tiga lensa audit wajib (permanen — berlaku untuk semua audit berikutnya)
+
+Setiap audit Blueprint pada program ini wajib memakai tiga lensa berikut. Ketiganya dicatat permanen di dokumen ini atas instruksi pemilik proyek dan tidak perlu diulangi pada setiap penugasan:
+
+1. **Pembahasan Tumpang Tindih / Duplikat / Berulang** — Brief, subbab, atau bab yang mengulang pembahasan yang sama (antar-subbab dalam satu buku, antar-buku dalam satu rumpun, dan antar-rumpun), termasuk pengulangan terselubung dengan pergantian sinonim/angka. Bedakan pengulangan yang sah (pengingat singkat dengan rujukan) dari duplikasi yang memboroskan cakupan.
+2. **Pembahasan Generik** — isi templat yang tidak spesifik terhadap judul subbabnya: frasa berputar, janji prosedural tanpa contoh terhitung, definisi/rumus yang tidak relevan dengan pokok bahasan, serta kalimat yang tetap benar bila judul subbab diganti pokok lain apa pun.
+3. **Kebenaran Pembahasan / Materi** — kebenaran matematika dan kelayakan isi: definisi, rumus, prosedur, contoh terhitung, dan jawaban latihan harus benar dan terverifikasi; asumsi (lapangan bilangan, syarat non-nol, derajat, dsb.) dinyatakan eksplisit; tidak ada contoh yang keliru maupun latihan yang tidak dapat dikerjakan sebagaimana tertulis.
 
 ## 5. Aturan kerja sesi (tetap)
 
