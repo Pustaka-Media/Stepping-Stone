@@ -1844,7 +1844,7 @@
   <p>tulis Σv_j=0 dengan v_j∈G_j → tetapkan q_j(t)=∏_{k≠j}(t−λ_k)ⁿ → terapkan q_j(A): semua v_k (k≠j) lenyap → karena q_j relatif prima terhadap (t−λ_j)ⁿ, Bézout membuat q_j(A) invertibel pada G_j → v_j=0 → ulangi untuk setiap j.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>untuk A=diag(2,3,4): G₂,G₃,G₄ masing-masing sumbu koordinat; bila v₂+v₃+v₄=0, menerapkan q₂(A)=(A−3I)(A−4I) menyisakan v₂ dan memaksanya nol; begitu pula komponen lain. Latihan: jalankan argumen yang sama untuk A=diag(1,1,5) dengan dua nilai eigen berbeda.</p>
+  <p>untuk A=diag(2,3,4): G₂,G₃,G₄ masing-masing sumbu koordinat; bila v₂+v₃+v₄=0, terapkan operator khusus kasus diagonal p₂(A)=(A−3I)(A−4I)=diag(2,0,0) (bukan q₂ umum berpangkat n pada label Rumus &amp; prosedur): p₂(A)(v₂+v₃+v₄)=2v₂=0; faktor 2 tak nol menunjukkan p₂(A) invertibel pada G₂ dan komponen lain terbunuh, jadi v₂=0; begitu pula komponen lain. Latihan: jalankan argumen yang sama untuk A=diag(1,1,5) dengan dua nilai eigen berbeda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Identitas Bezout polinomial dipakai elementer; tidak membangun teori ideal.</p>
